@@ -145,7 +145,8 @@ class RoomPortrait(context:Context,private val room:Int):View(context){
 }
 
 /** Small guide; visual only, the actual guidance is native Russian text. */
-class CatMentor(context:Context,private val mood:Int=0):View(context){
+class CatMentor(context:Context,private var mood:Int=0):View(context){
+    fun setExpression(value:Int){mood=value.coerceIn(0,2);invalidate()}
     init{importantForAccessibility=IMPORTANT_FOR_ACCESSIBILITY_NO}
     override fun onDraw(canvas:Canvas){
         val s=min(width/104f,height/110f);if(s<=0)return
