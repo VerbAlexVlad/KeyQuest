@@ -6,6 +6,7 @@ on:
       - '.github/workflows/build-apk.yml'
       - 'overlays/v3/**'
       - 'overlays/v31/**'
+      - 'overlays/v32/**'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,10 +21,11 @@ jobs:
           echo '90fcaf1a5475cefffab7fb2a6112a18fcfba79d7fbb7e896f38dc081a7b4327e  KeyQuest-v2.0-RC1-source.zip' | sha256sum -c -
           unzip -q KeyQuest-v2.0-RC1-source.zip
           test -f KeyQuest-v2.0/settings.gradle.kts
-      - name: Apply guided learning preview
+      - name: Apply guided lessons and visual academy overlays
         run: |
           python3 overlays/v3/apply.py
           python3 overlays/v31/apply.py
+          python3 overlays/v32/apply.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -58,12 +60,12 @@ jobs:
           mkdir -p distribution
           apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
-          cp "$apk" distribution/KeyQuest-3.1.0-preview1-debug.apk
-          (cd distribution && sha256sum KeyQuest-3.1.0-preview1-debug.apk > SHA256.txt)
+          cp "$apk" distribution/KeyQuest-3.2.0-preview1-debug.apk
+          (cd distribution && sha256sum KeyQuest-3.2.0-preview1-debug.apk > SHA256.txt)
         shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: keyquest-v31-preview1-apk
+          name: keyquest-v32-preview1-apk
           path: distribution/
           if-no-files-found: error
       - name: Android lint and test compilation
