@@ -30,7 +30,7 @@ change('    private fun bottomNavigation(name:String){','''    private fun mento
     }
     private fun bottomNavigation(name:String){''')
 # The 12 worlds keep the original progression, but each row has a visual route connector.
-change('        val map=col();add(body,map,4);val generation=pageGeneration','''        val routeStars=w.skills.sumOf{skill->if(Academy.completed(a,skill))3 else if(Academy.theoryPassed(a,skill))2 else if(GuidedCourse.contains(skill)&&guidedCursor(skill)>=GuidedCourse.lessons.getValue(skill).size)1 else 0}
+change('        val map=col();add(body,map,4);val generation=pageGeneration','''        val routeStars=w.skills.map{skill->if(Academy.completed(a,skill))3 else if(Academy.theoryPassed(a,skill))2 else if(GuidedCourse.contains(skill)&&guidedCursor(skill)>=GuidedCourse.lessons.getValue(skill).size)1 else 0}.sum()
         val route=card();val line=row()
         line.addView(text("Маршрут обучения",15,gold,true),LinearLayout.LayoutParams(0,-2,1f))
         line.addView(text(routeStars.toString()+" / "+(w.skills.size*3)+" ★",15,gold,true))
