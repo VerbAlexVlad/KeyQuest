@@ -1,0 +1,63 @@
+name: Build KEY QUEST APK
+on:
+  push:
+    paths:
+      - 'KeyQuest-v2.0-RC1-source.zip'
+      - '.github/workflows/build-apk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract source project
+        run: |
+          echo '90fcaf1a5475cefffab7fb2a6112a18fcfba79d7fbb7e896f38dc081a7b4327e  KeyQuest-v2.0-RC1-source.zip' | sha256sum -c -
+          unzip -q KeyQuest-v2.0-RC1-source.zip
+          test -f KeyQuest-v2.0/settings.gradle.kts
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Build APK and test core
+        working-directory: KeyQuest-v2.0
+        shell: bash
+        run: |
+          set -o pipefail
+          gradle :core:coreChecks :app:assembleDebug --stacktrace --console=plain 2>&1 | tee ../build.log
+      - name: Verify and package APK
+        run: |
+          mkdir -p distribution
+          apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
+          cp "$apk" distribution/KeyQuest-2.0.0-rc1-debug.apk
+          (cd distribution && sha256sum KeyQuest-2.0.0-rc1-debug.apk > SHA256.txt)
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keyquest-apk
+          path: distribution/
+          if-no-files-found: error
+      - name: Android lint and test compilation
+        working-directory: KeyQuest-v2.0
+        shell: bash
+        run: |
+          set -o pipefail
+          gradle :app:lintDebug :app:assembleDebugAndroidTest --stacktrace --console=plain 2>&1 | tee ../lint.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-diagnostics
+          path: |
+            build.log
+            lint.log
+            KeyQuest-v2.0/app/build/reports/lint-results-debug.*
+          if-no-files-found: warn
