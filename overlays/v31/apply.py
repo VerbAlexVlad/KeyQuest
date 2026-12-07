@@ -11,7 +11,7 @@ def change(old,new):
     s=s.replace(old,new)
 # Shared skin used by all native pages, including older practice and settings.
 change('private fun rounded(color:Int,r:Int=15)=GradientDrawable().apply { setColor(color); cornerRadius=dp(r).toFloat() }',
-'''private fun rounded(color:Int,r:Int=15)=CastleSkin.panel(color,if(color==gold)CastleSkin.color("#D6A351") else palette.outline,color==gold,dp(r).toFloat())''')
+'''private fun rounded(color:Int,r:Int=15)=CastleSkin.panel(color,if(color==gold)CastleSkin.color("#D6A351") else palette.outline,color==gold&&appearance.theme==QuestAppearance.Theme.DARK,dp(r).toFloat())''')
 change('root=col().apply { setBackgroundColor(bg); setPadding(dp(16),dp(10),dp(16),dp(12)) }',
 '''root=col().apply { background=CastleBackdrop(appearance.theme==QuestAppearance.Theme.LIGHT); setPadding(dp(18),dp(8),dp(18),dp(8)) }''')
 change('val top=row(); val brand=text("KEY QUEST",19,gold,true); top.addView(brand,LinearLayout.LayoutParams(0,-2,1f))',
@@ -52,7 +52,7 @@ s=s[:start]+'''        val map=col();add(body,map,4);val generation=pageGenerati
                 val open=Academy.open(a,skill);val done=Academy.completed(a,skill);val theory=Academy.theoryPassed(a,skill)
                 val stars=if(done)3 else if(theory)2 else if(GuidedCourse.contains(skill)&&guidedCursor(skill)>=GuidedCourse.lessons.getValue(skill).size)1 else 0
                 val v=col().apply{
-                    gravity=Gravity.CENTER;minHeight=dp(110);setPadding(dp(2),dp(2),dp(2),dp(3));isFocusable=true;isClickable=true
+                    gravity=Gravity.CENTER;minimumHeight=dp(110);setPadding(dp(2),dp(2),dp(2),dp(3));isFocusable=true;isClickable=true
                     contentDescription=skill.title+", "+stars+" из 3 звёзд"+if(done)", освоено" else if(open)", доступно" else ", закрыто"
                     importantForAccessibility=View.IMPORTANT_FOR_ACCESSIBILITY_YES
                     addView(CastleGate(this@MainActivity,Beginner.level(skill),open,stars,(Beginner.level(skill)-1)%4),LinearLayout.LayoutParams(-1,dp(102)))
