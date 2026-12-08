@@ -39,6 +39,7 @@ on:
       - 'overlays/v65/**'
       - 'overlays/v66/**'
       - 'overlays/v67/**'
+      - 'overlays/v68/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -145,8 +146,9 @@ jobs:
             python3 overlays/v65/apply.py
             python3 overlays/v66/apply.py
             python3 overlays/v67/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.41-world-route-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3841-world-route-apk' >> "$GITHUB_ENV"
+            python3 overlays/v68/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.42-world-atmosphere-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3842-world-atmosphere-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -212,7 +214,7 @@ jobs:
           set -euo pipefail
           if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" && -z "$KEYQUEST_SIGNING_PASSWORD" && -z "$KEYQUEST_SIGNING_SHA256" ]]; then
             echo "KEYQUEST_TEST_ONLY=true" >> "$GITHUB_ENV"
-            echo "::notice::Permanent signing not configured. Running tests only; APK publication disabled."
+            echo "::notice::Permanent signing not configured. The primary APK will not be published; an isolated preview will be built after tests."
             exit 0
           fi
           if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" || -z "$KEYQUEST_SIGNING_PASSWORD" || ! "$KEYQUEST_SIGNING_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
@@ -273,6 +275,42 @@ jobs:
           target: google_apis
           disable-animations: true
           script: cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain
+      - name: Build isolated preview APK
+        if: success() && env.KEYQUEST_TEST_ONLY == 'true'
+        env:
+          KEYQUEST_ISOLATED_PREVIEW: 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          aapt="$ANDROID_HOME/build-tools/35.0.0/aapt"
+          signer="$ANDROID_HOME/build-tools/35.0.0/apksigner"
+          apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
+          original=$("$aapt" dump badging "$apk" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
+          test -n "$original"
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          path=Path("KeyQuest-v2.0/app/src/main/AndroidManifest.xml")
+          ns="http://schemas.android.com/apk/res/android"
+          ET.register_namespace("android",ns)
+          tree=ET.parse(path)
+          tree.getroot().find("application").set("{"+ns+"}label","KeyQuest Preview")
+          tree.write(path,encoding="utf-8",xml_declaration=True)
+          PY
+          (cd KeyQuest-v2.0 && gradle :app:assembleDebug --stacktrace --console=plain) 2>&1 | tee preview.log
+          actual=$("$aapt" dump badging "$apk" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
+          [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
+          mkdir -p preview-distribution
+          "$signer" verify --verbose --print-certs "$apk" > preview-distribution/signature.txt
+          cp "$apk" preview-distribution/KeyQuest-3.8.42-PREVIEW.apk
+          (cd preview-distribution && sha256sum KeyQuest-3.8.42-PREVIEW.apk > SHA256.txt)
+          printf '%s\n' 'Separate test app. Main KeyQuest data is not used or changed. Debug certificate may differ between runs. Uninstall only Preview if Android rejects a later Preview update. Export Preview progress first.' > preview-distribution/README.txt
+      - uses: actions/upload-artifact@v4
+        if: success() && env.KEYQUEST_TEST_ONLY == 'true'
+        with:
+          name: keyquest-v3842-isolated-preview-apk
+          path: preview-distribution/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY != 'true'
         with:
@@ -286,6 +324,7 @@ jobs:
           path: |
             build.log
             lint.log
+            preview.log
             KeyQuest-v2.0/app/build/reports/lint-results-debug.*
             KeyQuest-v2.0/app/build/reports/androidTests/connected/
             KeyQuest-v2.0/app/build/outputs/androidTest-results/connected/

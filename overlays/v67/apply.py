@@ -79,7 +79,7 @@ p=tests/"NavigationInstrumentedTest.kt"
 s=p.read_text(encoding="utf-8")
 anchor='                    assertEquals(number>1,arrow("Предыдущий мир").isEnabled)'
 assert s.count(anchor)==1
-s=s.replace(anchor,'''                    val nodes=views().filter{it.tag?.toString()?.startsWith("world-route-node-")==true}
+s=s.replace(anchor,'''                    val nodes=views().filter{it.tag?.toString()?.startsWith("world-route-node-")==true}.toList()
                     assertEquals("Ten route nodes in world "+number,10,nodes.size)
                     assertEquals((1..10).map{"world-route-node-"+it}.toSet(),nodes.map{it.tag.toString()}.toSet())
                     assertEquals(listOf(1,2,4,3,5,6,8,7,9,10),nodes.map{it.tag.toString().substringAfterLast("-").toInt()})
