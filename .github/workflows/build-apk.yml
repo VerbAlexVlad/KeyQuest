@@ -31,6 +31,7 @@ on:
       - 'overlays/v57/**'
       - 'overlays/v58/**'
       - 'overlays/v59/**'
+      - 'overlays/v60/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -129,8 +130,9 @@ jobs:
             python3 overlays/v57/apply.py
             python3 overlays/v58/apply.py
             python3 overlays/v59/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.33-practice-alignment-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3833-practice-alignment-apk' >> "$GITHUB_ENV"
+            python3 overlays/v60/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.34-harmony-practice-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3834-harmony-practice-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
