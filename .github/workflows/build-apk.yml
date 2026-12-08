@@ -44,6 +44,7 @@ on:
       - 'overlays/v70/**'
       - 'overlays/v71/**'
       - 'overlays/v72/**'
+      - 'overlays/v73/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -155,8 +156,9 @@ jobs:
             python3 overlays/v70/apply.py
             python3 overlays/v71/apply.py
             python3 overlays/v72/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.46-boss-gallery-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3846-boss-gallery-apk' >> "$GITHUB_ENV"
+            python3 overlays/v73/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.47-quest-effects-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3847-quest-effects-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -316,13 +318,13 @@ jobs:
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
           "$signer" verify --verbose --print-certs "$apk" > preview-distribution/signature.txt
-          cp "$apk" preview-distribution/KeyQuest-3.8.46-PREVIEW.apk
-          (cd preview-distribution && sha256sum KeyQuest-3.8.46-PREVIEW.apk > SHA256.txt)
+          cp "$apk" preview-distribution/KeyQuest-3.8.47-PREVIEW.apk
+          (cd preview-distribution && sha256sum KeyQuest-3.8.47-PREVIEW.apk > SHA256.txt)
           printf '%s\n' 'Separate test app. Main KeyQuest data is not used or changed. Debug certificate may differ between runs. Uninstall only Preview if Android rejects a later Preview update. Export Preview progress first.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY == 'true'
         with:
-          name: keyquest-v3846-isolated-preview-apk
+          name: keyquest-v3847-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
