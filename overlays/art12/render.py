@@ -45,6 +45,7 @@ def render(skill,index,row):
     left,right=250,1000;barw=(right-left)/len(bars)
     for j,bar in enumerate(bars):
         start=0
+        altered=set()
         for ns,dur in bar:
             # Slot centre respects written duration; independent eighth flags, never invented beams.
             x=left+j*barw+25+(barw-50)*(start+lengths[dur]/2)/(num*2)
@@ -61,8 +62,16 @@ def render(skill,index,row):
                     ly=bottom-ledger*gap/2
                     d.line((x-25,ly,x+25,ly),fill=ink,width=3)
                 yy=y(n)
+                pitch=(n[0],n[-1])
+                accidental=None
                 if "b" in n:
-                    d.text((x-29,yy-9),"♭",font=ImageFont.truetype(musicpath,43),fill=ink,anchor="mm")
+                    if pitch not in altered: accidental="♭"
+                    altered.add(pitch)
+                elif pitch in altered:
+                    accidental="♮"
+                    altered.remove(pitch)
+                if accidental:
+                    d.text((x-29,yy-9),accidental,font=ImageFont.truetype(musicpath,43),fill=ink,anchor="mm")
                 d.ellipse((x-15,yy-9,x+15,yy+9),fill=ink if dur in ("e","q") else paper,outline=ink,width=4)
             if dur!="w":
                 up=sum(ys)/len(ys)>top+2*gap
