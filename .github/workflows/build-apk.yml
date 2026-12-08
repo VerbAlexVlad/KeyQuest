@@ -29,6 +29,7 @@ on:
       - 'overlays/v55/**'
       - 'overlays/v56/**'
       - 'overlays/v57/**'
+      - 'overlays/v58/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -125,8 +126,9 @@ jobs:
             python3 overlays/v55/apply.py
             python3 overlays/v56/apply.py
             python3 overlays/v57/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.31-expression-audit-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3831-expression-audit-apk' >> "$GITHUB_ENV"
+            python3 overlays/v58/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.32-course-review-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3832-course-review-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
