@@ -21,8 +21,9 @@ patch(core/"Rhythm.kt",
 # Test the production TimingReport, with realistic short notes, including
 # missing releases, an extra attack, a missing note, and calibration offset.
 patch(root/"tests/CoreTest.kt",
-      "    val q=Quiz(Kind.KEY,Input.MIDI,listOf(Question(60),Question(62)))",
-      """    run {
+      '    ok(press(MidiEvent.NoteOn(60,90,0,12)),"channel reset clears physical hold")\n    val q=Quiz(Kind.KEY,Input.MIDI,listOf(Question(60),Question(62)))',
+      """    ok(press(MidiEvent.NoteOn(60,90,0,12)),"channel reset clears physical hold")
+    run {
         val duration=tickMs(1,200)
         val expected=listOf(Expected(60,0,duration,1))
         fun hold(end:Long?)=Timing.assess(expected,listOf(Played(60,0,end,80)),200)
