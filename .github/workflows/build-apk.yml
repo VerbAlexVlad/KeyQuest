@@ -14,6 +14,7 @@ on:
       - 'KeyQuest-art-batch07.zip'
       - 'overlays/art13/**'
       - 'overlays/v42/**'
+      - 'overlays/v43/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -45,7 +46,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Extract source project
@@ -95,8 +96,9 @@ jobs:
             python3 overlays/v40/apply.py
             python3 overlays/v41/apply.py
             python3 overlays/v42/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.16-concert-guide-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3816-concert-guide-apk' >> "$GITHUB_ENV"
+            python3 overlays/v43/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.17-course-audit-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3817-course-audit-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -182,6 +184,19 @@ jobs:
         run: |
           set -o pipefail
           gradle :app:lintDebug :app:assembleDebugAndroidTest --stacktrace --console=plain 2>&1 | tee ../lint.log
+      - name: Enable KVM for Android emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run actual Android instrumentation tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -190,4 +205,6 @@ jobs:
             build.log
             lint.log
             KeyQuest-v2.0/app/build/reports/lint-results-debug.*
+            KeyQuest-v2.0/app/build/reports/androidTests/connected/
+            KeyQuest-v2.0/app/build/outputs/androidTest-results/connected/
           if-no-files-found: warn
