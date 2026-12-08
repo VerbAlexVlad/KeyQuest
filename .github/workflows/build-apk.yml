@@ -12,6 +12,8 @@ on:
       - 'KeyQuest-art-fixA.zip'
       - 'KeyQuest-art-fixB.zip'
       - 'KeyQuest-art-batch07.zip'
+      - 'overlays/art10/**'
+      - 'overlays/v39/**'
       - 'overlays/art09/**'
       - 'overlays/art08/**'
       - 'overlays/art07/**'
@@ -83,8 +85,9 @@ jobs:
           if [[ -f KeyQuest-art-batch07.zip ]]; then
             python3 overlays/art08/apply.py
             python3 overlays/art09/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.12-art-batch09-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3812-art-batch09-apk' >> "$GITHUB_ENV"
+            python3 overlays/v39/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.13-casio-guide-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3813-casio-guide-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -97,6 +100,12 @@ jobs:
         with:
           name: keyquest-art-batch09-preview
           path: batch09-preview/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('batch10-preview/manifest.json') != '' }}
+        with:
+          name: keyquest-art-batch10-preview
+          path: batch10-preview/
           if-no-files-found: error
       - uses: actions/setup-java@v4
         with:
