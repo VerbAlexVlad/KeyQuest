@@ -29,26 +29,40 @@ def render(skill,index,row):
             events.append((ns,dur))
         assert sum(lengths[dur] for _,dur in events)==num*2,(skill,index,b)
         bars.append(events)
-    assert 1<=len(bars)<=2
-    im=ImageOps.fit(Image.open(assets/"background.jpg").convert("RGB"),(1080,620),method=Image.Resampling.LANCZOS)
+    assert 1<=len(bars)<=4
+    tall=len(bars)>2
+    height=900 if tall else 620
+    im=ImageOps.fit(Image.open(assets/"background.jpg").convert("RGB"),(1080,height),method=Image.Resampling.LANCZOS)
     im=Image.blend(im,Image.new("RGB",im.size,"#142136"),.2);d=ImageDraw.Draw(im)
-    d.rounded_rectangle((24,23,1056,597),radius=29,fill="#10192a",outline=gold,width=3)
-    d.rounded_rectangle((38,37,1042,583),radius=23,fill=paper,outline="#8c693a",width=3)
+    d.rounded_rectangle((24,23,1056,height-23),radius=29,fill="#10192a",outline=gold,width=3)
+    d.rounded_rectangle((38,37,1042,height-37),radius=23,fill=paper,outline="#8c693a",width=3)
     txt(d,540,84,row[0],44,True,950);txt(d,540,133,"Мастерская музыки · учебный пример",29)
-    top=238;gap=26;bottom=top+4*gap
-    for i in range(5):d.line((75,top+i*gap,1005,top+i*gap),fill=ink,width=3)
+    gap=26
     mf=ImageFont.truetype(musicpath,155)
-    d.text((123,(top+bottom)/2),"\U0001d11e",font=mf,fill=ink,anchor="mm")
-    txt(d,200,top+gap,str(num),47,True);txt(d,200,top+3*gap,str(den),47,True)
     def step(n):return (int(n[-1])-4)*7+"CDEFGAB".index(n[0])-2
-    def y(n):return bottom-step(n)*gap/2
-    left,right=250,1000;barw=(right-left)/len(bars)
+    left,right=250,1000
+    def staff(top):
+        bottom=top+4*gap
+        for i in range(5):d.line((75,top+i*gap,1005,top+i*gap),fill=ink,width=3)
+        d.text((123,(top+bottom)/2),"\U0001d11e",font=mf,fill=ink,anchor="mm")
+        txt(d,200,top+gap,str(num),47,True);txt(d,200,top+3*gap,str(den),47,True)
+    staff(238)
+    if tall:staff(528)
+    forms={("CREATE_FORM",2):"ABA",("CREATE_FORM",3):"AABA",("CREATE_SONG",1):"AABA"}
+    form=forms.get((skill,index))
     for j,bar in enumerate(bars):
+        line=j//2
+        slot=j%2
+        top=238+line*290;bottom=top+4*gap
+        def y(n):return bottom-step(n)*gap/2
+        count=min(2,len(bars)-line*2)
+        barw=(right-left)/count
+        if form:txt(d,left+(slot+.5)*barw,top-49,form[j],32,True)
         start=0
         altered=set()
         for ns,dur in bar:
             # Slot centre respects written duration; independent eighth flags, never invented beams.
-            x=left+j*barw+25+(barw-50)*(start+lengths[dur]/2)/(num*2)
+            x=left+slot*barw+25+(barw-50)*(start+lengths[dur]/2)/(num*2)
             start+=lengths[dur]
             if ns==["r"]:
                 # Conventional quarter-rest zigzag and hook.
@@ -81,15 +95,15 @@ def render(skill,index,row):
                 if dur=="e":
                     if up:d.line([(sx,end),(sx+17,end+18),(sx+23,end+36),(sx+12,end+48)],fill=ink,width=5,joint="curve")
                     else:d.line([(sx,end),(sx+17,end-18),(sx+23,end-36),(sx+12,end-48)],fill=ink,width=5,joint="curve")
-        xx=left+(j+1)*barw
+        xx=left+(slot+1)*barw
         d.line((xx,top,xx,bottom),fill=ink,width=4)
-    txt(d,540,451,"Размер "+meter+" · "+str(len(bars))+" "+("такт" if len(bars)==1 else "такта"),29,True)
-    txt(d,540,502,"Сыграй пример, затем придумай свой вариант.",27)
+    txt(d,540,height-169,"Размер "+meter+" · "+str(len(bars))+" "+("такт" if len(bars)==1 else "такта"),29,True)
+    txt(d,540,height-118,"Сыграй пример, затем придумай свой вариант.",27)
     name="create12_"+skill.lower()+"_"+str(index+1)+".jpg"
     out=assets/name;assert not out.exists();im.save(out,quality=94,optimize=True,subsampling=0)
-    with Image.open(out) as check:assert check.size==(1080,620);check.verify()
+    with Image.open(out) as check:assert check.size==(1080,height);check.verify()
     shutil.copyfile(out,preview/name)
-    return name,{"skill":skill,"step":index+1,"score":row[5],"caption":row[6],"sha256":hashlib.sha256(out.read_bytes()).hexdigest()}
+    return name,{"skill":skill,"step":index+1,"score":row[5],"bars":len(bars),"height":height,"caption":row[6],"sha256":hashlib.sha256(out.read_bytes()).hexdigest()}
 manifest={}
 for skill,block in re.findall(r'unit\(Skill\.(CREATE_\w+),"""\s*(.*?)\s*"""\)',source,re.S):
     rows=[l.strip().split("|") for l in block.splitlines() if l.strip()]

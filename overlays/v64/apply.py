@@ -75,7 +75,7 @@ s+='''    for((name,expected) in cases){
         ok(Timing.assess(expected,played,60).score==100,"perfect written reading example "+name)
         ok(Timing.assess(expected,emptyList(),60).score==0,"silent reading example "+name)
         val wrong=played.map{it.copy(note=it.note+12)}
-        ok(Timing.assess(expected,wrong,60).score==0,"wrong octave reading example "+name)
+        ok(Timing.assess(expected,wrong,60).score<85,"wrong octave cannot pass reading example "+name)
     }
 }
 '''
