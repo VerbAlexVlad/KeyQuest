@@ -46,6 +46,7 @@ on:
       - 'overlays/v72/**'
       - 'overlays/v73/**'
       - 'overlays/v74/**'
+      - 'overlays/v75/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -159,8 +160,9 @@ jobs:
             python3 overlays/v72/apply.py
             python3 overlays/v73/apply.py
             python3 overlays/v74/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.48-trophy-gallery-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3848-trophy-gallery-apk' >> "$GITHUB_ENV"
+            python3 overlays/v75/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.49-lesson-interface-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3849-lesson-interface-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -320,13 +322,13 @@ jobs:
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
           "$signer" verify --verbose --print-certs "$apk" > preview-distribution/signature.txt
-          cp "$apk" preview-distribution/KeyQuest-3.8.48-PREVIEW.apk
-          (cd preview-distribution && sha256sum KeyQuest-3.8.48-PREVIEW.apk > SHA256.txt)
+          cp "$apk" preview-distribution/KeyQuest-3.8.49-PREVIEW.apk
+          (cd preview-distribution && sha256sum KeyQuest-3.8.49-PREVIEW.apk > SHA256.txt)
           printf '%s\n' 'Separate test app. Main KeyQuest data is not used or changed. Debug certificate may differ between runs. Uninstall only Preview if Android rejects a later Preview update. Export Preview progress first.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY == 'true'
         with:
-          name: keyquest-v3848-isolated-preview-apk
+          name: keyquest-v3849-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
