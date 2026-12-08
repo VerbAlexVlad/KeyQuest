@@ -170,11 +170,26 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Retain debug signing key for future preview builds
-        uses: actions/cache@v4
+      - name: Restore existing preview signing key
+        uses: actions/cache/restore@v4
         with:
           path: ~/.android/debug.keystore
           key: keyquest-private-debug-signing-v1
+      - name: Configure persistent preview signing
+        env:
+          KEYQUEST_DEBUG_KEYSTORE_B64: ${{ secrets.KEYQUEST_DEBUG_KEYSTORE_B64 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.android"
+          echo "ANDROID_USER_HOME=$HOME/.android" >> "$GITHUB_ENV"
+          if [[ -n "$KEYQUEST_DEBUG_KEYSTORE_B64" ]]; then
+            umask 077
+            printf '%s' "$KEYQUEST_DEBUG_KEYSTORE_B64" | base64 --decode > "$HOME/.android/debug.keystore"
+          fi
+          if [[ ! -s "$HOME/.android/debug.keystore" ]]; then
+            echo "::warning::Existing preview signing key not restored. APK publication will be blocked unless its signer matches the installed baseline."
+          fi
       - name: Build APK and test core
         working-directory: KeyQuest-v2.0
         shell: bash
@@ -183,9 +198,16 @@ jobs:
           gradle :core:coreChecks :app:assembleDebug --stacktrace --console=plain 2>&1 | tee ../build.log
       - name: Verify and package APK
         run: |
+          set -euo pipefail
           mkdir -p distribution
           apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
+          expected="739f69b9eedad1f6ccdcebfc9389c5988c4de79d762d27e1c734c88acd3209d6"
+          actual=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' distribution/signature.txt)
+          if [[ "$actual" != "$expected" ]]; then
+            echo "::error::Preview signing certificate differs from KeyQuest 3.8.25 build 52. Refusing to publish an incompatible APK."
+            exit 1
+          fi
           cp "$apk" "distribution/$KEYQUEST_APK"
           (cd distribution && sha256sum "$KEYQUEST_APK" > SHA256.txt)
         shell: bash
