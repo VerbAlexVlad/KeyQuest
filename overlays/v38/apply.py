@@ -46,7 +46,8 @@ patch(p,"    private fun guidedHarmonyFigures(parent:LinearLayout,s:Skill,index:
                             // Approximate audible sustain only; physical key hold remains unchanged in the diagram.
                             val down=f.pedal.lastOrNull{it.ms<=release}?.down==true
                             val until=if(down)f.pedal.firstOrNull{it.ms>release&&!it.down}?.ms?:release else release
-                            at(start+until*1_000_000L,token){streams.forEach{audio.stop(it)};if(timeline.active==i)keys.pressed=emptySet()}
+                            at(start+release*1_000_000L,token){if(timeline.active==i)keys.pressed=emptySet()}
+                            at(start+until*1_000_000L,token){streams.forEach{audio.stop(it)}}
                         }
                         cursor+=t.slot
                     }
