@@ -23,6 +23,7 @@ on:
       - 'overlays/v49/**'
       - 'overlays/v50/**'
       - 'overlays/v51/**'
+      - 'overlays/v52/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -113,8 +114,9 @@ jobs:
             python3 overlays/v49/apply.py
             python3 overlays/v50/apply.py
             python3 overlays/v51/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.25-performance-audit-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3825-performance-audit-apk' >> "$GITHUB_ENV"
+            python3 overlays/v52/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.26-stable-signing-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3826-stable-signing-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -170,27 +172,28 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Restore existing preview signing key
-        uses: actions/cache/restore@v4
-        with:
-          path: ~/.android/debug.keystore
-          key: keyquest-private-debug-signing-v1
-      - name: Configure persistent preview signing
+      - name: Configure permanent APK signing
         env:
-          KEYQUEST_DEBUG_KEYSTORE_B64: ${{ secrets.KEYQUEST_DEBUG_KEYSTORE_B64 }}
+          KEYQUEST_SIGNING_KEYSTORE_B64: ${{ secrets.KEYQUEST_SIGNING_KEYSTORE_B64 }}
+          KEYQUEST_SIGNING_PASSWORD: ${{ secrets.KEYQUEST_SIGNING_PASSWORD }}
+          KEYQUEST_SIGNING_SHA256: ${{ vars.KEYQUEST_SIGNING_SHA256 }}
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p "$HOME/.android"
-          echo "ANDROID_USER_HOME=$HOME/.android" >> "$GITHUB_ENV"
-          if [[ -n "$KEYQUEST_DEBUG_KEYSTORE_B64" ]]; then
-            umask 077
-            printf '%s' "$KEYQUEST_DEBUG_KEYSTORE_B64" | base64 --decode > "$HOME/.android/debug.keystore"
+          if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" || -z "$KEYQUEST_SIGNING_PASSWORD" || ! "$KEYQUEST_SIGNING_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "::error::Permanent signing is not configured. Run tools/setup-signing.ps1 locally; no incompatible APK will be published."
+            exit 1
           fi
-          if [[ ! -s "$HOME/.android/debug.keystore" ]]; then
-            echo "::warning::Existing preview signing key not restored. APK publication will be blocked unless its signer matches the installed baseline."
-          fi
+          umask 077
+          key="$RUNNER_TEMP/keyquest-signing.p12"
+          printf '%s' "$KEYQUEST_SIGNING_KEYSTORE_B64" | base64 --decode > "$key"
+          actual=$(keytool -exportcert -alias keyquest -keystore "$key" -storetype PKCS12 -storepass:env KEYQUEST_SIGNING_PASSWORD | sha256sum | cut -d' ' -f1)
+          [[ "$actual" == "$KEYQUEST_SIGNING_SHA256" ]] || { echo "::error::Signing key fingerprint mismatch"; exit 1; }
+          echo "KEYQUEST_SIGNING_KEYSTORE_PATH=$key" >> "$GITHUB_ENV"
+          echo "KEYQUEST_SIGNING_SHA256=$KEYQUEST_SIGNING_SHA256" >> "$GITHUB_ENV"
       - name: Build APK and test core
+        env:
+          KEYQUEST_SIGNING_PASSWORD: ${{ secrets.KEYQUEST_SIGNING_PASSWORD }}
         working-directory: KeyQuest-v2.0
         shell: bash
         run: |
@@ -202,21 +205,18 @@ jobs:
           mkdir -p distribution
           apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
-          expected="739f69b9eedad1f6ccdcebfc9389c5988c4de79d762d27e1c734c88acd3209d6"
+          expected="$KEYQUEST_SIGNING_SHA256"
           actual=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' distribution/signature.txt)
           if [[ "$actual" != "$expected" ]]; then
-            echo "::error::Preview signing certificate differs from KeyQuest 3.8.25 build 52. Refusing to publish an incompatible APK."
+            echo "::error::APK signing certificate differs from the configured permanent key. Refusing to publish an incompatible APK."
             exit 1
           fi
           cp "$apk" "distribution/$KEYQUEST_APK"
           (cd distribution && sha256sum "$KEYQUEST_APK" > SHA256.txt)
         shell: bash
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ${{ env.KEYQUEST_ARTIFACT }}
-          path: distribution/
-          if-no-files-found: error
       - name: Android lint and test compilation
+        env:
+          KEYQUEST_SIGNING_PASSWORD: ${{ secrets.KEYQUEST_SIGNING_PASSWORD }}
         working-directory: KeyQuest-v2.0
         shell: bash
         run: |
@@ -228,6 +228,8 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
       - name: Run actual Android instrumentation tests
+        env:
+          KEYQUEST_SIGNING_PASSWORD: ${{ secrets.KEYQUEST_SIGNING_PASSWORD }}
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -235,6 +237,11 @@ jobs:
           target: google_apis
           disable-animations: true
           script: cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.KEYQUEST_ARTIFACT }}
+          path: distribution/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
