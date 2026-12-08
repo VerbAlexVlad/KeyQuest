@@ -38,6 +38,7 @@ on:
       - 'overlays/v64/**'
       - 'overlays/v65/**'
       - 'overlays/v66/**'
+      - 'overlays/v67/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -143,8 +144,9 @@ jobs:
             python3 overlays/v64/apply.py
             python3 overlays/v65/apply.py
             python3 overlays/v66/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.40-concert-audit-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3840-concert-audit-apk' >> "$GITHUB_ENV"
+            python3 overlays/v67/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.41-world-route-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3841-world-route-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
