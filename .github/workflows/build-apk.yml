@@ -6,6 +6,8 @@ on:
       - 'KeyQuest-art-batch01.zip'
       - 'KeyQuest-art-batch02.zip'
       - 'KeyQuest-art-batch03.zip'
+      - 'KeyQuest-art-batch04.zip'
+      - 'overlays/art04/**'
       - 'overlays/art03/**'
       - 'overlays/art02/**'
       - 'overlays/art01/**'
@@ -44,6 +46,7 @@ jobs:
           python3 overlays/art01/apply.py
           python3 overlays/art02/apply.py
           python3 overlays/art03/apply.py
+          python3 overlays/art04/apply.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -78,12 +81,12 @@ jobs:
           mkdir -p distribution
           apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
-          cp "$apk" distribution/KeyQuest-3.8.3-art-batch03-debug.apk
-          (cd distribution && sha256sum KeyQuest-3.8.3-art-batch03-debug.apk > SHA256.txt)
+          cp "$apk" distribution/KeyQuest-3.8.4-art-batch04-debug.apk
+          (cd distribution && sha256sum KeyQuest-3.8.4-art-batch04-debug.apk > SHA256.txt)
         shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: keyquest-v383-art-batch03-apk
+          name: keyquest-v384-art-batch04-apk
           path: distribution/
           if-no-files-found: error
       - name: Android lint and test compilation
