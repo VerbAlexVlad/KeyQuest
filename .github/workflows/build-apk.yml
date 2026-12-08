@@ -12,6 +12,7 @@ on:
       - 'KeyQuest-art-fixA.zip'
       - 'KeyQuest-art-fixB.zip'
       - 'KeyQuest-art-batch07.zip'
+      - 'overlays/art08/**'
       - 'overlays/art07/**'
       - 'overlays/hotfix01/**'
       - 'overlays/artfixB/**'
@@ -43,6 +44,13 @@ jobs:
           echo '90fcaf1a5475cefffab7fb2a6112a18fcfba79d7fbb7e896f38dc081a7b4327e  KeyQuest-v2.0-RC1-source.zip' | sha256sum -c -
           unzip -q KeyQuest-v2.0-RC1-source.zip
           test -f KeyQuest-v2.0/settings.gradle.kts
+      - name: Prepare exact notation artwork tools
+        run: |
+          if ! python3 -c 'from PIL import Image'; then python3 -m pip install Pillow==11.3.0; fi
+          if [[ ! -f /usr/share/fonts/truetype/freefont/FreeSerif.ttf || ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]]; then
+            sudo apt-get update
+            sudo apt-get install -y fonts-freefont-ttf fonts-dejavu-core
+          fi
       - name: Apply guided lessons and visual academy overlays
         run: |
           python3 overlays/v3/apply.py
@@ -71,6 +79,17 @@ jobs:
             echo 'KEYQUEST_ARTIFACT=keyquest-v3810-hotfix-apk' >> "$GITHUB_ENV"
           fi
           python3 overlays/hotfix01/apply.py
+          if [[ -f KeyQuest-art-batch07.zip ]]; then
+            python3 overlays/art08/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.11-art-batch08-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3811-art-batch08-apk' >> "$GITHUB_ENV"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
+        with:
+          name: keyquest-art-batch08-preview
+          path: batch08-preview/
+          if-no-files-found: error
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
