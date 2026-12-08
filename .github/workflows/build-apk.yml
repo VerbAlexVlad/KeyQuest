@@ -13,6 +13,7 @@ on:
       - 'KeyQuest-art-fixB.zip'
       - 'KeyQuest-art-batch07.zip'
       - 'overlays/art07/**'
+      - 'overlays/hotfix01/**'
       - 'overlays/artfixB/**'
       - 'overlays/artfixA/**'
       - 'overlays/art06/**'
@@ -63,12 +64,13 @@ jobs:
           python3 overlays/artfixB/apply.py
           if [[ -f KeyQuest-art-batch07.zip ]]; then
             python3 overlays/art07/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.9-art-batch07-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v389-art-batch07-apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_APK=KeyQuest-3.8.10-art-batch07-hotfix-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3810-art-batch07-hotfix-apk' >> "$GITHUB_ENV"
           else
-            echo 'KEYQUEST_APK=KeyQuest-3.8.8-art-fixB-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v388-art-fixB-apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_APK=KeyQuest-3.8.10-hotfix-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3810-hotfix-apk' >> "$GITHUB_ENV"
           fi
+          python3 overlays/hotfix01/apply.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
