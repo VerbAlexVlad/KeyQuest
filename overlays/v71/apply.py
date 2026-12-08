@@ -20,8 +20,7 @@ patch(p,'        add(words,text("Маэстро",12,gold,true),0)',
 patch(p,'        add(body,banner,6)',
 '''        add(body,banner,6)
         val welcome=card()
-        mentorLine(welcome,WorldMentors.guide(w.number).greeting,world=w.number)
-        add(body,welcome,4)''')
+        mentorLine(welcome,WorldMentors.guide(w.number).greeting,world=w.number)''')
 patch(p,'mentorLine(c,if(passed)"Повтори правило или перейди к практике." else "Сначала посмотри на рисунки. Затем повтори действие сам. Вопрос будет только по изученному.",0)',
 '''mentorLine(c,if(passed)"Повтори правило или перейди к практике." else "Сначала посмотри на рисунки. Затем повтори действие сам. Вопрос будет только по изученному.",world=Game.worlds.first{ s in it.skills }.number)''')
 patch(p,'mentorLine(c,"Это твоя короткая шпаргалка. Перед зачётом вспомни эти правила.",0)',
