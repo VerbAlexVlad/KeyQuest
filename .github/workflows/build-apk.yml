@@ -11,6 +11,8 @@ on:
       - 'KeyQuest-art-batch06.zip'
       - 'KeyQuest-art-fixA.zip'
       - 'KeyQuest-art-fixB.zip'
+      - 'KeyQuest-art-batch07.zip'
+      - 'overlays/art07/**'
       - 'overlays/artfixB/**'
       - 'overlays/artfixA/**'
       - 'overlays/art06/**'
@@ -59,6 +61,14 @@ jobs:
           python3 overlays/art06/apply.py
           python3 overlays/artfixA/apply.py
           python3 overlays/artfixB/apply.py
+          if [[ -f KeyQuest-art-batch07.zip ]]; then
+            python3 overlays/art07/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.9-art-batch07-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v389-art-batch07-apk' >> "$GITHUB_ENV"
+          else
+            echo 'KEYQUEST_APK=KeyQuest-3.8.8-art-fixB-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v388-art-fixB-apk' >> "$GITHUB_ENV"
+          fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -93,12 +103,12 @@ jobs:
           mkdir -p distribution
           apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
-          cp "$apk" distribution/KeyQuest-3.8.8-art-fixB-debug.apk
-          (cd distribution && sha256sum KeyQuest-3.8.8-art-fixB-debug.apk > SHA256.txt)
+          cp "$apk" "distribution/$KEYQUEST_APK"
+          (cd distribution && sha256sum "$KEYQUEST_APK" > SHA256.txt)
         shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: keyquest-v388-art-fixB-apk
+          name: ${{ env.KEYQUEST_ARTIFACT }}
           path: distribution/
           if-no-files-found: error
       - name: Android lint and test compilation
