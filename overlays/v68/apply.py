@@ -17,8 +17,9 @@ patch(p,"        add(body,route,4)\n        val map=col();",'''        val atmos
         }
         add(banner,text(atmosphere.name,20,atmosphere.accent,true),0)
         add(banner,text(atmosphere.subtitle,14,0xffeee8dc.toInt()),5)
+        if(route.parent===body)body.removeView(route)
         add(body,banner,6)
-        add(body,route,4)
+        if(route.parent==null)add(body,route,4)
         val map=col();''')
 patch(p,'background=CastleSkin.panel(if(focus)0xff433622.toInt() else 0xff20283b.toInt(),\n                        if(focus)gold else if(done)0xff88a78a.toInt() else 0xff596176.toInt(),focus,dp(14).toFloat())',
 '''background=CastleSkin.panel(if(focus)0xff433622.toInt() else atmosphere.bottom,

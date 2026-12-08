@@ -40,6 +40,7 @@ on:
       - 'overlays/v66/**'
       - 'overlays/v67/**'
       - 'overlays/v68/**'
+      - 'overlays/v69/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -147,8 +148,9 @@ jobs:
             python3 overlays/v66/apply.py
             python3 overlays/v67/apply.py
             python3 overlays/v68/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.42-world-atmosphere-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3842-world-atmosphere-apk' >> "$GITHUB_ENV"
+            python3 overlays/v69/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.43-world-scenes-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3843-world-scenes-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -204,6 +206,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - uses: actions/upload-artifact@v4
+        if: success() && hashFiles('world-scenes-preview/manifest.json') != ''
+        with:
+          name: keyquest-world-scenes-preview
+          path: world-scenes-preview/
+          if-no-files-found: error
       - name: Configure permanent APK signing
         env:
           KEYQUEST_SIGNING_KEYSTORE_B64: ${{ secrets.KEYQUEST_SIGNING_KEYSTORE_B64 }}
@@ -302,13 +310,13 @@ jobs:
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
           "$signer" verify --verbose --print-certs "$apk" > preview-distribution/signature.txt
-          cp "$apk" preview-distribution/KeyQuest-3.8.42-PREVIEW.apk
-          (cd preview-distribution && sha256sum KeyQuest-3.8.42-PREVIEW.apk > SHA256.txt)
+          cp "$apk" preview-distribution/KeyQuest-3.8.43-PREVIEW.apk
+          (cd preview-distribution && sha256sum KeyQuest-3.8.43-PREVIEW.apk > SHA256.txt)
           printf '%s\n' 'Separate test app. Main KeyQuest data is not used or changed. Debug certificate may differ between runs. Uninstall only Preview if Android rejects a later Preview update. Export Preview progress first.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY == 'true'
         with:
-          name: keyquest-v3842-isolated-preview-apk
+          name: keyquest-v3843-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
