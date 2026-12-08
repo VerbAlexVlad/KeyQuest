@@ -37,21 +37,21 @@ patch(p,'''        val scenes=LessonScenes.scenes(s,index)''',
 '''        c.tag="lesson-explanation"
         add(c,text("1 · ИЗУЧИ ПРИМЕР",13,gold,true),0)
         val scenes=LessonScenes.scenes(s,index)''')
-patch(p,'''        add(c,text(step.explanation),6)''',
-'''        add(c,text(step.explanation,18),10)''')
-patch(p,'''        val remember=card();add(remember,text("ЗАПОМНИ",14,gold,true),0);add(remember,text(step.remember,19,white,true))
-        val action=card();add(action,text("ПОПРОБУЙ САМ",14,gold,true),0);add(action,text(step.action));add(action,text("Практикуй на инструменте. Этот шаг не выдаёт MIDI-зачёт.",12,muted))''',
+patch(p,'''        add(c,text(step.explanation,16).apply{setLineSpacing(dp(3).toFloat(),1f)},0)''',
+'''        add(c,text(step.explanation,18).apply{setLineSpacing(dp(3).toFloat(),1f)},8)''')
+patch(p,'''        val remember=card();add(remember,text("ЗАПОМНИ",14,gold,true),0);add(remember,text(step.remember,19,white,true))''',
 '''        val remember=card();remember.tag="lesson-rule"
         add(remember,text("2 · ЗАПОМНИ",14,gold,true),0)
         val rule=text(step.remember,19,white,true).apply{
             setPadding(dp(10),dp(10),dp(10),dp(10))
             background=CastleSkin.panel(panel,gold,radius=dp(10).toFloat())
         }
-        add(remember,rule,7)
-        val action=card();action.tag="lesson-action"
+        add(remember,rule,7)''')
+patch(p,'''        val action=card();add(action,text("ПОПРОБУЙ САМ",14,gold,true),0);''',
+'''        val action=card();action.tag="lesson-action"
         add(action,text("3 · ПОПРОБУЙ САМ",14,gold,true),0)
-        add(action,text(step.action,17),7)
-        add(action,text("Практикуй на инструменте. Этот шаг не выдаёт MIDI-зачёт.",13,muted),8)''')
+        ''')
+patch(p,'add(action,text(line,15).apply','add(action,text(line,17).apply')
 patch(p,'''        val c=card();add(c,text(q.prompt,22,white,true),0)
         val feedback=text("",16);val choices=mutableListOf<Button>()''',
 '''        val c=card();c.tag="lesson-question"
@@ -60,9 +60,9 @@ patch(p,'''        val c=card();add(c,text(q.prompt,22,white,true),0)
         add(c,text("Выбери один ответ. Ошибку можно исправить.",14,muted),6)
         val feedback=text("",17);val choices=mutableListOf<Button>()''')
 # Keep the existing art in reading order and all exact score widgets.
-patch(p,'''            add(item,text(if(scenes.size>1)(i+1).toString()+". "+scene.caption else scene.caption,16,white,true),7)''',
+patch(p,'''            add(item,text(if(scenes.size>1)(i+1).toString()+". "+scene.caption else scene.caption,15,white,true).apply{setPadding(dp(2),dp(3),dp(2),dp(2));setLineSpacing(dp(2).toFloat(),1f)},9)''',
 '''            add(item,text(if(scenes.size>1)"Рисунок "+(i+1)+" из "+scenes.size else "Наглядный пример",12,gold,true),7)
-            add(item,text(scene.caption,16,white,true),3)''')
+            add(item,text(scene.caption,16,white,true).apply{setLineSpacing(dp(2).toFloat(),1f)},3)''')
 # Direct widget regression independent of stored user progress and navigation state.
 p=tests/"LessonStepsInstrumentedTest.kt"
 p.write_text("""package ru.keyquest.app
