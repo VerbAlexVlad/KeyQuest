@@ -293,6 +293,14 @@ s=s[:idx]+'''    val revisedReadingCreativeConcertChecks=listOf(
     ok(GuidedCourse.lessons.getValue(Skill.POSTURE)[1].check.answer=="Освободить запястье и слегка округлить пальцы","applied posture check")
     ok((auditedSkills+Skill.POSTURE)==GuidedCourse.lessons.keys,"all 120 lessons with revised applied questions")
 '''+s[idx:]
+# The JVM limits bytecode per method to 64 KiB. Move the complete
+# applied-question audit out of the oversized legacy main function.
+start=s.index("    val revisedChecks=mapOf(")
+end=s.rfind("    println(")
+assert 0<start<end
+audit=s[start:end]
+s=s[:start]+"    auditAppliedCourse { condition,message -> ok(condition,message) }\n"+s[end:]
+s+="\nprivate fun auditAppliedCourse(ok:(Boolean,String)->Unit){\n"+audit+"}\n"
 test.write_text(s,encoding="utf-8")
 gradle=root/"app/build.gradle.kts"
 patch(gradle,'versionName = "3.8.31-expression-audit"','versionName = "3.8.32-course-review"')
