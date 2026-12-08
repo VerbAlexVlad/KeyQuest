@@ -35,6 +35,7 @@ class WkPanelView(context:Context,private val target:String,private val value:St
         val scale=min(width/340f,height/206f);if(scale<=0)return
         canvas.save();canvas.translate((width-340*scale)/2,(height-206*scale)/2);canvas.scale(scale,scale)
         val c=canvas
+        val left=target=="START/STOP|ACCOMP" || target=="METRONOME" || target=="TEMPO"
         // Overview locates the controls on the physical instrument, not just a generic keypad.
         box(c,5f,4f,330f,39f,5f,0xff55606d.toInt(),0xff1a232e.toInt())
         box(c,12f,8f,52f,15f,3f,0xff202936.toInt());box(c,277f,8f,51f,15f,3f,0xff202936.toInt())
@@ -45,17 +46,18 @@ class WkPanelView(context:Context,private val target:String,private val value:St
         for(n in 28..103)if(n%12 !in listOf(0,2,4,5,7,9,11)){
             val i=white.count{it<n};box(c,10f+i*7.1f-2f,26f,4f,7f,0f,0xff141e28.toInt())
         }
-        border(c,if(target=="START/STOP|ACCOMP")70f else 185f,7f,if(target=="START/STOP|ACCOMP")59f else 88f,16f,2f,gold)
-        text(c,if(target=="START/STOP|ACCOMP")"Слева от дисплея" else "Справа от дисплея",170f,53f,10f,gold,true)
+        border(c,if(left)70f else 185f,7f,if(left)59f else 88f,16f,2f,gold)
+        text(c,if(left)"Слева от дисплея" else "Справа от дисплея",170f,53f,10f,gold,true)
         box(c,5f,59f,330f,142f,8f,0xff4b5664.toInt(),0xff202b36.toInt())
-        if(target=="START/STOP|ACCOMP"){
+        if(left){
             box(c,235f,76f,88f,41f,4f,0xff52bbeb.toInt(),0xff227aa7.toInt())
             text(c,"Дисплей",279f,100f,11f,0xff16374b.toInt(),true)
-            text(c,"Кнопки сопровождения",119f,79f,10f)
-            for((i,id) in listOf("INTRO","NORMAL","VAR.","SYNCHRO","START/STOP","ACCOMP").withIndex()){
-                val x=12f+i*36f
-                text(c,id,x+16f,128f,if(id.length>7)6.5f else 8f)
-                key(c,id,"",x,133f,32f,45f)
+            text(c,"Кнопки слева от дисплея",119f,79f,10f)
+            key(c,"METRONOME","METRONOME",112f,91f,86f,17f,9f)
+            for((i,id) in listOf("INTRO","NORMAL","VAR.","SYNCHRO","START/STOP","ACCOMP","TEMPO").withIndex()){
+                val x=10f+i*45f
+                text(c,id,x+19f,128f,if(id.length>7)6.5f else 8f)
+                key(c,id,if(id=="TEMPO")"−  + " else "",x,133f,39f,45f,9f)
             }
         }else{
             // LCD to the left, mode buttons vertically, 3 x 4 keypad to their right.
