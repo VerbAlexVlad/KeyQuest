@@ -12,6 +12,8 @@ on:
       - 'KeyQuest-art-fixA.zip'
       - 'KeyQuest-art-fixB.zip'
       - 'KeyQuest-art-batch07.zip'
+      - 'overlays/art12/**'
+      - 'overlays/v41/**'
       - 'overlays/art11/**'
       - 'overlays/v40/**'
       - 'overlays/art10/**'
@@ -89,8 +91,9 @@ jobs:
             python3 overlays/art09/apply.py
             python3 overlays/v39/apply.py
             python3 overlays/v40/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.14-reading-guide-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3814-reading-guide-apk' >> "$GITHUB_ENV"
+            python3 overlays/v41/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.15-creative-guide-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3815-creative-guide-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -115,6 +118,12 @@ jobs:
         with:
           name: keyquest-art-batch11-preview
           path: batch11-preview/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('batch12-preview/manifest.json') != '' }}
+        with:
+          name: keyquest-art-batch12-preview
+          path: batch12-preview/
           if-no-files-found: error
       - uses: actions/setup-java@v4
         with:
