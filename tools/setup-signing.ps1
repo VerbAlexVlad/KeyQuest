@@ -14,7 +14,7 @@ $cert = Join-Path $dir 'certificate.der'
 $b64File = Join-Path $dir 'temporary-base64.txt'
 $varsJson = & $gh variable list --repo $repo --json name,value
 if ($LASTEXITCODE -ne 0) { throw 'Cannot read repository variables.' }
-$pinned = @($varsJson | ConvertFrom-Json | Where-Object { $_.name -eq 'KEYQUEST_SIGNING_SHA256' }) | Select-Object -First 1
+$pinned = @(ConvertFrom-Json ($varsJson -join "`n")) | Where-Object { $_.name -eq 'KEYQUEST_SIGNING_SHA256' } | Select-Object -First 1
 
 if ((Test-Path $key) -ne (Test-Path $passFile)) {
     throw 'Incomplete local key backup. Restore both key and password; do not generate a replacement.'
