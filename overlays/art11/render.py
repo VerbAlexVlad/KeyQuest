@@ -16,7 +16,8 @@ def txt(d,x,y,s,size=30,bold=False,limit=900):
         size-=1;f=ImageFont.truetype(boldpath if bold else fontpath,size)
     d.text((x,y),s,font=f,fill=ink,anchor="mm")
 def render(skill,index,row):
-    meter,body=row[5].split(" ",1)
+    bass=row[5].startswith("bass ")
+    meter,body=(row[5][5:] if bass else row[5]).split(" ",1)
     num,den=map(int,meter.split("/"));assert den==4 and num in (2,3,4)
     bars=[]
     lengths={"e":1,"q":2,"h":4,"w":8}
@@ -24,7 +25,7 @@ def render(skill,index,row):
         events=[]
         for token in b.split():
             pitches,dur=token.split(":");assert dur in lengths
-            ns=pitches.split("+");assert ns==["r"] or all(re.fullmatch(r"[A-G][45]",n) for n in ns)
+            ns=pitches.split("+");assert ns==["r"] or all(re.fullmatch(r"[A-G][23]" if bass else r"[A-G][45]",n) for n in ns)
             assert ns!=["r"] or dur=="q"
             events.append((ns,dur))
         assert sum(lengths[dur] for _,dur in events)==num*2,(skill,index,b)
@@ -34,13 +35,15 @@ def render(skill,index,row):
     im=Image.blend(im,Image.new("RGB",im.size,"#142136"),.2);d=ImageDraw.Draw(im)
     d.rounded_rectangle((24,23,1056,597),radius=29,fill="#10192a",outline=gold,width=3)
     d.rounded_rectangle((38,37,1042,583),radius=23,fill=paper,outline="#8c693a",width=3)
-    txt(d,540,84,row[0],44,True,950);txt(d,540,133,"Нотная тетрадь · скрипичный ключ",29)
+    txt(d,540,84,row[0],44,True,950);txt(d,540,133,"Нотная тетрадь · "+("басовый ключ" if bass else "скрипичный ключ"),29)
     top=238;gap=26;bottom=top+4*gap
     for i in range(5):d.line((75,top+i*gap,1005,top+i*gap),fill=ink,width=3)
     mf=ImageFont.truetype(musicpath,155)
-    d.text((123,(top+bottom)/2),"\U0001d11e",font=mf,fill=ink,anchor="mm")
+    d.text((123,(top+bottom)/2),("\U0001d122" if bass else "\U0001d11e"),font=mf,fill=ink,anchor="mm")
     txt(d,200,top+gap,str(num),47,True);txt(d,200,top+3*gap,str(den),47,True)
-    def step(n):return (int(n[1])-4)*7+"CDEFGAB".index(n[0])-2
+    def step(n):
+        # Bottom staff line: G2 in bass, E4 in treble.
+        return (int(n[1])-(2 if bass else 4))*7+"CDEFGAB".index(n[0])-(4 if bass else 2)
     def y(n):return bottom-step(n)*gap/2
     left,right=250,1000;barw=(right-left)/len(bars)
     for j,bar in enumerate(bars):
@@ -78,7 +81,7 @@ def render(skill,index,row):
     out=assets/name;assert not out.exists();im.save(out,quality=94,optimize=True,subsampling=0)
     with Image.open(out) as check:assert check.size==(1080,620);check.verify()
     shutil.copyfile(out,preview/name)
-    return name,{"skill":skill,"step":index+1,"score":row[5],"caption":row[6],"sha256":hashlib.sha256(out.read_bytes()).hexdigest()}
+    return name,{"skill":skill,"step":index+1,"score":row[5],"clef":"bass" if bass else "treble","caption":row[6],"sha256":hashlib.sha256(out.read_bytes()).hexdigest()}
 manifest={}
 for skill,block in re.findall(r'unit\(Skill\.(READ_\w+),"""\s*(.*?)\s*"""\)',source,re.S):
     rows=[l.strip().split("|") for l in block.splitlines() if l.strip()]
