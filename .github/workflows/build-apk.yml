@@ -4,6 +4,8 @@ on:
     paths:
       - 'KeyQuest-art-v33.zip'
       - 'overlays/v33/**'
+      - 'overlays/v34/**'
+      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,6 +26,7 @@ jobs:
           python3 overlays/v31/apply.py
           python3 overlays/v32/apply.py
           python3 overlays/v33/apply.py
+          python3 overlays/v34/apply.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -58,12 +61,12 @@ jobs:
           mkdir -p distribution
           apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
-          cp "$apk" distribution/KeyQuest-3.3.0-art-preview1-debug.apk
-          (cd distribution && sha256sum KeyQuest-3.3.0-art-preview1-debug.apk > SHA256.txt)
+          cp "$apk" distribution/KeyQuest-3.4.0-guide-preview1-debug.apk
+          (cd distribution && sha256sum KeyQuest-3.4.0-guide-preview1-debug.apk > SHA256.txt)
         shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: keyquest-v33-art-preview1-apk
+          name: keyquest-v34-guide-preview1-apk
           path: distribution/
           if-no-files-found: error
       - name: Android lint and test compilation
