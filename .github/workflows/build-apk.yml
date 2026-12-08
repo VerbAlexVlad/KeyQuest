@@ -24,6 +24,7 @@ on:
       - 'overlays/v50/**'
       - 'overlays/v51/**'
       - 'overlays/v52/**'
+      - 'overlays/v53/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -115,8 +116,9 @@ jobs:
             python3 overlays/v50/apply.py
             python3 overlays/v51/apply.py
             python3 overlays/v52/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.26-stable-signing-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3826-stable-signing-apk' >> "$GITHUB_ENV"
+            python3 overlays/v53/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.27-diagnostics-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3827-diagnostics-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -180,6 +182,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" && -z "$KEYQUEST_SIGNING_PASSWORD" && -z "$KEYQUEST_SIGNING_SHA256" ]]; then
+            echo "KEYQUEST_TEST_ONLY=true" >> "$GITHUB_ENV"
+            echo "::notice::Permanent signing not configured. Running tests only; APK publication disabled."
+            exit 0
+          fi
           if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" || -z "$KEYQUEST_SIGNING_PASSWORD" || ! "$KEYQUEST_SIGNING_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
             echo "::error::Permanent signing is not configured. Run tools/setup-signing.ps1 locally; no incompatible APK will be published."
             exit 1
@@ -200,6 +207,7 @@ jobs:
           set -o pipefail
           gradle :core:coreChecks :app:assembleDebug --stacktrace --console=plain 2>&1 | tee ../build.log
       - name: Verify and package APK
+        if: env.KEYQUEST_TEST_ONLY != 'true'
         run: |
           set -euo pipefail
           mkdir -p distribution
@@ -238,6 +246,7 @@ jobs:
           disable-animations: true
           script: cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain
       - uses: actions/upload-artifact@v4
+        if: success() && env.KEYQUEST_TEST_ONLY != 'true'
         with:
           name: ${{ env.KEYQUEST_ARTIFACT }}
           path: distribution/
