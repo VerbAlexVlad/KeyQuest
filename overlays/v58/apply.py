@@ -7,6 +7,13 @@ def patch(path,old,new):
     assert s.count(old)==1,(str(path),old[:150],s.count(old))
     path.write_text(s.replace(old,new),encoding="utf-8")
 
+# Include the one remaining first-world lesson in the applied-question pass.
+patch(core/"GuidedCourse.kt",
+      '            Skill.SETUP to 2 -> updated(',
+      '''            Skill.POSTURE to 1 -> updated("Во время игры запястье сильно заломлено, пальцы напряжены. Как изменить положение?",
+                listOf("Освободить запястье и слегка округлить пальцы","Сильнее согнуть запястье","Выпрямить пальцы с усилием"),"Освободить запястье и слегка округлить пальцы")
+            Skill.SETUP to 2 -> updated(''')
+
 # Retain score cards, stable identifiers and existing assessment logic.
 changes=[
   [
@@ -283,11 +290,11 @@ s=s[:idx]+'''    val revisedReadingCreativeConcertChecks=listOf(
     val auditedSkills=(revisedChecks.keys + revisedNotationChecks.map{it.first} +
         revisedHandsHarmonyChecks.map{it.first} + revisedExpressionCasioChecks.map{it.first} +
         revisedReadingCreativeConcertChecks.map{it.first}).toSet()
-    // World 1 has two revised fingering checks and no revised posture check.
-    ok(auditedSkills==GuidedCourse.lessons.keys-setOf(Skill.POSTURE),"119 lessons with revised applied questions")
+    ok(GuidedCourse.lessons.getValue(Skill.POSTURE)[1].check.answer=="Освободить запястье и слегка округлить пальцы","applied posture check")
+    ok((auditedSkills+Skill.POSTURE)==GuidedCourse.lessons.keys,"all 120 lessons with revised applied questions")
 '''+s[idx:]
 test.write_text(s,encoding="utf-8")
 gradle=root/"app/build.gradle.kts"
 patch(gradle,'versionName = "3.8.31-expression-audit"','versionName = "3.8.32-course-review"')
 patch(gradle,"versionCode = 57","versionCode = 58")
-print("3.8.32: 30 applied reading, creative and concert checks.")
+print("3.8.32: 30 applied reading, creative and concert checks, plus posture; all 120 lessons covered.")
