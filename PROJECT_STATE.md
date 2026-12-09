@@ -218,3 +218,10 @@
 ## 3.8.68 — однократные эффекты изменения прогресса (versionCode 94)
 - Session-only AcademyRevealTracker compares actual map snapshots. First scene visit is baseline, identical/reduced progress produces no event; reset when entering Profile (including backup entry). Detect unlock, start/open, new stars and first guardian victory, prioritize victory then earned stars for scroll target. No new storage or awards. Only changes between observed scene visits in same Activity can animate; no offline/restart animation. Portrait/door assets unchanged; v3 pack still required.
 - 1050 ms finite ring and sparks, crossfade between real door sprites (not articulated door leaves), staggered earned-star appearance. Motion policy from v93, finish on disable/background after start. Native click targets unchanged. Added snapshot and priority tests. Actual visual layout, timing and performance unverified; signing deferred; CI pending.
+
+
+## Результат 3.8.68
+- CI 48216233361 completed successfully. No claim of visual approval; art archive/signing remain separate blockers.
+
+## 3.8.69 — компактные игровые панели (versionCode 95)
+- Shared world HUD across all 12 worlds: framed world title, native previous/next arrows, accurate lesson and victory counts, level and XP from Game, progress to next level from RewardPresentation, existing star milestones via QuestHud. Two compact painted meters; route panel no longer auto-attached as a separate card. Dark navigation now uses small decorative medallions around existing CastleNavIcon symbols, not newly generated raster icons. Light theme retained. Original labels, accessibility, routes and eligibility remain. Header remains in the scrollable body; bottom bar retains existing root placement. Tests added for HUD metrics, bounded star rules and navigation. Actual space savings and appearance need device review. No new art archive, no progress/MIDI changes; full scene still requires v3 archive, APK signing deferred. CI pending.
