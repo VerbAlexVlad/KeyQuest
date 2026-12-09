@@ -63,6 +63,8 @@ on:
       - 'overlays/v89/**'
       - 'overlays/v90/**'
       - 'overlays/v91/**'
+      - 'overlays/v92/**'
+      - 'KeyQuest-world01-academy-pack-v3.zip'
       - 'KeyQuest-world01-academy-pack-v2.zip'
       - 'KeyQuest-world01-academy-art.zip'
       - 'overlays/art12/**'
@@ -195,8 +197,9 @@ jobs:
             python3 overlays/v89/apply.py
             python3 overlays/v90/apply.py
             python3 overlays/v91/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.65-academy-sprites-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3865-academy-sprites-apk' >> "$GITHUB_ENV"
+            python3 overlays/v92/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.66-academy-guardians-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3866-academy-guardians-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -381,7 +384,7 @@ jobs:
           actual=$("$aapt" dump badging "$apk" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
-          signed=preview-distribution/KeyQuest-3.8.65-PREVIEW.apk
+          signed=preview-distribution/KeyQuest-3.8.66-PREVIEW.apk
           "$signer" sign --ks "$KEYQUEST_PREVIEW_KEYSTORE_PATH" --ks-type PKCS12 --ks-key-alias keyquest --ks-pass env:KEYQUEST_PREVIEW_PASSWORD --key-pass env:KEYQUEST_PREVIEW_PASSWORD --out "$signed" "$apk"
           "$signer" verify --verbose --print-certs "$signed" > preview-distribution/signature.txt
           digest=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' preview-distribution/signature.txt)
@@ -389,12 +392,12 @@ jobs:
           signed_id=$("$aapt" dump badging "$signed" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
           [[ "$signed_id" == "$original.preview" ]] || { echo "::error::Signed preview package ID mismatch"; exit 1; }
           printf '%s\n' "$digest" > preview-distribution/certificate-sha256.txt
-          (cd preview-distribution && sha256sum KeyQuest-3.8.65-PREVIEW.apk > SHA256.txt)
+          (cd preview-distribution && sha256sum KeyQuest-3.8.66-PREVIEW.apk > SHA256.txt)
           printf '%s\n' 'Separate test app with permanent Preview certificate. First migration from old temporary Preview may require export and reinstall. Never uninstall main KeyQuest. Subsequent Preview updates require the same certificate.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY == 'true' && env.KEYQUEST_PREVIEW_READY == 'true'
         with:
-          name: keyquest-v3865-isolated-preview-apk
+          name: keyquest-v3866-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
