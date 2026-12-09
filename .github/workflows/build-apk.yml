@@ -59,6 +59,7 @@ on:
       - 'overlays/v85/**'
       - 'overlays/v86/**'
       - 'overlays/v87/**'
+      - 'overlays/v88/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -185,8 +186,9 @@ jobs:
             python3 overlays/v85/apply.py
             python3 overlays/v86/apply.py
             python3 overlays/v87/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.61-activity-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3861-activity-apk' >> "$GITHUB_ENV"
+            python3 overlays/v88/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.62-signing-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3862-signing-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -258,7 +260,7 @@ jobs:
           set -euo pipefail
           if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" && -z "$KEYQUEST_SIGNING_PASSWORD" && -z "$KEYQUEST_SIGNING_SHA256" ]]; then
             echo "KEYQUEST_TEST_ONLY=true" >> "$GITHUB_ENV"
-            echo "::notice::Permanent signing not configured. The primary APK will not be published; an isolated preview will be built after tests."
+            echo "::notice::Permanent signing not configured. The primary APK will not be published. Preview requires its own permanent signing key."
             exit 0
           fi
           if [[ -z "$KEYQUEST_SIGNING_KEYSTORE_B64" || -z "$KEYQUEST_SIGNING_PASSWORD" || ! "$KEYQUEST_SIGNING_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
@@ -319,10 +321,36 @@ jobs:
           target: google_apis
           disable-animations: true
           script: cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain
-      - name: Build isolated preview APK
+      - name: Configure permanent Preview signing
         if: success() && env.KEYQUEST_TEST_ONLY == 'true'
         env:
+          KEYQUEST_PREVIEW_KEYSTORE_B64: ${{ secrets.KEYQUEST_PREVIEW_KEYSTORE_B64 }}
+          KEYQUEST_PREVIEW_PASSWORD: ${{ secrets.KEYQUEST_PREVIEW_PASSWORD }}
+          KEYQUEST_PREVIEW_SHA256: ${{ vars.KEYQUEST_PREVIEW_SHA256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$KEYQUEST_PREVIEW_KEYSTORE_B64" && -z "$KEYQUEST_PREVIEW_PASSWORD" && -z "$KEYQUEST_PREVIEW_SHA256" ]]; then
+            echo "::warning::Preview APK not published: run tools/setup-preview-signing.ps1 on your trusted PC once. Temporary debug keys cannot preserve updates."
+            exit 0
+          fi
+          if [[ -z "$KEYQUEST_PREVIEW_KEYSTORE_B64" || -z "$KEYQUEST_PREVIEW_PASSWORD" || ! "$KEYQUEST_PREVIEW_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "::error::Preview signing is incomplete. Restore the original key and run setup-preview-signing.ps1."
+            exit 1
+          fi
+          umask 077
+          key="$RUNNER_TEMP/keyquest-preview.p12"
+          printf '%s' "$KEYQUEST_PREVIEW_KEYSTORE_B64" | base64 --decode > "$key"
+          actual=$(keytool -exportcert -alias keyquest -keystore "$key" -storetype PKCS12 -storepass:env KEYQUEST_PREVIEW_PASSWORD | sha256sum | cut -d' ' -f1)
+          [[ "$actual" == "$KEYQUEST_PREVIEW_SHA256" ]] || { echo "::error::Preview certificate fingerprint mismatch"; exit 1; }
+          echo "KEYQUEST_PREVIEW_READY=true" >> "$GITHUB_ENV"
+          echo "KEYQUEST_PREVIEW_KEYSTORE_PATH=$key" >> "$GITHUB_ENV"
+          echo "KEYQUEST_PREVIEW_SHA256=$KEYQUEST_PREVIEW_SHA256" >> "$GITHUB_ENV"
+      - name: Build isolated preview APK
+        if: success() && env.KEYQUEST_TEST_ONLY == 'true' && env.KEYQUEST_PREVIEW_READY == 'true'
+        env:
           KEYQUEST_ISOLATED_PREVIEW: 'true'
+          KEYQUEST_PREVIEW_PASSWORD: ${{ secrets.KEYQUEST_PREVIEW_PASSWORD }}
         shell: bash
         run: |
           set -euo pipefail
@@ -345,14 +373,20 @@ jobs:
           actual=$("$aapt" dump badging "$apk" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
-          "$signer" verify --verbose --print-certs "$apk" > preview-distribution/signature.txt
-          cp "$apk" preview-distribution/KeyQuest-3.8.61-PREVIEW.apk
-          (cd preview-distribution && sha256sum KeyQuest-3.8.61-PREVIEW.apk > SHA256.txt)
-          printf '%s\n' 'Separate test app. Main KeyQuest data is not used or changed. Debug certificate may differ between runs. Uninstall only Preview if Android rejects a later Preview update. Export Preview progress first.' > preview-distribution/README.txt
+          signed=preview-distribution/KeyQuest-3.8.62-PREVIEW.apk
+          "$signer" sign --ks "$KEYQUEST_PREVIEW_KEYSTORE_PATH" --ks-type PKCS12 --ks-key-alias keyquest --ks-pass env:KEYQUEST_PREVIEW_PASSWORD --key-pass env:KEYQUEST_PREVIEW_PASSWORD --out "$signed" "$apk"
+          "$signer" verify --verbose --print-certs "$signed" > preview-distribution/signature.txt
+          digest=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' preview-distribution/signature.txt)
+          [[ "$digest" == "$KEYQUEST_PREVIEW_SHA256" ]] || { echo "::error::Preview APK certificate differs from permanent key"; exit 1; }
+          signed_id=$("$aapt" dump badging "$signed" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
+          [[ "$signed_id" == "$original.preview" ]] || { echo "::error::Signed preview package ID mismatch"; exit 1; }
+          printf '%s\n' "$digest" > preview-distribution/certificate-sha256.txt
+          (cd preview-distribution && sha256sum KeyQuest-3.8.62-PREVIEW.apk > SHA256.txt)
+          printf '%s\n' 'Separate test app with permanent Preview certificate. First migration from old temporary Preview may require export and reinstall. Never uninstall main KeyQuest. Subsequent Preview updates require the same certificate.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
-        if: success() && env.KEYQUEST_TEST_ONLY == 'true'
+        if: success() && env.KEYQUEST_TEST_ONLY == 'true' && env.KEYQUEST_PREVIEW_READY == 'true'
         with:
-          name: keyquest-v3861-isolated-preview-apk
+          name: keyquest-v3862-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4

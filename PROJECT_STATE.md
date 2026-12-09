@@ -169,3 +169,10 @@
 - ActivityDays stores four counts of saved diagnostic attempts per local calendar date, up to 366 recorded days; history and daily count share one preferences commit. Old attempts not backdated. No duration estimates or lesson/XP credit. Current streak includes yesterday if today empty; best streak limited to retained dates. Week/month are rolling 7/30 days including today.
 - Read-only calendar, distribution and per-series score charts; first/last component comparison. New validated schema-2 backup key; old backups import without activity days. Older versions may reject new key. Permanent signing still not configured. Tests for calendar boundaries, streaks, history counting, bounds and backup; CI pending. Physical device not verified.
 - Next: actual active practice timing and optional goals, with lifecycle handling; no duration data yet.
+
+
+## Результат 3.8.61
+- CI 48201274894 successful. Temporary Preview APK: https://github.com/VerbAlexVlad/KeyQuest/actions/runs/48201274894/artifacts/16237381715 . User reports Android package conflict installing Preview. Likely different temporary debug certificate; exact installed certificate not yet verified.
+
+## 3.8.62 — постоянная подпись Preview (versionCode 88)
+- Separate private PKCS12 key generated on trusted user's PC by tools/setup-preview-signing.ps1, stored in GitHub Secrets with pinned certificate digest. Main signing unchanged. Preview APK is re-signed and verified with apksigner; package ID and fingerprint checked. No temporary-key APK published going forward. CI may complete tests without a distributable APK until Preview key configured. First migration from a previously installed temporary-key Preview requires export/restore or original key; never uninstall main app. No app logic changes except version bump. User must run setup script; connector cannot set secrets. CI and device verification pending. Duration/goals deferred until install issue addressed.
