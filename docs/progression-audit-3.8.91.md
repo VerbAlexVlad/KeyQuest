@@ -1,0 +1,11 @@
+# KeyQuest 3.8.91 — progression audit
+
+Baseline 3.8.90 build succeeded. Inspected original Academy, Game, Progress and GameCodec sources plus relevant applied guided, ribbon and review overlays.
+
+Confirmed bug: first world guardian's requirements covered only SETUP, LETTER and KEY plus two miniboss victories. New guardian admission requires all ten first-world lessons, including every declared mandatory practical credit. Theory and MIDI question totals, IDs and reward remain unchanged. Previously stored wins, XP, mastery and save schema are retained. The final master already required all lessons and previous victories. No new hard sequential world lock: studying accessible theory without an instrument and free practice are intentional; neither waives required evidence.
+
+Added Game.missingLessons/missingBattles as shared eligibility source, and precise locked-boss dialog text. Strict validation at the guided theory persistence boundary: actual four current checks, unique IDs, correct options and answers, accepts shuffled order, rejects partial, duplicated and altered sets. Diagnostic remains non-certifying. Generic core Academy.record API retained for legacy callers and tests.
+
+Personal study plan now ranks due reviews first, then actionable pending practical credit, then new available theory, waiting MIDI credit, free review. If MIDI unavailable, new theory can continue. Due mastered topics open the actual theory quiz, including when practice is still pending. No new scores or saved fields.
+
+Automated tests cover all 120 lessons (missing theory and practice, input distinction, 84/85 MIDI, exact exam, diagnostics, failed repeat without losing credit/XP) and 36 bosses (each required lesson removed individually, each practice removed, each previous victory removed). Legacy win regression, plan priority, and previous full campaign simulation retained. New TSVs 33-lesson-credit-gates.tsv and 34-boss-gate-audit.tsv. Build and phone interaction pending. Review route practical advice still covers expression exercises only; complete practice history and generators require separate audit. This does not claim that actual playing quality has been verified on physical hardware.
