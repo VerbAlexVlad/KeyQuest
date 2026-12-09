@@ -1,0 +1,5 @@
+# 3.8.107 — Compound ornaments
+
+3.8.106 CI passed, including 61/61 Android instrumentation checks. Catalogue: 177 direct, 994 adapted, 220 alternative-part choices, 31 blocked, 40 HTTP 404. Total 1391/1462 with at least one parsable part, not equivalent to 1391 exact piano arrangements.
+
+For 2–3 simple supported ornament signs on a single note, offer a disclosed educational realization in XML order, allocating equal segments of the note's original time. Ambiguous accidental marks, mixed tremolo and too-short combinations are rejected. Supported ornaments at the start of a tie chain expand over the merged duration; ornaments on a grace note expand in its allocated time. Ornaments on continuation tie notes remain blocked instead of being silently dropped. Twelve new core assertions cover pitches, timing, disclosure and unsupported cases. No attempt to claim historical accuracy. Remaining priority: local import and notation quality, rather than forcing every unsupported catalogue entry to parse. Version code 133, signing policy unchanged. CI/device playback pending.
