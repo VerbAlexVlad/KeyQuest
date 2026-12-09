@@ -52,7 +52,7 @@ patch(p,'''                        assertEquals(1,views().count{it.tag=="referen
                         val profile=Progress(activity)
                         val a=profile.academy;val g=profile.game
                         val world=ru.keyquest.core.Game.worlds[number-1]
-                        val state=QuestAppearance.status(world,a,g)
+                        val state=ru.keyquest.core.QuestAppearance.status(world,a,g)
                         val lessons=views().filterIsInstance<TextView>().single{it.tag=="reference-route-lessons"}
                         assertEquals(state.mastered.toString()+"/"+state.total+" уроков",lessons.text.toString())
                         val meter=views().filterIsInstance<QuestHudMeter>().single{it.tag=="reference-route-meter"}
@@ -88,6 +88,6 @@ patch(p,'''                        assertEquals(1,views().count{it.tag=="referen
                         for(i in 1 until castle.childCount){''')
 
 p=root/"app/build.gradle.kts"
-patch(p,'versionName = "3.8.71-reference-castle"','versionName = "3.8.72-reference-castle"')
-patch(p,'versionCode = 97','versionCode = 98')
-print("3.8.72: reference castle native title, real progress, geometry and navigation regression checks.")
+patch(p,'versionName = "3.8.71-reference-castle"','versionName = "3.8.73-reference-castle"')
+patch(p,'versionCode = 97','versionCode = 99')
+print("3.8.73: reference castle native title, real progress, geometry and navigation regression checks.")

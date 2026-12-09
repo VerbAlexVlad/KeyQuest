@@ -245,3 +245,7 @@
 - CI 48227792004 for 3.8.71: 56/57 Android tests passed; NavigationInstrumentedTest failed at the stale world number assertion. All 17 reference assets validated against the original SHA-256. No new archive needed.
 - Native accessibility description and stable view tags for the compact reference map; branch-aware exact world-title assertions in both directions. Check real lesson counts and meter, earned stars, level/XP, navigation and nonoverlapping staggered nodes. Legacy renderer checks retained. No visual asset, course, MIDI, persistence or signing-key changes.
 - Distinct main and isolated reference-castle APK artifact names. Design-check remains a separate installation; not a main APK update. CI and physical device verification pending.
+
+## 3.8.73 — исправление компиляции Android-теста (versionCode 99)
+- CI 48232078724: APK and core checks compiled successfully, Android test compilation failed at NavigationInstrumentedTest.kt:82 (unresolved QuestAppearance).
+- Verified package declaration in the original source archive: ru.keyquest.core.QuestAppearance. Fully qualified the reference in v98. No test removed or skipped, no artwork, profile, MIDI or signing changes. CI pending.
