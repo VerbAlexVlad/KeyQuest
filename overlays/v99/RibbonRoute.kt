@@ -102,6 +102,7 @@ internal class RibbonSection(context:Context,val world:Int,private val scenery:B
     private val path=Path()
     private val dst=RectF()
     private val d=resources.displayMetrics.density
+    val hasExitStairs=world<12
     private fun dp(v:Int)=(v*d).roundToInt()
     init{tag="ribbon-world-"+world;setWillNotDraw(false);clipChildren=false}
     fun append(view:View,side:Int){
@@ -134,7 +135,7 @@ internal class RibbonSection(context:Context,val world:Int,private val scenery:B
             if(centered){leftBottom=y+ch;rightBottom=y+ch}
             else if(slot.side<0)leftBottom=y+ch else rightBottom=y+ch
         }
-        setMeasuredDimension(w,max(leftBottom,rightBottom)+dp(if(mascot!=null)100 else 38))
+        setMeasuredDimension(w,max(leftBottom,rightBottom)+dp(if(mascot!=null)100 else if(hasExitStairs)38 else 18))
     }
     override fun onLayout(changed:Boolean,l:Int,t:Int,r:Int,b:Int){
         for(i in boxes.indices){val q=boxes[i];slots[i].view.layout(q.x,q.y,q.x+q.w,q.y+q.h)}
@@ -181,7 +182,7 @@ internal class RibbonSection(context:Context,val world:Int,private val scenery:B
                 stairs(c,a.x+a.w/2f,a.y+a.h*.48f,b.x+b.w/2f,b.y+b.h*.48f)
             }
             val last=boxes.last()
-            stairs(c,last.x+last.w/2f,last.y+last.h*.55f,w/2,h)
+            if(hasExitStairs)stairs(c,last.x+last.w/2f,last.y+last.h*.55f,w/2,h)
         }
         mascot?.let{b->
             val mw=min(w*.24f,dp(100).toFloat());val mh=mw*b.height/b.width

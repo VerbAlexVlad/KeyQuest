@@ -5,6 +5,7 @@ root=Path("KeyQuest-v2.0")
 app=root/"app/src/main/java/ru/keyquest/app"
 tests=root/"app/src/androidTest/java/ru/keyquest/app"
 shutil.copyfile("overlays/v99/RibbonRoute.kt",app/"RibbonRoute.kt")
+shutil.copyfile("overlays/v99/RoyalRouteArt.kt",app/"RoyalRouteArt.kt")
 
 p=app/"MainActivity.kt"
 s=p.read_text(encoding="utf-8")
@@ -14,8 +15,6 @@ assert s.count(anchor)==1
 # points now call the single continuous native renderer.
 s=s.replace(anchor,'''    private fun worldDetail(w:World){
         val a=progress.academy;val g=progress.game
-        val art=ReferenceCastleArt.load(this)
-        val guardians=AcademyGuardianArt.load(this)
         page("world","","")
         val generation=pageGeneration
         val density=resources.displayMetrics.density
@@ -63,9 +62,8 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                     importantForAccessibility=View.IMPORTANT_FOR_ACCESSIBILITY_YES
                     contentDescription="Урок "+n+" · "+skill.title+", "+count+" из 3 звёзд"+
                         if(done)", освоено" else if(open)", доступно" else ", закрыто"
-                    val gate=if(world.number==1&&art!=null)ReferenceGate(this@MainActivity,art,index+1,open,focus)
-                        else RibbonEmblem(this@MainActivity,n,world.number,open,focus)
-                    addView(gate,LinearLayout.LayoutParams(-1,dp(if(index==world.skills.lastIndex)94 else 82)))
+                    val gate=RoyalArch(this@MainActivity,n,world.number,open,done,focus)
+                    addView(gate,LinearLayout.LayoutParams(-1,dp(if(index==world.skills.lastIndex)110 else 98)))
                     addView(text(skill.title,13,if(focus)palette.primaryInk else white,true).apply{
                         gravity=Gravity.CENTER
                         minimumHeight=dp(40)
@@ -83,10 +81,12 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                     },LinearLayout.LayoutParams(-1,-2))
                     setOnClickListener{if(generation==pageGeneration){
                         if(Academy.open(progress.academy,skill))studyLesson(skill)
-                        else AlertDialog.Builder(this@MainActivity).setTitle(skill.title)
-                            .setMessage("Сначала изучи: "+Academy.lesson(skill).requires.filterNot{
-                                Academy.theoryPassed(progress.academy,it)}.joinToString{it.title})
-                            .setPositiveButton("Понятно",null).show()
+                        else {
+                            val missing=Academy.lesson(skill).requires.filterNot{
+                                Academy.theoryPassed(progress.academy,it)}
+                            campaignHint(skill.title,if(missing.isEmpty())"Пройди предыдущие этапы, чтобы открыть этот урок."
+                                else "Сначала изучи: "+missing.joinToString(", "){it.title},false)
+                        }
                     }}
                 }
                 section.append(node,nextSide())
@@ -104,11 +104,8 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                         isClickable=true;isFocusable=true
                         importantForAccessibility=View.IMPORTANT_FOR_ACCESSIBILITY_YES
                         contentDescription=identity.name+" · "+b.title+" · "+state
-                        // Academy portraits are exclusive to world 1; other worlds use their own tinted emblem.
-                        val portrait=if(world.number==1&&guardians!=null)AcademyGuardianBadge(this@MainActivity,guardians,b,
-                            identity.tier,GuardianState.from(ready,won))
-                            else RibbonEmblem(this@MainActivity,0,world.number,ready||won,bossFocus)
-                        addView(portrait,LinearLayout.LayoutParams(dp(112),dp(100)))
+                        val portrait=RoyalBossSeal(this@MainActivity,b,ready,won,bossFocus)
+                        addView(portrait,LinearLayout.LayoutParams(dp(112),dp(112)))
                         val plaque=col().apply{
                             gravity=Gravity.CENTER
                             background=rounded(if(bossFocus)gold else panel,17)
@@ -123,10 +120,9 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                         addView(plaque,LinearLayout.LayoutParams(-1,-2))
                         setOnClickListener{if(generation==pageGeneration){
                             if(Game.eligible(progress.academy,progress.game,b))illustratedBattleIntro(b)
-                            else AlertDialog.Builder(this@MainActivity).setTitle(b.title)
-                                .setMessage(if(Game.won(progress.game,b))"Испытание уже пройдено."
-                                    else "Освой необходимые уроки и предыдущие испытания, чтобы открыть этот этап.")
-                                .setPositiveButton("Понятно",null).show()
+                            else campaignHint(b.title,if(Game.won(progress.game,b))"Испытание уже пройдено."
+                                else "Освой необходимые уроки и предыдущие испытания, чтобы открыть этот этап.",
+                                Game.won(progress.game,b))
                         }}
                     }
                     section.append(boss,nextSide())
@@ -160,71 +156,114 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
 # Keep nested pages' existing back/recording safeguards. No bottom bar anywhere.
 entry='        if(name in setOf("home","world","practiceTab","profileTab"))bottomNavigation(name)'
 assert s.count(entry)==1
-s=s.replace(entry,'        if(name in setOf("world","practiceTab","profileTab"))campaignHeader(name)')
+s=s.replace(entry,'        campaignHeader(name)')
 start=s.index("    private fun bottomNavigation(name:String){")
 end=s.index("\n    }\n",start)+len("\n    }")
-s=s[:start]+'''    private fun campaignHeader(name:String){
+s=s[:start]+'''    private var campaignMidiStatus:TextView?=null
+    private var campaignMidiWatcher:android.text.TextWatcher?=null
+    private fun campaignHeader(name:String){
         val generation=pageGeneration
         val old=root.findViewWithTag<View>("quest-page-brand-row")
         if(old!=null)(old.parent as? android.view.ViewGroup)?.removeView(old)
-        // The original status instance continues to receive every MIDI update.
+        campaignMidiWatcher?.let{campaignMidiStatus?.removeTextChangedListener(it)}
         status.visibility=View.GONE
         val header=row().apply{
             tag="campaign-header"
             gravity=Gravity.CENTER_VERTICAL
             setPadding(0,dp(2),0,dp(4))
+            background=CastleSkin.panel(panel,palette.outline,radius=dp(12).toFloat())
         }
-        fun destination(label:String,description:String,selected:Boolean,action:()->Unit):TextView=
-            text(label,12,if(selected)palette.primaryInk else gold,true).apply{
-                gravity=Gravity.CENTER
-                minHeight=dp(48)
-                setPadding(dp(4),dp(4),dp(4),dp(4))
-                background=rounded(if(selected)gold else palette.button,12)
+        val logo=text("♛ KEY QUEST",17,gold,true).apply{
+            tag="campaign-logo"
+            gravity=Gravity.CENTER_VERTICAL or Gravity.START
+            typeface=android.graphics.Typeface.create("serif",android.graphics.Typeface.BOLD)
+            setShadowLayer(dp(2).toFloat(),0f,dp(1).toFloat(),0x99000000.toInt())
+            maxLines=1
+            if(android.os.Build.VERSION.SDK_INT>=26)setAutoSizeTextTypeUniformWithConfiguration(11,17,1,android.util.TypedValue.COMPLEX_UNIT_SP)
+            minHeight=dp(48)
+            setPadding(dp(7),0,dp(2),0)
+            contentDescription="KEY QUEST"
+        }
+        header.addView(logo,LinearLayout.LayoutParams(0,dp(52),1f))
+        fun destination(kind:Int,tagName:String,description:String,selected:Boolean,action:()->Unit){
+            val icon=RoyalNavIcon(this,kind,if(selected)gold else muted,selected).apply{
+                tag=tagName
                 isFocusable=true
+                isClickable=true
                 contentDescription=description+if(selected)", выбранный раздел" else ""
                 setOnClickListener{if(generation==pageGeneration)action()}
             }
-        val practice=destination("Практика","Практика",name=="practiceTab"){if(name!="practiceTab")practiceTab()}
-        practice.tag="campaign-practice"
-        header.addView(practice,LinearLayout.LayoutParams(0,-2,1.05f))
-        val logo=text("♛ KEY QUEST",17,gold,true).apply{
-            tag="campaign-logo"
-            gravity=Gravity.CENTER
-            typeface=android.graphics.Typeface.create("serif",android.graphics.Typeface.BOLD)
-            setShadowLayer(dp(2).toFloat(),0f,dp(1).toFloat(),0x99000000.toInt())
-            minHeight=dp(48)
-            setPadding(dp(4),0,dp(4),0)
-            isFocusable=true
-            contentDescription="Миры"+if(name=="world")", выбранный раздел" else ""
-            setOnClickListener{if(generation==pageGeneration)gameHome()}
+            header.addView(icon,LinearLayout.LayoutParams(dp(48),dp(52)))
         }
-        header.addView(logo,LinearLayout.LayoutParams(0,-2,1.62f))
-        val badge=text("MIDI",11,red,true).apply{
+        destination(0,"campaign-home","Миры",name=="world"){if(name!="world")gameHome()}
+        destination(1,"campaign-practice","Практика",name=="practiceTab"){if(name!="practiceTab")practiceTab()}
+        val badge=text("MIDI",12,red,true).apply{
             tag="campaign-midi"
             gravity=Gravity.CENTER
             minHeight=dp(48)
-            setPadding(dp(3),dp(4),dp(3),dp(4))
             isFocusable=true
             setOnClickListener{if(generation==pageGeneration)diagnostics()}
         }
-        header.addView(badge,LinearLayout.LayoutParams(0,-2,.62f).apply{rightMargin=dp(4)})
-        val profile=destination("Профиль","Профиль",name=="profileTab"){if(name!="profileTab")profileTab()}
-        profile.tag="campaign-profile"
-        header.addView(profile,LinearLayout.LayoutParams(0,-2,1.03f))
+        header.addView(badge,LinearLayout.LayoutParams(dp(48),dp(52)))
+        destination(2,"campaign-profile","Профиль",name=="profileTab"){if(name!="profileTab")profileTab()}
         root.addView(header,0,LinearLayout.LayoutParams(-1,-2))
         fun refresh(){
             val connected=midi.ready
-            val color=if(connected)green else red
-            badge.setTextColor(color)
-            badge.background=CastleSkin.panel(panel,color,radius=dp(10).toFloat())
+            badge.setTextColor(if(connected)green else red)
             badge.contentDescription="MIDI: "+if(connected)"подключено" else "не подключено"
         }
         refresh()
-        status.addTextChangedListener(object:android.text.TextWatcher{
+        val watcher=object:android.text.TextWatcher{
             override fun beforeTextChanged(s:CharSequence?,start:Int,count:Int,after:Int){}
             override fun onTextChanged(s:CharSequence?,start:Int,before:Int,count:Int){refresh()}
             override fun afterTextChanged(s:android.text.Editable?){}
-        })
+        }
+        campaignMidiStatus=status
+        campaignMidiWatcher=watcher
+        status.addTextChangedListener(watcher)
+    }
+
+    private fun campaignHint(title:String,message:String,completed:Boolean){
+        val dialog=android.app.Dialog(this)
+        val frame=col().apply{
+            tag="campaign-hint"
+            gravity=Gravity.CENTER
+            setPadding(dp(20),dp(18),dp(20),dp(16))
+            background=CastleSkin.panel(QuestDesign.panel,QuestDesign.goldFrame,radius=dp(23).toFloat())
+        }
+        add(frame,RoyalHintIcon(this,completed),0,60)
+        add(frame,text(if(completed)"ИСПЫТАНИЕ ПРОЙДЕНО" else "ЭТАП ЗАКРЫТ",12,QuestDesign.activeGold,true).apply{
+            gravity=Gravity.CENTER
+        },6)
+        add(frame,text(title,20,QuestDesign.ink,true).apply{
+            gravity=Gravity.CENTER
+            typeface=android.graphics.Typeface.create("serif",android.graphics.Typeface.BOLD)
+        },7)
+        val details=text(message,15,QuestDesign.ink).apply{
+            gravity=Gravity.CENTER
+            setLineSpacing(dp(3).toFloat(),1f)
+            setPadding(dp(12),dp(12),dp(12),dp(12))
+            background=rounded(QuestDesign.background,12)
+        }
+        add(frame,details,12)
+        val ok=text("Понятно",16,0xff30251a.toInt(),true).apply{
+            tag="campaign-hint-ok"
+            gravity=Gravity.CENTER
+            minimumHeight=dp(48)
+            background=rounded(QuestDesign.activeGold,13)
+            isFocusable=true
+            setOnClickListener{dialog.dismiss()}
+        }
+        add(frame,ok,15)
+        dialog.setContentView(frame)
+        dialog.setCancelable(true)
+        dialog.show()
+        dialog.window?.apply{
+            setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.TRANSPARENT))
+            setLayout(minOf(resources.displayMetrics.widthPixels-dp(32),dp(380)), -2)
+            addFlags(android.view.WindowManager.LayoutParams.FLAG_DIM_BEHIND)
+            setDimAmount(.70f)
+        }
     }'''+s[end:]
 # Preserve all callers that previously routed to the learning dashboard.
 assert s.count("    private fun home() {")==1
@@ -249,20 +288,30 @@ s=s[:start]+'''                assertTrue(selected("Миры"))
                 assertEquals(ru.keyquest.core.Challenge.values().map{"ribbon-boss-"+it.name}.toSet(),
                     bosses.map{it.tag.toString()}.toSet())
                 assertTrue(bosses.all{it.isClickable&&it.isFocusable})
-                // A guardian from a later world must never construct the academy-only badge.
+                val arches=views().filterIsInstance<RoyalArch>().toList()
+                assertEquals(120,arches.size)
+                assertEquals((1..120).toSet(),arches.map{it.number}.toSet())
+                assertEquals(120,arches.map{it.designId}.toSet().size)
+                val seals=views().filterIsInstance<RoyalBossSeal>().toList()
+                assertEquals(36,seals.size)
+                assertEquals(36,seals.map{it.designId}.toSet().size)
                 for(b in ru.keyquest.core.Challenge.values()){
                     val node=bosses.single{it.tag=="ribbon-boss-"+b.name} as android.view.ViewGroup
-                    val portrait=node.getChildAt(0)
-                    assertTrue(if(b.world==1)portrait is AcademyGuardianBadge||portrait is RibbonEmblem
-                        else portrait is RibbonEmblem)
+                    assertEquals(b,(node.getChildAt(0) as RoyalBossSeal).challenge)
                 }
-                assertTrue(views().filterIsInstance<AcademyGuardianBadge>().all{it.challenge.world==1})
 
                 val worlds=views().filterIsInstance<RibbonSection>().toList()
                 assertEquals((1..12).toList(),worlds.map{it.world})
+                assertTrue(worlds.dropLast(1).all{it.hasExitStairs})
+                assertFalse(worlds.last().hasExitStairs)
                 assertEquals(1,views().count{it.tag=="ribbon-scroll"})
                 assertEquals(1,views().count{it.tag=="campaign-header"})
                 assertEquals(1,views().count{it.tag=="campaign-midi"})
+                val nav=views().single{it.tag=="campaign-header"} as android.view.ViewGroup
+                assertEquals(listOf("campaign-logo","campaign-home","campaign-practice","campaign-midi","campaign-profile"),
+                    (0 until nav.childCount).map{nav.getChildAt(it).tag.toString()})
+                assertEquals(null,nav.getChildAt(3).background)
+                assertEquals(3,nav.let{n->(0 until n.childCount).count{n.getChildAt(it) is RoyalNavIcon}})
                 assertEquals(0,views().count{it.tag=="quest-hud-navigation"})
                 assertFalse(views().any{it.contentDescription?.toString() in listOf("Предыдущий мир","Следующий мир")})
                 assertFalse(views().filterIsInstance<TextView>().any{
@@ -333,6 +382,14 @@ s=s[:start]+'''                assertTrue(selected("Миры"))
 s=s.replace('selected("Учиться")','selected("Миры")')
 s=s.replace('tab("Учиться");title("Учиться")','tab("Миры")')
 s=s.replace('tab("Учиться")','tab("Миры")')
+# The same header is present even in all nested screens exercised by the existing navigation test.
+anchor='fun title(value:String){'
+assert s.count(anchor)==1
+s=s.replace(anchor,'''fun title(value:String){
+            val nav=views().single{it.tag=="campaign-header"} as android.view.ViewGroup
+            assertEquals(listOf("campaign-logo","campaign-home","campaign-practice","campaign-midi","campaign-profile"),
+                (0 until nav.childCount).map{nav.getChildAt(it).tag.toString()})
+            ''',1)
 # Any earlier assert checking the old learning title is obsolete.
 s=s.replace('title("Учиться")','assertTrue(selected("Миры"))')
 p.write_text(s,encoding="utf-8")
@@ -341,6 +398,6 @@ p=root/"app/build.gradle.kts"
 s=p.read_text(encoding="utf-8")
 assert s.count('versionName = "3.8.73-reference-castle"')==1
 assert s.count("versionCode = 99")==1
-p.write_text(s.replace('versionName = "3.8.73-reference-castle"','versionName = "3.8.74-worlds-home"')
-    .replace("versionCode = 99","versionCode = 100"),encoding="utf-8")
-print("3.8.74: twelve worlds, continuous native map, alternating lessons and guardians, shared practice backdrop, header navigation and live MIDI.")
+p.write_text(s.replace('versionName = "3.8.73-reference-castle"','versionName = "3.8.75-royal-route"')
+    .replace("versionCode = 99","versionCode = 101"),encoding="utf-8")
+print("3.8.75: twelve worlds, continuous native map, alternating lessons and guardians, shared practice backdrop, header navigation and live MIDI.")
