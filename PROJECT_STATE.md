@@ -225,3 +225,11 @@
 
 ## 3.8.69 — компактные игровые панели (versionCode 95)
 - Shared world HUD across all 12 worlds: framed world title, native previous/next arrows, accurate lesson and victory counts, level and XP from Game, progress to next level from RewardPresentation, existing star milestones via QuestHud. Two compact painted meters; route panel no longer auto-attached as a separate card. Dark navigation now uses small decorative medallions around existing CastleNavIcon symbols, not newly generated raster icons. Light theme retained. Original labels, accessibility, routes and eligibility remain. Header remains in the scrollable body; bottom bar retains existing root placement. Tests added for HUD metrics, bounded star rules and navigation. Actual space savings and appearance need device review. No new art archive, no progress/MIDI changes; full scene still requires v3 archive, APK signing deferred. CI pending.
+
+
+## Результат 3.8.69
+- CI 48218457257 completed successfully. No v3 art archive in repository; no distributable APK in run artifacts.
+
+## 3.8.70 — проверка компоновки и отдельный APK (versionCode 96)
+- Measured collision resolver for all 13 native nodes; preserves 1:3 canvas, bounded vertical correction, fallback list under original art if controls cannot fit. Suppresses ambient/reveal effects in fallback; immediate reveal scroll. Synthetic view layout tests at 320/360/480 px, not physical-device visual approval. No new art or progression changes.
+- One-off design-check APK path uses unique package suffix per GitHub run/attempt, separate app label and debug certificate, not a Preview/main update. Only publishes after normal checks and verification of all ten actual v3 assets inside APK. Missing pack skips this artifact with warning; user must upload exact v3 zip to root (connector cannot transfer local binary). Permanent signing remains unchanged. Current CI pending. No APK claimed ready.
