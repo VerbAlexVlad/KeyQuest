@@ -55,9 +55,14 @@ private fun auditFinalCurriculum(ok:(Boolean,String)->Unit){
     }
     val bosses=Challenge.values()
     ok(bosses.size==36&&bosses.groupBy{it.world}.values.all{it.size==3},"36 guardians across 12 worlds")
+    val overview=mutableListOf(tsv("boss","world","required","theory_skills","midi_count","theory_questions"))
     for(b in bosses){
         val questions=Game.questions(b,kotlin.random.Random(100+b.ordinal))
-        ok(questions.isNotEmpty(),"boss has theory questions "+b.name)
+        ok(questions.isNotEmpty()==b.theorySkills.isNotEmpty(),"boss theory matches declared requirements "+b.name)
+        overview+=tsv(b.name,b.world,b.required.joinToString(","){it.name},
+            b.theorySkills.joinToString(","){it.name},b.midiCount,questions.size)
+        if(questions.isEmpty())bossRows+=tsv(b.name,b.world,b.required.joinToString(","){it.name},
+            "",b.midiCount,"","No theory questions","")
         ok(questions.map{it.id}.distinct().size==questions.size,"unique questions in boss "+b.name)
         for(q in questions){
             val original=activeById[q.id]
@@ -77,6 +82,7 @@ private fun auditFinalCurriculum(ok:(Boolean,String)->Unit){
         write("01-learning-blocks.tsv",stepRows)
         write("02-all-question-banks.tsv",questionRows)
         write("03-boss-question-inventory.tsv",bossRows)
+        write("06-boss-overview.tsv",overview)
         val legacyIssues=oldItems.filter{problem(it).isNotEmpty()}
         write("04-legacy-issues.tsv",listOf(tsv("id","skill","prompt","issue"))+
             legacyIssues.map{tsv(it.id,it.skill.name,it.prompt,problem(it))})
