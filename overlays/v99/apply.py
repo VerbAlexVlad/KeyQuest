@@ -104,7 +104,8 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                         isClickable=true;isFocusable=true
                         importantForAccessibility=View.IMPORTANT_FOR_ACCESSIBILITY_YES
                         contentDescription=identity.name+" · "+b.title+" · "+state
-                        val portrait=if(guardians!=null)AcademyGuardianBadge(this@MainActivity,guardians,b,
+                        // Academy portraits are exclusive to world 1; other worlds use their own tinted emblem.
+                        val portrait=if(world.number==1&&guardians!=null)AcademyGuardianBadge(this@MainActivity,guardians,b,
                             identity.tier,GuardianState.from(ready,won))
                             else RibbonEmblem(this@MainActivity,0,world.number,ready||won,bossFocus)
                         addView(portrait,LinearLayout.LayoutParams(dp(112),dp(100)))
@@ -248,6 +249,15 @@ s=s[:start]+'''                assertTrue(selected("Миры"))
                 assertEquals(ru.keyquest.core.Challenge.values().map{"ribbon-boss-"+it.name}.toSet(),
                     bosses.map{it.tag.toString()}.toSet())
                 assertTrue(bosses.all{it.isClickable&&it.isFocusable})
+                // A guardian from a later world must never construct the academy-only badge.
+                for(b in ru.keyquest.core.Challenge.values()){
+                    val node=bosses.single{it.tag=="ribbon-boss-"+b.name} as android.view.ViewGroup
+                    val portrait=node.getChildAt(0)
+                    assertTrue(if(b.world==1)portrait is AcademyGuardianBadge||portrait is RibbonEmblem
+                        else portrait is RibbonEmblem)
+                }
+                assertTrue(views().filterIsInstance<AcademyGuardianBadge>().all{it.challenge.world==1})
+
                 val worlds=views().filterIsInstance<RibbonSection>().toList()
                 assertEquals((1..12).toList(),worlds.map{it.world})
                 assertEquals(1,views().count{it.tag=="ribbon-scroll"})
