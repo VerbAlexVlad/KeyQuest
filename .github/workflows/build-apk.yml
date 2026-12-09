@@ -55,6 +55,7 @@ on:
       - 'overlays/v81/**'
       - 'overlays/v82/**'
       - 'overlays/v83/**'
+      - 'overlays/v84/**'
       - 'overlays/art12/**'
       - 'overlays/v41/**'
       - 'overlays/art11/**'
@@ -177,8 +178,9 @@ jobs:
             python3 overlays/v81/apply.py
             python3 overlays/v82/apply.py
             python3 overlays/v83/apply.py
-            echo 'KEYQUEST_APK=KeyQuest-3.8.57-practice-coach-debug.apk' >> "$GITHUB_ENV"
-            echo 'KEYQUEST_ARTIFACT=keyquest-v3857-practice-coach-apk' >> "$GITHUB_ENV"
+            python3 overlays/v84/apply.py
+            echo 'KEYQUEST_APK=KeyQuest-3.8.58-review-route-debug.apk' >> "$GITHUB_ENV"
+            echo 'KEYQUEST_ARTIFACT=keyquest-v3858-review-route-apk' >> "$GITHUB_ENV"
           fi
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
@@ -338,13 +340,13 @@ jobs:
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
           "$signer" verify --verbose --print-certs "$apk" > preview-distribution/signature.txt
-          cp "$apk" preview-distribution/KeyQuest-3.8.57-PREVIEW.apk
-          (cd preview-distribution && sha256sum KeyQuest-3.8.57-PREVIEW.apk > SHA256.txt)
+          cp "$apk" preview-distribution/KeyQuest-3.8.58-PREVIEW.apk
+          (cd preview-distribution && sha256sum KeyQuest-3.8.58-PREVIEW.apk > SHA256.txt)
           printf '%s\n' 'Separate test app. Main KeyQuest data is not used or changed. Debug certificate may differ between runs. Uninstall only Preview if Android rejects a later Preview update. Export Preview progress first.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY == 'true'
         with:
-          name: keyquest-v3857-isolated-preview-apk
+          name: keyquest-v3858-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
