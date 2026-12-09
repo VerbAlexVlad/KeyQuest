@@ -1,0 +1,9 @@
+# KeyQuest 3.8.89 — concert preparation editorial review
+
+Reviewed all 40 blocks in world 12. New explanations, concise rules, practical actions and question feedback. Original 40 score assets, IDs, choices, current mandatory exercises, unlock conditions and save format retained. Personal two-piece mini-concert remains separate from the final boss. Clarified suitable repertoire, key/meter/accidentals, deliberate rehearsal, spaced checks, safe playing, MIDI limitations, memory vs sight reading, continuous performance vs rehearsal, safe recording, final phase thresholds and personal (not official) course report.
+
+Added ten three-step rehearsal plans with concrete self-check outcomes. Added exact single-bar and adjacent-bar pair practice for the three existing concert duets: Bridges, Smooth Road and Before the Curtain. Select right, left or both, display actual source scores, optional sample playback at existing BPM, stop and navigate. No new XP, automatic recording, extra scoring or saved checklist state. Use slower personal tempo if necessary. Existing v66 real score integration and regression tests retained.
+
+New JVM audit checks 40 integrated blocks, stable IDs, ten plans, all duet excerpts against the actual expected MIDI pitches, attacks and durations, bounds, and final independent phase pass boundary (98/86/84 fails, 85/85/85 passes). Exports 28-twelfth-world-editorial.tsv, 29-concert-rehearsal-plans.tsv, 30-concert-fragments.tsv. Build and phone/physical performance not verified at commit time.
+
+All 120 main guided lessons have now received the editorial pass (480 blocks); this is not yet a full semantic sign-off of every old optional question, song, practice generator, boss and cross-world prerequisite. The consolidated curriculum review and end-to-end testing remain separate.
