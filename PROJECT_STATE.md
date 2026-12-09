@@ -187,3 +187,11 @@
 
 ## 3.8.64 — оригинальная карта музыкальной академии (versionCode 90)
 - Generated new continuous art from user-approved design brief (no cropping of reference). Native 724×2172, Lanczos upscale to 1800×5400 WebP; native detail resolution remains 724×2172. User must upload KeyQuest-world01-academy-art.zip (SHA-256 c82230624046107ad65823d287b45a7032c4e055b7d6cb29ab52648df4ccb979) to repository root, not extract. ZIP validated by expected image hash, dimensions and exact members. Absent archive means legacy map stays. New AcademySceneView draws one image with native lesson plaques, measured placement and automatic scroll. Coordinate calibration approximate; UI not yet tested on device. Existing lesson IDs/eligibility, guided resume, star semantics, 12 world arrows and bosses remain. Separate interactive door sprites, in-route bosses, animation and final layout still pending. Signing setup deferred by user; no APK expected until configured. CI pending.
+
+
+## Результат 3.8.64
+- CI 48205561664 completed successfully; map archive had not been uploaded in that commit, so the legacy fallback was tested, not the actual illustrated scene. APK signing deferred.
+
+## 3.8.65 — игровые объекты первого мира (versionCode 91)
+- Original generated six transparent WebP assets (three doors, plaque, medallion, star). Static golden illumination is part of the available door art; no animation implemented. Atlas divided into six authored cells, low-alpha background noise cleaned, tightly cropped. Complete pack KeyQuest-world01-academy-pack-v2.zip includes previous background and all six sprites (SHA-256 0f552eb2d7f4ccbb5c1e1d4cfbc70e98524527a7494f93fd2767105a259bfbc3). Upload one pack to repo root; v1 archive no longer required. v91 verifies all exact hashes, dimensions, transparency and manifest. Without pack, existing world-art/legacy fallback remains.
+- AcademySpriteArt shares six sampled bitmaps for each scene. AcademyPortalBadge draws actual state-specific doors and numbered medallions; AcademyStarStrip shows real recorded 0–3 stars; ornate plaque with native dynamic title/status. Original click targets and eligibility remain; no changes to learning, MIDI, backups or profile data. Actual map art and layout need UI testing after pack upload. No separate animation, boss integration or other-world redesign yet. APK signing still deferred. CI pending.
