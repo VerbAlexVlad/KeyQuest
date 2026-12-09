@@ -176,3 +176,7 @@
 
 ## 3.8.62 — постоянная подпись Preview (versionCode 88)
 - Separate private PKCS12 key generated on trusted user's PC by tools/setup-preview-signing.ps1, stored in GitHub Secrets with pinned certificate digest. Main signing unchanged. Preview APK is re-signed and verified with apksigner; package ID and fingerprint checked. No temporary-key APK published going forward. CI may complete tests without a distributable APK until Preview key configured. First migration from a previously installed temporary-key Preview requires export/restore or original key; never uninstall main app. No app logic changes except version bump. User must run setup script; connector cannot set secrets. CI and device verification pending. Duration/goals deferred until install issue addressed.
+
+
+## 3.8.63 — дизайн-система и архитектура карты
+- ТЗ пользователя KeyQuest_Design_TZ.zip, вариант 7 второй подборки. Аудит и правила в docs/DESIGN_REWORK.md. QuestDesign: 11 цветов, тёмные фигурные таблички, состояния по существующим зачётам/GuidedResume, нижняя навигация с золотым градиентом для тёмной темы. AcademySceneLayout: черновой контракт относительных координат на холсте 1800×5400; пока не применяется в карте. Инструментальные тесты состояний и масштаба. Текущая карта временно сохранена; новых художественных ресурсов и непрерывной лестницы пока нет. Не изменены учебная логика, MIDI, сохранения. APK зависит от постоянной подписи, настройка отложена пользователем. CI не подтверждён.
