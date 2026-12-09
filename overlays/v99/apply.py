@@ -14,8 +14,6 @@ assert s.count(anchor)==1
 # points now call the single continuous native renderer.
 s=s.replace(anchor,'''    private fun worldDetail(w:World){
         val a=progress.academy;val g=progress.game
-        val current=QuestAppearance.next(a)
-        val currentBoss=if(current==null)Challenge.values().firstOrNull{Game.eligible(a,g,it)&&!Game.won(g,it)} else null
         val art=ReferenceCastleArt.load(this)
         val guardians=AcademyGuardianArt.load(this)
         page("world","","")
@@ -30,13 +28,15 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
         var focusTarget:View?=null
         var lastTarget:View?=null
         var number=0
+        var stageNumber=0
+        fun nextSide():Int=if(++stageNumber%2==1)-1 else 1
         for(world in Game.worlds){
             val section=RibbonSection(this,world.number,null,null)
-            val heading=text("МИР "+world.number+"  ·  "+world.title,17,gold,true).apply{
+            val heading=text("МИР "+world.number+"  ·  "+world.title,17,RibbonStyle.accent(world.number),true).apply{
                 gravity=Gravity.CENTER
                 typeface=android.graphics.Typeface.create("serif",android.graphics.Typeface.BOLD)
                 setPadding(dp(9),dp(9),dp(9),dp(9))
-                background=rounded(panel,17)
+                background=CastleSkin.panel(panel,RibbonStyle.accent(world.number),radius=dp(17).toFloat())
                 tag="ribbon-world-title-"+world.number
                 if(android.os.Build.VERSION.SDK_INT>=28)isAccessibilityHeading=true
             }
@@ -55,7 +55,7 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                 val done=Academy.completed(a,skill)
                 val count=QuestHud.stars(done,Academy.theoryPassed(a,skill),
                     GuidedCourse.contains(skill)&&guidedCursor(skill)>=GuidedCourse.lessons.getValue(skill).size)
-                val focus=open&&skill==current
+                val focus=open&&!done&&focusTarget==null
                 val node=col().apply{
                     gravity=Gravity.CENTER
                     tag="ribbon-lesson-"+n
@@ -89,14 +89,14 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                             .setPositiveButton("Понятно",null).show()
                     }}
                 }
-                section.append(node,if(n%2==1)-1 else 1)
+                section.append(node,nextSide())
                 if(focus)focusTarget=node
                 lastTarget=node
                 for(b in battles.filter{bossPosition(it)==index}){
                     val identity=BossGallery.identity(b)
                     val won=Game.won(g,b)
                     val ready=Game.eligible(a,g,b)
-                    val bossFocus=b==currentBoss
+                    val bossFocus=ready&&!won&&focusTarget==null
                     val state=if(won)"Побеждён" else if(ready)"Доступно" else "Закрыто"
                     val boss=col().apply{
                         gravity=Gravity.CENTER
@@ -128,7 +128,7 @@ s=s.replace(anchor,'''    private fun worldDetail(w:World){
                                 .setPositiveButton("Понятно",null).show()
                         }}
                     }
-                    section.append(boss,0)
+                    section.append(boss,nextSide())
                     if(bossFocus)focusTarget=boss
                     lastTarget=boss
                 }
@@ -186,7 +186,7 @@ s=s[:start]+'''    private fun campaignHeader(name:String){
         val practice=destination("Практика","Практика",name=="practiceTab"){if(name!="practiceTab")practiceTab()}
         practice.tag="campaign-practice"
         header.addView(practice,LinearLayout.LayoutParams(0,-2,1.05f))
-        val logo=text("KEY QUEST",19,gold,true).apply{
+        val logo=text("♛ KEY QUEST",17,gold,true).apply{
             tag="campaign-logo"
             gravity=Gravity.CENTER
             typeface=android.graphics.Typeface.create("serif",android.graphics.Typeface.BOLD)
@@ -257,12 +257,25 @@ s=s[:start]+'''                assertTrue(selected("Миры"))
                 assertFalse(views().any{it.contentDescription?.toString() in listOf("Предыдущий мир","Следующий мир")})
                 assertFalse(views().filterIsInstance<TextView>().any{
                     it.text.toString().startsWith("Маршрут обучения")||it.text.toString().startsWith("Стражи мира")})
-                val a=Progress(activity).academy
-                val current=ru.keyquest.core.QuestAppearance.next(a)
-                if(current!=null){
-                    val expected=ru.keyquest.core.Game.worlds.flatMap{it.skills}.indexOf(current)+1
-                    assertTrue(lessons.single{it.tag=="ribbon-lesson-"+expected}.isSelected)
-                }
+                val saved=Progress(activity)
+                val a=saved.academy;val g=saved.game
+                val skills=ru.keyquest.core.Game.worlds.flatMap{it.skills}
+                val stages=views().filter{it.tag?.toString()?.let{tag->
+                    tag.startsWith("ribbon-lesson-")||tag.startsWith("ribbon-boss-")}==true}.toList()
+                val expected=stages.firstOrNull{stage->
+                    val tag=stage.tag.toString()
+                    if(tag.startsWith("ribbon-lesson-")){
+                        val skill=skills[tag.substringAfterLast("-").toInt()-1]
+                        ru.keyquest.core.Academy.open(a,skill)&&!ru.keyquest.core.Academy.completed(a,skill)
+                    }else{
+                        val b=ru.keyquest.core.Challenge.valueOf(tag.removePrefix("ribbon-boss-"))
+                        ru.keyquest.core.Game.eligible(a,g,b)&&!ru.keyquest.core.Game.won(g,b)
+                    }
+                }?:stages.last()
+                assertEquals(1,stages.count{it.isSelected})
+                assertTrue(expected.isSelected)
+                assertFalse(views().any{it.contentDescription?.toString()=="Учиться"||
+                    it.contentDescription?.toString()=="Учиться, выбранный раздел"})
                 for(node in lessons){
                     val strip=node.findViewWithTag<TextView>("ribbon-stars")
                     assertNotNull(strip)
@@ -289,10 +302,11 @@ s=s[:start]+'''                assertTrue(selected("Миры"))
                         section.measure(View.MeasureSpec.makeMeasureSpec(w,View.MeasureSpec.EXACTLY),
                             View.MeasureSpec.makeMeasureSpec(0,View.MeasureSpec.UNSPECIFIED))
                         section.layout(0,0,w,section.measuredHeight)
-                        val ordered=children.filter{it.tag?.toString()?.startsWith("ribbon-lesson-")==true}
-                        for(i in 1 until ordered.size){
-                            assertTrue(ordered[i].top>ordered[i-1].top)
-                            assertTrue(if(i%2==1)ordered[i].left>ordered[i-1].left else ordered[i].left<ordered[i-1].left)
+                        val ordered=children.drop(1)
+                        for(i in ordered.indices){
+                            if(i>0)assertTrue(ordered[i].top>ordered[i-1].top)
+                            val stage=(section.world-1)*13+i
+                            assertTrue(if(stage%2==0)ordered[i].left<w/2 else ordered[i].left>w/2)
                         }
                         for(i in children.indices){
                             val x=children[i]
@@ -319,4 +333,4 @@ assert s.count('versionName = "3.8.73-reference-castle"')==1
 assert s.count("versionCode = 99")==1
 p.write_text(s.replace('versionName = "3.8.73-reference-castle"','versionName = "3.8.74-worlds-home"')
     .replace("versionCode = 99","versionCode = 100"),encoding="utf-8")
-print("3.8.74: twelve worlds, continuous native map, real guardians, shared practice backdrop, header navigation and live MIDI.")
+print("3.8.74: twelve worlds, continuous native map, alternating lessons and guardians, shared practice backdrop, header navigation and live MIDI.")
