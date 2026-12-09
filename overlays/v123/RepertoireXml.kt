@@ -1,0 +1,254 @@
+package ru.keyquest.core
+
+import ru.keyquest.core.RepertoireNote
+import ru.keyquest.core.RepertoireScore
+import org.w3c.dom.Element
+import javax.xml.parsers.DocumentBuilderFactory
+import java.io.ByteArrayInputStream
+import java.io.InputStream
+import java.net.URL
+import java.net.HttpURLConnection
+import java.util.zip.ZipInputStream
+import kotlin.math.roundToLong
+
+object RepertoireXml{
+    private fun Element.children(name:String?=null)= (0 until childNodes.length).mapNotNull{childNodes.item(it) as? Element}
+        .filter{name==null||it.tagName==name}
+    private fun Element.child(name:String)=children(name).firstOrNull()
+    private fun Element.txt(name:String)=child(name)?.textContent?.trim().orEmpty()
+    private fun document(bytes:ByteArray):Element{
+        val f=DocumentBuilderFactory.newInstance()
+        val xml=String(bytes,Charsets.UTF_8)
+        require(!xml.contains("<!ENTITY",ignoreCase=true)){"Объявления сущностей запрещены"}
+        val clean=Regex("(?is)<!DOCTYPE[^>]*>").replace(xml){m->
+            require(!m.value.contains("[")){"Внутренний DTD запрещён"};""
+        }
+        require(!clean.contains("<!DOCTYPE",ignoreCase=true))
+        f.isExpandEntityReferences=false
+        return f.newDocumentBuilder().apply{
+            setEntityResolver{_,_->org.xml.sax.InputSource(java.io.StringReader(""))}
+        }.parse(ByteArrayInputStream(clean.toByteArray(Charsets.UTF_8))).documentElement
+    }
+    private fun limited(input:InputStream,max:Int):ByteArray{
+        val out=java.io.ByteArrayOutputStream()
+        val b=ByteArray(8192)
+        while(true){val n=input.read(b);if(n<0)break;require(out.size()+n<=max){"Файл слишком большой"};out.write(b,0,n)}
+        return out.toByteArray()
+    }
+    fun fetch(url:String,title:String,composer:String):RepertoireScore{
+        val u=URL(url)
+        require(u.protocol=="https"&&u.host=="raw.githubusercontent.com"&&u.path.startsWith("/OpenScore/Lieder/")){"Неизвестный источник нот"}
+        val connection=u.openConnection() as HttpURLConnection
+        connection.instanceFollowRedirects=false
+        connection.connectTimeout=15000;connection.readTimeout=20000
+        val data=try{
+            require(connection.responseCode==200){"Не удалось загрузить ноты: HTTP "+connection.responseCode}
+            connection.inputStream.use{limited(it,8*1024*1024)}
+        }finally{connection.disconnect()}
+        return parse(data,title,composer,url)
+    }
+    private fun unpack(bytes:ByteArray):ByteArray{
+        if(bytes.size<2||bytes[0]!=80.toByte()||bytes[1]!=75.toByte())return bytes
+        val files=linkedMapOf<String,ByteArray>()
+        var total=0
+        var entries=0
+        ZipInputStream(ByteArrayInputStream(bytes)).use{zip->
+            while(true){
+                val e=zip.nextEntry?:break
+                require(++entries<=100){"Слишком много файлов в MXL"}
+                if(!e.isDirectory){
+                    val data=limited(zip,12*1024*1024-total)
+                    total+=data.size
+                    if(e.name.endsWith(".xml",true)||e.name.endsWith(".musicxml",true))files[e.name]=data
+                }
+                zip.closeEntry()
+            }
+        }
+        val manifest=files["META-INF/container.xml"]?:error("Нет описания MXL")
+        val root=document(manifest).getElementsByTagName("rootfile").item(0) as? Element?:error("Нет партитуры в MXL")
+        return files[root.getAttribute("full-path")]?:error("Партитура не найдена")
+    }
+    private data class Raw(val pitch:Int,var start:Double,var end:Double,val staff:Int,val step:Int,val octave:Int,
+        val alter:Int,val type:String,val dots:Int,val voice:String,val ties:List<String>,val grace:Element?=null)
+    private fun selectPart(doc:Element):Element{
+        val parts=doc.children("part")
+        require(parts.isNotEmpty()){"В партитуре нет партий"}
+        val definitions=doc.child("part-list")?.children("score-part").orEmpty().associateBy{it.getAttribute("id")}
+        fun score(part:Element):Int{
+            val d=definitions[part.getAttribute("id")]
+            val names=listOfNotNull(d?.txt("part-name"),d?.txt("part-abbreviation"))+
+                d?.children("score-instrument").orEmpty().flatMap{listOf(it.txt("instrument-name"),it.txt("instrument-abbreviation"))}
+            val name=names.joinToString(" ").lowercase()
+            val keyboard=listOf("piano","klavier","clavier","fortepiano","harpsichord","cembalo","clavecin","фортепиано","клавесин","keyboard","pianoforte").any{it in name}
+            val short=names.any{it.trim().lowercase() in listOf("pno.","pno","pf","pf.","pian.","p.f.")}
+            val program=d?.children("midi-instrument").orEmpty().any{it.txt("midi-program").toIntOrNull() in 1..8}
+            val staffCount=(0 until part.getElementsByTagName("staves").length).mapNotNull{part.getElementsByTagName("staves").item(it).textContent.trim().toIntOrNull()}.maxOrNull()?:1
+            val clefs=part.getElementsByTagName("clef")
+            val signs=(0 until clefs.length).mapNotNull{(clefs.item(it) as? Element)?.txt("sign")}.toSet()
+            val vocal=listOf("voice","vocal","soprano","alto","tenor","baritone","chant","gesang","singstimme").any{it in name}
+            return when{
+                keyboard||short->100
+                program&&!vocal->85
+                staffCount==2&&"G" in signs&&"F" in signs&&!vocal->70
+                ("accompaniment" in name||"continuo" in name)&&!vocal->60
+                else->0
+            }
+        }
+        val scored=parts.map{it to score(it)}
+        val best=scored.maxOf{it.second}
+        val candidates=scored.filter{it.second==best}
+        require(best>0&&candidates.size==1){"Не удалось однозначно определить клавишную партию. Найдено партий: "+parts.size}
+        return candidates.single().first
+    }
+    fun parse(bytes:ByteArray,title:String,composer:String,source:String):RepertoireScore{
+        val doc=document(unpack(bytes))
+        require(doc.tagName=="score-partwise"){"Нужен MusicXML score-partwise"}
+        val part=selectPart(doc)
+        val warnings=linkedSetOf<String>()
+        require(part.getElementsByTagName("repeat").length==0&&part.getElementsByTagName("ending").length==0){"Повторы и вольты ещё не поддерживаются"}
+
+        require(part.getElementsByTagName("ornaments").length==0){"Орнаментика пока не разворачивается"}
+        val raw=mutableListOf<Raw>()
+        val graceNotes=mutableListOf<Raw>()
+        val transpositions=mutableMapOf<Int,Int>()
+        var defaultTranspose=0
+        val tempos=sortedMapOf(0.0 to 90.0)
+        var measureStart=0.0
+        var divisions=1.0
+        for(measure in part.children("measure")){
+            var cursor=measureStart;var lastStart=cursor;var maxEnd=cursor
+            for(e in measure.children()){
+                when(e.tagName){
+                    "attributes"->{
+                        e.txt("divisions").toDoubleOrNull()?.let{require(it>0);divisions=it}
+                        require(e.txt("staves").toIntOrNull()?.let{it<=2}?:true)
+                        for(t in e.children("transpose")){
+                            require(t.child("double")==null){"Удвоенное транспонирование пока не поддерживается"}
+                            val chromatic=t.txt("chromatic").toIntOrNull()?:error("Некорректное транспонирование")
+                            val shift=chromatic+12*(t.txt("octave-change").toIntOrNull()?:0)
+                            val staff=t.getAttribute("number").toIntOrNull()
+                            if(staff==null){defaultTranspose=shift;transpositions.clear()}else transpositions[staff]=shift
+                            if(shift!=0)warnings.add("Звучащие высоты учитывают транспонирование; нотная запись пока показывает исходные позиции.")
+                        }
+                        for(clef in e.children("clef"))require(clef.txt("sign") in listOf("G","F")){"Поддерживаются скрипичный и басовый ключи"}
+                    }
+                    "backup","forward"->{
+                        val d=e.txt("duration").toDouble()/divisions
+                        cursor+=if(e.tagName=="backup")-d else d
+                        require(cursor>=measureStart-0.00001)
+                        maxEnd=maxOf(maxEnd,cursor)
+                    }
+                    "direction","sound"->{
+                        val sound=if(e.tagName=="sound")e else e.child("sound")
+                        if(sound!=null){
+                            require(listOf("dacapo","dalsegno","tocoda","fine","segno","coda").none{sound.hasAttribute(it)}){"Переходы по партитуре пока не поддерживаются"}
+                            sound.getAttribute("tempo").toDoubleOrNull()?.let{bpm->
+                                require(bpm in 10.0..400.0)
+                                val off=e.txt("offset").toDoubleOrNull()?.div(divisions)?:0.0
+                                tempos[(cursor+off).coerceAtLeast(0.0)]=bpm
+                            }
+                        }
+                    }
+                    "note"->{
+                        val grace=e.child("grace")
+                        val duration=if(grace!=null)0.0 else e.txt("duration").toDoubleOrNull()?.div(divisions)?:error("Нет длительности ноты")
+                        require(grace!=null||duration>0)
+                        val chord=e.child("chord")!=null
+                        val onset=if(grace!=null)cursor else if(chord)lastStart else cursor
+                        if(grace==null&&!chord){lastStart=onset;cursor+=duration}
+                        maxEnd=maxOf(maxEnd,cursor,onset+duration)
+                        if(e.child("rest")!=null)continue
+                        val pitch=e.child("pitch")?:error("Неподдерживаемая высота")
+                        val step="CDEFGAB".indexOf(pitch.txt("step"))
+                        require(step in 0..6)
+                        val octave=pitch.txt("octave").toInt()
+                        val alteration=pitch.txt("alter").ifEmpty{"0"}.toDouble()
+                        require(alteration in -2.0..2.0&&alteration==alteration.toInt().toDouble()){"Микротональные ноты не поддерживаются"}
+                        val alter=alteration.toInt()
+                        val staff=e.txt("staff").toIntOrNull()?:1
+                        val midi=(octave+1)*12+listOf(0,2,4,5,7,9,11)[step]+alter+(transpositions[staff]?:defaultTranspose)
+                        val voice=e.txt("voice")
+                        if(e.child("cue")!=null)continue
+                        val types=e.children("tie").map{it.getAttribute("type")}
+                        val note=Raw(midi,onset,onset+duration,staff,step,octave,alter,e.txt("type"),e.children("dot").size,voice,types,grace)
+                        if(grace!=null){
+                            require(!chord&&types.isEmpty()){"Аккордовый или связанный форшлаг пока не поддерживается"}
+                            require(!grace.hasAttribute("make-time")&&!grace.hasAttribute("steal-time-previous")){"Форшлаг с отдельным временем или за счёт предыдущей ноты пока не поддерживается"}
+                            graceNotes.add(note)
+                        }else raw.add(note)
+                    }
+                }
+            }
+            measureStart=maxEnd
+        }
+        require(raw.isNotEmpty()){"В партии нет нот"}
+        // Merge sounding ties by chronology, preferring exact voice/staff.
+        // Cross-staff and voice changes may still be a single held key.
+        val sustained=mutableListOf<Raw>()
+        val pending=mutableListOf<Raw>()
+        for(n in raw.sortedWith(compareBy<Raw>{it.start}.thenBy{it.pitch})){
+            if("stop" in n.ties){
+                val matches=pending.filter{it.pitch==n.pitch&&kotlin.math.abs(it.end-n.start)<0.0001}
+                val ranked=matches.groupBy{(if(it.voice==n.voice)2 else 0)+(if(it.staff==n.staff)1 else 0)}
+                val best=ranked[ranked.keys.maxOrNull()].orEmpty()
+                require(best.size==1){"Неоднозначная или разорванная лига: MIDI "+n.pitch+", доля "+n.start}
+                val prev=best.single()
+                prev.end=n.end
+                if("start" !in n.ties)pending.remove(prev)
+            }else{
+                sustained.add(n)
+                if("start" in n.ties)pending.add(n)
+            }
+        }
+        require(pending.isEmpty()){"Незавершённая лига"}
+        // Grace notes borrow time from the following principal note. An
+        // unspecified duration is a disclosed practice interpretation.
+        for((_,group) in graceNotes.groupBy{Triple(it.start,it.staff,it.voice)}){
+            val first=group.first()
+            val principal=sustained.filter{it.staff==first.staff&&it.voice==first.voice&&kotlin.math.abs(it.start-first.start)<0.0001}
+            require(principal.isNotEmpty()){"Не найдена основная нота форшлага"}
+            val duration=principal.minOf{it.end-it.start}
+            val explicit=group.map{it.grace!!.getAttribute("steal-time-following").toDoubleOrNull()}
+            require(explicit.all{it==null||it>0&&it<100})
+            val fractions=if(explicit.all{it!=null})explicit.map{it!!/100.0} else{
+                warnings.add("Для форшлагов без заданной длительности используется учебная интерпретация: до четверти времени основной ноты.")
+                List(group.size){minOf(.25/group.size,.125/duration)}
+            }
+            require(fractions.sum()<1.0){"Форшлаги занимают всё время основной ноты"}
+            var position=first.start
+            for((i,n) in group.withIndex()){
+                n.start=position
+                n.end=position+duration*fractions[i]
+                position=n.end
+                sustained.add(n)
+            }
+            for(n in principal)n.start=position
+        }
+        // Identical simultaneous unisons correspond to one physical key.
+        val physical=mutableListOf<Raw>()
+        for(group in sustained.groupBy{it.pitch}.values){
+            for(n in group.sortedBy{it.start}){
+                val prev=physical.lastOrNull{it.pitch==n.pitch}
+                if(prev!=null&&kotlin.math.abs(prev.start-n.start)<0.0001){
+                    prev.end=maxOf(prev.end,n.end)
+                    warnings.add("Одновременные унисоны сведены к одной клавише.")
+                }else physical.add(n)
+            }
+        }
+        val tempoList=tempos.entries.toList()
+        fun millis(q:Double):Long{
+            var total=0.0
+            for(i in tempoList.indices){
+                val t=tempoList[i];if(q<=t.key)break
+                val end=minOf(q,tempoList.getOrNull(i+1)?.key?:q)
+                total+=(end-t.key)*60000/t.value
+            }
+            return total.roundToLong()
+        }
+        val notes=physical.map{n->
+            val start=millis(n.start)
+            RepertoireNote(n.pitch,start,maxOf(start+1,millis(n.end)),n.staff,n.step,n.octave,n.alter,n.type,n.dots)
+        }
+        return RepertoireScore(title,composer,notes,source,warnings.toList())
+    }
+}
