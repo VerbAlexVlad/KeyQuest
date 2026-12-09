@@ -160,3 +160,12 @@
 ## 3.8.60 — дневник развития (versionCode 86)
 - Read-only journal from Practice tab, filters by family and source, series totals and per-attempt score/delta details. Previous stored scores lack timestamps, so no calendar or false daily statistics. Expression history does not preserve tempo. MIDI/onscreen and tempo remain separated in TimingHistory. Existing keys, backup, credit, identifiers unchanged.
 - Added read-only history snapshot test; UI and device not yet verified. Isolated preview publishing policy unchanged.
+
+
+## Результат 3.8.60
+- CI 48198245976: core, compilation, lint, Android instrumentation and isolated preview successful. APK: https://github.com/VerbAlexVlad/KeyQuest/actions/runs/48198245976/artifacts/16235546226 . Physical Android/Casio not verified.
+
+## 3.8.61 — календарь практики (versionCode 87)
+- ActivityDays stores four counts of saved diagnostic attempts per local calendar date, up to 366 recorded days; history and daily count share one preferences commit. Old attempts not backdated. No duration estimates or lesson/XP credit. Current streak includes yesterday if today empty; best streak limited to retained dates. Week/month are rolling 7/30 days including today.
+- Read-only calendar, distribution and per-series score charts; first/last component comparison. New validated schema-2 backup key; old backups import without activity days. Older versions may reject new key. Permanent signing still not configured. Tests for calendar boundaries, streaks, history counting, bounds and backup; CI pending. Physical device not verified.
+- Next: actual active practice timing and optional goals, with lifecycle handling; no duration data yet.
