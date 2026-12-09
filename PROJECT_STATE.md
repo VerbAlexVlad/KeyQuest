@@ -180,3 +180,10 @@
 
 ## 3.8.63 — дизайн-система и архитектура карты
 - ТЗ пользователя KeyQuest_Design_TZ.zip, вариант 7 второй подборки. Аудит и правила в docs/DESIGN_REWORK.md. QuestDesign: 11 цветов, тёмные фигурные таблички, состояния по существующим зачётам/GuidedResume, нижняя навигация с золотым градиентом для тёмной темы. AcademySceneLayout: черновой контракт относительных координат на холсте 1800×5400; пока не применяется в карте. Инструментальные тесты состояний и масштаба. Текущая карта временно сохранена; новых художественных ресурсов и непрерывной лестницы пока нет. Не изменены учебная логика, MIDI, сохранения. APK зависит от постоянной подписи, настройка отложена пользователем. CI не подтверждён.
+
+
+## Результат 3.8.63
+- CI 48204094321 failed at Kotlin compile: AcademySceneLayout.kt generic declaration `List<Anchor>=` parsed incorrectly. Fixed by calibrated replacement in v90 before compilation.
+
+## 3.8.64 — оригинальная карта музыкальной академии (versionCode 90)
+- Generated new continuous art from user-approved design brief (no cropping of reference). Native 724×2172, Lanczos upscale to 1800×5400 WebP; native detail resolution remains 724×2172. User must upload KeyQuest-world01-academy-art.zip (SHA-256 c82230624046107ad65823d287b45a7032c4e055b7d6cb29ab52648df4ccb979) to repository root, not extract. ZIP validated by expected image hash, dimensions and exact members. Absent archive means legacy map stays. New AcademySceneView draws one image with native lesson plaques, measured placement and automatic scroll. Coordinate calibration approximate; UI not yet tested on device. Existing lesson IDs/eligibility, guided resume, star semantics, 12 world arrows and bosses remain. Separate interactive door sprites, in-route bosses, animation and final layout still pending. Signing setup deferred by user; no APK expected until configured. CI pending.
