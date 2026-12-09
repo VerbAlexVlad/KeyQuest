@@ -210,3 +210,11 @@
 
 ## 3.8.67 — магические эффекты академии (versionCode 93)
 - Single cosmetic scene paint pass behind native controls: gentle golden focus pulse, six drifting sparks at current lesson, blue/purple crystal glows, golden available-guardian pulse and static green victory halo. No effects for locked guardian nodes. Visual coordinates remain provisional. 20 fps maximum requested cadence; animation gated by attachment, visibility, window focus, visible rectangle, system animator settings (API 26+) and battery saver. Local switch above academy map persists outside progress backup; disabled mode retains static lighting and jumps rather than smoothly auto-scrolls. No new art archive needed; v3 still required for full map. Portal opening and one-shot victory sequence are not implemented in this version. Tests for policy, pulse bounds and expected illustrated branch when art is packaged; no real visual/performance measurements yet. No learning/progress/MIDI changes. CI pending, APK signing deferred.
+
+
+## Результат 3.8.67
+- CI 48211297340 successful; 53 instrumentation tests. Logs confirm no academy artwork archive, so real scene not exercised. APK withheld pending signing.
+
+## 3.8.68 — однократные эффекты изменения прогресса (versionCode 94)
+- Session-only AcademyRevealTracker compares actual map snapshots. First scene visit is baseline, identical/reduced progress produces no event; reset when entering Profile (including backup entry). Detect unlock, start/open, new stars and first guardian victory, prioritize victory then earned stars for scroll target. No new storage or awards. Only changes between observed scene visits in same Activity can animate; no offline/restart animation. Portrait/door assets unchanged; v3 pack still required.
+- 1050 ms finite ring and sparks, crossfade between real door sprites (not articulated door leaves), staggered earned-star appearance. Motion policy from v93, finish on disable/background after start. Native click targets unchanged. Added snapshot and priority tests. Actual visual layout, timing and performance unverified; signing deferred; CI pending.
