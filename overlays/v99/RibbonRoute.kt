@@ -9,10 +9,13 @@ import kotlin.math.*
 
 /** A single section of the continuous campaign; its last color equals the next section's first color. */
 internal object RibbonStyle {
-    private val colors=longArrayOf(0xff101c32,0xff122a35,0xff27213a,0xff172c3c,
-        0xff263047,0xff34253c,0xff183139,0xff382a37,0xff203044,0xff252840,
-        0xff302a43,0xff17263d)
-    fun color(world:Int)=colors[(world-1).coerceIn(0,colors.lastIndex)].toInt()
+    // Translucent world tints sit on the shared Practice backdrop; the map
+    // must not replace it with a second full-screen illustrated background.
+    private val accents=longArrayOf(0xff71a7f5,0xff50c8ae,0xffb48aef,0xffe6ae62,
+        0xff67c6eb,0xffe78db0,0xff94c97f,0xffef9874,0xff829ff0,0xffc7a6df,
+        0xffe2c16d,0xff72c6c1)
+    fun accent(world:Int)=accents[(world-1).coerceIn(0,accents.lastIndex)].toInt()
+    fun color(world:Int)=(accent(world) and 0x00ffffff) or 0x30000000
     fun nav(d:Float,active:Boolean)=GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM,
         if(active)intArrayOf(0xffffe6a1.toInt(),0xffdca137.toInt(),0xffffd66f.toInt())
         else intArrayOf(Color.TRANSPARENT,Color.TRANSPARENT)).apply{
@@ -47,7 +50,7 @@ internal class RibbonEmblem(context:Context,private val number:Int,private val w
         if(w<=0||h<=0)return
         val cx=w*.5f
         val boss=number==0
-        val accent=if(focus)0xffffd574.toInt() else if(boss)0xffb29bd4.toInt() else 0xff8995b5.toInt()
+        val accent=if(focus)0xffffd574.toInt() else RibbonStyle.accent(world)
         if(focus){
             p.shader=RadialGradient(cx,h*.62f,max(1f,w*.48f),0xaaffc456.toInt(),0x00ffc456,Shader.TileMode.CLAMP)
             c.drawRect(0f,0f,w,h,p);p.shader=null
@@ -169,12 +172,6 @@ internal class RibbonSection(context:Context,val world:Int,private val scenery:B
                 y+=stride
             }
             p.alpha=255
-        }
-        // Quiet middle and tiny distant sparks, not a bright busy painting behind labels.
-        for(i in 0..36){
-            val x=w*(.16f+((i*73+world*17)%67)/100f)
-            val y=h*((i*113+world*31)%997)/997f
-            p.color=0x44e5bd75;c.drawCircle(x,y,(.7f+(i%3)*.35f)*d,p)
         }
         if(boxes.isNotEmpty()){
             val first=boxes.first()
