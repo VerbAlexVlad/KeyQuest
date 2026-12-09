@@ -27,7 +27,7 @@ patch(p,'timingDiagnostics(c,r,"Темп: "+bpm+" BPM · "+if(source==Input.MIDI
             if(readingPractice!=null)TimingHistory.Family.READING else TimingHistory.Family.RHYTHM,
             readingPractice?.name?:p.title,readingPractice?:Patterns.evidence(p),source,playedBpm,
             when{quiet->TimingHistory.Mode.QUIET;hideGuide->TimingHistory.Mode.NO_GUIDE;else->TimingHistory.Mode.GUIDED})
-        timingHistoryPanel(c,timingKey,TimingHistory.Attempt.from(r),saved);''')
+        timingHistoryPanel(c,timingKey,TimingHistory.Attempt.from(r),saved)''')
 patch(p,'timingDiagnostics(c,r.combined,PracticeReport.party(part!=Part.LEFT,part!=Part.RIGHT)+" · "+speed+" BPM")',
 '''timingDiagnostics(c,r.combined,PracticeReport.party(part!=Part.LEFT,part!=Part.RIGHT)+" · "+speed+" BPM")
             if(theory==null){

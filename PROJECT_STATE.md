@@ -152,3 +152,11 @@
 - Новые результаты включаются в существующий маршрут по ошибкам только для связанных доступных уроков с зачтённой теорией. Данные хранятся в schema 2 с отдельным валидируемым ключом, старые копии читаются; более старые сборки могут не принимать копии с новым ключом.
 - Добавлены instrumentation-тесты хранения, разделения условий, ограничений и backup/restore. CI и физическое устройство не проверены. Изолированная preview-установка сохраняется.
 - Следом: отдельный экран истории занятий с фильтрами и детализацией динамики.
+
+
+## Результат 3.8.59
+- Run 48196806453 failed at compileDebugKotlin, MainActivity.kt:501; suspected duplicate statement separator from v85 overlay. Corrected insertion in v85; CI verification pending. No APK published.
+
+## 3.8.60 — дневник развития (versionCode 86)
+- Read-only journal from Practice tab, filters by family and source, series totals and per-attempt score/delta details. Previous stored scores lack timestamps, so no calendar or false daily statistics. Expression history does not preserve tempo. MIDI/onscreen and tempo remain separated in TimingHistory. Existing keys, backup, credit, identifiers unchanged.
+- Added read-only history snapshot test; UI and device not yet verified. Isolated preview publishing policy unchanged.
