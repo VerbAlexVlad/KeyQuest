@@ -74,7 +74,7 @@ a=s.index("    fun evaluate(")
 b=s.rfind("\n}")
 s=s[:a]+'''    fun evaluate(stage:Stage,hits:List<Hit>,bpm:Int=60):Evaluation {
         val expected=expected(stage,bpm)
-        val pitch=expected.isNotEmpty()&&hits.map{it.pitch}==expected.map{it.pitch}
+        val pitch=(expected.isNotEmpty()||stage.timed&&stage.tones.isNotEmpty()&&stage.tones.all{it.rest})&&hits.map{it.pitch}==expected.map{it.pitch}
         if(!stage.timed)return Evaluation(pitch,true,true)
         val count=hits.size==expected.size
         return Evaluation(pitch,count&&restViolation(stage,hits,bpm)==null&&hits.zip(expected).all{(h,e)->kotlin.math.abs(h.onset-e.onset)<=250},
@@ -161,6 +161,9 @@ private fun auditPilotFourth(ok:(Boolean,String)->Unit){
         ok(!pilot.evaluate(s,emptyList()).passed,"silence alone cannot pass")
         ok(pilot.fragments(s).all{it.sumOf{t->t.beats}==4},"complete rest measures")
     }
+    val onlyRest=fourth.stages[3].copy(tones=pilot.fragments(fourth.stages[3])[1])
+    ok(pilot.evaluate(onlyRest,emptyList()).passed,"all-rest rehearsal accepts silence")
+    ok(!pilot.evaluate(onlyRest,listOf(ru.keyquest.core.PilotMusic.Hit(60,1000,900))).passed,"all-rest rehearsal rejects playing")
     val startRest=fourth.stages[2]
     ok(pilot.expected(startRest).first().onset==2000L,"initial half rest delays first attack")
     val fullRest=fourth.stages[3]
