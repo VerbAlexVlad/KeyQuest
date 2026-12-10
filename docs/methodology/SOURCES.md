@@ -22,6 +22,9 @@
 ## Разделы, изученные для прикладного блока (6.0)
 Ф2: PDF 17–18, печ. 188–191 (гармония и сопровождение); В: с. 37–38 (§33, последовательности); О: с. 36–38 (пульс и ритмическая работа). Официальное руководство CASIO CTK-4400/WK-240/WK-245: https://www.casio.com/content/dam/casio/global/support/manuals/electronic-musical-instruments/pdf/008-en/w/Web_WK240_CTK4400-ES1A_EN.pdf — EN-5, EN-38–42, EN-44, EN-60–61, проверено по изображениям страниц 11.12.2026. Сверены режимы распознавания, кнопки управления, настройка отправки данных сопровождения. Сценарии, упражнения и оценивание оригинальные. Фактическое устройство пока не проверено; не копировать изображения руководства в APK.
 
+## Разделы, изученные для мира 7 (7.0)
+Ф1: PDF 37–39, печ. 36–38, §20 (музыкальная фраза, остановки, повтор, паузы). О: с. 54–55 (ощущение завершения, ритм, чтение, игра и пение). Open Music Theory: https://viva.pressbooks.pub/openmusictheory/chapter/other-aspects-of-notation/ — динамические указания и артикуляция. CAS: официальное руководство WK-240, EN-12 (Touch), EN-17 (Jack/SUS), MIDI Implementation Chart (PDF 74; проверены изображения страниц 11.12.2026) — передача Note On velocity и Hold 1. Методические примеры и технические пороги оценки созданы для KeyQuest; не скопированы из пособий, требуют проверки преподавателем и на устройстве.
+
 ## Дополнительные источники, зафиксированные в предыдущих редакциях
 - OpenLearn, Introduction to music theory 2: pitch and notation: https://www.open.edu/openlearn/history-the-arts/introduction-music-theory-2-pitch-and-notation/content-section-1.1
 - MusicTheory.net: https://www.musictheory.net/lessons
