@@ -103,13 +103,26 @@ patch(nav,'val mode=LessonModeMark.mode(lesson.practice!=null,lesson.midiRequire
 s=nav.read_text(encoding="utf-8")
 # Existing test exercises legacy inner screens; explicitly enter that fixture
 # after verifying the real first tile opens the new lesson.
-pattern=r'(?m)^(\s*)first\.(performClick|callOnClick)\(\)(;?)'
-match=re.search(pattern,s)
+# The previous test may wrap performClick in assertTrue. Split the real
+# new route check from the historical guided-route fixture explicitly.
+start=s.index('                val first=views().first{it.tag=="ribbon-lesson-1"}')
+pattern=r'(?m)^([ \t]*)(?:assertTrue\()?first\.(?:performClick|callOnClick)\(\)\)?[ \t]*;?[ \t]*$'
+match=re.search(pattern,s[start:])
 if match:
     indent=match.group(1)
-    replacement=match.group(0)+'\n'+indent+'val pilotScreen=MainActivity::class.java.getDeclaredField("screen").apply{isAccessible=true}\n'+indent+'assertEquals("pilotIntro",pilotScreen.get(activity))\n'+indent+'val oldLesson=MainActivity::class.java.getDeclaredMethod("legacyGuidedStart",ru.keyquest.core.Skill::class.java).apply{isAccessible=true}\n'+indent+'oldLesson.invoke(activity,ru.keyquest.core.Skill.SETUP)'+match.group(3)
-    s=s[:match.start()]+replacement+s[match.end():]
+    replacement=match.group(0)+'\n'+indent+'val pilotScreen=MainActivity::class.java.getDeclaredField("screen").apply{isAccessible=true}\n'+indent+'assertEquals("pilotIntro",pilotScreen.get(activity))\n'+indent+'val oldLesson=MainActivity::class.java.getDeclaredMethod("legacyGuidedStart",ru.keyquest.core.Skill::class.java).apply{isAccessible=true}\n'+indent+'oldLesson.invoke(activity,ru.keyquest.core.Skill.SETUP)'
+    s=s[:start+match.start()]+replacement+s[start+match.end():]
     nav.write_text(s,encoding="utf-8")
+else:
+    print("NAVIGATION FIXTURE SOURCE:",s[start:start+3000])
+# In the historical fixture the route factory must restore that fixture,
+# rather than route Back to the new curriculum.
+source=p.read_text(encoding="utf-8")
+a=source.index("    private fun legacyGuidedStart(s:Skill){")
+b=source.index("\n    private fun ",a+10)
+part=source[a:b]
+part=re.sub(r'(routedPage\(\{\s*)guidedStart\(s\)',r'\1legacyGuidedStart(s)',part)
+p.write_text(source[:a]+part+source[b:],encoding="utf-8")
 # Existing glossary check intentionally exercises the historical content.
 glossary=tests/"GlossaryNavigationTest.kt"
 patch(glossary,'getDeclaredMethod("guidedStart",Skill::class.java)','getDeclaredMethod("legacyGuidedStart",Skill::class.java)')
