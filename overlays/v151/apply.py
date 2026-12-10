@@ -65,9 +65,6 @@ within('if(Academy.open(progress.academy,skill))studyLesson(skill)', 'if(replace
 within('val bossFocus=ready&&!won&&focusTarget==null','val bossFocus=ready&&!won&&focusTarget==null&&currentCourseDone(3)')
 # Keep legacy nodes after replacement explicitly identified, without granting
 # old course credit or deleting stored records.
-within('tag="ribbon-lesson-"+n','''tag="ribbon-lesson-"+n
-                    if(replacement>=0)setTag(android.R.id.custom,"current-course-"+(replacement+1))''')
-# android.R.id.custom exists on SDK; use the accessibility text for the tests.
 s=s[:a]+part+s[b:]
 p.write_text(s,encoding="utf-8")
 
