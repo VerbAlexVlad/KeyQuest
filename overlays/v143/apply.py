@@ -89,6 +89,37 @@ patch(test,'    ok(pilot.stages.size==8&&pilot.bars.all{b->b.sumOf{it.beats}==4}
     val slowHits=slow.tones.map{t->val hit=ru.keyquest.core.PilotMusic.Hit(t.pitch,slowTime,t.beats*1500L-100);slowTime+=t.beats*1500L;hit}
     ok(pilot.evaluate(slow,slowHits,40).passed,"pilot slow rehearsal uses selected tempo")
     ok(!pilot.evaluate(slow,slowHits,60).passed,"slow rehearsal is not a full-tempo credit")''')
+# Exercise the new screen on a real Android view hierarchy; verify it cannot
+# advance a fresh exercise without MIDI input.
+androidtest=root/"app/src/androidTest/java/ru/keyquest/app/GlossaryNavigationTest.kt"
+source=androidtest.read_text(encoding="utf-8")
+idx=source.rfind("}")
+assert idx>0
+source=source[:idx]+r'''
+    @Test fun pilotFirstStageOpensAndRequiresMidi(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{activity->
+                val intro=MainActivity::class.java.getDeclaredMethod("pilotIntro")
+                intro.isAccessible=true
+                intro.invoke(activity)
+                val stage=MainActivity::class.java.getDeclaredMethod("pilotStage",Int::class.javaPrimitiveType,Int::class.javaPrimitiveType,Int::class.javaPrimitiveType)
+                stage.isAccessible=true
+                stage.invoke(activity,0,60,-1)
+                fun walk(v:View):Sequence<View> = sequence{
+                    yield(v)
+                    if(v is ViewGroup)for(i in 0 until v.childCount)yieldAll(walk(v.getChildAt(i)))
+                }
+                val root=activity.findViewById<View>(android.R.id.content)
+                val advance=walk(root).filterIsInstance<android.widget.Button>().first{it.text.toString()=="Следующее упражнение"}
+                assertFalse("a new attempt cannot be credited by touching the advance button",advance.isEnabled)
+                activity.onBackPressed()
+                val f=MainActivity::class.java.getDeclaredField("screen");f.isAccessible=true
+                assertEquals("pilotIntro",f.get(activity))
+            }
+        }
+    }
+'''+source[idx:]
+androidtest.write_text(source,encoding="utf-8")
 patch(root/"app/build.gradle.kts",'versionName = "4.0.0-pilot1"','versionName = "4.0.1-pilot-rehearsal"')
 patch(root/"app/build.gradle.kts","versionCode = 144","versionCode = 145")
 print("4.0.1: fix duplicated views, add optional slow and per-bar rehearsals, clearer beginner prompts.")
