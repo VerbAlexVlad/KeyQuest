@@ -1,0 +1,5 @@
+# 3.8.111 — Practice fragments and campaign layout
+
+3.8.110 passed CI. Available catalogue entries: 1391/1462. Lesson footer now centers a compact stars/icon group with matching outer layout space and 12dp separation. Icon shape unchanged. Campaign-only ancestor padding and margins removed; last world contains navigation clearance inside its tint. Other screens retain their layout. Existing navigation test asserts footer gravity, padding, icon gap and campaign container padding.
+
+Practice scope: inclusive measure positions in unfolded playback order (number and position both shown), or onset positions for MIDI without measure metadata. Independent keys by hand and exact range, preserving legacy full-piece keys. Notes begun before range excluded, notes begun within range retain full holds; crossing boundary falls back to generated notation with disclosure. First selected attack remains time zero. Empty ranges rejected, incompatible hands disabled. Range selection stops current playback. Ten core assertions. CI and phone screenshot review pending. Version code 137. Signing unchanged.
