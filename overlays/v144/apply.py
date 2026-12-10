@@ -84,6 +84,31 @@ patch(p,'                next.isEnabled=false\n            }\n        }\n       
         button(c,"Послушать образец"){if(!active)ensureAudio(c){pilotPlay(stage.tones,tempo)}}''')
 patch(p,'                stopLab();attempt++;val id=attempt;active=true;invalid=false;hits.clear();heldPitch=null;heldChannel=null','''                stopLab();attempt++;val id=attempt;active=true;invalid=false;hits.clear();heldPitch=null;heldChannel=null
                 correction.removeAllViews()''')
+# Contrasting, original listening examples link the concepts to music.
+patch(p,'        button(c,"Послушать образец"){if(!active)ensureAudio(c){pilotPlay(stage.tones,tempo)}}', '''        if(!rehearsal&&index in listOf(0,2,4)){
+            val experiment=col()
+            add(c,experiment,8)
+            add(experiment,text("МУЗЫКАЛЬНЫЙ ЭКСПЕРИМЕНТ",14,gold,true),0)
+            val a=when(index){
+                0->listOf(ru.keyquest.core.PilotMusic.Tone(48),ru.keyquest.core.PilotMusic.Tone(60),ru.keyquest.core.PilotMusic.Tone(72))
+                2->listOf(ru.keyquest.core.PilotMusic.Tone(60),ru.keyquest.core.PilotMusic.Tone(62),ru.keyquest.core.PilotMusic.Tone(64))
+                else->listOf(ru.keyquest.core.PilotMusic.Tone(60,2),ru.keyquest.core.PilotMusic.Tone(62,2))
+            }
+            val b=when(index){
+                0->a.reversed()
+                2->a.reversed()
+                else->listOf(ru.keyquest.core.PilotMusic.Tone(60),ru.keyquest.core.PilotMusic.Tone(60),ru.keyquest.core.PilotMusic.Tone(62),ru.keyquest.core.PilotMusic.Tone(62))
+            }
+            add(experiment,text(when(index){
+                0->"Сравни движение вверх и вниз. Сыграй оба примера и найди такие же до в других частях клавиатуры."
+                2->"Послушай две короткие фразы. Одна идет вверх, другая вниз. Попробуй напеть каждую, затем подбери ее на клавишах."
+                else->"Два длинных звука и четыре коротких занимают одинаковое время. Послушай, простучи пульс и сыграй оба варианта."
+            },15),4)
+            button(experiment,"Послушать пример A"){if(!active)ensureAudio(experiment){pilotPlay(a)}}
+            button(experiment,"Послушать пример B"){if(!active)ensureAudio(experiment){pilotPlay(b)}}
+            add(experiment,text("Свободный эксперимент: не влияет на зачёт.",12,muted),4)
+        }
+        button(c,"Послушать образец"){if(!active)ensureAudio(c){pilotPlay(stage.tones,tempo)}}''')
 test=root/"tests/CoreTest.kt"
 patch(test,'    ok(!pilot.evaluate(slow,slowHits,60).passed,"slow rehearsal is not a full-tempo credit")','''    ok(!pilot.evaluate(slow,slowHits,60).passed,"slow rehearsal is not a full-tempo credit")
     ok(pilot.firstIssue(slow,slowHits,40)==null,"no diagnostic for valid performance")
