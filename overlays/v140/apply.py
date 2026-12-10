@@ -40,7 +40,6 @@ patch(p,'            target.text=(if(round==0)', '''            if(reading&&roun
 patch(p,'if(s==Skill.FINGERS)notes else notes.shuffled()', '''if(s==Skill.FINGERS)notes else if(reading)List(maxOf(6,notes.size)){notes.random()} else notes.shuffled()''')
 patch(p,'minOf(48,notes.minOrNull()!!),maxOf(72,notes.maxOrNull()!!)','minOf(48,notes.minOrNull()!!),maxOf(72,notes.maxOrNull()!!)')
 # Remove the no-credit wording only when the step really requires a MIDI drill.
-patch(p,'add(action,text("Практикуй на инструменте. Этот шаг не выдаёт MIDI-зачёт.",12,muted))','add(action,text(if(guidedKeyboardNotes(s,index)!=null)"Для перехода выполни упражнение на MIDI. Итоговый зачёт урока остаётся отдельным." else "Практикуй на инструменте. Этот шаг не выдаёт MIDI-зачёт.",12,muted))')
 patch(root/"app/build.gradle.kts",'versionName = "3.8.115-guided-midi"','versionName = "3.8.116-reading-midi"')
 patch(root/"app/build.gradle.kts","versionCode = 141","versionCode = 142")
 print("3.8.116: 32 guided notation drills with unlabelled staff-based MIDI response.")
