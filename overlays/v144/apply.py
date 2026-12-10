@@ -114,8 +114,8 @@ patch(test,'    ok(!pilot.evaluate(slow,slowHits,60).passed,"slow rehearsal is n
     ok(pilot.firstIssue(slow,slowHits,40)==null,"no diagnostic for valid performance")
     val wrongPitch=slowHits.mapIndexed{i,h->if(i==3)h.copy(pitch=h.pitch+1)else h}
     ok(pilot.firstIssue(slow,wrongPitch,40)?.let{it.kind=="pitch"&&it.note==4&&it.bar==2}==true,"locate pitch error in second bar")
-    val late=slowHits.mapIndexed{i,h->if(i==3)h.copy(onset=h.onset+500)else h}
-    ok(pilot.firstIssue(slow,late,40)?.let{it.kind=="onset"&&it.deltaMs==500L}==true,"locate late attack")
+    val pilotLateHit=slowHits.mapIndexed{i,h->if(i==3)h.copy(onset=h.onset+500)else h}
+    ok(pilot.firstIssue(slow,pilotLateHit,40)?.let{it.kind=="onset"&&it.deltaMs==500L}==true,"locate late attack")
     val short=slowHits.mapIndexed{i,h->if(i==2)h.copy(duration=200)else h}
     ok(pilot.firstIssue(slow,short,40)?.kind=="duration","detect short hold")
     ok(pilot.firstIssue(slow,slowHits.dropLast(1),40)?.kind=="missing","detect omitted final note")''')
