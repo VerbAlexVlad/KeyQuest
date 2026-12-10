@@ -1,0 +1,7 @@
+# 3.8.112 — Floating navigation panel and first classical catalogue
+
+3.8.111 compiled; instrumentation failed on NumberFormatException for "footer", because the newly introduced tag shared the lesson discovery prefix. Rename to ribbon-mode-footer and retain all assertions.
+
+One compact floating dark translucent panel with 18dp radius, 1dp outline, modest elevation, five existing buttons, no separate inactive button backgrounds. Active button retains subtle highlight; MIDI remains connection-colored. Preserve navigation actions, icon-only style, IME handling, edge-to-edge world tints. Extra scroll clearance and final world tail. Update native navigation checks.
+
+Add 24 selected classical entries from MuseTrainer's declared public-domain MusicXML library, https://github.com/musetrainer/library/tree/9128876f6164d96997c877a2be843349a32bdabb. Existing original OpenScore records and URLs unchanged. Only metadata and pinned source links added; no score files bundled. Selected historical compositions; no modern works or unattributed modern arrangements intentionally added. Source describes its library as public domain; individual digital editions have not been independently rights-cleared. Availability and compatibility must be established by the existing audit, not by catalogue membership. Russian search titles and composer aliases added. Keep both download allowlists narrow. 24 new catalogue entries, not 24 guaranteed playable scores. CI and phone review pending. Version code 138, signing unchanged.
