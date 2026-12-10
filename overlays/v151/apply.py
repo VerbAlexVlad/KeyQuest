@@ -73,7 +73,7 @@ p.write_text(s,encoding="utf-8")
 patch(p,'    private fun studyLesson(s:Skill){','''    private fun studyLesson(s:Skill){
         val replacement=currentCourseSlot(s)
         if(replacement>=0){openCurrentCourse(replacement);return}
-'''.rstrip())
+        ''')
 patch(p,'    private fun guidedStart(s:Skill){','''    private fun guidedStart(s:Skill){
         val replacement=currentCourseSlot(s)
         if(replacement>=0){openCurrentCourse(replacement);return}
