@@ -62,7 +62,7 @@ class MethodCourseAssetsTest {
                         }else if(t.optString("adapter")=="chord_drill"){
                             assertFalse(t.getString("mode").contains("control"))
                             assertTrue(t.getJSONObject("payload").getJSONArray("sets").length()>0);chords++
-                        }else if(t.optString("adapter") in setOf("theory_drill","ear_drill","echo_drill","dictation_drill")){
+                        }else if(t.optString("adapter") in setOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){
                             val type=t.getString("adapter");val p=t.getJSONObject("payload")
                             assertFalse(t.getString("mode").contains("control"))
                             when(type){
@@ -71,7 +71,7 @@ class MethodCourseAssetsTest {
                                         if(type=="ear_drill")assertTrue(q.getJSONArray("events").length()>0)
                                     }}
                                 "echo_drill"->assertTrue(p.getJSONArray("patterns").length()>0)
-                                "dictation_drill"->assertTrue(p.getJSONArray("frames").length()>0)
+                                "dictation_drill","audio_example"->assertTrue(p.getJSONArray("frames").length()>0)
                             }
                             earCounts[type]=(earCounts[type]?:0)+1
                         }else assertFalse(t.has("payload"))
@@ -83,7 +83,7 @@ class MethodCourseAssetsTest {
         assertEquals(531,texts);assertEquals(12,ready);assertEquals(84,drills)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
         assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
-        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
+        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
         assertEquals(idx.getInt("glossaryLinks"),links);assertTrue(links>0)
         assertEquals(303,read("glossary").getJSONArray("terms").length())
     }

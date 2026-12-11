@@ -35,7 +35,7 @@
         val data=methodCourseData("index")
         routedPage({methodCourseIntro()},false,"methodCourseIntro","Новый курс","Предварительная версия")
         val c=card()
-        add(c,method001Plain("153 занятия · 660 экранов. В первом и втором уроках есть интерактивные задания; ещё "+data.getInt("pitchDrills")+" тренировок высоты, "+data.getInt("timedDrills")+" упражнений ритма и "+data.getInt("chordDrills")+" упражнений совместного нажатия. Слух, теория и диктанты: "+(data.getInt("theory_drill")+data.getInt("ear_drill")+data.getInt("echo_drill")+data.getInt("dictation_drill"))+" тренировок. Это дополнительная практика, а не полный зачёт. Старый прогресс не изменяется."),8)
+        add(c,method001Plain("153 занятия · 660 экранов. В первом и втором уроках есть интерактивные задания; ещё "+data.getInt("pitchDrills")+" тренировок высоты, "+data.getInt("timedDrills")+" упражнений ритма и "+data.getInt("chordDrills")+" упражнений совместного нажатия. Слух, теория и диктанты: "+(data.getInt("theory_drill")+data.getInt("ear_drill")+data.getInt("echo_drill")+data.getInt("dictation_drill"))+" тренировок, "+data.getInt("audio_example")+" звуковых примеров. Это дополнительная практика, а не полный зачёт. Старый прогресс не изменяется."),8)
         button(c,"Музыкальный словарь · "+data.getInt("glossaryTerms")+" термина"){methodCourseGlossary()}
         val blocks=method001Objects(data.getJSONArray("blocks"))
         for((i,b) in blocks.withIndex())button(c,b.getString("title")+" · "+b.getJSONArray("lessons").length()){methodCourseWorld(i)}
@@ -47,7 +47,7 @@
         val c=card()
         for(l in method001Objects(b.getJSONArray("lessons"))){
             val id=l.getString("id")
-            val label=when(id){"001","002"->" · тренировка";else->{val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill").sumOf{l.optInt(it)};if(n>0)" · упражнения: "+n else " · материалы"}}
+            val label=when(id){"001","002"->" · тренировка";else->{val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example").sumOf{l.optInt(it)};if(n>0)" · упражнения: "+n else " · материалы"}}
             button(c,l.getString("title")+label){if(id=="001")method001Intro()else methodCourseLesson(id)}
         }
         button(c,"Все миры"){methodCourseIntro()}
@@ -95,9 +95,9 @@
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
                 add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
-            }else if(t.optString("adapter") in setOf("theory_drill","ear_drill","echo_drill","dictation_drill")){
+            }else if(t.optString("adapter") in setOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){
                 val type=t.getString("adapter")
-                val label=when(type){"theory_drill"->"Теория";"ear_drill"->"Слух";"echo_drill"->"Повтори на синтезаторе";else->"Музыкальный диктант"}
+                val label=when(type){"theory_drill"->"Теория";"ear_drill"->"Слух";"echo_drill"->"Повтори на синтезаторе";"audio_example"->"Послушать пример";else->"Музыкальный диктант"}
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)==type+"_ok"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
             }else add(c,method001Plain("Задание "+(i+1)+" · интерактивная часть ещё не подключена",14f),4)
@@ -110,7 +110,7 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
-        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill")){methodCourseScreen(lesson,screenIndex);return}
+        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){methodCourseScreen(lesson,screenIndex);return}
         val p=t.getJSONObject("payload")
         routedPage({methodCourseTask(lesson,screenIndex,taskIndex)},false,"methodCourseTask",screen.getString("title"),"Учебная практика · без зачёта")
         val gen=pageGeneration
@@ -460,11 +460,11 @@
             }
             render()
         }
-        fun audioEvents(events:org.json.JSONArray,tail:Long=0L,onEnd:()->Unit){
+        fun audioEvents(events:org.json.JSONArray,tail:Long=0L,guard:()->Boolean={true},onEnd:()->Unit){
             val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","ear").put("events",events)))
-            ensureAudio(c){if(live())method001Audio(sample,"ear",onError={if(live())info.text="Не удалось воспроизвести. Нажми «Послушать» ещё раз."}){
-                if(tail<=0L){if(live())onEnd()}
-                else android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({if(live())onEnd()},tail)
+            ensureAudio(c){if(live()&&guard())method001Audio(sample,"ear",onError={if(live()&&guard())info.text="Не удалось воспроизвести. Нажми «Послушать» ещё раз."}){
+                if(tail<=0L){if(live()&&guard())onEnd()}
+                else android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({if(live()&&guard())onEnd()},tail)
             }}
         }
         fun theoryDrill(){
@@ -499,7 +499,7 @@
                     if(!live()||answered)return@button
                     heard=false;val request=++playback
                     info.text="Слушай до конца."
-                    audioEvents(item.getJSONArray("events")){if(live()&&!answered&&request==playback){heard=true;info.text="Выбери ответ."}}
+                    audioEvents(item.getJSONArray("events"),guard={!answered&&request==playback}){if(live()&&!answered&&request==playback){heard=true;info.text="Выбери ответ."}}
                 }
                 for(k in (0 until a.length()).shuffled())button(body,a.getString(k)){
                     if(!live()||answered)return@button
@@ -531,7 +531,9 @@
                 button(body,"Послушать",true){
                     if(capture!=null||done||!live())return@button
                     heard=false;val request=++playback
-                    play(target){if(live()&&!done&&request==playback){heard=true;info.text="Теперь повтори на инструменте."}}
+                    val ev=org.json.JSONArray()
+                    for((j,n) in target.withIndex())ev.put(org.json.JSONObject().put("midi",n).put("atMs",j*500).put("durationMs",470).put("velocity",70))
+                    audioEvents(ev,guard={!done&&request==playback}){if(live()&&!done&&request==playback){heard=true;info.text="Теперь повтори на инструменте."}}
                 }
                 button(body,"Повторить на MIDI"){
                     if(!heard||done){info.text="Сначала дослушай пример.";return@button}
@@ -575,11 +577,12 @@
                     }
                     return a to (ms(cursor)-last).coerceAtLeast(0L)
                 }
-                fun describe(n:ru.keyquest.core.MethodEar.Cell):String=(if(n.pitch==null)"Пауза" else if(!pitch)"Звук" else methodCourseName(n.pitch))+(if(rhythm)" · "+durationNames[n.ticks].orEmpty() else "")
+                fun noteLabel(n:Int)=if(key=="F"&&n%12==10)"Си-бемоль" else methodCourseName(n)
+                fun describe(n:ru.keyquest.core.MethodEar.Cell):String=(n.pitch?.let{if(!pitch)"Звук" else noteLabel(it)}?:"Пауза")+(if(rhythm)" · "+durationNames[n.ticks].orEmpty() else "")
                 add(body,method001Plain("Диктант "+(i+1)+" из "+frames.size+" · "+frame.getJSONArray("meter").getInt(0)+"/"+frame.getJSONArray("meter").getInt(1)),4)
                 add(body,method001Plain(when(kind){"rhythm"->"Запиши длительности и паузы. Высота здесь не оценивается.";"pitch"->"Запиши высоты на стане, по одной четверти." ;else->"Выбери длительность, затем нажми нужную позицию на стане или добавь паузу."}),6)
                 if(pitch)add(body,method001Plain((if(bass)"Басовый ключ" else "Скрипичный ключ")+" · "+when(key){"G"->"Соль мажор, фа-диез";"F"->"Фа мажор, си-бемоль";else->"До мажор, без знаков"},14f),4)
-                if(frame.optBoolean("firstNoteGiven")&&pitch)expected.firstOrNull()?.pitch?.let{add(body,method001Plain("Первый звук: "+methodCourseName(it)+" (октава "+(it/12-1)+")"),4)}
+                if(frame.optBoolean("firstNoteGiven")&&pitch)expected.firstOrNull()?.pitch?.let{add(body,method001Plain("Первый звук: "+noteLabel(it)+" (октава "+(it/12-1)+")"),4)}
                 val staff=object:android.view.View(this@MainActivity){
                     val pen=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
                     fun step()=height/16f
@@ -640,10 +643,14 @@
                     if(answered||!live())return@button
                     heard=false;val request=++playback
                     val (audio,tail)=events(expected)
-                    info.text="Слушай до конца."
-                    audioEvents(audio,tail){if(live()&&!answered&&request==playback){heard=true;info.text="Запиши услышанное."}}
+                    val combined=org.json.JSONArray()
+                    val offset=if(rhythm)ms(bar) else 0L
+                    if(rhythm){var t0=0;while(t0<bar){combined.put(org.json.JSONObject().put("midi",84).put("atMs",ms(t0)).put("durationMs",65).put("velocity",48));t0+=pulse}}
+                    for(j in 0 until audio.length()){val ev=audio.getJSONObject(j);ev.put("atMs",ev.getLong("atMs")+offset);combined.put(ev)}
+                    info.text=if(rhythm)"Сначала отсчёт, затем диктант." else "Слушай до конца."
+                    audioEvents(combined,tail,guard={!answered&&request==playback}){if(live()&&!answered&&request==playback){heard=true;info.text="Запиши услышанное."}}
                 }
-                if(pitch)add(body,staff,6,220)
+                if(pitch){add(body,method001Plain("Схема нотного стана: высота головки. Длительности и паузы также показаны в строке записи.",13f),3);add(body,staff,6,220)}
                 if(rhythm){
                     add(body,selection,4)
                     // All durations allowed by the already taught curriculum, not only those in the answer.
@@ -663,6 +670,26 @@
                     else info.text="Первое отличие: знак "+(mismatch+1)+". Послушай и исправь запись. Ответ пока скрыт."
                 }
                 refresh()
+            }
+            render()
+        }
+        fun audioExample(){
+            val frames=method001Objects(p.getJSONArray("frames"))
+            var i=0;var request=0L
+            fun render(){
+                body.removeAllViews()
+                if(i==frames.size){finish("audio_example_ok","Все звуковые примеры прослушаны. Это знакомство с материалом, не проверка навыка.");return}
+                val frame=frames[i];var heard=false;var advanced=false
+                add(body,method001Plain("Звуковой пример "+(i+1)+" из "+frames.size),4)
+                val label=frame.optString("label")
+                if(label.isNotBlank())add(body,method001Plain(label),6)
+                button(body,"Послушать",true){
+                    if(!live()||advanced)return@button
+                    heard=false;val token=++request
+                    info.text="Слушай до конца."
+                    audioEvents(frame.getJSONArray("events"),frame.optLong("tail",0L),guard={!advanced&&token==request}){heard=true;info.text="Пример завершён."}
+                }
+                button(body,"Дальше"){if(!advanced&&heard&&live()){advanced=true;request++;i++;render()}else if(!heard)info.text="Сначала дослушай пример."}
             }
             render()
         }
@@ -747,7 +774,7 @@
                 Triple("Какая белая клавиша находится слева от тройки чёрных?",listOf("Фа","Соль","Си"),0),
                 Triple("Какое имя идёт после Си?",listOf("До","Ре","Ля"),0),
                 Triple("В каких двух парах нет чёрной клавиши между белыми?",listOf("Ми–Фа и Си–До","До–Ре и Ре–Ми","Фа–Соль и Соль–Ля"),0)))
-            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();else->finish("not_checked","Этот тип задания ещё не подключён.")}
+            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
         button(c,"К экрану"){capture?.abort();capture=null;methodCourseScreen(lesson,screenIndex)}

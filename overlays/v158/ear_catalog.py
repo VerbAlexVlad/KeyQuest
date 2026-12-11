@@ -116,9 +116,66 @@ def make_ear(data,load):
             if cursor!=total or not cells:return None
             frames.append({"cells":cells,"bar":bar,"total":total,"pulse":pulse,"meter":s["meter"],"key":key,"clef":clef,"firstNoteGiven":bool(p.get("firstNoteGiven"))})
         return {"kind":kind,"frames":frames}
+    def demo(t):
+        p=t.get("payload") or {};tid=t["id"];mode=t["mode"]
+        if tid.startswith(("001.","002.")) or mode not in ("demo","demonstration","audio_demo","interval_demo","chord_demo","notation_demo","pair_demo","staff_demo","rhythm_demo"):return None
+        frames=[]
+        def add(notes,sim=False,label="",ms=500):
+            if not valid(notes):return False
+            frames.append({"events":events(notes,sim,ms),"label":label,"tail":0})
+            return True
+        # These are sound examples, not replacement for the visual/fingering components.
+        if tid in ("003.01-T01","004.01-T01","031.01-T01","036.01-T01","039.01-T01","041A.01-T01","072B.1-T01","073A.1-T01","074.1-T01","076.1-T01","081.1-T01","084A.1-T01","085.1-T01","085.2-T01","086A.1-T01","096A.1-T01","096B.1-T01"):
+            if p.get("intervals"):
+                for c in p["intervals"]:
+                    n=c["notes"];label=labels.get(c["label"],"")
+                    if not label or len(n)!=2 or distances.get(c["label"])!=abs(n[1]-n[0]):return None
+                    styles=p.get("presentations",[c.get("style","sequential")])
+                    for style in styles:
+                        if not add(n,style=="simultaneous",label+" · "+("вместе" if style=="simultaneous" else "по очереди")):return None
+            elif p.get("chords"):
+                for c in p["chords"]:
+                    for style in p.get("presentations",["simultaneous"]):
+                        if not add(c["notes"],style=="simultaneous",labels[c["quality"]]+" · "+("вместе" if style=="simultaneous" else "по очереди")):return None
+            elif p.get("contours"):
+                for c in p["contours"]:
+                    if not add(c["notes"],False," · ".join({1:"Вверх",0:"Ровно",-1:"Вниз"}[v] for v in c["answer"])):return None
+            else:
+                seq=p.get("sequences")
+                if not seq and p.get("sequence"):seq=[p["sequence"]]
+                if not seq and p.get("notes"):
+                    n=p["notes"];seq=n if isinstance(n[0],list) else [n]
+                for n in seq or []:
+                    if not add(n):return None
+                    if p.get("reverseBoth") and not add(n[::-1]):return None
+                for n in p.get("sets",[])+p.get("pairs",[]):
+                    if not add(n,True,"Одновременное звучание"):return None
+        elif tid in ("077A.1-T01","079A.1-T01"):
+            bpm=p.get("bpm",60)
+            for group in p.get("durationGroups",[]):
+                cursor=0;aa=[]
+                for ticks in group:
+                    at=round(cursor*60000/(480*bpm));cursor+=ticks
+                    end=round(cursor*60000/(480*bpm))
+                    aa.append({"midi":p.get("note",60),"atMs":at,"durationMs":max(1,end-at-20),"velocity":70})
+                if aa:frames.append({"events":aa,"label":"Звуковой пример длительностей","tail":20})
+        elif tid=="061B.1-T01":
+            for sign,v in zip(p["signs"],p["velocity"]):
+                frames.append({"events":[{"midi":p["note"],"atMs":0,"durationMs":650,"velocity":v}],"label":sign,"tail":0})
+        elif tid=="088B.1-T01":
+            for i,r in enumerate(p["scoreRefs"]):
+                s=scores.get(r)
+                if not s:return None
+                ms=lambda ticks:round(ticks*60000/(p["bpm"]*p["pulseTicksByRef"][i]))
+                aa=[]
+                for a in s["attacks"]:
+                    for n in a["midi"]:aa.append({"midi":n,"atMs":ms(a["at"]),"durationMs":max(1,ms(a["at"]+a["duration"])-ms(a["at"])-20),"velocity":70})
+                if not aa:return None
+                frames.append({"events":aa,"label":str(s["meter"][0])+"/"+str(s["meter"][1]),"tail":max(0,ms(s["totalTicks"])-max(a["atMs"]+a["durationMs"] for a in aa))})
+        return {"frames":frames} if frames else None
     def adapt(t):
         if t["id"] in theory and t["mode"]=="guided_quiz":return "theory_drill",{"items":theory[t["id"]]}
-        for k,fn in [("ear_drill",ear),("echo_drill",echo),("dictation_drill",dictation)]:
+        for k,fn in [("ear_drill",ear),("echo_drill",echo),("dictation_drill",dictation),("audio_example",demo)]:
             v=fn(t)
             if v:return k,v
         return None
