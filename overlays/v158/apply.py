@@ -99,8 +99,11 @@ def protect(name,required=True):
     s=s[:i]+'\n        if(!legacyCourseFixture){methodCourseIntro();return}\n        '+s[i:]
 for name in ("home","studyLesson","guidedStart","legacyGuidedStart","pilotIntro"):
     protect(name)
-for name in ("gameHome","legacyLearningHome","legacyWorldDetail","beginStudy","reviewRoute","pilotSecondIntro","pilotThirdIntro","pilotFourthIntro","pilotFifthIntro","pilotSixthIntro","pilotSeventhIntro"):
+for name in ("gameHome","legacyLearningHome","legacyWorldDetail","academyHome","beginStudy","reviewRoute","pilotSecondIntro","pilotThirdIntro","pilotFourthIntro","pilotFifthIntro","pilotSixthIntro","pilotSeventhIntro"):
     protect(name,False)
+# Home selection must follow the actual new route, not only the old world screen.
+nav='destination(0,"campaign-home","Миры",name=="world"){if(name!="world")gameHome()}'
+once(nav,'destination(0,"campaign-home","Миры",name=="world"||name=="methodCourseIntro"){if(name!="world"&&name!="methodCourseIntro")home()}')
 p.write_text(s,encoding="utf-8")
 
 tests=root/"app/src/androidTest/java/ru/keyquest/app"
@@ -113,6 +116,13 @@ for f in tests.glob("*.kt"):
     pattern=r'(\.onActivity\s*\{\s*(\w+)\s*->)'
     t,n=re.subn(pattern,lambda m:m.group(1)+'\n                enableHistoricalCourseFixture('+m.group(2)+')',t)
     if n: f.write_text(t,encoding="utf-8")
+# This smoke test uses startActivitySync/runOnMainSync, not onActivity.
+nav_test=tests/"NavigationInstrumentedTest.kt"
+nt=nav_test.read_text(encoding="utf-8")
+needle='            main{'
+assert needle in nt
+nt=nt.replace(needle,needle+'\n                enableHistoricalCourseFixture(activity)',1)
+nav_test.write_text(nt,encoding="utf-8")
 (tests/"HistoricalCourseFixture.kt").write_text('''package ru.keyquest.app
 
 internal fun enableHistoricalCourseFixture(activity:MainActivity){
@@ -146,6 +156,7 @@ class MethodPrimaryCourseTest {
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
                 assertEquals("methodCourseIntro",screen(a))
+                assertTrue("New home tab is selected",views(a).any{it.contentDescription?.toString()=="Миры, выбранный раздел"})
                 val nodes=views(a).filter{it.tag?.toString()?.startsWith("method-lesson-")==true}
                 assertEquals(153,nodes.size)
                 assertEquals(153,nodes.map{it.tag}.toSet().size)
@@ -175,5 +186,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.20-methodcourse-primary"').replace("versionCode = 162","versionCode = 164"),encoding="utf-8")
-print("4.0.20: new curriculum default; legacy course entry points blocked; explicit historical and new-route tests.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.21-methodcourse-primary"').replace("versionCode = 162","versionCode = 165"),encoding="utf-8")
+print("4.0.21: new curriculum default; legacy course entry points blocked; explicit historical and new-route tests.")
