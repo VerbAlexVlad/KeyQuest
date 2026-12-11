@@ -32,7 +32,11 @@ object Method001Logic {
             "001.08-T01"->notes.size==8&&pc(notes[0])==2&&pc(notes[1])==4&&
                 samePhrase(notes.subList(2,8),listOf(60,62,64,64,62,60))
             "001.09-T01","001.10-T01"->samePhrase(notes,listOf(60,62,64,62,60))
-            "001.11-T02"->notes.size==2&&notes.all{pc(it)==0}&&notes[0]!=notes[1]
+            "001.11-T02"->when(phase){
+                0->notes.size==2&&notes.all{pc(it)==0}&&notes[0]!=notes[1]
+                1->notes.size==1&&pc(notes[0])==0
+                else->false
+            }
             "001.11-T03"->samePhrase(notes,target)
             else->false
         }
