@@ -1,0 +1,551 @@
+{
+  "version": "0.17.0",
+  "status": "author_schedules_not_recorded_audio_not_approved",
+  "policy": "Drum sounds and timbre names are abstract sample IDs; no playback until renderer and level matching verified. Count-in and click events stay outside student input.",
+  "drumPatterns": [
+    {
+      "id": "metronome4",
+      "beatsPerBar": 4,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "click",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 480,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 960,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1440,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "drums4a",
+      "beatsPerBar": 4,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "drums4b",
+      "beatsPerBar": 4,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 240,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 720,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1200,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1680,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "drums3a",
+      "beatsPerBar": 3,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        }
+      ],
+      "totalTicks": 1440
+    },
+    {
+      "id": "meter2a",
+      "beatsPerBar": 2,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        }
+      ],
+      "totalTicks": 960
+    },
+    {
+      "id": "meter2b",
+      "beatsPerBar": 2,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 240,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 720,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        }
+      ],
+      "totalTicks": 960
+    },
+    {
+      "id": "meter3a",
+      "beatsPerBar": 3,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        }
+      ],
+      "totalTicks": 1440
+    },
+    {
+      "id": "meter3b",
+      "beatsPerBar": 3,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 240,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 720,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1200,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        }
+      ],
+      "totalTicks": 1440
+    },
+    {
+      "id": "meter4a",
+      "beatsPerBar": 4,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "meter4b",
+      "beatsPerBar": 4,
+      "ppq": 480,
+      "source": "internal_audio",
+      "assessmentInput": false,
+      "events": [
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1
+        },
+        {
+          "at": 240,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 720,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1200,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6
+        },
+        {
+          "at": 1680,
+          "sound": "shaker",
+          "accent": "weak",
+          "gain": 0.35
+        }
+      ],
+      "totalTicks": 1920
+    }
+  ],
+  "timbreControl": {
+    "id": "timbre-control",
+    "items": [
+      {
+        "id": "t1",
+        "notes": [
+          62,
+          65
+        ],
+        "voices": [
+          "piano",
+          "piano"
+        ],
+        "gainDb": [
+          0,
+          0
+        ],
+        "answer": "pitch",
+        "durationMs": 1000,
+        "velocity": 64,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "t2",
+        "notes": [
+          64,
+          64
+        ],
+        "voices": [
+          "piano",
+          "organ"
+        ],
+        "gainDb": [
+          0,
+          0
+        ],
+        "answer": "timbre",
+        "durationMs": 1000,
+        "velocity": 64,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "t3",
+        "notes": [
+          67,
+          67
+        ],
+        "voices": [
+          "piano",
+          "piano"
+        ],
+        "gainDb": [
+          0,
+          -9
+        ],
+        "answer": "loudness",
+        "durationMs": 1000,
+        "velocity": 64,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "t4",
+        "notes": [
+          69,
+          65
+        ],
+        "voices": [
+          "organ",
+          "organ"
+        ],
+        "gainDb": [
+          0,
+          0
+        ],
+        "answer": "pitch",
+        "durationMs": 1000,
+        "velocity": 64,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "t5",
+        "notes": [
+          62,
+          62
+        ],
+        "voices": [
+          "organ",
+          "piano"
+        ],
+        "gainDb": [
+          0,
+          0
+        ],
+        "answer": "timbre",
+        "durationMs": 1000,
+        "velocity": 64,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      }
+    ],
+    "minCorrect": 4
+  },
+  "meterControl": {
+    "id": "meter-control",
+    "items": [
+      {
+        "id": "meter-2a",
+        "drumRef": "meter2a",
+        "repeatBars": 2,
+        "bpm": 60,
+        "correctGroup": 2,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "meter-2b",
+        "drumRef": "meter2b",
+        "repeatBars": 2,
+        "bpm": 60,
+        "correctGroup": 2,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "meter-3a",
+        "drumRef": "meter3a",
+        "repeatBars": 2,
+        "bpm": 60,
+        "correctGroup": 3,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "meter-3b",
+        "drumRef": "meter3b",
+        "repeatBars": 2,
+        "bpm": 60,
+        "correctGroup": 3,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "meter-4a",
+        "drumRef": "meter4a",
+        "repeatBars": 2,
+        "bpm": 60,
+        "correctGroup": 4,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      },
+      {
+        "id": "meter-4b",
+        "drumRef": "meter4b",
+        "repeatBars": 2,
+        "bpm": 60,
+        "correctGroup": 4,
+        "hideVisualBeforeAnswer": true,
+        "approved": false
+      }
+    ],
+    "minCorrect": 5,
+    "minCorrectPerGroup": 1
+  },
+  "assessmentEnabled": false
+}

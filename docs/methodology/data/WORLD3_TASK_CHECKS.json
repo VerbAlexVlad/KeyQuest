@@ -1,0 +1,21 @@
+{
+  "version": "0.17.0",
+  "environment": "JS isolate static reference checks only",
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    "group ownership 023.01-T01",
+    "group ownership 023.02-T01",
+    "group ownership 023.04-T01",
+    "group ownership 023.05-T01",
+    "group ownership 023.05-T03",
+    "14 screens",
+    "all 14 note entries",
+    "6 skills linked",
+    "unique IDs",
+    "no runtime approval",
+    "six meter items two per group",
+    "five timbre items isolate property",
+    "drum sources never assessment"
+  ]
+}
