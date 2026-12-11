@@ -1,0 +1,3326 @@
+{
+  "schemaVersion": "0.12.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "scope": "Lessons 002–010; source-based tasks, developer-only MIDI numbers; all criteria require approval. Some content slots remain to be authored.",
+  "summary": {
+    "lessons": 9,
+    "screens": 54,
+    "tasks": 107,
+    "byLesson": {
+      "002": 12,
+      "003": 12,
+      "004": 12,
+      "005": 11,
+      "006": 13,
+      "007": 10,
+      "008": 11,
+      "009": 17,
+      "010": 9
+    },
+    "byMode": {
+      "demonstration": 10,
+      "physical_practice": 37,
+      "guided_quiz": 22,
+      "guided_listening": 10,
+      "physical_control_candidate": 10,
+      "theory_control_candidate": 8,
+      "device_diagnostic": 1,
+      "self_check": 3,
+      "app_interaction": 1,
+      "notation_entry": 4,
+      "rehearsal": 1
+    },
+    "bankRefs": 13,
+    "reserveRefs": 23,
+    "skills": 17
+  },
+  "policy": {
+    "noMIDI": "Do not award physical evidence; allow theory and practice later.",
+    "independence": "Reserve only after approval and exposure check; name/position requests test retention, not unseen repertoire.",
+    "presentation": "002 Russian names only; 003 Latin names without octave numbers; 004 introduce octave numbers progressively; 007–008 pitch maps do not imply durations; 009 duration grid before meter; 010 introduce meter before full score.",
+    "feedback": "During training show hint; independent target answers only after attempt. Keep first results."
+  },
+  "tasks": [
+    {
+      "id": "002.01-T01",
+      "screen": "002.01",
+      "lesson": "002",
+      "sourceLines": [
+        299,
+        303
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Два регистра До–Ре–Ми; первый фрагмент с русскими именами, второй без.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            72,
+            74,
+            76
+          ]
+        ],
+        "display": "russian_names_only"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.01-T02",
+      "screen": "002.01",
+      "lesson": "002",
+      "sourceLines": [
+        299,
+        303
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Две тройки C–D–E в разных октавах; внутри тройки соседние белые, без таймера.",
+      "feedback": "Найди две чёрные, затем белую слева.",
+      "payload": {
+        "pitchClasses": [
+          0,
+          2,
+          4
+        ],
+        "octavePolicy": "same_within_sequence_distinct_between",
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.02-T01",
+      "screen": "002.02",
+      "lesson": "002",
+      "sourceLines": [
+        304,
+        308
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Показ Фа, Соль, Ля, Си по отношению к тройке чёрных; показать Си–До.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "pitchClasses": [
+          5,
+          7,
+          9,
+          11,
+          0
+        ],
+        "display": "russian_names_only"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.02-T02",
+      "screen": "002.02",
+      "lesson": "002",
+      "sourceLines": [
+        304,
+        308
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Найти четыре новых имени после скрытия подсветки; любая октава.",
+      "feedback": "Показать левую/правую границу или внутренний промежуток тройки.",
+      "payload": {
+        "pitchClasses": [
+          5,
+          7,
+          9,
+          11
+        ],
+        "octavePolicy": "any",
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.03-T01",
+      "screen": "002.03",
+      "lesson": "002",
+      "sourceLines": [
+        309,
+        313
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Из четырёх пар выбрать обе без чёрной между ними.",
+      "feedback": "Посмотри на промежуток между белыми.",
+      "payload": {
+        "pairs": [
+          "Ми–Фа",
+          "До–Ре",
+          "Си–До",
+          "Фа–Соль"
+        ],
+        "correctIndices": [
+          0,
+          2
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.03-T02",
+      "screen": "002.03",
+      "lesson": "002",
+      "sourceLines": [
+        309,
+        313
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Четыре пары E–F, B–C, F–E, C–B; правильная соседняя высота в нужном направлении.",
+      "feedback": "Соседние клавиши должны иметь разницу один полутон; ученику термин пока не предъявлять.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            72,
+            71
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.04-T01",
+      "screen": "002.04",
+      "lesson": "002",
+      "sourceLines": [
+        314,
+        318
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Назвать обоих соседей Соль, Ре, Си, До.",
+      "feedback": "Двигайся по семи именам в указанную сторону.",
+      "payload": {
+        "answers": [
+          [
+            "Соль",
+            "Фа",
+            "Ля"
+          ],
+          [
+            "Ре",
+            "До",
+            "Ми"
+          ],
+          [
+            "Си",
+            "Ля",
+            "До"
+          ],
+          [
+            "До",
+            "Си",
+            "Ре"
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.04-T02",
+      "screen": "002.04",
+      "lesson": "002",
+      "sourceLines": [
+        314,
+        318
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Сыграть белый ряд вверх/вниз и три короткие последовательности; свободный перенос кисти.",
+      "feedback": "Не растягивай руку, отпусти клавишу и передвинь кисть.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            72,
+            71,
+            69,
+            67,
+            65,
+            64,
+            62,
+            60
+          ],
+          [
+            65,
+            67,
+            69
+          ],
+          [
+            69,
+            67,
+            65
+          ],
+          [
+            64,
+            65,
+            67,
+            65,
+            64
+          ]
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.05-T01",
+      "screen": "002.05",
+      "lesson": "002",
+      "sourceLines": [
+        319,
+        323
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Три примера: вверх, вниз, одинаково; случайный порядок, клавиши скрыты.",
+      "feedback": "После ответа показать направление, не путать высоту и громкость.",
+      "payload": {
+        "items": [
+          {
+            "notes": [
+              62,
+              64,
+              65
+            ],
+            "answer": "up"
+          },
+          {
+            "notes": [
+              69,
+              67,
+              65
+            ],
+            "answer": "down"
+          },
+          {
+            "notes": [
+              67,
+              67,
+              67
+            ],
+            "answer": "same"
+          }
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.05-T02",
+      "screen": "002.05",
+      "lesson": "002",
+      "sourceLines": [
+        319,
+        323
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Повторить Соль–Ля–Соль после подсказки начала; тот же регистр.",
+      "feedback": "Послушай ещё раз, сравни средний звук.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            69,
+            67
+          ]
+        ],
+        "firstNoteGiven": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.06-T01",
+      "screen": "002.06",
+      "lesson": "002",
+      "sourceLines": [
+        324,
+        328
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "8 запросов, все семь имён присутствуют, минимум 7 правильных с первой попытки; любая октава.",
+      "feedback": "После серии вернуть трудные имена, следующий набор новый.",
+      "payload": {
+        "count": 8,
+        "minCorrect": 7,
+        "coverage": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          9,
+          11
+        ],
+        "reserveRefs": [
+          "002.06-R01",
+          "002.06-R02",
+          "002.06-R03"
+        ],
+        "display": "russian_names_only",
+        "firstAttempt": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.06-T02",
+      "screen": "002.06",
+      "lesson": "002",
+      "sourceLines": [
+        324,
+        328
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "white_names"
+      ],
+      "criterion": "Минимум 2/3: перед тройкой, после Си, обе пары без чёрной.",
+      "feedback": "Разобрать только ошибочный ориентир.",
+      "payload": {
+        "minCorrect": 2,
+        "total": 3,
+        "answers": [
+          "Фа",
+          "До",
+          [
+            "Ми–Фа",
+            "Си–До"
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.01-T01",
+      "screen": "003.01",
+      "lesson": "003",
+      "sourceLines": [
+        333,
+        337
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Одна клавиша, смена подписи До / C без изменения звука.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "notes": [
+          60
+        ],
+        "display": "russian_and_latin_no_octave"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.01-T02",
+      "screen": "003.01",
+      "lesson": "003",
+      "sourceLines": [
+        333,
+        337
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "letter_play"
+      ],
+      "criterion": "Нажать До по русскому имени и C по латинской карточке, любая октава.",
+      "feedback": "Обе подписи означают До.",
+      "payload": {
+        "pitchClasses": [
+          0,
+          0
+        ],
+        "octavePolicy": "any"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.01-T03",
+      "screen": "003.01",
+      "lesson": "003",
+      "sourceLines": [
+        333,
+        337
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "letter_translation"
+      ],
+      "criterion": "C означает До, не Си.",
+      "feedback": "Сравнить две подписи одной клавиши.",
+      "payload": {
+        "answer": "До"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.02-T01",
+      "screen": "003.02",
+      "lesson": "003",
+      "sourceLines": [
+        338,
+        342
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "letter_translation"
+      ],
+      "criterion": "Сопоставить C/D/E с До/Ре/Ми.",
+      "feedback": "D между двумя чёрными, E справа.",
+      "payload": {
+        "pairs": [
+          [
+            "C",
+            "До"
+          ],
+          [
+            "D",
+            "Ре"
+          ],
+          [
+            "E",
+            "Ми"
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.02-T02",
+      "screen": "003.02",
+      "lesson": "003",
+      "sourceLines": [
+        338,
+        342
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "letter_play"
+      ],
+      "criterion": "Две тройки D E C и C E D в общей октаве; убрать русские подписи после первой успешной тройки.",
+      "feedback": "Вернуть только ошибочную пару.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            64,
+            60
+          ],
+          [
+            60,
+            64,
+            62
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "latin_no_octave"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.03-T01",
+      "screen": "003.03",
+      "lesson": "003",
+      "sourceLines": [
+        343,
+        347
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "letter_translation"
+      ],
+      "criterion": "Сопоставить F/G/A/B с Фа/Соль/Ля/Си.",
+      "feedback": "B — Си справа от тройки.",
+      "payload": {
+        "pairs": [
+          [
+            "F",
+            "Фа"
+          ],
+          [
+            "G",
+            "Соль"
+          ],
+          [
+            "A",
+            "Ля"
+          ],
+          [
+            "B",
+            "Си"
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.03-T02",
+      "screen": "003.03",
+      "lesson": "003",
+      "sourceLines": [
+        343,
+        347
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "letter_play"
+      ],
+      "criterion": "Сыграть F G A B и обратно, в одной группе.",
+      "feedback": "Перенеси кисть, скорость не оценивается.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            67,
+            69,
+            71
+          ],
+          [
+            71,
+            69,
+            67,
+            65
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.04-T01",
+      "screen": "003.04",
+      "lesson": "003",
+      "sourceLines": [
+        348,
+        352
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "letter_translation"
+      ],
+      "criterion": "Ответить B=Си, C=До, A=Ля в стандарте KeyQuest; H только справочно.",
+      "feedback": "Не смешивай системы обозначений.",
+      "payload": {
+        "answers": [
+          [
+            "B",
+            "Си"
+          ],
+          [
+            "C",
+            "До"
+          ],
+          [
+            "A",
+            "Ля"
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.05-T01",
+      "screen": "003.05",
+      "lesson": "003",
+      "sourceLines": [
+        353,
+        357
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "letter_play"
+      ],
+      "criterion": "Три четырёхнотных карточки, точный порядок; Си–До вверх через границу.",
+      "feedback": "Сохраняй направление и общий перенос всей последовательности.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            60,
+            64,
+            62
+          ],
+          [
+            67,
+            65,
+            64,
+            67
+          ],
+          [
+            69,
+            71,
+            72,
+            71
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "latin_no_octave"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.05-T02",
+      "screen": "003.05",
+      "lesson": "003",
+      "sourceLines": [
+        353,
+        357
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "letter_play"
+      ],
+      "criterion": "Повторить три звука после подсказанной первой клавиши; без букв.",
+      "feedback": "Разрешить повтор аудио.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            62
+          ]
+        ],
+        "firstNoteGiven": true,
+        "response": "midi_echo"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-T01",
+      "screen": "003.06",
+      "lesson": "003",
+      "sourceLines": [
+        358,
+        360
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "letter_translation"
+      ],
+      "criterion": "8/10 переводов RU↔EN; все семь имён в серии.",
+      "feedback": "Повторить только ошибочные пары.",
+      "payload": {
+        "total": 10,
+        "minCorrect": 8,
+        "coverage": "all_seven",
+        "directions": [
+          "ru_to_en",
+          "en_to_ru"
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-T02",
+      "screen": "003.06",
+      "lesson": "003",
+      "sourceLines": [
+        358,
+        360
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "letter_play"
+      ],
+      "criterion": "Две последовательности по четыре звука, обе точны; общий перенос, восходящий переход Си–До обязателен во второй.",
+      "feedback": "Не штрафовать за абсолютную октаву; исправить направление.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            67,
+            64,
+            65
+          ],
+          [
+            59,
+            60,
+            62,
+            60
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "latin_no_octave",
+        "reserveSlots": [
+          {
+            "slot": "ordinary",
+            "refs": [
+              "003.06-R01",
+              "003.06-R03"
+            ]
+          },
+          {
+            "slot": "ascending_B_C",
+            "refs": [
+              "003.06-R02",
+              "003.06-R04"
+            ]
+          }
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.01-T01",
+      "screen": "004.01",
+      "lesson": "004",
+      "sourceLines": [
+        365,
+        369
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Один мотив в двух регистрах, без цифр.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ],
+          [
+            72,
+            74,
+            76,
+            74,
+            72
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.01-T02",
+      "screen": "004.01",
+      "lesson": "004",
+      "sourceLines": [
+        365,
+        369
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "octave_concept"
+      ],
+      "criterion": "Любая До, ближайшая справа, затем слева; соседние одноимённые клавиши на 12 полутонов.",
+      "feedback": "Если нет полной пары у края, начать с доступной.",
+      "payload": {
+        "relativeSteps": [
+          12,
+          -12
+        ],
+        "pitchClass": 0,
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.02-T01",
+      "screen": "004.02",
+      "lesson": "004",
+      "sourceLines": [
+        370,
+        374
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "octave_concept"
+      ],
+      "criterion": "Какая До начинает следующий участок? Правая.",
+      "feedback": "Показать границу на Си и следующий До.",
+      "payload": {
+        "answer": "right_C"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.02-T02",
+      "screen": "004.02",
+      "lesson": "004",
+      "sourceLines": [
+        370,
+        374
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "octave_concept"
+      ],
+      "criterion": "Белый ряд от До до следующего До; затем пары Ре и Ми на расстоянии 12.",
+      "feedback": "Не растягивать руку, переносить кисть.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            62,
+            74
+          ],
+          [
+            64,
+            76
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.03-T01",
+      "screen": "004.03",
+      "lesson": "004",
+      "sourceLines": [
+        375,
+        379
+      ],
+      "mode": "device_diagnostic",
+      "skillRefs": [],
+      "criterion": "Проверить карту и ожидаемые MIDI-номера трёх До; не компенсировать транспозицию автоматически.",
+      "feedback": "При систематическом смещении предложить отключить транспозицию; не считать ошибкой ученика.",
+      "payload": {
+        "notes": [
+          60,
+          48,
+          72
+        ],
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.03-T02",
+      "screen": "004.03",
+      "lesson": "004",
+      "sourceLines": [
+        375,
+        379
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "absolute_pitch"
+      ],
+      "criterion": "Три До с помощью, затем Ре первой и Ми малой октавы.",
+      "feedback": "Показать карту русских октав.",
+      "payload": {
+        "notes": [
+          60,
+          48,
+          72,
+          62,
+          52
+        ],
+        "octavePolicy": "absolute"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.04-T01",
+      "screen": "004.04",
+      "lesson": "004",
+      "sourceLines": [
+        380,
+        384
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "octave_concept"
+      ],
+      "criterion": "Объяснить букву, цифру и D4.",
+      "feedback": "Буква — имя, цифра — номер октавы.",
+      "payload": {
+        "answers": [
+          "До",
+          "номер октавы",
+          "Ре первой октавы"
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.04-T02",
+      "screen": "004.04",
+      "lesson": "004",
+      "sourceLines": [
+        380,
+        384
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "absolute_pitch"
+      ],
+      "criterion": "Пять точных высот C4,D4,E4,C5,C3.",
+      "feedback": "Различать ошибку имени и октавы.",
+      "payload": {
+        "notes": [
+          60,
+          62,
+          64,
+          72,
+          48
+        ],
+        "octavePolicy": "absolute"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.05-T01",
+      "screen": "004.05",
+      "lesson": "004",
+      "sourceLines": [
+        385,
+        389
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "absolute_pitch"
+      ],
+      "criterion": "Сыграть три пограничные пары и три Ре.",
+      "feedback": "Новая октава начинается с До.",
+      "payload": {
+        "sequences": [
+          [
+            59,
+            60
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            72,
+            71
+          ],
+          [
+            50,
+            62,
+            74
+          ]
+        ],
+        "octavePolicy": "absolute"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.05-T02",
+      "screen": "004.05",
+      "lesson": "004",
+      "sourceLines": [
+        385,
+        389
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "octave_concept"
+      ],
+      "criterion": "Сосед B4 справа — C5.",
+      "feedback": "Показать границу.",
+      "payload": {
+        "answer": "C5"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.06-T01",
+      "screen": "004.06",
+      "lesson": "004",
+      "sourceLines": [
+        390,
+        392
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "octave_concept"
+      ],
+      "criterion": "Минимум 3/4: буква, цифра, B4→C5, C4→B3.",
+      "feedback": "Повторить соответствующее правило.",
+      "payload": {
+        "minCorrect": 3,
+        "total": 4
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.06-T02",
+      "screen": "004.06",
+      "lesson": "004",
+      "sourceLines": [
+        390,
+        392
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "absolute_pitch"
+      ],
+      "criterion": "Первая серия 5/5 после коррекции, затем новый набор 4/4; абсолютные высоты.",
+      "feedback": "При ошибке октавы показать нужную область после попытки.",
+      "payload": {
+        "notes": [
+          67,
+          48,
+          64,
+          71,
+          72
+        ],
+        "secondSeries": [
+          62,
+          57,
+          76,
+          60
+        ],
+        "reserveRefs": [
+          "004.06-R01",
+          "004.06-R02"
+        ],
+        "octavePolicy": "absolute"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.01-T01",
+      "screen": "005.01",
+      "lesson": "005",
+      "sourceLines": [
+        397,
+        401
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Три отдельные атаки C4 с отпусканием; скорость и сила не оцениваются.",
+      "feedback": "При боли остановиться.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            60,
+            60
+          ]
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.01-T02",
+      "screen": "005.01",
+      "lesson": "005",
+      "sourceLines": [
+        397,
+        401
+      ],
+      "mode": "self_check",
+      "skillRefs": [
+        "comfortable_motion"
+      ],
+      "criterion": "Удобство посадки кисти, отсутствие боли.",
+      "feedback": "При дискомфорте сделать перерыв.",
+      "payload": {
+        "midiCanVerify": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.02-T01",
+      "screen": "005.02",
+      "lesson": "005",
+      "sourceLines": [
+        402,
+        406
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "comfortable_motion"
+      ],
+      "criterion": "Показать пальцы 1,4,5 на каждой руке; 4 в D4 означает октаву.",
+      "feedback": "Пальцы не определяются по MIDI.",
+      "payload": {
+        "hands": [
+          "left",
+          "right"
+        ],
+        "fingerNumbers": [
+          1,
+          4,
+          5
+        ],
+        "answer": "октава"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.03-T01",
+      "screen": "005.03",
+      "lesson": "005",
+      "sourceLines": [
+        407,
+        411
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Два повтора пяти клавиш вверх и вниз, все высоты, без таймера.",
+      "feedback": "Вернуть ожидаемую клавишу и положение руки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67
+          ],
+          [
+            67,
+            65,
+            64,
+            62,
+            60
+          ]
+        ],
+        "repetitions": 2,
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.04-T01",
+      "screen": "005.04",
+      "lesson": "005",
+      "sourceLines": [
+        412,
+        416
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Четыре тройки со скачками, после первой серии без подсказок.",
+      "feedback": "Разобрать один скачок, не ускорять.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            62
+          ],
+          [
+            64,
+            67,
+            65
+          ],
+          [
+            62,
+            65,
+            64
+          ],
+          [
+            67,
+            64,
+            60
+          ]
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.05-T01",
+      "screen": "005.05",
+      "lesson": "005",
+      "sourceLines": [
+        417,
+        421
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Позиция D4–A4 вверх и вниз, свободно.",
+      "feedback": "Передвигай кисть целиком.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            64,
+            65,
+            67,
+            69
+          ],
+          [
+            69,
+            67,
+            65,
+            64,
+            62
+          ]
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.05-T02",
+      "screen": "005.05",
+      "lesson": "005",
+      "sourceLines": [
+        417,
+        421
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "comfortable_motion"
+      ],
+      "criterion": "Большой палец может играть Ре.",
+      "feedback": "Номер пальца не закреплён за одной нотой.",
+      "payload": {
+        "answer": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.06-T01",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceLines": [
+        422,
+        426
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Учебная восьмизвучная мелодия по показу, затем по именам.",
+      "feedback": "Повторить трудный переход.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            67,
+            65,
+            64,
+            62,
+            60
+          ]
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.06-T02",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceLines": [
+        422,
+        426
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Новый шестизвучный вариант: все высоты по порядку, без времени.",
+      "feedback": "После ошибки разучить трудный переход, затем новый вариант.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67,
+            65,
+            62,
+            60
+          ]
+        ],
+        "reserveRefs": [
+          "005.06-R01",
+          "005.06-R02"
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.06-T03",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceLines": [
+        422,
+        426
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "five_finger_position"
+      ],
+      "criterion": "Эхо трёх нот с заданной первой высотой; отдельная тренировка.",
+      "feedback": "Повтор аудио без картинки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ]
+        ],
+        "firstNoteGiven": true,
+        "response": "midi_echo"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.06-T04",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceLines": [
+        422,
+        426
+      ],
+      "mode": "self_check",
+      "skillRefs": [
+        "comfortable_motion"
+      ],
+      "criterion": "Кисть свободна, предложенные пальцы, нет боли; честная необязательная отметка.",
+      "feedback": "Остановиться при боли, не выводить технику по MIDI.",
+      "payload": {
+        "midiCanVerify": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.01-T01",
+      "screen": "006.01",
+      "lesson": "006",
+      "sourceLines": [
+        431,
+        435
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Мелодия без щелчков, затем с ними; четыре условных шага.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "scoreRefs": [
+          "006.01-N001"
+        ],
+        "tempo": 60,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.01-T02",
+      "screen": "006.01",
+      "lesson": "006",
+      "sourceLines": [
+        431,
+        435
+      ],
+      "mode": "app_interaction",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "Кнопка на каждый щелчок, только ознакомление.",
+      "feedback": "Не считать экранное касание MIDI.",
+      "payload": {
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.01-T03",
+      "screen": "006.01",
+      "lesson": "006",
+      "sourceLines": [
+        431,
+        435
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "pulse_play"
+      ],
+      "criterion": "Восемь C4 под щелчки с открытым показом; без зачёта ритма.",
+      "feedback": "Предложить слушать ровный шаг.",
+      "payload": {
+        "notes": [
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.02-T01",
+      "screen": "006.02",
+      "lesson": "006",
+      "sourceLines": [
+        436,
+        440
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "Восемь щелчков при 50 и 80; различить расстояние между ударами.",
+      "feedback": "Сравнить медленнее/быстрее, не громкость.",
+      "payload": {
+        "bpm": [
+          50,
+          80
+        ],
+        "clickCount": 8,
+        "hideBpmLabels": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.02-T02",
+      "screen": "006.02",
+      "lesson": "006",
+      "sourceLines": [
+        436,
+        440
+      ],
+      "mode": "self_check",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "Четыре хлопка при 50 и 60; без автоматической оценки.",
+      "feedback": "Хлопать вместе с ровным счётом.",
+      "payload": {
+        "bpm": [
+          50,
+          60
+        ],
+        "claps": 4
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.03-T01",
+      "screen": "006.03",
+      "lesson": "006",
+      "sourceLines": [
+        441,
+        445
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "80 быстрее 50; на подготовительном отсчёте не играть.",
+      "feedback": "Показать индикатор начала.",
+      "payload": {
+        "answers": [
+          80,
+          false
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.03-T02",
+      "screen": "006.03",
+      "lesson": "006",
+      "sourceLines": [
+        441,
+        445
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "pulse_play"
+      ],
+      "criterion": "4 атаки при 60, затем 8 при 50; высота C4, время атак отдельно, не длительность.",
+      "feedback": "Показать раннее/позднее нажатие, предложить 40–50.",
+      "payload": {
+        "series": [
+          {
+            "notes": [
+              60,
+              60,
+              60,
+              60
+            ],
+            "bpm": 60
+          },
+          {
+            "notes": [
+              60,
+              60,
+              60,
+              60,
+              60,
+              60,
+              60,
+              60
+            ],
+            "bpm": 50
+          }
+        ],
+        "countIn": 4,
+        "holdScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.04-T01",
+      "screen": "006.04",
+      "lesson": "006",
+      "sourceLines": [
+        446,
+        450
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "Сравнить четыре коротких и две длинных; ритм разный, пульс одинаков.",
+      "feedback": "Показать четыре равные клетки.",
+      "payload": {
+        "bpm": 60,
+        "attackBeats": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "notes": [
+          60
+        ],
+        "holdBeats": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.04-T02",
+      "screen": "006.04",
+      "lesson": "006",
+      "sourceLines": [
+        446,
+        450
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "pulse_play"
+      ],
+      "criterion": "Четыре атаки, затем две на первой и третьей долях; удержание с подсказкой.",
+      "feedback": "Не нажимай повторно на второй щелчок длинного звука.",
+      "payload": {
+        "attackBeats": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "notes": [
+          60
+        ],
+        "bpm": 60,
+        "holdScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.05-T01",
+      "screen": "006.05",
+      "lesson": "006",
+      "sourceLines": [
+        451,
+        455
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "pulse_play"
+      ],
+      "criterion": "Два четырёхзвучных примера при 50, затем 60; атаки ±20% доли, максимум 250 мс.",
+      "feedback": "Отдельно сообщить ошибку высоты или времени.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62
+          ],
+          [
+            67,
+            65,
+            64,
+            62
+          ]
+        ],
+        "bpm": [
+          50,
+          60
+        ],
+        "attackBeats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "toleranceBeatFraction": 0.2,
+        "toleranceMsCap": 250
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.05-T02",
+      "screen": "006.05",
+      "lesson": "006",
+      "sourceLines": [
+        451,
+        455
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "Различить быстрый и медленный пример на одной высоте.",
+      "feedback": "Сравнить промежутки между звуками.",
+      "payload": {
+        "tempoComparison": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.06-T01",
+      "screen": "006.06",
+      "lesson": "006",
+      "sourceLines": [
+        456,
+        458
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "pulse_concept"
+      ],
+      "criterion": "3/3 после обучения: пульс, темп, отсчёт.",
+      "feedback": "Повторить объяснение ошибочного понятия.",
+      "payload": {
+        "total": 3,
+        "minCorrect": 3,
+        "remediation": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.06-T02",
+      "screen": "006.06",
+      "lesson": "006",
+      "sourceLines": [
+        456,
+        458
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "pulse_play"
+      ],
+      "criterion": "Четыре верные высоты и четыре атаки в допуске; фиксированный выбранный темп, 40 допустим.",
+      "feedback": "Снизить темп только до следующей попытки; сохранить достигнутый темп.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            64,
+            62,
+            60
+          ]
+        ],
+        "bpmRange": [
+          50,
+          60
+        ],
+        "adaptedBpm": 40,
+        "attackBeats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "reserveRefs": [
+          "006.06-R01",
+          "006.06-R02"
+        ],
+        "tolerancePolicy": "proposed_inherit_006.05",
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.01-T01",
+      "screen": "007.01",
+      "lesson": "007",
+      "sourceLines": [
+        463,
+        467
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Дважды услышать одну мелодию; условный стан без обязательного чтения.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.01-T02",
+      "screen": "007.01",
+      "lesson": "007",
+      "sourceLines": [
+        463,
+        467
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Зачем записывать мелодию? Сохранить и передать; допустимы смысловые ответы.",
+      "feedback": "Привести пример передачи другому музыканту.",
+      "payload": {
+        "response": "meaning_based"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.02-T01",
+      "screen": "007.02",
+      "lesson": "007",
+      "sourceLines": [
+        468,
+        472
+      ],
+      "mode": "notation_entry",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Поставить головки на линии 1,3,5 и промежутки 1,2,4; считать снизу.",
+      "feedback": "Подсветить нижнюю линию.",
+      "payload": {
+        "locations": [
+          [
+            "line",
+            1
+          ],
+          [
+            "line",
+            3
+          ],
+          [
+            "line",
+            5
+          ],
+          [
+            "space",
+            1
+          ],
+          [
+            "space",
+            2
+          ],
+          [
+            "space",
+            4
+          ]
+        ],
+        "pitchNames": false,
+        "clef": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.03-T01",
+      "screen": "007.03",
+      "lesson": "007",
+      "sourceLines": [
+        473,
+        477
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Выбрать более высокую головку в четырёх парах, затем порядок трёх знаков.",
+      "feedback": "Отделить вертикаль высоты от горизонтали времени.",
+      "payload": {
+        "pairCount": 4,
+        "orderCount": 3
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.03-T02",
+      "screen": "007.03",
+      "lesson": "007",
+      "sourceLines": [
+        473,
+        477
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Повторить вверх и вниз по показу клавиатуры; не самостоятельное чтение.",
+      "feedback": "Сравнить направление.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            64,
+            62,
+            60
+          ]
+        ],
+        "noReadingCredit": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.03-T03",
+      "screen": "007.03",
+      "lesson": "007",
+      "sourceLines": [
+        473,
+        477
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Определить направление без изображения.",
+      "feedback": "Показать контур после ответа.",
+      "payload": {
+        "response": "direction"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.04-T01",
+      "screen": "007.04",
+      "lesson": "007",
+      "sourceLines": [
+        478,
+        482
+      ],
+      "mode": "notation_entry",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Разместить головку под первой и на первой добавочной снизу.",
+      "feedback": "Пять основных линий не меняются.",
+      "payload": {
+        "locations": [
+          [
+            "belowStaffSpace",
+            1
+          ],
+          [
+            "ledgerBelow",
+            1
+          ]
+        ],
+        "clef": null,
+        "pitchNames": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.04-T02",
+      "screen": "007.04",
+      "lesson": "007",
+      "sourceLines": [
+        478,
+        482
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Основных линий остаётся пять.",
+      "feedback": "Добавочная короткая, не шестая основная.",
+      "payload": {
+        "answer": 5
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.05-T01",
+      "screen": "007.05",
+      "lesson": "007",
+      "sourceLines": [
+        483,
+        485
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "8/10 пространственных запросов, все три типа; два дополнительных вопроса о счёте снизу и высоте.",
+      "feedback": "Новый набор при неуспехе; не спрашивать имена.",
+      "payload": {
+        "total": 10,
+        "minCorrect": 8,
+        "coverage": [
+          "line",
+          "space",
+          "ledgerBelow"
+        ],
+        "reserveRefs": [
+          "007.05-R01",
+          "007.05-R02"
+        ],
+        "extraAnswers": [
+          "снизу",
+          "выше"
+        ],
+        "coverageInterpretation": "requires_editorial_approval"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.05-T02",
+      "screen": "007.05",
+      "lesson": "007",
+      "sourceLines": [
+        483,
+        485
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "staff_positions"
+      ],
+      "criterion": "Повтор двух коротких контуров с данной первой клавишей; не чтение.",
+      "feedback": "Разрешить повтор аудио.",
+      "payload": {
+        "count": 2,
+        "response": "midi_echo",
+        "firstNoteGiven": true,
+        "noReadingCredit": true,
+        "contentPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.01-T01",
+      "screen": "008.01",
+      "lesson": "008",
+      "sourceLines": [
+        490,
+        494
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "treble_cde"
+      ],
+      "criterion": "Ключ не играют; вторая линия — Соль первой октавы.",
+      "feedback": "Показать знак и вторую линию снизу.",
+      "payload": {
+        "answers": [
+          false,
+          "Соль первой октавы"
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.01-T02",
+      "screen": "008.01",
+      "lesson": "008",
+      "sourceLines": [
+        490,
+        494
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "treble_cde"
+      ],
+      "criterion": "G4 после демонстрации, без таймера; ориентир, не новое независимое чтение.",
+      "feedback": "Вернуть клавишу Соль.",
+      "payload": {
+        "notes": [
+          67
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.02-T01",
+      "screen": "008.02",
+      "lesson": "008",
+      "sourceLines": [
+        495,
+        499
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "treble_play"
+      ],
+      "criterion": "E4 по картинке; карта высот без записанного времени.",
+      "feedback": "Первая линия снизу.",
+      "payload": {
+        "notes": [
+          64
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.02-T02",
+      "screen": "008.02",
+      "lesson": "008",
+      "sourceLines": [
+        495,
+        499
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "treble_cde"
+      ],
+      "criterion": "Ми на первой линии, не второй.",
+      "feedback": "Сравнить две линии.",
+      "payload": {
+        "answer": 1
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.03-T01",
+      "screen": "008.03",
+      "lesson": "008",
+      "sourceLines": [
+        500,
+        504
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "treble_play"
+      ],
+      "criterion": "Три карточки с именами, затем шесть без; C4,D4,E4, свободно.",
+      "feedback": "Показать выбранное и верное положение рядом.",
+      "payload": {
+        "allowedNotes": [
+          60,
+          62,
+          64
+        ],
+        "guidedCount": 3,
+        "unlabeledCount": 6,
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.04-T01",
+      "screen": "008.04",
+      "lesson": "008",
+      "sourceLines": [
+        505,
+        509
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "treble_play"
+      ],
+      "criterion": "Две пятинoтные строки в порядке, повтор До отдельной атакой, без времени.",
+      "feedback": "Отпусти клавишу перед повтором.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            62,
+            60,
+            62,
+            64
+          ],
+          [
+            60,
+            60,
+            64,
+            62,
+            60
+          ]
+        ],
+        "tempo": null,
+        "releaseBetweenRepeated": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.04-T02",
+      "screen": "008.04",
+      "lesson": "008",
+      "sourceLines": [
+        505,
+        509
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "treble_play"
+      ],
+      "criterion": "Эхо Ми–До–Ре с первой высотой; отдельно от чтения.",
+      "feedback": "Повторить аудио.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            60,
+            62
+          ]
+        ],
+        "response": "midi_echo",
+        "firstNoteGiven": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.05-T01",
+      "screen": "008.05",
+      "lesson": "008",
+      "sourceLines": [
+        510,
+        514
+      ],
+      "mode": "notation_entry",
+      "skillRefs": [
+        "treble_cde"
+      ],
+      "criterion": "Записать До–Ми–Ре–До; проверить каждую головку, затем озвучить.",
+      "feedback": "Показать адрес ошибочной головки.",
+      "payload": {
+        "notes": [
+          60,
+          64,
+          62,
+          60
+        ],
+        "positions": [
+          [
+            "ledgerBelow",
+            1
+          ],
+          [
+            "line",
+            1
+          ],
+          [
+            "belowStaffSpace",
+            1
+          ],
+          [
+            "ledgerBelow",
+            1
+          ]
+        ],
+        "notation": "pitch_map_only"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.05-T02",
+      "screen": "008.05",
+      "lesson": "008",
+      "sourceLines": [
+        510,
+        514
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "treble_play"
+      ],
+      "criterion": "Сыграть собственную проверенную запись; единое условное время при playback, не ритмический зачёт.",
+      "feedback": "Вернуться к правильным адресам.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            62,
+            60
+          ]
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.06-T01",
+      "screen": "008.06",
+      "lesson": "008",
+      "sourceLines": [
+        515,
+        517
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "treble_cde"
+      ],
+      "criterion": "8/10 случайных нот C4–E4; отдельно записать До и Ре.",
+      "feedback": "Новая серия без обучающих подписей.",
+      "payload": {
+        "total": 10,
+        "minCorrect": 8,
+        "allowedNotes": [
+          60,
+          62,
+          64
+        ],
+        "notationEntry": [
+          60,
+          62
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.06-T02",
+      "screen": "008.06",
+      "lesson": "008",
+      "sourceLines": [
+        515,
+        517
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "treble_play"
+      ],
+      "criterion": "Самостоятельная строка 5/5, время свободное, без подписей.",
+      "feedback": "После ошибки другой вариант, не повтор с ответом.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            60,
+            64,
+            62,
+            60
+          ]
+        ],
+        "reserveRefs": [
+          "008.06-R01",
+          "008.06-R02"
+        ],
+        "tempo": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.01-T01",
+      "screen": "009.01",
+      "lesson": "009",
+      "sourceLines": [
+        522,
+        526
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Две E4 с отпусканием между ними; вторая примерно вдвое дольше, без метронома.",
+      "feedback": "Имя то же, время другое; широкий допуск требует калибровки.",
+      "payload": {
+        "notes": [
+          64,
+          64
+        ],
+        "relativeHoldTarget": 2,
+        "tolerancePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.01-T02",
+      "screen": "009.01",
+      "lesson": "009",
+      "sourceLines": [
+        522,
+        526
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "duration_concept"
+      ],
+      "criterion": "Длительность не меняет имя ноты.",
+      "feedback": "Сравнить короткий и длинный звук.",
+      "payload": {
+        "answer": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.02-T01",
+      "screen": "009.02",
+      "lesson": "009",
+      "sourceLines": [
+        527,
+        531
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Четверть со штилем вверх и вниз, одна клетка счёта.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "beats": 1,
+        "notation": "quarter"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.02-T02",
+      "screen": "009.02",
+      "lesson": "009",
+      "sourceLines": [
+        527,
+        531
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Четыре отдельные атаки, затем удержания отдельно, 50/60.",
+      "feedback": "Штиль не меняет длительность.",
+      "payload": {
+        "scoreRefs": [
+          "009.02-N001"
+        ],
+        "bpm": [
+          50,
+          60
+        ],
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.02-T03",
+      "screen": "009.02",
+      "lesson": "009",
+      "sourceLines": [
+        527,
+        531
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "duration_concept"
+      ],
+      "criterion": "Четверть занимает одну долю в этом счёте.",
+      "feedback": "Показать одну клетку.",
+      "payload": {
+        "answer": 1
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.03-T01",
+      "screen": "009.03",
+      "lesson": "009",
+      "sourceLines": [
+        532,
+        536
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Две четверти против одной половинной: одинаковое суммарное время, разные атаки.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "scoreRefs": [
+          "009.03-N001"
+        ],
+        "comparison": {
+          "notes": [
+            60
+          ],
+          "holdBeats": [
+            2
+          ]
+        },
+        "bpm": 60,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.03-T02",
+      "screen": "009.03",
+      "lesson": "009",
+      "sourceLines": [
+        532,
+        536
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "C4 и E4 по половинной, затем строка; одна атака на длинный звук.",
+      "feedback": "Не нажимай снова на втором щелчке.",
+      "payload": {
+        "scoreRefs": [
+          "009.03-N002"
+        ],
+        "singleNotes": [
+          60,
+          64
+        ],
+        "singleHoldBeats": 2,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.04-T01",
+      "screen": "009.04",
+      "lesson": "009",
+      "sourceLines": [
+        537,
+        541
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "E4 целая при 50/60, затем две половинные.",
+      "feedback": "Показать оставшиеся доли при раннем отпускании.",
+      "payload": {
+        "scoreRefs": [
+          "009.04-N001"
+        ],
+        "singleNote": 64,
+        "singleHoldBeats": 4,
+        "bpm": [
+          50,
+          60
+        ],
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.04-T02",
+      "screen": "009.04",
+      "lesson": "009",
+      "sourceLines": [
+        537,
+        541
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "duration_concept"
+      ],
+      "criterion": "В целой две половинные или четыре четверти.",
+      "feedback": "Сравнить равные полосы.",
+      "payload": {
+        "answers": [
+          2,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.05-T01",
+      "screen": "009.05",
+      "lesson": "009",
+      "sourceLines": [
+        542,
+        546
+      ],
+      "mode": "notation_entry",
+      "skillRefs": [
+        "duration_concept"
+      ],
+      "criterion": "Заполнить четыре клетки q+q+h, h+h, w и ещё одним допустимым вариантом.",
+      "feedback": "Сумма должна равняться четырём четвертям; пока не называть тактом.",
+      "payload": {
+        "allowedDurationBeats": [
+          1,
+          2,
+          4
+        ],
+        "targetBeats": 4,
+        "requiredPatterns": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "extraPatterns": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.05-T02",
+      "screen": "009.05",
+      "lesson": "009",
+      "sourceLines": [
+        542,
+        546
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Сыграть собранное на C4 по длительностям при 50.",
+      "feedback": "Показать каждую атаку и удержание.",
+      "payload": {
+        "note": 60,
+        "patternFromTask": "009.05-T01",
+        "bpm": 50,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.05-T03",
+      "screen": "009.05",
+      "lesson": "009",
+      "sourceLines": [
+        542,
+        546
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "duration_concept"
+      ],
+      "criterion": "Выбрать услышанную дорожку h+q+q из трёх.",
+      "feedback": "Показать временную схему после ответа.",
+      "payload": {
+        "answer": [
+          2,
+          1,
+          1
+        ],
+        "choiceCount": 3
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.06-T01",
+      "screen": "009.06",
+      "lesson": "009",
+      "sourceLines": [
+        547,
+        551
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Положение головки и вид длительности; строка с полосой 1+1+2.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "scoreRefs": [
+          "009.06-N001"
+        ],
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.06-T02",
+      "screen": "009.06",
+      "lesson": "009",
+      "sourceLines": [
+        547,
+        551
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Две строки при фиксированном выбранном темпе 40–60; сначала с подсветкой, затем без.",
+      "feedback": "Разобрать высоту и длительность отдельно.",
+      "payload": {
+        "scoreRefs": [
+          "009.06-N002",
+          "009.06-N003"
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-T01",
+      "screen": "009.07",
+      "lesson": "009",
+      "sourceLines": [
+        552,
+        554
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "duration_concept"
+      ],
+      "criterion": "4/5: три вида, число четвертей в половинной, нужна ли повторная атака.",
+      "feedback": "Повторить ошибочный знак.",
+      "payload": {
+        "total": 5,
+        "minCorrect": 4
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-T02",
+      "screen": "009.07",
+      "lesson": "009",
+      "sourceLines": [
+        552,
+        554
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Новая строка: все высоты и атаки, удержание половинной в допуске.",
+      "feedback": "Отдельно разобрать раннее отпускание или повторную атаку.",
+      "payload": {
+        "scoreRefs": [
+          "009.07-N001"
+        ],
+        "reserveRefs": [
+          "009.07-R01",
+          "009.07-R02"
+        ],
+        "meter": null,
+        "holdTolerancePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-T03",
+      "screen": "009.07",
+      "lesson": "009",
+      "sourceLines": [
+        552,
+        554
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Отдельная C4 целая: одна атака, четыре доли.",
+      "feedback": "Считать четыре шага, не нажимать повторно.",
+      "payload": {
+        "note": 60,
+        "holdBeats": 4,
+        "attackCount": 1,
+        "meter": null,
+        "holdTolerancePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.01-T01",
+      "screen": "010.01",
+      "lesson": "010",
+      "sourceLines": [
+        559,
+        563
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "meter_intro"
+      ],
+      "criterion": "Обе цифры 4/4 и сумма h+q+q; размер не число нажатий.",
+      "feedback": "Пояснить верхнюю и нижнюю цифру отдельно.",
+      "payload": {
+        "meter": [
+          4,
+          4
+        ],
+        "answers": [
+          4,
+          "четверть"
+        ],
+        "fillBeats": [
+          2,
+          1,
+          1
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.02-T01",
+      "screen": "010.02",
+      "lesson": "010",
+      "sourceLines": [
+        564,
+        568
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Вся пьеса «Первые шаги» при четверти=60; 4 такта, два на строке.",
+      "feedback": "Повторить показ по запросу; не выставлять балл.",
+      "payload": {
+        "scoreRefs": [
+          "010.02-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 60
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.02-T02",
+      "screen": "010.02",
+      "lesson": "010",
+      "sourceLines": [
+        564,
+        568
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "meter_intro"
+      ],
+      "criterion": "Самая длинная нота в последнем такте; длительности первого 1,1,2.",
+      "feedback": "Показать такт и длительности.",
+      "payload": {
+        "answers": [
+          4,
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.03-T01",
+      "screen": "010.03",
+      "lesson": "010",
+      "sourceLines": [
+        569,
+        573
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Такты 1 и 2 отдельно, затем вместе; Ми на границе две атаки с отпусканием.",
+      "feedback": "Репетировать переход E4 h → E4 q.",
+      "payload": {
+        "scoreRefs": [
+          "010.02-N001"
+        ],
+        "bars": [
+          1,
+          2
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "releaseBetweenRepeated": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.04-T01",
+      "screen": "010.04",
+      "lesson": "010",
+      "sourceLines": [
+        574,
+        578
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "duration_play"
+      ],
+      "criterion": "Такты 3 и 4 отдельно и вместе; два Ре, финальная До четыре доли.",
+      "feedback": "Проверить отпускание между Ре и финальное удержание.",
+      "payload": {
+        "scoreRefs": [
+          "010.04-N001"
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "releaseBetweenRepeated": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.05-T01",
+      "screen": "010.05",
+      "lesson": "010",
+      "sourceLines": [
+        579,
+        583
+      ],
+      "mode": "rehearsal",
+      "skillRefs": [
+        "first_reading"
+      ],
+      "criterion": "Вся знакомая пьеса с отсчётом 4; репетиция с подсветкой, концерт без неё. Высоты, атаки и удержания отдельно; не считать новым чтением.",
+      "feedback": "Предложить конкретный такт; не перезапускать автоматически.",
+      "payload": {
+        "scoreRefs": [
+          "010.02-N001"
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "countIn": 4,
+        "knownMaterial": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-T01",
+      "screen": "010.06",
+      "lesson": "010",
+      "sourceLines": [
+        584,
+        588
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "meter_intro"
+      ],
+      "criterion": "Назвать размер и первую ноту новой строки до игры.",
+      "feedback": "Не проигрывать образец до попытки.",
+      "payload": {
+        "meter": [
+          4,
+          4
+        ],
+        "firstNote": 64,
+        "variantSpecificFirstNote": true,
+        "approvalPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-T02",
+      "screen": "010.06",
+      "lesson": "010",
+      "sourceLines": [
+        584,
+        588
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "first_reading"
+      ],
+      "criterion": "Новый материал: 6 высот, не менее 5/6 атак, обе половинные, без лишних нот; фиксированный темп 40–60, без предварительного звука.",
+      "feedback": "После неуспеха репетиция навыка, затем другой не предъявленный вариант.",
+      "payload": {
+        "scoreRefs": [
+          "010.06-N001"
+        ],
+        "alternativeScoreRef": "010.06-N002",
+        "reserveRefs": [
+          "010.06-R01",
+          "010.06-R02"
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "minAttacks": 5,
+        "totalAttacks": 6,
+        "holdTolerancePending": true,
+        "attackTolerancePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-T03",
+      "screen": "010.06",
+      "lesson": "010",
+      "sourceLines": [
+        584,
+        588
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "echo_sequence"
+      ],
+      "criterion": "Два слуховых мотива без нот, первая высота первого дана; точный отдельный порог и подсказка второго требуют утверждения.",
+      "feedback": "Разрешить репетицию отдельно, не выдавать прослушанный ответ за новое чтение.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            62,
+            60
+          ],
+          [
+            62,
+            64,
+            62,
+            60
+          ]
+        ],
+        "reserveRefs": [
+          "010.06-R03",
+          "010.06-R04"
+        ],
+        "firstNoteGiven": [
+          true,
+          null
+        ],
+        "criterionPending": true,
+        "response": "midi_echo"
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "roleAudit": [
+    {
+      "id": "006.01-N001",
+      "priorRoleCandidate": "demonstration_candidate",
+      "uses": [
+        {
+          "task": "006.01-T01",
+          "mode": "demonstration",
+          "screen": "006.01"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.02-N001",
+      "priorRoleCandidate": "practice_candidate",
+      "uses": [
+        {
+          "task": "009.02-T02",
+          "mode": "physical_practice",
+          "screen": "009.02"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.03-N001",
+      "priorRoleCandidate": "demonstration_candidate",
+      "uses": [
+        {
+          "task": "009.03-T01",
+          "mode": "demonstration",
+          "screen": "009.03"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.03-N002",
+      "priorRoleCandidate": "practice_candidate",
+      "uses": [
+        {
+          "task": "009.03-T02",
+          "mode": "physical_practice",
+          "screen": "009.03"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.04-N001",
+      "priorRoleCandidate": "practice_candidate",
+      "uses": [
+        {
+          "task": "009.04-T01",
+          "mode": "physical_practice",
+          "screen": "009.04"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.06-N001",
+      "priorRoleCandidate": "role_unresolved",
+      "uses": [
+        {
+          "task": "009.06-T01",
+          "mode": "demonstration",
+          "screen": "009.06"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.06-N002",
+      "priorRoleCandidate": "practice_candidate",
+      "uses": [
+        {
+          "task": "009.06-T02",
+          "mode": "physical_practice",
+          "screen": "009.06"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.06-N003",
+      "priorRoleCandidate": "practice_candidate",
+      "uses": [
+        {
+          "task": "009.06-T02",
+          "mode": "physical_practice",
+          "screen": "009.06"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-N001",
+      "priorRoleCandidate": "control_candidate",
+      "uses": [
+        {
+          "task": "009.07-T02",
+          "mode": "physical_control_candidate",
+          "screen": "009.07"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.02-N001",
+      "priorRoleCandidate": "role_unresolved",
+      "uses": [
+        {
+          "task": "010.02-T01",
+          "mode": "demonstration",
+          "screen": "010.02"
+        },
+        {
+          "task": "010.03-T01",
+          "mode": "physical_practice",
+          "screen": "010.03"
+        },
+        {
+          "task": "010.05-T01",
+          "mode": "rehearsal",
+          "screen": "010.05"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.04-N001",
+      "priorRoleCandidate": "practice_candidate",
+      "uses": [
+        {
+          "task": "010.04-T01",
+          "mode": "physical_practice",
+          "screen": "010.04"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-N001",
+      "priorRoleCandidate": "control_candidate",
+      "uses": [
+        {
+          "task": "010.06-T02",
+          "mode": "physical_control_candidate",
+          "screen": "010.06"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-N002",
+      "priorRoleCandidate": "control_candidate",
+      "uses": [
+        {
+          "task": "010.06-T02",
+          "mode": "physical_control_candidate",
+          "screen": "010.06"
+        }
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    {
+      "screen": "006.02",
+      "issue": "Четыре и восемь ударов на четырёхсекундной картинке — условное сравнение 60/120, не фактические аудио 50/80. Разделить демонстрации или синхронизировать изображение с реальным темпом.",
+      "decision": "proposed_separate_visual_and_audio"
+    },
+    {
+      "screen": "006.06",
+      "issue": "Явный допуск 006.05 не указан снова в контроле; предложено наследование ±20% доли, максимум 250 мс, с калибровкой.",
+      "decision": "approval_pending"
+    },
+    {
+      "screen": "007.05",
+      "issue": "Обязательность трёх типов не уточняет, достаточно ли наличия или нужен правильный ответ в каждом; два слуховых контура не заданы.",
+      "decision": "propose_at_least_one_correct_each_type_and_author_new_contours"
+    },
+    {
+      "screen": "009.01",
+      "issue": "Относительное удержание примерно вдвое дольше; числовой широкий допуск не утверждён.",
+      "decision": "calibration_pending"
+    },
+    {
+      "screen": "009.07",
+      "issue": "Нужны допуски атаки, физического отпускания и удержания половинной/целой; не придумывать размер 4/4 до 010.",
+      "decision": "calibration_pending"
+    },
+    {
+      "screen": "010.06",
+      "issue": "Точные допуски атак/удержаний, отдельный критерий слухового теста и подсказка первой ноты второго мотива не уточнены; начальная нота зависит от выбранного варианта.",
+      "decision": "approval_pending"
+    },
+    {
+      "screen": "003.06",
+      "issue": "Резерв состоит из двух разных типов мотивов, нельзя выдавать два обычных вместо обычного и перехода Си–До.",
+      "decision": "slot_mapping_proposed"
+    },
+    {
+      "screen": "002.06",
+      "issue": "Три вопроса теории привязаны к широкому навыку white_names, но не являются MIDI-доказательством.",
+      "decision": "split_evidence_modes_before_runtime"
+    },
+    {
+      "screen": "005.02",
+      "issue": "Номера пальцев проверяются только на экране/самостоятельно; MIDI не знает палец.",
+      "decision": "no_midi_finger_credit"
+    }
+  ]
+}

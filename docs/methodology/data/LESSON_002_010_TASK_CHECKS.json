@@ -1,0 +1,19 @@
+{
+  "version": "0.12.0",
+  "environment": "JS tool isolate; static structure and reference checks only",
+  "passed": 12,
+  "checks": [
+    "54 source screens, each with tasks",
+    "unique IDs",
+    "all skill refs resolve",
+    "all source ranges valid",
+    "13/13 extracted note refs used",
+    "23/23 reserves mapped without enabling",
+    "all 17 world skills mapped",
+    "MIDI pitch values 0..127",
+    "no runtime scoring",
+    "no meter required in timed teaching before 010",
+    "003 display without octave digits",
+    "cross-octave ascending reserve slot"
+  ]
+}
