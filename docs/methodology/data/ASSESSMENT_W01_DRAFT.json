@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "0.1.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "skillMapBlob": "af0bd9e69b87bbce803d6ad3297b1db66dcdec6b",
+  "status": "first_world_assessment_mapping_draft",
+  "rows": [
+    {
+      "skill": "keyboard_concept",
+      "lesson": "001",
+      "screen": "001.11",
+      "sourceLines": [
+        287
+      ],
+      "mode": "mixed_quiz",
+      "criterion": "4/5 then correct errors; do not award every concept separately",
+      "dimensions": [
+        "mixed_total"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "find_cde",
+      "lesson": "001",
+      "screen": "001.11",
+      "sourceLines": [
+        287
+      ],
+      "mode": "physical_midi",
+      "criterion": "two distinct C; four-note motive in correct order, no timer",
+      "dimensions": [
+        "pitch_class",
+        "sequence"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "white_names",
+      "lesson": "002",
+      "screen": "002.06",
+      "sourceLines": [
+        327
+      ],
+      "mode": "physical_midi",
+      "criterion": "7/8 first attempt, all seven names represented; separate theory 2/3",
+      "dimensions": [
+        "pitch_class",
+        "theory_separate"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "letter_translation",
+      "lesson": "003",
+      "screen": "003.06",
+      "sourceLines": [
+        359
+      ],
+      "mode": "concept",
+      "criterion": "8/10 cards, RU/EN in both directions, seven names",
+      "dimensions": [
+        "quiz"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "letter_play",
+      "lesson": "003",
+      "screen": "003.06",
+      "sourceLines": [
+        359
+      ],
+      "mode": "physical_midi",
+      "criterion": "two four-note strings, direction B→C; absolute octave not evaluated",
+      "dimensions": [
+        "sequence"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "octave_concept",
+      "lesson": "004",
+      "screen": "004.06",
+      "sourceLines": [
+        391
+      ],
+      "mode": "concept",
+      "criterion": "3/4",
+      "dimensions": [
+        "quiz"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "absolute_pitch",
+      "lesson": "004",
+      "screen": "004.06",
+      "sourceLines": [
+        391
+      ],
+      "mode": "physical_midi",
+      "criterion": "5/5 after corrections; fresh four-note set 4/4",
+      "dimensions": [
+        "exact_pitch"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "five_finger_position",
+      "lesson": "005",
+      "screen": "005.06",
+      "sourceLines": [
+        425
+      ],
+      "mode": "physical_midi",
+      "criterion": "all heights of new six-note sequence in order; no timing",
+      "dimensions": [
+        "sequence"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "comfortable_motion",
+      "lesson": "005",
+      "screen": "005.06",
+      "sourceLines": [
+        425
+      ],
+      "mode": "self_check",
+      "criterion": "free wrist, suggested fingers, no pain; optional self-report",
+      "dimensions": [
+        "self_report"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "pulse_concept",
+      "lesson": "006",
+      "screen": "006.06",
+      "sourceLines": [
+        457
+      ],
+      "mode": "concept",
+      "criterion": "3/3 after teaching",
+      "dimensions": [
+        "quiz"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "pulse_play",
+      "lesson": "006",
+      "screen": "006.06",
+      "sourceLines": [
+        457
+      ],
+      "mode": "physical_midi",
+      "criterion": "4/4 pitches, 4/4 calibrated attacks; 40–60 BPM; no speed gate",
+      "dimensions": [
+        "pitch",
+        "onset"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "staff_positions",
+      "lesson": "007",
+      "screen": "007.05",
+      "sourceLines": [
+        484
+      ],
+      "mode": "concept",
+      "criterion": "8/10 locations, line/space/ledger required; no named notes",
+      "dimensions": [
+        "staff_location"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "treble_cde",
+      "lesson": "008",
+      "screen": "008.06",
+      "sourceLines": [
+        516
+      ],
+      "mode": "mixed_evidence",
+      "criterion": "10 random C4–E4, 8/10 first attempt; write C and D separately",
+      "dimensions": [
+        "reading_response",
+        "notation_entry"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "treble_play",
+      "lesson": "008",
+      "screen": "008.06",
+      "sourceLines": [
+        516
+      ],
+      "mode": "physical_midi",
+      "criterion": "5/5 correct pitch order; no tempo",
+      "dimensions": [
+        "sequence"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "duration_concept",
+      "lesson": "009",
+      "screen": "009.07",
+      "sourceLines": [
+        553
+      ],
+      "mode": "concept",
+      "criterion": "4/5",
+      "dimensions": [
+        "quiz"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "duration_play",
+      "lesson": "009",
+      "screen": "009.07",
+      "sourceLines": [
+        553
+      ],
+      "mode": "physical_midi",
+      "criterion": "all pitches and attacks; half-note hold; whole note one attack four beats",
+      "dimensions": [
+        "pitch",
+        "onset",
+        "hold"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "meter_intro",
+      "lesson": "010",
+      "screen": "010.01",
+      "sourceLines": [
+        562
+      ],
+      "mode": "concept",
+      "criterion": "choose numerator and denominator meanings; h+q+q; no invented numeric threshold",
+      "dimensions": [
+        "quiz",
+        "bar_fill"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "first_reading",
+      "lesson": "010",
+      "screen": "010.06",
+      "sourceLines": [
+        585
+      ],
+      "mode": "physical_midi",
+      "criterion": "six correct pitches, ≥5/6 attacks, two half notes, no extras; no preview audio",
+      "dimensions": [
+        "pitch",
+        "onset",
+        "hold",
+        "extra_notes"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    },
+    {
+      "skill": "echo_sequence",
+      "lesson": "010",
+      "screen": "010.06",
+      "sourceLines": [
+        585
+      ],
+      "mode": "physical_midi",
+      "criterion": "echo with first note provided; new second example; threshold not specified",
+      "dimensions": [
+        "sequence",
+        "listening"
+      ],
+      "implementationStatus": "draft_not_runtime"
+    }
+  ],
+  "notes": [
+    "Source criteria paraphrased; source lines are authoritative.",
+    "Do not implement mixed evidence as a single skill mastery score.",
+    "Numeric criteria missing from source remain unspecified. Reserve variants still need independent equivalence review."
+  ]
+}
