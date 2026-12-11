@@ -50,20 +50,45 @@
         view.movementMethod=android.text.method.LinkMovementMethod.getInstance()
         return view
     }
-    private fun method001Audio(data:org.json.JSONObject,id:String,onEnd:()->Unit={}){
-        val sample=method001Objects(data.getJSONArray("audio")).first{it.getString("id")==id}
+    private fun method001Audio(data:org.json.JSONObject,id:String,
+        onError:()->Unit={android.widget.Toast.makeText(this,"Не удалось воспроизвести пример. Попробуй ещё раз.",android.widget.Toast.LENGTH_SHORT).show()},
+        onEnd:()->Unit={}){
         stopLab()
-        val token=labToken
         val gen=pageGeneration
+        val sample=method001Objects(data.getJSONArray("audio")).firstOrNull{it.getString("id")==id}
+        val events=sample?.let{method001Objects(it.getJSONArray("events"))}.orEmpty()
+        if(events.isEmpty()||events.any{it.optInt("midi",-1) !in 0..127||it.optInt("velocity",-1) !in 1..127||
+                it.optLong("atMs",-1L) !in 0L..60000L||it.optLong("durationMs",-1L) !in 1L..10000L}){
+            onError();return
+        }
+        val playback=ru.keyquest.core.Method001Logic.DemoPlayback(events.size)
+        val token=labToken
         val origin=System.nanoTime()+150_000_000L
         var end=0L
-        for(e in method001Objects(sample.getJSONArray("events"))){
+        for((index,e) in events.withIndex()){
             val from=origin+e.getLong("atMs")*1_000_000L
             val until=from+e.getLong("durationMs")*1_000_000L
             end=maxOf(end,until)
-            at(from,token){val stream=audio.note(e.getInt("midi"));at(until,token){audio.stop(stream)}}
+            at(from,token){
+                if(gen==pageGeneration&&!playback.failed){
+                    val stream=audio.note(e.getInt("midi"),e.getInt("velocity"))
+                    if(!playback.start(index,stream)){
+                        playback.abort()
+                        stopLab()
+                        onError()
+                    }else at(until,token){
+                        audio.stop(stream)
+                        playback.end(index)
+                    }
+                }
+            }
         }
-        at(end+50_000_000L,token){if(gen==pageGeneration)onEnd()}
+        at(end+50_000_000L,token){
+            if(gen==pageGeneration){
+                if(playback.complete)onEnd()
+                else {stopLab();onError()}
+            }
+        }
     }
     private fun method001Task(index:Int){
         val data=method001Data()
@@ -378,7 +403,12 @@
                         if(live()&&!finished&&answers.size==questionIndex&&!answered){
                             heard=false
                             feedback.text="Слушай оба звука до конца."
-                            ensureAudio(c){method001Audio(data,ref){
+                            ensureAudio(c){method001Audio(data,ref,onError={
+                                if(live()&&!finished&&answers.size==questionIndex&&!answered){
+                                    heard=false
+                                    feedback.text="Звуковой пример не воспроизведён. Нажми «Послушать два звука» ещё раз."
+                                }
+                            }){
                                 if(live()&&!finished&&answers.size==questionIndex&&!answered){heard=true;feedback.text="Теперь выбери ответ."}
                             }}
                         }
@@ -395,7 +425,10 @@
                         button(activeContent,"Следующее сравнение",true){if(live()&&!finished&&answers.size==questionIndex+1){stopLab();feedback.text="";ear()}}
                     }
                 }
-                button(activeContent,"Послушать пример: низкий и высокий звук"){ensureAudio(c){method001Audio(data,"pitch_demo")}}
+                add(activeContent,method001Plain("Три примера: меняется высота, затем громкость, затем оба свойства. Обрати внимание на разницу."),4)
+                audioButton("1. Низкий и высокий звук","pitch_demo")
+                audioButton("2. Одна нота: тихо и громко","same_pitch_loudness")
+                audioButton("3. Высокий тихий и низкий громкий","pitch_loudness")
                 button(activeContent,"Начать сравнения",true){stopLab();ear()}
             }
             "001.05-T02"->{
@@ -530,7 +563,12 @@
                         if(!active&&!finished&&live()){
                             heard=false
                             feedback.text="Слушай до конца."
-                            ensureAudio(c){method001Audio(data,"first_light"){
+                            ensureAudio(c){method001Audio(data,"first_light",onError={
+                                if(live()&&!finished&&phase==currentPhase){
+                                    heard=false
+                                    feedback.text="Не удалось воспроизвести мелодию. Прослушай образец заново."
+                                }
+                            }){
                                 if(live()&&!finished&&phase==currentPhase){heard=true;feedback.text="Теперь можно сыграть самостоятельно."}
                             }}
                         }
