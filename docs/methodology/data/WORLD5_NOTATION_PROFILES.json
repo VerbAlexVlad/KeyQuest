@@ -1,0 +1,2656 @@
+{
+  "version": "0.19.0",
+  "sourceBankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "status": "static_notation_candidates_not_renderer",
+  "profiles": [
+    {
+      "id": "042.03-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": "#",
+            "at": 480,
+            "duration": 480,
+            "midi": 61,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "#",
+            "at": 2400,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.04-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": "#",
+            "at": 480,
+            "duration": 480,
+            "midi": 63,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": "#",
+            "at": 2400,
+            "duration": 480,
+            "midi": 68,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.03-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": "b",
+            "at": 480,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": "b",
+            "at": 2400,
+            "duration": 480,
+            "midi": 63,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.04-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": "b",
+            "at": 480,
+            "duration": 480,
+            "midi": 68,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": "b",
+            "at": 2400,
+            "duration": 480,
+            "midi": 61,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.01-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "#",
+            "at": 0,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.02-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "#",
+            "at": 0,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "n",
+            "at": 960,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1440,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": "b",
+            "at": 1920,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": "n",
+            "at": 2880,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 3360,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.03-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "#",
+            "at": 0,
+            "duration": 960,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.03-N002",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": "#",
+            "at": 0,
+            "duration": 960,
+            "midi": 61,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 1920,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.03-N003",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "#",
+            "at": 0,
+            "duration": 1920,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": true
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 66,
+            "tieFromPrevious": true,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "n",
+            "at": 2880,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.04-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": "#",
+            "at": 0,
+            "duration": 480,
+            "midi": 68,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 68,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": "n",
+            "at": 1440,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.04-N002",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": "b",
+            "at": 0,
+            "duration": 480,
+            "midi": 63,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 63,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": "n",
+            "at": 1440,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.03-N001",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "E",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 76,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 5,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 78,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 5,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 79,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.03-N002",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "n",
+            "at": 0,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.04-N001",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 5,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 76,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 5,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 78,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "G",
+            "octave": 5,
+            "sign": null,
+            "at": 3840,
+            "duration": 960,
+            "midi": 79,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 5,
+            "sign": null,
+            "at": 4800,
+            "duration": 480,
+            "midi": 76,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 5280,
+            "duration": 480,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 5760,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 6240,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 6720,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.04-N002",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 66,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 5,
+            "sign": null,
+            "at": 2880,
+            "duration": 480,
+            "midi": 78,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 5,
+            "sign": null,
+            "at": 3360,
+            "duration": 480,
+            "midi": 76,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.02-N001",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.03-N001",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": "n",
+            "at": 480,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1440,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.04-N001",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 3840,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 4320,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 4800,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 5280,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 5760,
+            "duration": 1920,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.04-N002",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.04-N001",
+      "key": "Am",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "E",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 76,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 3840,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 4320,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 4800,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 5280,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 5760,
+            "duration": 1920,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.04-N002",
+      "key": "Am",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.03-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 1440,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.03-N002",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 1440,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.04-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.04-N002",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.04-N003",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.04-N004",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.03-N001",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": "n",
+            "at": 1920,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 5,
+            "sign": null,
+            "at": 3840,
+            "duration": 480,
+            "midi": 78,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 5,
+            "sign": null,
+            "at": 4320,
+            "duration": 480,
+            "midi": 79,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 5,
+            "sign": null,
+            "at": 4800,
+            "duration": 960,
+            "midi": 76,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "D",
+            "octave": 5,
+            "sign": null,
+            "at": 5760,
+            "duration": 480,
+            "midi": 74,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 6240,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 6720,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.03-N002",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": "n",
+            "at": 2400,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 3360,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 3840,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 4320,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 4800,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 5280,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 5760,
+            "duration": 1920,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.04-N001",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 1440,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.04-N002",
+      "key": "F",
+      "keyAlterations": {
+        "B": -1
+      },
+      "bars": [
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 480,
+            "midi": 70,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 1440,
+            "duration": 480,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 2400,
+            "duration": 480,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.04-N003",
+      "key": "C",
+      "keyAlterations": {},
+      "bars": [
+        [
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "E",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 64,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "D",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 62,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "F",
+            "octave": 4,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 65,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "C",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 60,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.04-N004",
+      "key": "G",
+      "keyAlterations": {
+        "F": 1
+      },
+      "bars": [
+        [
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 0,
+            "duration": 480,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "B",
+            "octave": 4,
+            "sign": null,
+            "at": 480,
+            "duration": 480,
+            "midi": 71,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "A",
+            "octave": 4,
+            "sign": null,
+            "at": 960,
+            "duration": 960,
+            "midi": 69,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        [
+          {
+            "letter": "C",
+            "octave": 5,
+            "sign": null,
+            "at": 1920,
+            "duration": 960,
+            "midi": 72,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "letter": "G",
+            "octave": 4,
+            "sign": null,
+            "at": 2880,
+            "duration": 960,
+            "midi": 67,
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ]
+      ],
+      "tieDemoOnly": false,
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Ссылки на навыки — кандидаты на уровне урока, не подтверждённое свидетельство каждого задания.",
+    "Где исходник не задаёт темп/критерии, сохранён явный pending; не вводить автоматический зачёт.",
+    "041A.04: предложено не менее одного правильного направления для каждой из двух белых пар; требуется согласовать, достаточно ли этого.",
+    "046.02: распределение карточек по два раза на ноту предложено, не утверждено.",
+    "050.02: формулировка обязательного покрытия навыков требует точного правила; некоторые ответы перекрываются.",
+    "Контрольные пары и мелодии не подтверждены как независимые, нужны резервы, формы вопросов и слуховые записи.",
+    "045A: установочный фон и ответ ученика нужно разделить доверенным MIDI-адаптером, слуховые критерии проверить.",
+    "048.04: выявлена отсутствующая в PART_GROUPS двухголосная группа; бас A3 выписан отдельно как кандидат, профиль и оценщик пока не связаны.",
+    "Нотные профили проверены по высотам банка, не по реально отрисованной партитуре; лига 044.03 демонстрационная.",
+    "Не реализованы движок случайных знаков, редактор нотной записи, Android и аппаратная калибровка. MIDI не проверяет орфографию или аппликатуру."
+  ]
+}

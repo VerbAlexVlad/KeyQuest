@@ -1,0 +1,3171 @@
+{
+  "version": "0.19.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 12,
+    "screens": 48,
+    "tasks": 94,
+    "noteRefs": 41,
+    "skillCandidates": 26,
+    "notationProfiles": 33,
+    "byLesson": {
+      "041A": 6,
+      "041B": 7,
+      "042": 7,
+      "043": 9,
+      "044": 8,
+      "045A": 9,
+      "045B": 9,
+      "046": 8,
+      "047": 8,
+      "048": 11,
+      "049": 6,
+      "050": 6
+    }
+  },
+  "tasks": [
+    {
+      "id": "041A.01-T01",
+      "screen": "041A.01",
+      "lesson": "041A",
+      "sourceLines": [
+        1308,
+        1312
+      ],
+      "mode": "demo",
+      "skillCandidates": [
+        "S-041A-01",
+        "S-041A-02"
+      ],
+      "criterion": "Один полутон вверх и назад.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61,
+            60
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041A.01-T02",
+      "screen": "041A.01",
+      "lesson": "041A",
+      "sourceLines": [
+        1308,
+        1312
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-041A-01",
+        "S-041A-02"
+      ],
+      "criterion": "Два мотива, после первого без стрелки.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61,
+            60
+          ],
+          [
+            67,
+            68,
+            67
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041A.02-T01",
+      "screen": "041A.02",
+      "lesson": "041A",
+      "sourceLines": [
+        1313,
+        1317
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-041A-01",
+        "S-041A-02"
+      ],
+      "criterion": "Ми–Фа и Си–До: соседние белые.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65,
+            64
+          ],
+          [
+            71,
+            72,
+            71
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041A.02-T02",
+      "screen": "041A.02",
+      "lesson": "041A",
+      "sourceLines": [
+        1313,
+        1317
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-041A-01",
+        "S-041A-02"
+      ],
+      "criterion": "Назвать вторую пару белых без чёрной.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": "B-C",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041A.03-T01",
+      "screen": "041A.03",
+      "lesson": "041A",
+      "sourceLines": [
+        1318,
+        1322
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-041A-01",
+        "S-041A-02"
+      ],
+      "criterion": "Четыре независимые карточки направления.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "pairs": [
+          [
+            62,
+            63
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            68,
+            69
+          ],
+          [
+            72,
+            71
+          ]
+        ],
+        "separate": true,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041A.04-T01",
+      "screen": "041A.04",
+      "lesson": "041A",
+      "sourceLines": [
+        1323,
+        1327
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-041A-01",
+        "S-041A-02"
+      ],
+      "criterion": "8 пар, 7/8, обе группы белых обязательно.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "pairs": [
+          [
+            60,
+            61
+          ],
+          [
+            64,
+            65
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            72,
+            71
+          ],
+          [
+            66,
+            67
+          ],
+          [
+            69,
+            68
+          ],
+          [
+            63,
+            62
+          ]
+        ],
+        "minCorrect": 7,
+        "mandatoryFamilies": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "familyRuleProposal": "at_least_one_each",
+        "shuffle": true,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.01-T01",
+      "screen": "041B.01",
+      "lesson": "041B",
+      "sourceLines": [
+        1332,
+        1336
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "Посчитать два полутона, затем сыграть крайние.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61,
+            62
+          ],
+          [
+            65,
+            66,
+            67
+          ],
+          [
+            64,
+            65
+          ],
+          [
+            60,
+            62
+          ],
+          [
+            65,
+            67
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.01-T02",
+      "screen": "041B.01",
+      "lesson": "041B",
+      "sourceLines": [
+        1332,
+        1336
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "От До до Ре два перехода.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": 2,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.02-T01",
+      "screen": "041B.02",
+      "lesson": "041B",
+      "sourceLines": [
+        1337,
+        1341
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "Сначала промежуточный шаг допустим, затем только края.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "pairs": [
+          [
+            64,
+            66
+          ],
+          [
+            67,
+            65
+          ],
+          [
+            71,
+            73
+          ],
+          [
+            62,
+            60
+          ]
+        ],
+        "phases": [
+          "guided_middle_allowed",
+          "endpoints_only"
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.02-T02",
+      "screen": "041B.02",
+      "lesson": "041B",
+      "sourceLines": [
+        1337,
+        1341
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "Фа–Соль: два полутона.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": 2,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.03-T01",
+      "screen": "041B.03",
+      "lesson": "041B",
+      "sourceLines": [
+        1342,
+        1346
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "13 клавиш, 12 переходов, вверх и вниз.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ],
+          [
+            72,
+            71,
+            70,
+            69,
+            68,
+            67,
+            66,
+            65,
+            64,
+            63,
+            62,
+            61,
+            60
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.03-T02",
+      "screen": "041B.03",
+      "lesson": "041B",
+      "sourceLines": [
+        1342,
+        1346
+      ],
+      "mode": "listening_candidate",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "Различить малые и двойные шаги, 3/4.",
+      "feedback": "Повторить прослушивание без преждевременной визуальной подсказки.",
+      "payload": {
+        "demo": [
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          72
+        ],
+        "count": 4,
+        "minCorrect": 3,
+        "bankPending": true,
+        "audioOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "041B.04-T01",
+      "screen": "041B.04",
+      "lesson": "041B",
+      "sourceLines": [
+        1347,
+        1351
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-041B-01",
+        "S-041B-02"
+      ],
+      "criterion": "8 пар, 7/8 и минимум три верных тоновых задания.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "pairs": [
+          [
+            60,
+            62
+          ],
+          [
+            64,
+            65
+          ],
+          [
+            66,
+            64
+          ],
+          [
+            71,
+            73
+          ],
+          [
+            65,
+            67
+          ],
+          [
+            72,
+            71
+          ],
+          [
+            69,
+            67
+          ],
+          [
+            63,
+            64
+          ]
+        ],
+        "minCorrect": 7,
+        "minToneCorrect": 3,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.01-T01",
+      "screen": "042.01",
+      "lesson": "042",
+      "sourceLines": [
+        1356,
+        1360
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Повышение До, Ре и Фа на полутон.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61,
+            60
+          ],
+          [
+            62,
+            63
+          ],
+          [
+            65,
+            66
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.01-T02",
+      "screen": "042.01",
+      "lesson": "042",
+      "sourceLines": [
+        1356,
+        1360
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Диез повышает на полутон.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": 1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.02-T01",
+      "screen": "042.02",
+      "lesson": "042",
+      "sourceLines": [
+        1361,
+        1365
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Пять чёрных по карточкам.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "cards": [
+          [
+            "C#4",
+            61
+          ],
+          [
+            "D#4",
+            63
+          ],
+          [
+            "F#4",
+            66
+          ],
+          [
+            "G#4",
+            68
+          ],
+          [
+            "A#4",
+            70
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.02-T02",
+      "screen": "042.02",
+      "lesson": "042",
+      "sourceLines": [
+        1361,
+        1365
+      ],
+      "mode": "demo",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Ми-диез и Си-диез на белых клавишах, не контроль.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "cards": [
+          [
+            "E#4",
+            65
+          ],
+          [
+            "B#4",
+            72
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.03-T01",
+      "screen": "042.03",
+      "lesson": "042",
+      "sourceLines": [
+        1366,
+        1370
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Ноты с отдельными диезами, свободно затем 50 BPM.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "bpm": [
+          50,
+          50
+        ],
+        "freeFirst": true,
+        "scoreRefs": [
+          "042.03-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.04-T01",
+      "screen": "042.04",
+      "lesson": "042",
+      "sourceLines": [
+        1371,
+        1375
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Пять диезов, 5/5.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "cards": [
+          [
+            "D#4",
+            63
+          ],
+          [
+            "G#4",
+            68
+          ],
+          [
+            "A#4",
+            70
+          ],
+          [
+            "F#4",
+            66
+          ],
+          [
+            "C#4",
+            61
+          ]
+        ],
+        "shuffle": true,
+        "minCorrect": 5,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "042.04-T02",
+      "screen": "042.04",
+      "lesson": "042",
+      "sourceLines": [
+        1371,
+        1375
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-042-01",
+        "S-042-02"
+      ],
+      "criterion": "Новая мелодия без предварительного образца.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "minAttackRatio": 0.8,
+        "allPitches": true,
+        "noAudioPreview": true,
+        "bpmPending": true,
+        "scoreRefs": [
+          "042.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.01-T01",
+      "screen": "043.01",
+      "lesson": "043",
+      "sourceLines": [
+        1380,
+        1384
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Понижение Ре, Ми, Си.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "pairs": [
+          [
+            62,
+            61
+          ],
+          [
+            64,
+            63
+          ],
+          [
+            71,
+            70
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.01-T02",
+      "screen": "043.01",
+      "lesson": "043",
+      "sourceLines": [
+        1380,
+        1384
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Бемоль понижает на полутон.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": -1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.02-T01",
+      "screen": "043.02",
+      "lesson": "043",
+      "sourceLines": [
+        1385,
+        1389
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Разные написания одной высоты; отдельные атаки.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "cards": [
+          [
+            "C#4",
+            61
+          ],
+          [
+            "Db4",
+            61
+          ],
+          [
+            "F#4",
+            66
+          ],
+          [
+            "Gb4",
+            66
+          ],
+          [
+            "A#4",
+            70
+          ],
+          [
+            "Bb4",
+            70
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.02-T02",
+      "screen": "043.02",
+      "lesson": "043",
+      "sourceLines": [
+        1385,
+        1389
+      ],
+      "mode": "spelling_quiz",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Пониженная Ре пишется D♭, не C♯.",
+      "feedback": "Показать написание отдельно от звучащей высоты, объяснить знак.",
+      "payload": {
+        "answer": "Db",
+        "midiCannotVerify": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.03-T01",
+      "screen": "043.03",
+      "lesson": "043",
+      "sourceLines": [
+        1390,
+        1394
+      ],
+      "mode": "demo",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "До-бемоль и Фа-бемоль на белых.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "cards": [
+          [
+            "Cb4",
+            59
+          ],
+          [
+            "Fb4",
+            64
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.03-T02",
+      "screen": "043.03",
+      "lesson": "043",
+      "sourceLines": [
+        1390,
+        1394
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Нисходящая мелодия с бемолями.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "freeFirst": true,
+        "bpm": [
+          50,
+          50
+        ],
+        "scoreRefs": [
+          "043.03-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.04-T01",
+      "screen": "043.04",
+      "lesson": "043",
+      "sourceLines": [
+        1395,
+        1399
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Пять бемолей, 5/5.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "cards": [
+          [
+            "Db4",
+            61
+          ],
+          [
+            "Eb4",
+            63
+          ],
+          [
+            "Gb4",
+            66
+          ],
+          [
+            "Ab4",
+            68
+          ],
+          [
+            "Bb4",
+            70
+          ]
+        ],
+        "minCorrect": 5,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.04-T02",
+      "screen": "043.04",
+      "lesson": "043",
+      "sourceLines": [
+        1395,
+        1399
+      ],
+      "mode": "spelling_control_candidate",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Четыре орфографических вопроса, 4/4.",
+      "feedback": "Показать написание отдельно от звучащей высоты, объяснить знак.",
+      "payload": {
+        "answers": [
+          "Gb",
+          "F#",
+          "Bb",
+          "C#"
+        ],
+        "minCorrect": 4,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "043.04-T03",
+      "screen": "043.04",
+      "lesson": "043",
+      "sourceLines": [
+        1395,
+        1399
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-043-01",
+        "S-043-02"
+      ],
+      "criterion": "Новый нотный фрагмент.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "bpmPending": true,
+        "criteriaPending": true,
+        "scoreRefs": [
+          "043.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.01-T01",
+      "screen": "044.01",
+      "lesson": "044",
+      "sourceLines": [
+        1404,
+        1408
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Второй Фа повышен без повторного знака.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "notationProfile": "044.01-N001",
+        "bpmPending": true,
+        "scoreRefs": [
+          "044.01-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.01-T02",
+      "screen": "044.01",
+      "lesson": "044",
+      "sourceLines": [
+        1404,
+        1408
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Диез на Фа не изменяет Соль.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.02-T01",
+      "screen": "044.02",
+      "lesson": "044",
+      "sourceLines": [
+        1409,
+        1413
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Отмена диеза и бемоля; знак только при изменении.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "notationProfile": "044.02-N001",
+        "bpmPending": true,
+        "scoreRefs": [
+          "044.02-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.02-T02",
+      "screen": "044.02",
+      "lesson": "044",
+      "sourceLines": [
+        1409,
+        1413
+      ],
+      "mode": "spelling_quiz",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Выбрать бекар.",
+      "feedback": "Показать написание отдельно от звучащей высоты, объяснить знак.",
+      "payload": {
+        "answer": "natural",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.03-T01",
+      "screen": "044.03",
+      "lesson": "044",
+      "sourceLines": [
+        1414,
+        1418
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "После черты случайный знак сбрасывается; другая октава не изменяется.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "bpmPending": true,
+        "scoreRefs": [
+          "044.03-N001",
+          "044.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.03-T02",
+      "screen": "044.03",
+      "lesson": "044",
+      "sourceLines": [
+        1414,
+        1418
+      ],
+      "mode": "demo",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Лига через черту: одна атака F# и шесть долей удержания.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "tiedDemoOnly": true,
+        "scoreRefs": [
+          "044.03-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.04-T01",
+      "screen": "044.04",
+      "lesson": "044",
+      "sourceLines": [
+        1419,
+        1423
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Варианты A/B: точные высоты, ритм отдельно.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "variants": true,
+        "bpmPending": true,
+        "allPitches": true,
+        "scoreRefs": [
+          "044.04-N001",
+          "044.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "044.04-T02",
+      "screen": "044.04",
+      "lesson": "044",
+      "sourceLines": [
+        1419,
+        1423
+      ],
+      "mode": "spelling_control_candidate",
+      "skillCandidates": [
+        "S-044-01",
+        "S-044-02"
+      ],
+      "criterion": "Четыре вопроса, все три правила; точные формы ещё не готовы.",
+      "feedback": "Показать написание отдельно от звучащей высоты, объяснить знак.",
+      "payload": {
+        "count": 4,
+        "requiredRules": [
+          "bar_scope",
+          "octave_scope",
+          "natural_cancel"
+        ],
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.01-T01",
+      "screen": "045A.01",
+      "lesson": "045A",
+      "sourceLines": [
+        1428,
+        1432
+      ],
+      "mode": "listening_practice",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Сравнить открытую и завершённую фразы с тихим C3.",
+      "feedback": "Повторить прослушивание без преждевременной визуальной подсказки.",
+      "payload": {
+        "backgroundNote": 48,
+        "audioFirst": true,
+        "scoreRefs": [
+          "045A.01-N001",
+          "045A.01-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.01-T02",
+      "screen": "045A.01",
+      "lesson": "045A",
+      "sourceLines": [
+        1428,
+        1432
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Закончить первую фразу на До.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "expectedAnswer": [
+          60
+        ],
+        "backgroundNote": 48,
+        "playPromptInternally": true,
+        "free": true,
+        "scoreRefs": [
+          "045A.01-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.02-T01",
+      "screen": "045A.02",
+      "lesson": "045A",
+      "sourceLines": [
+        1433,
+        1437
+      ],
+      "mode": "listening_practice",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Сравнить фразы с опорой G3 и C3.",
+      "feedback": "Повторить прослушивание без преждевременной визуальной подсказки.",
+      "payload": {
+        "backgroundNotes": [
+          55,
+          48
+        ],
+        "audioFirst": true,
+        "scoreRefs": [
+          "045A.02-N001",
+          "045A.02-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.02-T02",
+      "screen": "045A.02",
+      "lesson": "045A",
+      "sourceLines": [
+        1433,
+        1437
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Закончить две фразы на заданной тонике.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "answers": [
+          67,
+          60
+        ],
+        "backgroundNotes": [
+          55,
+          48
+        ],
+        "playPromptInternally": true,
+        "free": true,
+        "scoreRefs": [
+          "045A.02-N003",
+          "045A.02-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.03-T01",
+      "screen": "045A.03",
+      "lesson": "045A",
+      "sourceLines": [
+        1438,
+        1442
+      ],
+      "mode": "listening_practice",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Мажор и минор при одинаковом ритме.",
+      "feedback": "Повторить прослушивание без преждевременной визуальной подсказки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ],
+          [
+            60,
+            62,
+            63,
+            62,
+            60
+          ]
+        ],
+        "audioFirst": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.03-T02",
+      "screen": "045A.03",
+      "lesson": "045A",
+      "sourceLines": [
+        1438,
+        1442
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Соль в названии Соль мажор обозначает тонику.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": "tonic",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.04-T01",
+      "screen": "045A.04",
+      "lesson": "045A",
+      "sourceLines": [
+        1443,
+        1447
+      ],
+      "mode": "listening_midi_control_candidate",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Три установленные опоры, выбрать и сыграть финал.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "prompts": [
+          [
+            60,
+            65,
+            62
+          ],
+          [
+            67,
+            74,
+            69
+          ],
+          [
+            65,
+            69,
+            67
+          ]
+        ],
+        "backgroundNotes": [
+          48,
+          55,
+          53
+        ],
+        "answers": [
+          60,
+          67,
+          65
+        ],
+        "distractors": [
+          62,
+          69,
+          67
+        ],
+        "minCorrect": 3,
+        "answerChannels": [
+          "screen",
+          "midi"
+        ],
+        "playPromptInternally": true,
+        "noScoreD5": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.04-T02",
+      "screen": "045A.04",
+      "lesson": "045A",
+      "sourceLines": [
+        1443,
+        1447
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Два вопроса о терминах.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "count": 2,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045A.04-T03",
+      "screen": "045A.04",
+      "lesson": "045A",
+      "sourceLines": [
+        1443,
+        1447
+      ],
+      "mode": "creative_practice",
+      "skillCandidates": [
+        "S-045A-01",
+        "S-045A-02",
+        "S-045A-03"
+      ],
+      "criterion": "Своя фраза с возвратом к До.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "finalNote": 60,
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.01-T01",
+      "screen": "045B.01",
+      "lesson": "045B",
+      "sourceLines": [
+        1452,
+        1456
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Гамма До мажор вверх и вниз.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            72,
+            71,
+            69,
+            67,
+            65,
+            64,
+            62,
+            60
+          ]
+        ],
+        "free": true,
+        "noFingeringScore": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.02-T01",
+      "screen": "045B.02",
+      "lesson": "045B",
+      "sourceLines": [
+        1457,
+        1461
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Римские ступени I III V I и I V III II I.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67,
+            72
+          ],
+          [
+            60,
+            67,
+            64,
+            62,
+            60
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.02-T02",
+      "screen": "045B.02",
+      "lesson": "045B",
+      "sourceLines": [
+        1457,
+        1461
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "IV — четвёртая ступень, Фа.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": [
+          "IV",
+          65
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.03-T01",
+      "screen": "045B.03",
+      "lesson": "045B",
+      "sourceLines": [
+        1462,
+        1466
+      ],
+      "mode": "construction_practice",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Собрать семь шагов мажора.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.03-T02",
+      "screen": "045B.03",
+      "lesson": "045B",
+      "sourceLines": [
+        1462,
+        1466
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Полутоны Ми–Фа и Си–До, затем гамма.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.04-T01",
+      "screen": "045B.04",
+      "lesson": "045B",
+      "sourceLines": [
+        1467,
+        1471
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Шесть карточек ступеней, 5/6.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "degrees": [
+          2,
+          4,
+          6,
+          7,
+          3,
+          1
+        ],
+        "notes": [
+          62,
+          65,
+          69,
+          71,
+          64,
+          60
+        ],
+        "minCorrect": 5,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.04-T02",
+      "screen": "045B.04",
+      "lesson": "045B",
+      "sourceLines": [
+        1467,
+        1471
+      ],
+      "mode": "construction_control_candidate",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Формула мажора без ошибок.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.04-T03",
+      "screen": "045B.04",
+      "lesson": "045B",
+      "sourceLines": [
+        1467,
+        1471
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Разучить пьесу.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "bpm": [
+          50,
+          60
+        ],
+        "scoreRefs": [
+          "045B.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "045B.04-T04",
+      "screen": "045B.04",
+      "lesson": "045B",
+      "sourceLines": [
+        1467,
+        1471
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-045B-01",
+        "S-045B-02"
+      ],
+      "criterion": "Другой нотный пример.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "bpmPending": true,
+        "criteriaPending": true,
+        "scoreRefs": [
+          "045B.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.01-T01",
+      "screen": "046.01",
+      "lesson": "046",
+      "sourceLines": [
+        1476,
+        1480
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Гамма Соль мажор с F#5, по карте клавиатуры.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            69,
+            71,
+            72,
+            74,
+            76,
+            78,
+            79
+          ],
+          [
+            79,
+            78,
+            76,
+            74,
+            72,
+            71,
+            69,
+            67
+          ]
+        ],
+        "free": true,
+        "noFingeringScore": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.01-T02",
+      "screen": "046.01",
+      "lesson": "046",
+      "sourceLines": [
+        1476,
+        1480
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Обычная Фа нарушает рисунок мажора.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": "step_pattern",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.02-T01",
+      "screen": "046.02",
+      "lesson": "046",
+      "sourceLines": [
+        1481,
+        1485
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Четыре новые высокие ноты, затем перемешанная последовательность.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            74,
+            76,
+            77,
+            79
+          ],
+          [
+            76,
+            74,
+            79,
+            77
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.02-T02",
+      "screen": "046.02",
+      "lesson": "046",
+      "sourceLines": [
+        1481,
+        1485
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "8 карточек, 6/8 перед самостоятельным чтением.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "pool": [
+          74,
+          76,
+          77,
+          79
+        ],
+        "count": 8,
+        "minCorrect": 6,
+        "distributionProposal": "twice_each",
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.03-T01",
+      "screen": "046.03",
+      "lesson": "046",
+      "sourceLines": [
+        1486,
+        1490
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Ключевой F# в двух октавах, бекар и восстановление после черты.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "G",
+        "bpmPending": true,
+        "scoreRefs": [
+          "046.03-N001",
+          "046.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.04-T01",
+      "screen": "046.04",
+      "lesson": "046",
+      "sourceLines": [
+        1491,
+        1495
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Первая пьеса Соль мажор.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "G",
+        "bpmPending": true,
+        "scoreRefs": [
+          "046.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.04-T02",
+      "screen": "046.04",
+      "lesson": "046",
+      "sourceLines": [
+        1491,
+        1495
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Новый пример с ключевым F#.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "G",
+        "bpm": [
+          45,
+          55
+        ],
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "scoreRefs": [
+          "046.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "046.04-T03",
+      "screen": "046.04",
+      "lesson": "046",
+      "sourceLines": [
+        1491,
+        1495
+      ],
+      "mode": "spelling_control_candidate",
+      "skillCandidates": [
+        "S-046-01",
+        "S-046-02"
+      ],
+      "criterion": "Три вопроса о ключевом знаке.",
+      "feedback": "Показать написание отдельно от звучащей высоты, объяснить знак.",
+      "payload": {
+        "count": 3,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.01-T01",
+      "screen": "047.01",
+      "lesson": "047",
+      "sourceLines": [
+        1500,
+        1504
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Фа мажор с Bb, вверх и вниз.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            67,
+            69,
+            70,
+            72,
+            74,
+            76,
+            77
+          ],
+          [
+            77,
+            76,
+            74,
+            72,
+            70,
+            69,
+            67,
+            65
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.01-T02",
+      "screen": "047.01",
+      "lesson": "047",
+      "sourceLines": [
+        1500,
+        1504
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Третий шаг A–Bb — полутон.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": 1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.02-T01",
+      "screen": "047.02",
+      "lesson": "047",
+      "sourceLines": [
+        1505,
+        1509
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Чтение Bb при ключе; низкие B2/B3 не требовать по стану.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "F",
+        "bpmPending": true,
+        "scoreRefs": [
+          "047.02-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.02-T02",
+      "screen": "047.02",
+      "lesson": "047",
+      "sourceLines": [
+        1505,
+        1509
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Ми не меняется от ключевого Bb.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.03-T01",
+      "screen": "047.03",
+      "lesson": "047",
+      "sourceLines": [
+        1510,
+        1514
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Бекар на второй ноте, затем возврат Bb.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "F",
+        "freeFirst": true,
+        "bpm": [
+          50,
+          50
+        ],
+        "scoreRefs": [
+          "047.03-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.04-T01",
+      "screen": "047.04",
+      "lesson": "047",
+      "sourceLines": [
+        1515,
+        1519
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Пьеса в Фа мажоре.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "F",
+        "bpmPending": true,
+        "scoreRefs": [
+          "047.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.04-T02",
+      "screen": "047.04",
+      "lesson": "047",
+      "sourceLines": [
+        1515,
+        1519
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Новый фрагмент в Фа мажоре.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "F",
+        "bpm": [
+          45,
+          55
+        ],
+        "minAttackRatio": 0.8,
+        "allPitches": true,
+        "scoreRefs": [
+          "047.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "047.04-T03",
+      "screen": "047.04",
+      "lesson": "047",
+      "sourceLines": [
+        1515,
+        1519
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-047-01",
+        "S-047-02"
+      ],
+      "criterion": "Назвать ключевой знак и тонику.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answers": [
+          "Bb",
+          "F"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.01-T01",
+      "screen": "048.01",
+      "lesson": "048",
+      "sourceLines": [
+        1524,
+        1528
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Ля минор, затем A C E A.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69
+          ],
+          [
+            69,
+            67,
+            65,
+            64,
+            62,
+            60,
+            59,
+            57
+          ],
+          [
+            57,
+            60,
+            64,
+            69
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.01-T02",
+      "screen": "048.01",
+      "lesson": "048",
+      "sourceLines": [
+        1524,
+        1528
+      ],
+      "mode": "demo",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Послушать с басом A2.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "backgroundNote": 45,
+        "sequence": [
+          57,
+          59,
+          60,
+          62,
+          64,
+          65,
+          67,
+          69
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.02-T01",
+      "screen": "048.02",
+      "lesson": "048",
+      "sourceLines": [
+        1529,
+        1533
+      ],
+      "mode": "construction_practice",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Собрать натуральный минор.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.02-T02",
+      "screen": "048.02",
+      "lesson": "048",
+      "sourceLines": [
+        1529,
+        1533
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Полутоны B3–C4 и E4–F4, затем гамма.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            59,
+            60
+          ],
+          [
+            64,
+            65
+          ],
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.02-T03",
+      "screen": "048.02",
+      "lesson": "048",
+      "sourceLines": [
+        1529,
+        1533
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Второй полутон V–VI.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answer": [
+          5,
+          6
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.03-T01",
+      "screen": "048.03",
+      "lesson": "048",
+      "sourceLines": [
+        1534,
+        1538
+      ],
+      "mode": "listening_practice",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Сравнить C major/C minor и C major/A minor.",
+      "feedback": "Повторить прослушивание без преждевременной визуальной подсказки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ],
+          [
+            60,
+            62,
+            63,
+            62,
+            60
+          ],
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69
+          ]
+        ],
+        "backgroundNotes": [
+          48,
+          48,
+          48,
+          45
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.03-T02",
+      "screen": "048.03",
+      "lesson": "048",
+      "sourceLines": [
+        1534,
+        1538
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "До мажор и ля минор параллельные, до мажор и до минор одноимённые.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answers": [
+          "relative",
+          "parallel_same_tonic"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.04-T01",
+      "screen": "048.04",
+      "lesson": "048",
+      "sourceLines": [
+        1539,
+        1543
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Минорная миниатюра с внутренним басом A3.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "Am",
+        "background": {
+          "note": 57,
+          "atTicks": [
+            0,
+            1920,
+            3840,
+            5760
+          ],
+          "duration": 1920
+        },
+        "phase": "RH_with_internal_LH",
+        "bpmPending": true,
+        "scoreRefs": [
+          "048.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.04-T02",
+      "screen": "048.04",
+      "lesson": "048",
+      "sourceLines": [
+        1539,
+        1543
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Та же миниатюра с басом ученика, отдельный профиль необходим.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "derivedLH": {
+          "note": 57,
+          "atTicks": [
+            0,
+            1920,
+            3840,
+            5760
+          ],
+          "duration": 1920
+        },
+        "phase": "student_both",
+        "polyphonyProfilePending": true,
+        "scoreRefs": [
+          "048.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.04-T03",
+      "screen": "048.04",
+      "lesson": "048",
+      "sourceLines": [
+        1539,
+        1543
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Новая мелодия RH, 50 BPM.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "key": "Am",
+        "bpm": [
+          50,
+          50
+        ],
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "scoreRefs": [
+          "048.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "048.04-T04",
+      "screen": "048.04",
+      "lesson": "048",
+      "sourceLines": [
+        1539,
+        1543
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-048-01",
+        "S-048-02"
+      ],
+      "criterion": "Формула, тоника, параллельная тональность, 3/3.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answers": [
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2
+          ],
+          "A",
+          "C major"
+        ],
+        "minCorrect": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.01-T01",
+      "screen": "049.01",
+      "lesson": "049",
+      "sourceLines": [
+        1548,
+        1552
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-049-01",
+        "S-049-02"
+      ],
+      "criterion": "Одинаковый мотив на До и Соль.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ],
+          [
+            67,
+            69,
+            71,
+            69,
+            67
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.01-T02",
+      "screen": "049.01",
+      "lesson": "049",
+      "sourceLines": [
+        1548,
+        1552
+      ],
+      "mode": "quiz",
+      "skillCandidates": [
+        "S-049-01",
+        "S-049-02"
+      ],
+      "criterion": "Сохраняются интервалы и ритм.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answers": [
+          "intervals",
+          "rhythm"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.02-T01",
+      "screen": "049.02",
+      "lesson": "049",
+      "sourceLines": [
+        1553,
+        1557
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-049-01",
+        "S-049-02"
+      ],
+      "criterion": "Перенос по ступеням в Фа мажор.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            67,
+            69,
+            67,
+            65
+          ],
+          [
+            65,
+            70,
+            69,
+            67,
+            65
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.03-T01",
+      "screen": "049.03",
+      "lesson": "049",
+      "sourceLines": [
+        1558,
+        1562
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-049-01",
+        "S-049-02"
+      ],
+      "criterion": "Сравнить исходник C и перенос +5 в F, с Bb.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "transpose": 5,
+        "bpmPending": true,
+        "scoreRefs": [
+          "049.03-N001",
+          "049.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.04-T01",
+      "screen": "049.04",
+      "lesson": "049",
+      "sourceLines": [
+        1563,
+        1567
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-049-01",
+        "S-049-02"
+      ],
+      "criterion": "Перенос A в G или B в F без готового ответа.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "variantPairs": [
+          {
+            "prompt": "049.04-N001",
+            "answer": "049.04-N002",
+            "semitones": 7
+          },
+          {
+            "prompt": "049.04-N003",
+            "answer": "049.04-N004",
+            "semitones": 5
+          }
+        ],
+        "hideAnswer": true,
+        "minAttackRatio": 0.8,
+        "allPitches": true,
+        "bpmPending": true,
+        "scoreRefs": [
+          "049.04-N001",
+          "049.04-N002",
+          "049.04-N003",
+          "049.04-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "049.04-T02",
+      "screen": "049.04",
+      "lesson": "049",
+      "sourceLines": [
+        1563,
+        1567
+      ],
+      "mode": "spelling_control_candidate",
+      "skillCandidates": [
+        "S-049-01",
+        "S-049-02"
+      ],
+      "criterion": "Объяснить новый ключевой знак.",
+      "feedback": "Показать написание отдельно от звучащей высоты, объяснить знак.",
+      "payload": {
+        "answersByKey": {
+          "G": "F#",
+          "F": "Bb"
+        },
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.01-T01",
+      "screen": "050.01",
+      "lesson": "050",
+      "sourceLines": [
+        1572,
+        1576
+      ],
+      "mode": "midi_practice",
+      "skillCandidates": [
+        "S-050-01",
+        "S-050-02",
+        "S-050-03"
+      ],
+      "criterion": "Разминка четырёх гамм; можно выбрать две.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            65,
+            67,
+            69,
+            70,
+            72,
+            74,
+            76,
+            77
+          ],
+          [
+            67,
+            69,
+            71,
+            72,
+            74,
+            76,
+            78,
+            79
+          ],
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69
+          ]
+        ],
+        "free": true,
+        "noMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.02-T01",
+      "screen": "050.02",
+      "lesson": "050",
+      "sourceLines": [
+        1577,
+        1581
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-050-01",
+        "S-050-02",
+        "S-050-03"
+      ],
+      "criterion": "10 вопросов, 8/10 плюс покрытие обязательных навыков.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "answers": [
+          1,
+          2,
+          1,
+          -1,
+          "cancel",
+          "same_pitch",
+          true,
+          "F",
+          "A",
+          "Bb"
+        ],
+        "minCorrect": 8,
+        "mandatoryCoveragePending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.02-T02",
+      "screen": "050.02",
+      "lesson": "050",
+      "sourceLines": [
+        1577,
+        1581
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-050-01",
+        "S-050-02",
+        "S-050-03"
+      ],
+      "criterion": "Шесть карточек высот, 6/6; написание отдельно.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "cards": [
+          [
+            "F#4",
+            66
+          ],
+          [
+            "Eb4",
+            63
+          ],
+          [
+            "Bb4",
+            70
+          ],
+          [
+            "C#4",
+            61
+          ],
+          [
+            "Ab4",
+            68
+          ],
+          [
+            "D#4",
+            63
+          ]
+        ],
+        "minCorrect": 6,
+        "free": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.03-T01",
+      "screen": "050.03",
+      "lesson": "050",
+      "sourceLines": [
+        1582,
+        1586
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-050-01",
+        "S-050-02",
+        "S-050-03"
+      ],
+      "criterion": "Два новых фрагмента с ключевыми и случайными знаками.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "keys": [
+          "G",
+          "F"
+        ],
+        "variants": true,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "minHoldRatioCorrect": 0.8,
+        "mandatoryCancellationReturn": true,
+        "bpmPending": true,
+        "noAudioPreview": true,
+        "scoreRefs": [
+          "050.03-N001",
+          "050.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.04-T01",
+      "screen": "050.04",
+      "lesson": "050",
+      "sourceLines": [
+        1587,
+        1593
+      ],
+      "mode": "midi_control_candidate",
+      "skillCandidates": [
+        "S-050-01",
+        "S-050-02",
+        "S-050-03"
+      ],
+      "criterion": "Перенос в F или G, ответ скрыт, ритм отдельно.",
+      "feedback": "После попытки показать конкретную неверную клавишу или долю; при контроле не раскрывать ответ до завершения.",
+      "payload": {
+        "variantPairs": [
+          {
+            "prompt": "050.04-N001",
+            "answer": "050.04-N002",
+            "semitones": 5
+          },
+          {
+            "prompt": "050.04-N003",
+            "answer": "050.04-N004",
+            "semitones": 7
+          }
+        ],
+        "hideAnswer": true,
+        "criteriaPending": true,
+        "bpmPending": true,
+        "scoreRefs": [
+          "050.04-N001",
+          "050.04-N002",
+          "050.04-N003",
+          "050.04-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "050.04-T02",
+      "screen": "050.04",
+      "lesson": "050",
+      "sourceLines": [
+        1587,
+        1593
+      ],
+      "mode": "self_check",
+      "skillCandidates": [
+        "S-050-01",
+        "S-050-02",
+        "S-050-03"
+      ],
+      "criterion": "Показать подтверждённые навыки, без компенсации теорией.",
+      "feedback": "Объяснить правило на коротком примере.",
+      "payload": {
+        "noXPOverride": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Ссылки на навыки — кандидаты на уровне урока, не подтверждённое свидетельство каждого задания.",
+    "Где исходник не задаёт темп/критерии, сохранён явный pending; не вводить автоматический зачёт.",
+    "041A.04: предложено не менее одного правильного направления для каждой из двух белых пар; требуется согласовать, достаточно ли этого.",
+    "046.02: распределение карточек по два раза на ноту предложено, не утверждено.",
+    "050.02: формулировка обязательного покрытия навыков требует точного правила; некоторые ответы перекрываются.",
+    "Контрольные пары и мелодии не подтверждены как независимые, нужны резервы, формы вопросов и слуховые записи.",
+    "045A: установочный фон и ответ ученика нужно разделить доверенным MIDI-адаптером, слуховые критерии проверить.",
+    "048.04: выявлена отсутствующая в PART_GROUPS двухголосная группа; бас A3 выписан отдельно как кандидат, профиль и оценщик пока не связаны.",
+    "Нотные профили проверены по высотам банка, не по реально отрисованной партитуре; лига 044.03 демонстрационная.",
+    "Не реализованы движок случайных знаков, редактор нотной записи, Android и аппаратная калибровка. MIDI не проверяет орфографию или аппликатуру."
+  ]
+}

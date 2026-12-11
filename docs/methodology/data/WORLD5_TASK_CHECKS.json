@@ -1,0 +1,1094 @@
+{
+  "version": "0.19.0",
+  "type": "executed static JS checks",
+  "passed": 263,
+  "total": 263,
+  "checks": [
+    {
+      "name": "042.03-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "042.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "043.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.01-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.01-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.01-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.01-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.02-N001 3360 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "044.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N002 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.03-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N002 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "044.03-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N003 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.03-N003 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N003 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "044.03-N003 tie predecessor",
+      "pass": true
+    },
+    {
+      "name": "044.03-N003 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.03-N003 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "044.04-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.03-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 3840 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 4800 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 5280 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 5760 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 6240 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N001 6720 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "046.04-N002 3360 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.02-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.02-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.02-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.02-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.02-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.02-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 3840 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 4320 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 4800 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 5280 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N001 5760 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N002 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "047.04-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 3840 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 4320 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 4800 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 5280 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N001 5760 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N002 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "048.04-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.03-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N002 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N003 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N003 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N003 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N003 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N003 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N003 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N004 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N004 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N004 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N004 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N004 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "049.04-N004 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 bar 2 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 3840 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 4320 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 4800 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 bar 3 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 5760 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 6240 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N001 6720 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 bar 0 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 bar 1 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 3360 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 bar 2 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 3840 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 4320 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 4800 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 5280 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 bar 3 token count",
+      "pass": true
+    },
+    {
+      "name": "050.03-N002 5760 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N001 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N001 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N001 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N001 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N001 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N001 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N002 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N002 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N002 1440 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N002 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N002 2400 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N002 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N003 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N003 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N003 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N003 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N003 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N004 0 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N004 480 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N004 960 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N004 1920 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "050.04-N004 2880 rendered pitch",
+      "pass": true
+    },
+    {
+      "name": "48 screens",
+      "pass": true
+    },
+    {
+      "name": "12 lessons",
+      "pass": true
+    },
+    {
+      "name": "26 skill candidates",
+      "pass": true
+    },
+    {
+      "name": "41 note refs",
+      "pass": true
+    },
+    {
+      "name": "source starts",
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "all disabled",
+      "pass": true
+    },
+    {
+      "name": "major/minor scales",
+      "pass": true
+    },
+    {
+      "name": "049.04-T01 transpose 049.04-N001",
+      "pass": true
+    },
+    {
+      "name": "049.04-T01 transpose 049.04-N003",
+      "pass": true
+    },
+    {
+      "name": "050.04-T01 transpose 050.04-N001",
+      "pass": true
+    },
+    {
+      "name": "050.04-T01 transpose 050.04-N003",
+      "pass": true
+    },
+    {
+      "name": "049.03 guided transpose",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 12,
+    "screens": 48,
+    "tasks": 94,
+    "noteRefs": 41,
+    "skillCandidates": 26,
+    "notationProfiles": 33,
+    "byLesson": {
+      "041A": 6,
+      "041B": 7,
+      "042": 7,
+      "043": 9,
+      "044": 8,
+      "045A": 9,
+      "045B": 9,
+      "046": 8,
+      "047": 8,
+      "048": 11,
+      "049": 6,
+      "050": 6
+    }
+  },
+  "limitations": [
+    "Ссылки на навыки — кандидаты на уровне урока, не подтверждённое свидетельство каждого задания.",
+    "Где исходник не задаёт темп/критерии, сохранён явный pending; не вводить автоматический зачёт.",
+    "041A.04: предложено не менее одного правильного направления для каждой из двух белых пар; требуется согласовать, достаточно ли этого.",
+    "046.02: распределение карточек по два раза на ноту предложено, не утверждено.",
+    "050.02: формулировка обязательного покрытия навыков требует точного правила; некоторые ответы перекрываются.",
+    "Контрольные пары и мелодии не подтверждены как независимые, нужны резервы, формы вопросов и слуховые записи.",
+    "045A: установочный фон и ответ ученика нужно разделить доверенным MIDI-адаптером, слуховые критерии проверить.",
+    "048.04: выявлена отсутствующая в PART_GROUPS двухголосная группа; бас A3 выписан отдельно как кандидат, профиль и оценщик пока не связаны.",
+    "Нотные профили проверены по высотам банка, не по реально отрисованной партитуре; лига 044.03 демонстрационная.",
+    "Не реализованы движок случайных знаков, редактор нотной записи, Android и аппаратная калибровка. MIDI не проверяет орфографию или аппликатуру."
+  ]
+}
