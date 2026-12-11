@@ -96,10 +96,10 @@ def protect(name,required=True):
     if not hits and not required: return
     assert len(hits)==1,(name,len(hits))
     i=hits[0].end()
-    s=s[:i]+'\n        if(!legacyCourseFixture){methodCourseIntro();return}'+s[i:]
+    s=s[:i]+'\n        if(!legacyCourseFixture){methodCourseIntro();return}\n        '+s[i:]
 for name in ("home","studyLesson","guidedStart","legacyGuidedStart","pilotIntro"):
     protect(name)
-for name in ("legacyWorldDetail","beginStudy","reviewRoute","pilotSecondIntro","pilotThirdIntro","pilotFourthIntro","pilotFifthIntro","pilotSixthIntro","pilotSeventhIntro"):
+for name in ("gameHome","legacyLearningHome","legacyWorldDetail","beginStudy","reviewRoute","pilotSecondIntro","pilotThirdIntro","pilotFourthIntro","pilotFifthIntro","pilotSixthIntro","pilotSeventhIntro"):
     protect(name,False)
 p.write_text(s,encoding="utf-8")
 
@@ -175,5 +175,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.19-methodcourse-primary"').replace("versionCode = 162","versionCode = 163"),encoding="utf-8")
-print("4.0.19: new curriculum default; legacy course entry points blocked; explicit historical and new-route tests.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.20-methodcourse-primary"').replace("versionCode = 162","versionCode = 164"),encoding="utf-8")
+print("4.0.20: new curriculum default; legacy course entry points blocked; explicit historical and new-route tests.")
