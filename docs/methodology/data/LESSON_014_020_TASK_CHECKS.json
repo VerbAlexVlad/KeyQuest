@@ -1,0 +1,26 @@
+{
+  "version": "0.15.0",
+  "environment": "JS isolate static source and reference checks only",
+  "passed": 18,
+  "total": 18,
+  "checks": [
+    "43 remaining screens covered",
+    "unique IDs",
+    "all note refs linked 51/51",
+    "all skills resolve",
+    "all 26 skill candidates linked",
+    "no runtime scoring",
+    "014 control attack count",
+    "015 control attack count",
+    "016 control attack count",
+    "incomplete repeat source restored from review",
+    "repeat source not scored directly",
+    "repeat cell 017.02-N001",
+    "repeat cell 017.03-N001",
+    "repeat cell 017.05-N002",
+    "pickup 019C.01-N002",
+    "pickup 019C.02-N001",
+    "pickup 019C.02-N002",
+    "pickup 019C.03-N001"
+  ]
+}
