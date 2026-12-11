@@ -212,7 +212,7 @@
                                 null->"Длительность не удалось надёжно сравнить."
                             }else ""
                             if(after!=null)after(r.passed,holdFeedback)
-                            else if(r.passed)save(if(screen==11)"practice_only" else "practice_ok",r.detail)
+                            else if(r.passed)save(if(id=="001.04-T01")"diagnostic_ok" else if(screen==11)"practice_only" else "practice_ok",r.detail)
                             else feedback.text=r.detail
                         }else{
                             feedback.text="Отпущено клавиш: "+cap.count+" из "+expected
@@ -237,6 +237,9 @@
                 val refs=task.getJSONObject("payload").getJSONArray("quizRefs")
                 val bank=method001Objects(data.getJSONObject("quiz").getJSONArray("practice"))
                 quiz(List(refs.length()){i->bank.first{it.getString("id")==refs.getString(i)}})
+                if(id=="001.03-T01")button(c,"Послушать пример звука"){
+                    if(live()&&!finished)ensureAudio(c){method001Audio(data,"single_note")}
+                }
             }
             "001.03-T02"->midiPractice(3)
             "001.04-T01"->midiPractice(1)
@@ -244,17 +247,39 @@
                 val items=method001Objects(data.getJSONObject("quiz").getJSONArray("ear"))
                 val answers=mutableListOf<Int>()
                 fun ear(){
+                    lessonArtwork?.visibility=View.GONE
+                    lessonExplanation?.visibility=View.GONE
                     activeContent.removeAllViews()
                     if(answers.size==items.size){finishQuiz(items,answers);return}
-                    val q=items[answers.size];val ref=q.getString("audioRef")
+                    val questionIndex=answers.size
+                    val q=items[questionIndex];val ref=q.getString("audioRef")
+                    add(activeContent,method001Plain("Сравнение "+(questionIndex+1)+" из "+items.size,14f),4)
                     add(activeContent,method001Plain(q.getString("prompt")),4)
                     var heard=false
-                    button(activeContent,"Послушать два звука",true){ensureAudio(c){method001Audio(data,ref){heard=true;feedback.text="Теперь выбери ответ."}}}
+                    var answered=false
+                    button(activeContent,"Послушать два звука",true){
+                        if(live()&&!finished&&answers.size==questionIndex&&!answered){
+                            heard=false
+                            feedback.text="Слушай оба звука до конца."
+                            ensureAudio(c){method001Audio(data,ref){
+                                if(live()&&!finished&&answers.size==questionIndex&&!answered){heard=true;feedback.text="Теперь выбери ответ."}
+                            }}
+                        }
+                    }
                     for(i in 0..1)button(activeContent,q.getJSONArray("choices").getString(i)){
-                        if(heard&&live()&&!finished){answers.add(i);ear()}else feedback.text="Сначала дослушай пример."
+                        if(!live()||finished||answered||answers.size!=questionIndex)return@button
+                        if(!heard){feedback.text="Сначала дослушай пример.";return@button}
+                        answered=true
+                        answers.add(i)
+                        val correct=q.getInt("correctIndex")
+                        activeContent.removeAllViews()
+                        add(activeContent,method001Plain(if(i==correct)"Верно!" else "Выше звучал "+q.getJSONArray("choices").getString(correct).lowercase()+" звук."),4)
+                        audioButton("Послушать ещё раз",ref)
+                        button(activeContent,"Следующее сравнение",true){if(live()&&!finished&&answers.size==questionIndex+1){stopLab();feedback.text="";ear()}}
                     }
                 }
-                ear()
+                button(activeContent,"Послушать пример: низкий и высокий звук"){ensureAudio(c){method001Audio(data,"pitch_demo")}}
+                button(activeContent,"Начать сравнения",true){stopLab();ear()}
             }
             "001.05-T02"->{
                 midiPractice(4)
@@ -277,9 +302,34 @@
             }
             "001.06-T02"->midiPractice(7)
             "001.07-T01"->{
-                button(activeContent,"Послушать разные До"){ensureAudio(c){method001Audio(data,"three_c")}}
-                button(activeContent,"Найти три До",true){midiPractice(3)}
-                button(activeContent,"На короткой клавиатуре: две До"){midiPractice(2,1)}
+                fun chooseRange(){
+                    activeContent.removeAllViews()
+                    add(activeContent,method001Plain("Первую До нашли. Теперь посмотри на всю клавиатуру: сколько таких клавиш доступно?"),4)
+                    audioButton("Послушать разные До","three_c")
+                    button(activeContent,"Три или больше",true){
+                        midiPractice(3,after={pass,_->
+                            if(pass)save("practice_ok","Три разные До найдены слева направо.")
+                            else feedback.text="Нужны три разные До по возрастанию."
+                        })
+                        add(activeContent,method001Plain("Сыграй три разные До слева направо."),4)
+                    }
+                    button(activeContent,"Только две"){
+                        midiPractice(2,1,after={pass,_->
+                            if(pass)save("range_limited","Две До найдены. Диапазон указан тобой; полное упражнение на три До не проверено.")
+                            else feedback.text="Нужны две разные До слева направо."
+                        })
+                        add(activeContent,method001Plain("Сыграй две разные До слева направо."),4)
+                    }
+                    button(activeContent,"Только одна"){
+                        save("range_limited","Одна До найдена. По твоему сообщению диапазон ограничен; полное упражнение не проверено.")
+                    }
+                }
+                midiPractice(1,phase=2,after={pass,_->
+                    if(pass){chooseRange();feedback.text="Верно, это До."}
+                    else feedback.text="Найди белую клавишу сразу слева от двух чёрных."
+                })
+                add(activeContent,method001Plain("Сначала найди одну До."),4)
+                audioButton("Послушать разные До","three_c")
             }
             "001.07-T02"->{
                 val items=method001Objects(data.getJSONArray("noteSearchQuestions"));var i=0;var correct=0
@@ -363,10 +413,21 @@
                 }
             }
             "001.12-T01"->{
-                val physical=tasks.filter{it.getString("mode").contains("physical")||it.getString("mode").contains("control")&&it.getString("id")!="001.11-T01"||it.getString("mode")=="rehearsal"}
-                val passed=physical.count{prefs.getString("state_"+it.getString("id"),"") in listOf("practice_ok","practice_only")}
-                val theory=tasks.count{prefs.getString("state_"+it.getString("id"),"")=="correct"}
-                add(activeContent,method001Plain("Проверки вопросов: "+theory+". Успешные пробные упражнения на клавишах: "+passed+" из "+physical.size+". Непроверенные задания не считаются освоенными."),6)
+                lessonArtwork?.visibility=View.GONE
+                fun states(modes:Set<String>)=tasks.filter{it.getString("mode") in modes}.map{prefs.getString("state_"+it.getString("id"),"")?:""}
+                fun section(title:String,values:List<String>,success:Set<String>){
+                    val result=ru.keyquest.core.Method001Logic.tally(values,success)
+                    add(activeContent,method001Plain(title,18f),8)
+                    add(activeContent,method001Plain("Выполнено: "+result.completed+" из "+values.size+". Требуют повторения: "+result.review+". Ограничен диапазон: "+result.limited+". Не проверено: "+result.unchecked,14f),4)
+                }
+                section("Теория и слух",states(setOf("guided_quiz","guided_listening","theory_control_candidate")),setOf("correct"))
+                val practice=states(setOf("physical_practice","rehearsal","retention_control_candidate","independent_control_candidate"))
+                section("Игра на синтезаторе",practice,setOf("practice_ok","practice_only"))
+                if(practice.none{it in setOf("practice_ok","practice_only","range_limited")})add(activeContent,method001Plain("Игра пока не проверена или нет завершённых MIDI-упражнений."),4)
+                section("Подключение MIDI",states(setOf("device_diagnostic")),setOf("diagnostic_ok","practice_ok"))
+                section("Необязательная проба клавиш",states(setOf("optional_physical_practice")),setOf("practice_ok"))
+                section("Самопроверка посадки и пальцев",states(setOf("self_check")),setOf("self_report"))
+                add(activeContent,method001Plain("Это промежуточные результаты. Они не подтверждают освоение курса. Самопроверка и диагностика не заменяют игру на инструменте.",14f),6)
                 button(activeContent,"Сохранить итог"){save("viewed","Итог сохранён отдельно от основного курса.")}
             }
         }
