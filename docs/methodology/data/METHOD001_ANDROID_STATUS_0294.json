@@ -1,0 +1,222 @@
+{
+  "version": "0.29.4",
+  "status": "android_preview_branch_not_merged",
+  "branch": "method001-0294",
+  "sourceCommit": "7279143b5dfa807ffc690cced15a99de9854eb0d",
+  "appVersion": "4.0.15-method001-preview",
+  "versionCode": 159,
+  "summary": {
+    "screens": 12,
+    "taskRoutes": 22,
+    "staticSvgAssets": 12,
+    "audioSamplesInPack": 10,
+    "localKotlinChecksPassed": 32,
+    "localKotlinChecksFailed": 0,
+    "androidSmokeTestsAuthored": 3
+  },
+  "localKotlin": {
+    "compiler": "kotlinc-jvm 1.9.0",
+    "sourceBlob": "66552074efa470db2e7cbf5e0ab0445e20e466b6",
+    "checksBlob": "e55ee3a5586fe6914afcdbff1915d0e9cf85eed9",
+    "verification": "git hash-object matched fetched repository blob for each; compiled with a minimal main harness, executed on JVM; not Android"
+  },
+  "ci": [
+    {
+      "sha": "39e5e4ef5e86565c408f453397fd931426face81",
+      "run": 48777126090,
+      "jobs": [
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Extract source project",
+              "conclusion": "success"
+            },
+            {
+              "name": "Prepare exact notation artwork tools",
+              "conclusion": "success"
+            },
+            {
+              "name": "Apply guided lessons and visual academy overlays",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sha": "a5b3524e00faf2e5e3b92705248f38286d91e59b",
+      "run": 48777472823,
+      "jobs": [
+        {
+          "status": "in_progress",
+          "conclusion": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Extract source project",
+              "conclusion": "success"
+            },
+            {
+              "name": "Prepare exact notation artwork tools",
+              "conclusion": "success"
+            },
+            {
+              "name": "Apply guided lessons and visual academy overlays",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-java@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Use preinstalled Android SDK",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run gradle/actions/setup-gradle@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Configure permanent APK signing",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sha": "7279143b5dfa807ffc690cced15a99de9854eb0d",
+      "run": 48778011007,
+      "jobs": [
+        {
+          "status": "in_progress",
+          "conclusion": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Extract source project",
+              "conclusion": "success"
+            },
+            {
+              "name": "Prepare exact notation artwork tools",
+              "conclusion": "success"
+            },
+            {
+              "name": "Apply guided lessons and visual academy overlays",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-java@v4",
+              "conclusion": "success"
+            },
+            {
+              "name": "Use preinstalled Android SDK",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "First CI stopped at obsolete MIDI routing anchor in apply.py (pilotCompose had been added by v146); corrected in a5b3524.",
+    "Second CI overlay applied successfully; third commit removes duplicate card attachment (card() already attaches itself) and adds Android smoke tests for 22 routes, first screen labels and skipping without MIDI.",
+    "Branch intentionally keeps old pilot route and profile; workflow forces test-only publication. No merge or main APK replacement.",
+    "Reference code port is partial: all 22 tasks have route handlers, but not every original activity, audio sample, hold feedback, range adaptation, accessibility or trust condition fully implemented. Ten audio examples in asset pack; not all wired to separate actions.",
+    "Local progress is preview SharedPreferences only, not backup/restore or full immutable evidence history. All results are practice, no credit. Existing JavaScript reserve journal and full glossary are not ported: conservative ID marks and selected exact glossary terms only.",
+    "Android UI compilation, emulator tests, real MIDI and signed preview artifact must be verified before replacing old course."
+  ],
+  "next": "Check latest CI run 48778011007, fix compile/test errors, verify isolated signed Preview availability, test Android and Casio. Then finish lesson 001 acceptance and start migration of lesson 002. Keep main route unchanged until acceptance."
+}
