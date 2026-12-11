@@ -101,7 +101,18 @@
         if(screen!=11){
             add(c,method001Explanation(s.getString("proposedCopy"),screen,data),6)
             val web=object:android.webkit.WebView(this){
-                override fun onDetachedFromWindow(){super.onDetachedFromWindow();post{destroy()}}
+                private var disposed=false
+                override fun onDetachedFromWindow(){
+                    super.onDetachedFromWindow()
+                    // View.post after detachment may queue work until a future attachment.
+                    android.os.Handler(android.os.Looper.getMainLooper()).post {
+                        if(!isAttachedToWindow&&!disposed){
+                            disposed=true
+                            stopLoading()
+                            destroy()
+                        }
+                    }
+                }
             }
             web.settings.javaScriptEnabled=false
             web.settings.allowFileAccess=false
