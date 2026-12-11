@@ -155,6 +155,113 @@
             }
             render()
         }
+        // Local exposure only. Old versions, other tasks and family matches are not fully known.
+        fun controlCandidate(type:String,show:(org.json.JSONObject)->Unit){
+            val variants=method001Objects(data.getJSONArray("reserves")).filter{it.getString("task")==id&&it.getString("type")==type}
+            val ids=variants.map{it.getString("id")}
+            val seen=ids.filter{prefs.getBoolean("shown_"+it,false)}.toSet()
+            val candidate=ru.keyquest.core.Method001Logic.unseenCandidate(ids,seen)
+            if(variants.isEmpty()){
+                feedback.text="Варианты пока отсутствуют. Проверка недоступна."
+                return
+            }
+            val v=variants.first{it.getString("id")== (candidate?:ids.first())}
+            add(activeContent,method001Plain(if(candidate==null)"Все локальные варианты уже предъявлялись. Можно повторить знакомый материал." else "Вариант ещё не предъявлялся в этой локальной истории. Его независимость не подтверждена."),4)
+            var started=false
+            button(activeContent,if(candidate==null)"Повторить знакомый вариант" else "Начать пробную проверку",true){
+                if(!live()||finished||started)return@button
+                val variantId=v.getString("id")
+                if(!prefs.edit().putBoolean("shown_"+variantId,true).commit()){
+                    feedback.text="Не удалось сохранить историю. Вариант не открыт."
+                    return@button
+                }
+                started=true
+                activeContent.removeAllViews()
+                show(v)
+            }
+        }
+        fun controlTheory(v:org.json.JSONObject){
+            val variantId=v.getString("id")
+            val items=method001Objects(v.getJSONObject("payload").getJSONArray("items"))
+            val expected=items.map{it.getInt("correct")}
+            if(items.size!=5||items.any{it.getInt("correct") !in 0 until it.getJSONArray("choices").length()}){
+                feedback.text="Контрольный набор повреждён.";return
+            }
+            fun persist(phase:String,indices:List<Int>,answers:List<Int>):Boolean{
+                val record=org.json.JSONObject().put("variant",variantId).put("phase",phase).put("credit",false)
+                val entries=org.json.JSONArray()
+                for((position,i) in indices.withIndex()){
+                    val q=items[i]
+                    entries.put(org.json.JSONObject().put("item",q.getString("id")).put("component",q.getString("component"))
+                        .put("answer",answers[position]).put("correct",expected[i]).put("matched",answers[position]==expected[i]))
+                }
+                record.put("answers",entries).put("score",indices.indices.count{answers[it]==expected[indices[it]]})
+                val edit=prefs.edit().putString("control_latest_"+id,record.toString())
+                if(phase=="initial"){
+                    if(!prefs.contains("control_first_"+id))edit.putString("control_first_"+id,record.toString())
+                    if(!prefs.contains("control_first_"+variantId))edit.putString("control_first_"+variantId,record.toString())
+                }
+                if(!edit.commit()){
+                    feedback.text="Не удалось сохранить ответы. Результат не засчитан даже как практика."
+                    return false
+                }
+                return true
+            }
+            fun ask(i:Int,onAnswer:(Int)->Unit){
+                val q=items[i]
+                add(activeContent,method001Plain(q.getString("prompt")),4)
+                val choices=q.getJSONArray("choices")
+                var answered=false
+                for(original in (0 until choices.length()).toList().shuffled())button(activeContent,choices.getString(original)){
+                    if(live()&&!finished&&!answered){answered=true;onAnswer(original)}
+                }
+            }
+            fun explain(indices:List<Int>){
+                for(i in indices){
+                    val q=items[i]
+                    add(activeContent,method001Plain(q.getString("prompt")+"\nПравильный ответ: "+q.getJSONArray("choices").getString(expected[i]),15f),4)
+                }
+            }
+            fun correction(i:Int){
+                activeContent.removeAllViews()
+                feedback.text="Исправь ответ. Это повтор, не новая независимая проверка."
+                ask(i){answer->
+                    if(!persist("correction",listOf(i),listOf(answer)))return@ask
+                    if(answer==expected[i])save("correct","Первый полный результат: 4 из 5 в этом проходе. Ошибка исправлена. Это учебная практика, а не новый независимый результат.")
+                    else{
+                        activeContent.removeAllViews();explain(listOf(i))
+                        button(activeContent,"Исправить ответ",true){if(live()&&!finished)correction(i)}
+                    }
+                }
+            }
+            fun round(fullRetry:Boolean){
+                val answers=mutableListOf<Int>()
+                fun next(){
+                    activeContent.removeAllViews()
+                    if(answers.size<items.size){
+                        add(activeContent,method001Plain((if(fullRetry)"Повтор" else "Первый проход этого набора")+" · вопрос "+(answers.size+1)+" из 5",14f),4)
+                        ask(answers.size){answer->answers.add(answer);next()}
+                        return
+                    }
+                    val result=ru.keyquest.core.Method001Logic.theoryReview(expected,answers,fullRetry)?:return
+                    if(!persist(if(fullRetry)"full_retry" else "initial",items.indices.toList(),answers))return
+                    feedback.text="Верно "+result.correct+" из 5. Первоначальные ответы сохранены отдельно."
+                    when(result.next){
+                        "complete"->save("correct",if(fullRetry)"Повтор: 5 из 5. Учебная практика завершена, независимого зачёта нет." else "5 из 5. Все пять компонентов проверены в пробном режиме; независимого зачёта нет.")
+                        "correct_missed"->{
+                            explain(result.missed)
+                            button(activeContent,"Исправить ответ",true){if(live()&&!finished)correction(result.missed.single())}
+                        }
+                        else->{
+                            explain(result.missed)
+                            button(activeContent,"Повторить все пять вопросов",true){if(live()&&!finished){feedback.text="";round(true)}}
+                        }
+                    }
+                }
+                next()
+            }
+            round(false)
+        }
         fun audioButton(title:String,ref:String)=button(activeContent,title){
             if(!active&&!finished)ensureAudio(c){method001Audio(data,ref)}
         }
@@ -213,7 +320,12 @@
                             }else ""
                             if(after!=null)after(r.passed,holdFeedback)
                             else if(r.passed)save(if(id=="001.04-T01")"diagnostic_ok" else if(screen==11)"practice_only" else "practice_ok",r.detail)
-                            else feedback.text=r.detail
+                            else if(id=="001.11-T03"){
+                                val mismatch=ru.keyquest.core.Method001Logic.firstPhraseMismatch(cap.snapshot(),target)
+                                feedback.text=if(mismatch!=null&&mismatch in target.indices)
+                                    "Первое несовпадение: звук "+(mismatch+1)+". Нужно "+method001Name(target[mismatch])+" в той же группе клавиш. Повтори весь рисунок."
+                                    else r.detail
+                            }else feedback.text=r.detail
                         }else{
                             feedback.text="Отпущено клавиш: "+cap.count+" из "+expected
                             if(practiceKeys!=null){
@@ -392,24 +504,19 @@
                 button(activeContent,"Начать тренировку",true){runPhase()}
             }
             "001.11-T01"->{
-                val variants=method001Objects(data.getJSONArray("reserves")).filter{it.getString("task")==id&&it.getString("type")=="quiz"}
-                val v=variants.firstOrNull{!prefs.getBoolean("shown_"+it.getString("id"),false)}?:variants.first()
-                if(!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit())feedback.text="Не удалось сохранить историю."
-                else{
-                    val items=method001Objects(v.getJSONObject("payload").getJSONArray("items")).map{org.json.JSONObject(it.toString()).put("correctIndex",it.getInt("correct"))}
-                    quiz(items)
-                }
+                controlCandidate("quiz"){v->controlTheory(v)}
             }
             "001.11-T02"->midiPractice(2)
             "001.11-T03"->{
-                val variants=method001Objects(data.getJSONArray("reserves")).filter{it.getString("task")==id}
-                val v=variants.firstOrNull{!prefs.getBoolean("shown_"+it.getString("id"),false)}?:variants.first()
-                if(!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit())feedback.text="Не удалось сохранить историю."
-                else{
+                controlCandidate("sequence"){v->
                     val target=method001Ints(v.getJSONArray("notes"))
-                    midiPractice(4,target=target)
-                    add(activeContent,method001Plain(target.joinToString(" · "){method001Name(it)} ,22f),4)
-                    add(activeContent,method001Plain("Неподсвеченный пример; пока учитываем как тренировку, а не независимый зачёт."),4)
+                    if(target.size!=4||!ru.keyquest.core.Method001Logic.valid(target)){
+                        feedback.text="Вариант повреждён. Практика не проверена."
+                    }else{
+                        midiPractice(4,target=target)
+                        add(activeContent,method001Plain(target.joinToString(" · "){method001Name(it)},22f),4)
+                        add(activeContent,method001Plain("Сыграй четыре звука без подсветки. Это тренировка, не независимый зачёт."),4)
+                    }
                 }
             }
             "001.12-T01"->{
