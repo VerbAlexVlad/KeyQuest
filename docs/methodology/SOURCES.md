@@ -40,6 +40,9 @@
 ## Разделы, изученные для мира 12 (12.0)
 О: с. 4–5 (самостоятельное разучивание, чередование занятий и повторение); Ф1: PDF 37–39, печ. 36–38, §20 (фраза и её границы); Ф2: PDF 33, печ. 220–221, §112 (период и предложения). Дополнительно открыты Hoffman Academy, https://www.hoffmanacademy.com/blog/piano-practice-checklist и https://www.hoffmanacademy.com/blog/piano-performance (посильный материал, небольшие участки, разные виды памяти), Stevens Music Academy, https://music.stevensed.org/resources/effective-piano-practice/ (локальная репетиция и постепенный темп). Первые восемь тактов темы «Ода к радости» в До мажоре сверены с https://daskerel.com/england-secondary/authored/music-secondary/keyboard-fundamentals, раздел Perform the first eight bars. Не копируются чужая современная редакция, нотные изображения или записи; бас и сценарии KeyQuest оригинальные. Перед распространением документировать правовой статус конкретного нотного материала и записи. Педагогическая и аппаратная апробация ещё необходима.
 
+## Аудит этап 1 (13.0)
+Повторно открыты Ф1 PDF 6–10 (печ. 5–9), О с. 8–13, В с. 5–7. Сверены положения нот, октавная нумерация, устройство клавиатуры и последовательность объяснения. Количество страниц сверено по локальным оригиналам. Исправления относятся к собственным сценариям KeyQuest; полной повторной экспертизы всех книг не было.
+
 ## Дополнительные источники, зафиксированные в предыдущих редакциях
 - OpenLearn, Introduction to music theory 2: pitch and notation: https://www.open.edu/openlearn/history-the-arts/introduction-music-theory-2-pitch-and-notation/content-section-1.1
 - MusicTheory.net: https://www.musictheory.net/lessons
