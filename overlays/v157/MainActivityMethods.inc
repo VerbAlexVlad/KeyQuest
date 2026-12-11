@@ -464,8 +464,38 @@
             }
             "001.07-T03"->midiPractice(1)
             "001.08-T01"->{
-                midiPractice(8)
-                add(activeContent,method001Plain("Сначала отдельно Ре и Ми. Затем До–Ре–Ми и Ми–Ре–До."),4)
+                // Two successful guided passes precede one unassisted rehearsal.
+                var passIndex=0
+                fun renderPass(){
+                    val guided=passIndex<2
+                    val currentPass=passIndex
+                    lessonArtwork?.visibility=if(guided)View.VISIBLE else View.GONE
+                    lessonExplanation?.visibility=if(guided)View.VISIBLE else View.GONE
+                    midiPractice(8,after={passed,_->
+                        if(currentPass==passIndex){
+                            if(passed){
+                                passIndex++
+                                if(passIndex==3)save("practice_ok","Два прохода с подсказками и один без подсказок выполнены. Это тренировочный результат.")
+                                else {
+                                    renderPass()
+                                    feedback.text=if(passIndex==2)"Два прохода верны. Теперь попробуй без рисунка и имён нот." else "Первый проход верен. Повтори ещё раз с подсказкой."
+                                }
+                            }else feedback.text=if(guided)"Вспомни пару чёрных клавиш и повтори весь проход." else "Попробуй ещё раз без подсказки. Если трудно, начни тренировку заново."
+                        }
+                    })
+                    add(activeContent,method001Plain(if(guided)"Проход "+(passIndex+1)+" из 3 · с подсказками" else "Проход 3 из 3 · без подсказок",14f),4)
+                    if(guided){
+                        add(activeContent,method001Plain("Сначала отдельно Ре и Ми. Затем До–Ре–Ми и Ми–Ре–До."),4)
+                        audioButton("Послушать движение вверх","cde_up")
+                        audioButton("Послушать движение вниз","cde_down")
+                    }else{
+                        add(activeContent,method001Plain("Повтори весь рисунок по памяти: два отдельных звука, затем три вверх и три обратно."),4)
+                        button(activeContent,"Вернуться к тренировке с подсказками"){
+                            if(live()&&!finished&&!active){stopLab();passIndex=0;feedback.text="";renderPass()}
+                        }
+                    }
+                }
+                renderPass()
             }
             "001.09-T01"->midiPractice(5,hint=true)
             "001.09-T02"->{
