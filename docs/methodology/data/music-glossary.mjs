@@ -29,21 +29,21 @@ export function linkTerms(compiled,text,ctx,annotations=[]){
   explicit.push({start:a.start,end:a.end,termId:t.id,source:"explicit"});
  }
  const normalized=norm(text);
- for(const {t,re} of compiled.aliases){
+ for(const {t,a,re} of compiled.aliases){
   if(!known(compiled,t,ctx))continue;
   for(const m of normalized.matchAll(re)){
    const start=m.index,end=start+m[0].length;
    if(explicit.some(x=>x.start<end&&start<x.end))continue;
-   found.push({start,end,termId:t.id,source:"automatic"});
+   found.push({start,end,termId:t.id,source:"automatic",specificity:a.replace(/\*/g,"").length});
   }
  }
- // If two terms claim the same range, suppress automatic match, not arbitrary resolution.
+ // Prefer the most specific literal alias for an identical span; suppress equally specific conflicting terms.
  const grouped=new Map();
  for(const x of found){const key=x.start+":"+x.end;if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(x);}
- const candidates=[...grouped.values()].filter(g=>new Set(g.map(x=>x.termId)).size===1).map(g=>g[0]).sort((a,b)=>a.start-b.start||b.end-a.end);
+ const candidates=[...grouped.values()].flatMap(g=>{const max=Math.max(...g.map(x=>x.specificity));const best=g.filter(x=>x.specificity===max);return new Set(best.map(x=>x.termId)).size===1?[best[0]]:[];}).sort((a,b)=>a.start-b.start||b.end-a.end);
  const chosen=[...explicit];
  for(const c of candidates)if(!chosen.some(x=>x.start<c.end&&c.start<x.end))chosen.push(c);
- return chosen.sort((a,b)=>a.start-b.start);
+ return chosen.sort((a,b)=>a.start-b.start).map(({specificity,...link})=>link);
 }
 const natural={C:"До",D:"Ре",E:"Ми",F:"Фа",G:"Соль",A:"Ля",B:"Си"};
 export function explainSymbol(compiled,symbol,kind,ctx){
