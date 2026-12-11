@@ -1,0 +1,5066 @@
+{
+  "version": "0.24.1",
+  "sourceProfileBlob": "291eec61562db313523c6d6c7e3ce5acbc707134",
+  "plans": [
+    {
+      "id": "091.4-N001",
+      "taskId": "091.4-T02",
+      "fingerprint": "[\"[[4,4],5760,[[0,480,[64]],[480,480,[67]],[960,480,[65]],[1440,480,[64]],[1920,960,[62]],[3360,480,[67]],[3840,480,[64]],[4320,480,[62]],[4800,960,[60]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "range": [
+        60,
+        67
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 2880,
+          "duration": 480,
+          "part": "solo"
+        }
+      ],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "091.4-N001",
+          "expectedGroups": 9,
+          "minPitch": 8,
+          "minTimed": 8,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [
+            {
+              "at": 2880,
+              "duration": 480
+            }
+          ],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        60
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.4-N002",
+      "taskId": "091.4-T02",
+      "fingerprint": "[\"[[2,4],2880,[[0,240,[65]],[240,240,[67]],[480,480,[69]],[960,480,[70]],[1920,240,[69]],[2160,240,[67]],[2400,480,[65]]]]\"]",
+      "meter": [
+        2,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 960,
+      "totalTicks": 2880,
+      "range": [
+        65,
+        70
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 1440,
+          "duration": 480,
+          "part": "solo"
+        }
+      ],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "091.4-N002",
+          "expectedGroups": 7,
+          "minPitch": 6,
+          "minTimed": 6,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [
+            {
+              "at": 1440,
+              "duration": 480
+            }
+          ],
+          "finalAttack": {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        60
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.4-N001",
+      "taskId": "092.4-T02",
+      "fingerprint": "[\"[[4,4],5760,[[0,240,[64]],[240,240,[65]],[480,480,[67]],[960,960,[64]],[1920,240,[62]],[2160,240,[64]],[2400,480,[65]],[2880,960,[62]],[3840,480,[67]],[4320,480,[64]],[4800,960,[60]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "range": [
+        60,
+        67
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "092.4-N001",
+          "expectedGroups": 11,
+          "minPitch": 10,
+          "minTimed": 9,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        45,
+        60
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.4-N002",
+      "taskId": "092.4-T02",
+      "fingerprint": "[\"[[4,4],5760,[[0,480,[67]],[480,480,[71]],[960,960,[74]],[1920,480,[69]],[2400,480,[72]],[2880,960,[76]],[3840,480,[66]],[4320,480,[67]],[4800,960,[67]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "range": [
+        66,
+        76
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            74
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            76
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.6",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.8",
+          "kind": "pitch"
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch"
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "092.4-N002",
+          "expectedGroups": 9,
+          "minPitch": 8,
+          "minTimed": 8,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            3840
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              67
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        45,
+        60
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.4-N001",
+      "taskId": "093.4-T01",
+      "fingerprint": "[\"[[4,4],7680,[[0,960,[65]],[960,480,[69]],[1440,480,[67]],[1920,480,[64]],[2400,480,[65]],[2880,960,[67]],[3840,960,[62]],[4800,480,[64]],[5280,480,[65]],[5760,1920,[60]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        60,
+        69
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "093.4-N001",
+          "expectedGroups": 10,
+          "minPitch": 9,
+          "minTimed": 8,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        45,
+        60
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.4-N002",
+      "taskId": "093.4-T01",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[67]],[480,480,[64]],[960,960,[62]],[1920,960,[65]],[2880,480,[67]],[3360,480,[69]],[3840,480,[64]],[4320,480,[67]],[4800,960,[65]],[5760,480,[64]],[6240,480,[62]],[6720,960,[60]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        60,
+        69
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "093.4-N002",
+          "expectedGroups": 12,
+          "minPitch": 11,
+          "minTimed": 10,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 6720,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        45,
+        60
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.4-N001",
+      "taskId": "094.4-T02",
+      "fingerprint": "[\"[[4,4],3840,[[0,120,[64]],[120,120,[65]],[240,120,[67]],[360,120,[69]],[480,480,[67]],[960,240,[65]],[1200,240,[64]],[1440,480,[62]],[1920,240,[60]],[2160,480,[62]],[2640,240,[64]],[2880,480,[65]],[3360,480,[67]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "range": [
+        60,
+        69
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 120,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 120,
+          "duration": 120,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 240,
+          "duration": 120,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 360,
+          "duration": 120,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 960,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 2160,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 2640,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.12",
+          "part": "solo",
+          "i": 12,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.0",
+          "kind": "timing",
+          "hold": false
+        },
+        {
+          "id": "solo.1",
+          "kind": "timing",
+          "hold": false
+        },
+        {
+          "id": "solo.2",
+          "kind": "timing",
+          "hold": false
+        },
+        {
+          "id": "solo.3",
+          "kind": "timing",
+          "hold": false
+        },
+        {
+          "id": "solo.9",
+          "kind": "timing",
+          "hold": true
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "094.4-N001",
+          "expectedGroups": 13,
+          "minPitch": 12,
+          "minTimed": 11,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            0,
+            120,
+            240,
+            360,
+            2160
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        50
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.4-N002",
+      "taskId": "094.4-T02",
+      "fingerprint": "[\"[[6,8],2880,[[0,240,[64]],[240,240,[65]],[480,240,[67]],[720,480,[69]],[1200,240,[67]],[1440,720,[65]],[2400,480,[64]]]]\"]",
+      "meter": [
+        6,
+        8
+      ],
+      "pulseTicks": 720,
+      "barTicks": 1440,
+      "totalTicks": 2880,
+      "range": [
+        64,
+        69
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 480,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 720,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 1440,
+          "duration": 720,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 2160,
+          "duration": 240,
+          "part": "solo"
+        }
+      ],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "094.4-N002",
+          "expectedGroups": 7,
+          "minPitch": 6,
+          "minTimed": 6,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [
+            {
+              "at": 2160,
+              "duration": 240
+            }
+          ],
+          "finalAttack": {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        35,
+        45
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.4-N001",
+      "taskId": "095A.4-T02",
+      "fingerprint": "[\"[[4,4],3840,[[0,960,[65,69,72]],[960,960,[64,67,72]],[1920,960,[62,65,69]],[2880,960,[60,64,67]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "range": [
+        60,
+        72
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            65,
+            69,
+            72
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64,
+            67,
+            72
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            62,
+            65,
+            69
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60,
+            64,
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "notes": [
+            64,
+            72
+          ]
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "095A.4-N001",
+          "expectedGroups": 4,
+          "minPitch": 4,
+          "minTimed": 3,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              60,
+              64,
+              67
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": false,
+      "knownMaterial": true,
+      "bpmRange": [
+        40,
+        50
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.4-N002",
+      "taskId": "095A.4-T02",
+      "fingerprint": "[\"[[4,4],3840,[[0,960,[67,71,74]],[960,960,[66,69,74]],[1920,960,[64,67,71]],[2880,960,[67,71,74]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "range": [
+        64,
+        74
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            67,
+            71,
+            74
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            66,
+            69,
+            74
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            64,
+            67,
+            71
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67,
+            71,
+            74
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "notes": [
+            66
+          ]
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "095A.4-N002",
+          "expectedGroups": 4,
+          "minPitch": 4,
+          "minTimed": 3,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              67,
+              71,
+              74
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": false,
+      "knownMaterial": true,
+      "bpmRange": [
+        40,
+        50
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.4-T01",
+      "taskId": "095B.4-T02",
+      "fingerprint": "[\"[[4,4],5760,[[0,1920,[48]],[1920,960,[53]],[2880,960,[48]],[3840,960,[55]],[4800,960,[48]]]]\",\"[[4,4],5760,[[0,480,[64]],[480,480,[67]],[960,960,[64]],[1920,480,[65]],[2400,480,[69]],[2880,960,[65]],[3840,480,[67]],[4320,480,[64]],[4800,960,[60]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "range": [
+        48,
+        69
+      ],
+      "groups": [
+        {
+          "id": "LH.0",
+          "part": "LH",
+          "i": 0,
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.0",
+          "part": "RH",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "RH.1",
+          "part": "RH",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.2",
+          "part": "RH",
+          "i": 2,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "LH.1",
+          "part": "LH",
+          "i": 1,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "id": "RH.3",
+          "part": "RH",
+          "i": 3,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "RH.4",
+          "part": "RH",
+          "i": 4,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "LH.2",
+          "part": "LH",
+          "i": 2,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.5",
+          "part": "RH",
+          "i": 5,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "LH.3",
+          "part": "LH",
+          "i": 3,
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "id": "RH.6",
+          "part": "RH",
+          "i": 6,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.7",
+          "part": "RH",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "LH.4",
+          "part": "LH",
+          "i": 4,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.8",
+          "part": "RH",
+          "i": 8,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "RH": {
+          "ref": "095B.4-N001",
+          "expectedGroups": 9,
+          "minPitch": 8,
+          "minTimed": 8,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        },
+        "LH": {
+          "ref": "095B.4-N002",
+          "expectedGroups": 5,
+          "minPitch": 5,
+          "minTimed": 4,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              48
+            ]
+          }
+        }
+      },
+      "pairTicks": [
+        0,
+        1920,
+        2880,
+        3840,
+        4800
+      ],
+      "syncMandatory": true,
+      "holdsMandatory": true,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.4-T02",
+      "taskId": "095B.4-T02",
+      "fingerprint": "[\"[[3,4],4320,[[0,1440,[55]],[1440,960,[50]],[2400,480,[55]],[2880,1440,[55]]]]\",\"[[3,4],4320,[[0,480,[67]],[480,480,[71]],[960,480,[69]],[1440,480,[66]],[1920,960,[67]],[2880,1440,[67]]]]\"]",
+      "meter": [
+        3,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1440,
+      "totalTicks": 4320,
+      "range": [
+        50,
+        71
+      ],
+      "groups": [
+        {
+          "id": "LH.0",
+          "part": "LH",
+          "i": 0,
+          "at": 0,
+          "duration": 1440,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "id": "RH.0",
+          "part": "RH",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.1",
+          "part": "RH",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "RH.2",
+          "part": "RH",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "LH.1",
+          "part": "LH",
+          "i": 1,
+          "at": 1440,
+          "duration": 960,
+          "midi": [
+            50
+          ]
+        },
+        {
+          "id": "RH.3",
+          "part": "RH",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "RH.4",
+          "part": "RH",
+          "i": 4,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "LH.2",
+          "part": "LH",
+          "i": 2,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "id": "LH.3",
+          "part": "LH",
+          "i": 3,
+          "at": 2880,
+          "duration": 1440,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "id": "RH.5",
+          "part": "RH",
+          "i": 5,
+          "at": 2880,
+          "duration": 1440,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "RH": {
+          "ref": "095B.4-N003",
+          "expectedGroups": 6,
+          "minPitch": 6,
+          "minTimed": 5,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 1440,
+            "midi": [
+              67
+            ]
+          }
+        },
+        "LH": {
+          "ref": "095B.4-N004",
+          "expectedGroups": 4,
+          "minPitch": 4,
+          "minTimed": 4,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 1440,
+            "midi": [
+              55
+            ]
+          }
+        }
+      },
+      "pairTicks": [
+        0,
+        1440,
+        2880
+      ],
+      "syncMandatory": true,
+      "holdsMandatory": true,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096A.4-N001",
+      "taskId": "096A.4-T02",
+      "fingerprint": "[\"[[4,4],5760,[[0,480,[81]],[480,480,[79]],[960,960,[77]],[1920,480,[83]],[2400,480,[84]],[2880,960,[81]],[3840,480,[79]],[4320,480,[81]],[4800,960,[77]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "range": [
+        77,
+        84
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            81
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            79
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            77
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            83
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            84
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            81
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            79
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            81
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            77
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.4",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "096A.4-N001",
+          "expectedGroups": 9,
+          "minPitch": 8,
+          "minTimed": 8,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            2400
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              77
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.4-N001",
+      "taskId": "096B.4-T02",
+      "fingerprint": "[\"[[4,4],5760,[[0,480,[43]],[480,480,[40]],[960,960,[41]],[1920,480,[45]],[2400,480,[47]],[2880,960,[43]],[3840,480,[41]],[4320,480,[40]],[4800,960,[43]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "range": [
+        40,
+        47
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            43
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            40
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            41
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            45
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            47
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            43
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            41
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            40
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            43
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [],
+      "partRules": {
+        "solo": {
+          "ref": "096B.4-N001",
+          "expectedGroups": 9,
+          "minPitch": 8,
+          "minTimed": 8,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 4800,
+            "duration": 960,
+            "midi": [
+              43
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.4-N001",
+      "taskId": "098A.4-T02",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[69]],[480,480,[66]],[960,480,[64]],[1440,480,[62]],[1920,480,[67]],[2400,480,[69]],[2880,960,[71]],[3840,480,[73]],[4320,480,[71]],[4800,480,[69]],[5280,480,[66]],[5760,1920,[62]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        62,
+        73
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            73
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.10",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "098A.4-N001",
+          "expectedGroups": 12,
+          "minPitch": 11,
+          "minTimed": 10,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            480,
+            3840,
+            5280
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              62
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.4-N002",
+      "taskId": "098A.4-T02",
+      "fingerprint": "[\"[[3,4],4320,[[0,480,[62]],[480,480,[66]],[960,480,[64]],[1440,480,[69]],[1920,480,[71]],[2400,480,[73]],[2880,1440,[74]]]]\"]",
+      "meter": [
+        3,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1440,
+      "totalTicks": 4320,
+      "range": [
+        62,
+        74
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            73
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 1440,
+          "midi": [
+            74
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.5",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "098A.4-N002",
+          "expectedGroups": 7,
+          "minPitch": 6,
+          "minTimed": 6,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            480,
+            2400
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 1440,
+            "midi": [
+              74
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.4-N001",
+      "taskId": "098B.4-T02",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[65]],[480,480,[63]],[960,480,[62]],[1440,480,[60]],[1920,960,[58]],[2880,480,[62]],[3360,480,[65]],[3840,480,[63]],[4320,480,[62]],[4800,480,[60]],[5280,480,[58]],[5760,1920,[58]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        58,
+        65
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            58
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            58
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            58
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.4",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.10",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.11",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "098B.4-N001",
+          "expectedGroups": 12,
+          "minPitch": 11,
+          "minTimed": 10,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            480,
+            1920,
+            3840,
+            5280,
+            5760
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              58
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.4-N002",
+      "taskId": "098B.4-T02",
+      "fingerprint": "[\"[[3,4],4320,[[0,480,[70]],[480,480,[69]],[960,480,[67]],[1440,480,[65]],[1920,480,[63]],[2400,480,[62]],[2880,1440,[58]]]]\"]",
+      "meter": [
+        3,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1440,
+      "totalTicks": 4320,
+      "range": [
+        58,
+        70
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 1440,
+          "midi": [
+            58
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.0",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.4",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.6",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "098B.4-N002",
+          "expectedGroups": 7,
+          "minPitch": 6,
+          "minTimed": 6,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            0,
+            1920,
+            2880
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 1440,
+            "midi": [
+              58
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.4-N001",
+      "taskId": "099A.4-T02",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[64]],[480,480,[65]],[960,480,[68]],[1440,480,[69]],[1920,480,[72]],[2400,480,[71]],[2880,960,[69]],[3840,480,[67]],[4320,480,[65]],[4800,480,[64]],[5280,480,[62]],[5760,480,[64]],[6240,480,[68]],[6720,960,[69]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        62,
+        72
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.12",
+          "part": "solo",
+          "i": 12,
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.13",
+          "part": "solo",
+          "i": 13,
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.2",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.12",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "099A.4-N001",
+          "expectedGroups": 14,
+          "minPitch": 12,
+          "minTimed": 12,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            960,
+            3840,
+            6240
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 6720,
+            "duration": 960,
+            "midi": [
+              69
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.4-N002",
+      "taskId": "099A.4-T02",
+      "fingerprint": "[\"[[3,4],4320,[[0,480,[69]],[480,480,[72]],[960,480,[71]],[1440,480,[64]],[1920,480,[68]],[2400,480,[69]],[2880,1440,[69]]]]\"]",
+      "meter": [
+        3,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1440,
+      "totalTicks": 4320,
+      "range": [
+        64,
+        72
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 1440,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.4",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "099A.4-N002",
+          "expectedGroups": 7,
+          "minPitch": 6,
+          "minTimed": 6,
+          "maxExtra": 0,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            1920
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 1440,
+            "midi": [
+              69
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.4-N001",
+      "taskId": "099B.4-T02",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[64]],[480,480,[66]],[960,480,[68]],[1440,480,[69]],[1920,480,[69]],[2400,480,[68]],[2880,480,[66]],[3360,480,[64]],[3840,480,[65]],[4320,480,[67]],[4800,480,[64]],[5280,480,[69]],[5760,1920,[69]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        64,
+        69
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.12",
+          "part": "solo",
+          "i": 12,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.2",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.5",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.6",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.8",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.9",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "099B.4-N001",
+          "expectedGroups": 13,
+          "minPitch": 12,
+          "minTimed": 11,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            480,
+            960,
+            2400,
+            2880,
+            3840,
+            4320
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              69
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": null,
+      "tempoPending": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.4-N002",
+      "taskId": "099B.4-T02",
+      "fingerprint": "[\"[[3,4],5760,[[0,480,[66]],[480,480,[68]],[960,480,[69]],[1440,480,[72]],[1920,480,[71]],[2400,480,[69]],[2880,480,[67]],[3360,480,[65]],[3840,480,[64]],[4320,1440,[69]]]]\"]",
+      "meter": [
+        3,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1440,
+      "totalTicks": 5760,
+      "range": [
+        64,
+        72
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4320,
+          "duration": 1440,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.0",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.6",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "099B.4-N002",
+          "expectedGroups": 10,
+          "minPitch": 9,
+          "minTimed": 8,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            0,
+            480,
+            2880,
+            3360
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 4320,
+            "duration": 1440,
+            "midi": [
+              69
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": null,
+      "tempoPending": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.2-N001",
+      "taskId": "100.2-T02",
+      "fingerprint": "[\"[[4,4],7680,[[0,240,[62]],[240,240,[64]],[480,480,[66]],[960,960,[69]],[1920,480,[67]],[2400,240,[66]],[2640,240,[64]],[2880,480,[62]],[3840,480,[73]],[4320,480,[71]],[4800,480,[69]],[5280,480,[66]],[5760,1920,[62]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        62,
+        73
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 240,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2640,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            73
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.12",
+          "part": "solo",
+          "i": 12,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 3360,
+          "duration": 480,
+          "part": "solo"
+        }
+      ],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.2",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.5",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.8",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.11",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "100.2-N001",
+          "expectedGroups": 13,
+          "minPitch": 12,
+          "minTimed": 11,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            480,
+            2400,
+            3840,
+            5280
+          ],
+          "rests": [
+            {
+              "at": 3360,
+              "duration": 480
+            }
+          ],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              62
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.2-N002",
+      "taskId": "100.2-T02",
+      "fingerprint": "[\"[[4,4],7680,[[0,240,[58]],[240,240,[60]],[480,480,[62]],[960,960,[65]],[1920,480,[63]],[2400,240,[62]],[2640,240,[60]],[2880,480,[58]],[3840,480,[69]],[4320,480,[67]],[4800,480,[65]],[5280,480,[63]],[5760,1920,[58]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        58,
+        69
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            58
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2640,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            58
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "id": "solo.12",
+          "part": "solo",
+          "i": 12,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            58
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 3360,
+          "duration": 480,
+          "part": "solo"
+        }
+      ],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.0",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.4",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.11",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.12",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "100.2-N002",
+          "expectedGroups": 13,
+          "minPitch": 12,
+          "minTimed": 11,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            0,
+            1920,
+            2880,
+            5280,
+            5760
+          ],
+          "rests": [
+            {
+              "at": 3360,
+              "duration": 480
+            }
+          ],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              58
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.3-T01",
+      "taskId": "100.3-T01",
+      "fingerprint": "[\"[[4,4],7680,[[0,1920,[48]],[1920,960,[53]],[2880,960,[55]],[3840,960,[48]],[4800,960,[55]],[5760,1920,[48]]]]\",\"[[4,4],7680,[[0,480,[64]],[480,480,[67]],[960,480,[69]],[1440,480,[67]],[1920,960,[65]],[2880,480,[64]],[3360,480,[62]],[3840,480,[60]],[4320,480,[64]],[4800,960,[67]],[5760,1920,[72]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        48,
+        72
+      ],
+      "groups": [
+        {
+          "id": "LH.0",
+          "part": "LH",
+          "i": 0,
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.0",
+          "part": "RH",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "RH.1",
+          "part": "RH",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.2",
+          "part": "RH",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "RH.3",
+          "part": "RH",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "LH.1",
+          "part": "LH",
+          "i": 1,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "id": "RH.4",
+          "part": "RH",
+          "i": 4,
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "LH.2",
+          "part": "LH",
+          "i": 2,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "id": "RH.5",
+          "part": "RH",
+          "i": 5,
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "RH.6",
+          "part": "RH",
+          "i": 6,
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "LH.3",
+          "part": "LH",
+          "i": 3,
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.7",
+          "part": "RH",
+          "i": 7,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "id": "RH.8",
+          "part": "RH",
+          "i": 8,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "LH.4",
+          "part": "LH",
+          "i": 4,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "id": "RH.9",
+          "part": "RH",
+          "i": 9,
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "LH.5",
+          "part": "LH",
+          "i": 5,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.10",
+          "part": "RH",
+          "i": 10,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "RH.10",
+          "kind": "hold"
+        },
+        {
+          "id": "LH.5",
+          "kind": "hold"
+        }
+      ],
+      "partRules": {
+        "RH": {
+          "ref": "100.3-N001",
+          "expectedGroups": 11,
+          "minPitch": 10,
+          "minTimed": 9,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              72
+            ]
+          }
+        },
+        "LH": {
+          "ref": "100.3-N002",
+          "expectedGroups": 6,
+          "minPitch": 6,
+          "minTimed": 5,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              48
+            ]
+          }
+        }
+      },
+      "pairTicks": [
+        0,
+        1920,
+        2880,
+        3840,
+        4800,
+        5760
+      ],
+      "syncMandatory": true,
+      "holdsMandatory": true,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.3-T02",
+      "taskId": "100.3-T01",
+      "fingerprint": "[\"[[3,4],5760,[[0,1440,[53]],[1440,1440,[46]],[2880,960,[48]],[3840,480,[53]],[4320,1440,[53]]]]\",\"[[3,4],5760,[[0,480,[69]],[480,480,[67]],[960,480,[65]],[1440,480,[70]],[1920,480,[69]],[2400,480,[67]],[2880,1440,[65]],[4320,480,[69]],[4800,480,[67]],[5280,480,[65]]]]\"]",
+      "meter": [
+        3,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1440,
+      "totalTicks": 5760,
+      "range": [
+        46,
+        70
+      ],
+      "groups": [
+        {
+          "id": "LH.0",
+          "part": "LH",
+          "i": 0,
+          "at": 0,
+          "duration": 1440,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "id": "RH.0",
+          "part": "RH",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "RH.1",
+          "part": "RH",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.2",
+          "part": "RH",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "LH.1",
+          "part": "LH",
+          "i": 1,
+          "at": 1440,
+          "duration": 1440,
+          "midi": [
+            46
+          ]
+        },
+        {
+          "id": "RH.3",
+          "part": "RH",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "id": "RH.4",
+          "part": "RH",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "RH.5",
+          "part": "RH",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "LH.2",
+          "part": "LH",
+          "i": 2,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.6",
+          "part": "RH",
+          "i": 6,
+          "at": 2880,
+          "duration": 1440,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "LH.3",
+          "part": "LH",
+          "i": 3,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "id": "LH.4",
+          "part": "LH",
+          "i": 4,
+          "at": 4320,
+          "duration": 1440,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "id": "RH.7",
+          "part": "RH",
+          "i": 7,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "RH.8",
+          "part": "RH",
+          "i": 8,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.9",
+          "part": "RH",
+          "i": 9,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "RH.9",
+          "kind": "hold"
+        },
+        {
+          "id": "LH.4",
+          "kind": "hold"
+        }
+      ],
+      "partRules": {
+        "RH": {
+          "ref": "100.3-N003",
+          "expectedGroups": 10,
+          "minPitch": 9,
+          "minTimed": 8,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          }
+        },
+        "LH": {
+          "ref": "100.3-N004",
+          "expectedGroups": 5,
+          "minPitch": 5,
+          "minTimed": 4,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 4320,
+            "duration": 1440,
+            "midi": [
+              53
+            ]
+          }
+        }
+      },
+      "pairTicks": [
+        0,
+        1440,
+        2880,
+        4320
+      ],
+      "syncMandatory": true,
+      "holdsMandatory": true,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.3-T03",
+      "taskId": "100.3-T02",
+      "fingerprint": "[\"[[4,4],3840,[[0,480,[65]],[480,480,[64]],[960,960,[62]],[1920,480,[64]],[2400,480,[67]],[2880,960,[60]]]]\",\"[[4,4],3840,[[0,960,[53]],[1920,1920,[48]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "range": [
+        48,
+        67
+      ],
+      "groups": [
+        {
+          "id": "LH.0",
+          "part": "LH",
+          "i": 0,
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "id": "RH.0",
+          "part": "RH",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "RH.1",
+          "part": "RH",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "RH.2",
+          "part": "RH",
+          "i": 2,
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "id": "LH.1",
+          "part": "LH",
+          "i": 1,
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "id": "RH.3",
+          "part": "RH",
+          "i": 3,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "RH.4",
+          "part": "RH",
+          "i": 4,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "RH.5",
+          "part": "RH",
+          "i": 5,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 960,
+          "duration": 960,
+          "part": "LH"
+        }
+      ],
+      "ties": [],
+      "critical": [
+        {
+          "id": "LH.1",
+          "kind": "hold"
+        }
+      ],
+      "partRules": {
+        "RH": {
+          "ref": "100.3-N005",
+          "expectedGroups": 6,
+          "minPitch": 6,
+          "minTimed": 5,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [],
+          "finalAttack": {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        },
+        "LH": {
+          "ref": "100.3-N006",
+          "expectedGroups": 2,
+          "minPitch": 2,
+          "minTimed": 2,
+          "maxExtra": 0,
+          "shortExceptionPending": true,
+          "criticalTicks": [],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            }
+          ],
+          "finalAttack": {
+            "at": 1920,
+            "duration": 1920,
+            "midi": [
+              48
+            ]
+          }
+        }
+      },
+      "pairTicks": [
+        0,
+        1920
+      ],
+      "syncMandatory": true,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.4-N001",
+      "taskId": "100.4-T03",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[64]],[480,480,[66]],[960,480,[68]],[1440,480,[69]],[1920,480,[72]],[2400,480,[71]],[2880,960,[69]],[3840,480,[67]],[4320,480,[65]],[4800,480,[64]],[5280,480,[68]],[5760,1920,[69]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        64,
+        72
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.1",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.2",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.7",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.8",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.10",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "100.4-N001",
+          "expectedGroups": 12,
+          "minPitch": 11,
+          "minTimed": 10,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            480,
+            960,
+            3840,
+            4320,
+            5280
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              69
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.4-N002",
+      "taskId": "100.4-T03",
+      "fingerprint": "[\"[[4,4],7680,[[0,480,[69]],[480,480,[72]],[960,480,[71]],[1440,480,[69]],[1920,480,[67]],[2400,480,[65]],[2880,960,[64]],[3840,480,[64]],[4320,480,[66]],[4800,480,[68]],[5280,480,[69]],[5760,1920,[69]]]]\"]",
+      "meter": [
+        4,
+        4
+      ],
+      "pulseTicks": 480,
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "range": [
+        64,
+        72
+      ],
+      "groups": [
+        {
+          "id": "solo.0",
+          "part": "solo",
+          "i": 0,
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.1",
+          "part": "solo",
+          "i": 1,
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "id": "solo.2",
+          "part": "solo",
+          "i": 2,
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "id": "solo.3",
+          "part": "solo",
+          "i": 3,
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.4",
+          "part": "solo",
+          "i": 4,
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "id": "solo.5",
+          "part": "solo",
+          "i": 5,
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "id": "solo.6",
+          "part": "solo",
+          "i": 6,
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.7",
+          "part": "solo",
+          "i": 7,
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "id": "solo.8",
+          "part": "solo",
+          "i": 8,
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "id": "solo.9",
+          "part": "solo",
+          "i": 9,
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "id": "solo.10",
+          "part": "solo",
+          "i": 10,
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "id": "solo.11",
+          "part": "solo",
+          "i": 11,
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "critical": [
+        {
+          "id": "solo.4",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.5",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.8",
+          "kind": "pitch",
+          "hold": false
+        },
+        {
+          "id": "solo.9",
+          "kind": "pitch",
+          "hold": false
+        }
+      ],
+      "partRules": {
+        "solo": {
+          "ref": "100.4-N002",
+          "expectedGroups": 12,
+          "minPitch": 11,
+          "minTimed": 10,
+          "maxExtra": 1,
+          "shortExceptionPending": false,
+          "criticalTicks": [
+            1920,
+            2400,
+            4320,
+            4800
+          ],
+          "rests": [],
+          "finalAttack": {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              69
+            ]
+          }
+        }
+      },
+      "pairTicks": [],
+      "syncMandatory": false,
+      "holdsMandatory": false,
+      "firstReadingCandidate": true,
+      "knownMaterial": false,
+      "bpmRange": [
+        40,
+        55
+      ],
+      "tempoPending": false,
+      "assessmentEnabled": false
+    }
+  ],
+  "assessmentEnabled": false
+}

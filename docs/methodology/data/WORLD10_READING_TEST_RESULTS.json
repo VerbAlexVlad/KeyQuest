@@ -1,0 +1,325 @@
+{
+  "version": "0.24.1",
+  "sourceBlobs": {
+    "data/WORLD10_READING_PROFILES.json": "291eec61562db313523c6d6c7e3ce5acbc707134",
+    "data/LESSON_091_100_TASK_MAP.json": "8e0c434b0cf9b993a4a26a166b7d45dafebad4ef",
+    "data/world7-expression.mjs": "9ae0c381d29b34851bd2572361ba01c69500b3a1"
+  },
+  "execution": "JS runtime, same functions as committed source",
+  "summary": {
+    "synthetic": 45,
+    "profiles": 29,
+    "total": 74,
+    "passed": 74
+  },
+  "checks": {
+    "synthetic": [
+      {
+        "name": "first_preview_eligible",
+        "pass": true
+      },
+      {
+        "name": "first_result_saved",
+        "pass": true
+      },
+      {
+        "name": "same_id_not_new",
+        "pass": true
+      },
+      {
+        "name": "same_fingerprint_new_id_not_new",
+        "pass": true
+      },
+      {
+        "name": "aborted_exposure_stays_seen",
+        "pass": true
+      },
+      {
+        "name": "practice_exposure_consumes_freshness",
+        "pass": true
+      },
+      {
+        "name": "hint_disqualifies",
+        "pass": true
+      },
+      {
+        "name": "target_audio_disqualifies",
+        "pass": true
+      },
+      {
+        "name": "restart_disqualifies",
+        "pass": true
+      },
+      {
+        "name": "no_second_start",
+        "pass": true
+      },
+      {
+        "name": "stale_token_rejected",
+        "pass": true
+      },
+      {
+        "name": "wrong_result_attempt_rejected",
+        "pass": true
+      },
+      {
+        "name": "known_chord_not_first",
+        "pass": true
+      },
+      {
+        "name": "fingerprint_ignores_alias_and_order",
+        "pass": true
+      },
+      {
+        "name": "one_missing_realigns",
+        "pass": true
+      },
+      {
+        "name": "two_missing_not_hidden",
+        "pass": true
+      },
+      {
+        "name": "extra_one_allowed",
+        "pass": true
+      },
+      {
+        "name": "extra_two_rejected",
+        "pass": true
+      },
+      {
+        "name": "wrong_pitch_realigns",
+        "pass": true
+      },
+      {
+        "name": "two_consecutive_late_continuity",
+        "pass": true
+      },
+      {
+        "name": "last_group_missing_continuity",
+        "pass": true
+      },
+      {
+        "name": "critical_sharp_required",
+        "pass": true
+      },
+      {
+        "name": "critical_sixteenth_required",
+        "pass": true
+      },
+      {
+        "name": "critical_syncopation_hold",
+        "pass": true
+      },
+      {
+        "name": "bass_rest_rh_can_sound",
+        "pass": true
+      },
+      {
+        "name": "bass_rest_violated",
+        "pass": true
+      },
+      {
+        "name": "bass_final_hold_required",
+        "pass": true
+      },
+      {
+        "name": "bass_wrong_part_extra_unattributed",
+        "pass": true
+      },
+      {
+        "name": "bass_missing_not_compensated",
+        "pass": true
+      },
+      {
+        "name": "pair_unsynced",
+        "pass": true
+      },
+      {
+        "name": "chord_one_pitch_missing",
+        "pass": true
+      },
+      {
+        "name": "chord_three_of_four_timed",
+        "pass": true
+      },
+      {
+        "name": "repeat_distinct_critical",
+        "pass": true
+      },
+      {
+        "name": "2_4_count_in_two_beats",
+        "pass": true
+      },
+      {
+        "name": "35_bpm_compound_allowed",
+        "pass": true
+      },
+      {
+        "name": "low_range_unavailable",
+        "pass": true
+      },
+      {
+        "name": "range_not_confirmed",
+        "pass": true
+      },
+      {
+        "name": "restart_aborts",
+        "pass": true
+      },
+      {
+        "name": "tempo_change_aborts",
+        "pass": true
+      },
+      {
+        "name": "uncalibrated_not_verified",
+        "pass": true
+      },
+      {
+        "name": "capture_truncated",
+        "pass": true
+      },
+      {
+        "name": "internal_sound_no_credit",
+        "pass": true
+      },
+      {
+        "name": "pedal_not_allowed",
+        "pass": true
+      },
+      {
+        "name": "disconnect_aborted",
+        "pass": true
+      },
+      {
+        "name": "no_hand_or_award",
+        "pass": true
+      }
+    ],
+    "profiles": [
+      {
+        "name": "091.4-N001",
+        "pass": true
+      },
+      {
+        "name": "091.4-N002",
+        "pass": true
+      },
+      {
+        "name": "092.4-N001",
+        "pass": true
+      },
+      {
+        "name": "092.4-N002",
+        "pass": true
+      },
+      {
+        "name": "093.4-N001",
+        "pass": true
+      },
+      {
+        "name": "093.4-N002",
+        "pass": true
+      },
+      {
+        "name": "094.4-N001",
+        "pass": true
+      },
+      {
+        "name": "094.4-N002",
+        "pass": true
+      },
+      {
+        "name": "095A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "095A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "095B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "095B.4-T02",
+        "pass": true
+      },
+      {
+        "name": "096A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "096B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "098A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "098A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "098B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "098B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "099A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "099A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "099B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "099B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "100.2-N001",
+        "pass": true
+      },
+      {
+        "name": "100.2-N002",
+        "pass": true
+      },
+      {
+        "name": "100.3-T01",
+        "pass": true
+      },
+      {
+        "name": "100.3-T02",
+        "pass": true
+      },
+      {
+        "name": "100.3-T03",
+        "pass": true
+      },
+      {
+        "name": "100.4-N001",
+        "pass": true
+      },
+      {
+        "name": "100.4-N002",
+        "pass": true
+      }
+    ]
+  },
+  "limitations": [
+    "Эталон, не Android. Доверенный адаптер обязан связывать монотонные часы, транспорт, попытку, журнал предъявлений и capture. Журнал в памяти, не защищённое персистентное хранилище; без подключения ко всем экранам/аудио не гарантирует новизну. Отпечаток точного звучащего материала независимо от ID и порядка партий; транспозиции, похожие мотивы и внешнее знакомство не обнаруживаются.",
+    "85/80/10 и округление из карты; короткие исключения до 6 атак не утверждены и пока не применены. Группы аккордов считаются целыми; для 095A.4 4/4 точных и 3/4 своевременных, после свободного чтения это знакомый материал. Совместное окно min(150ms,.15 pulse) предварительное.",
+    "Сопоставление по высоте и времени, отдельные окна ассоциации и оценки. Пропущенная атака не сдвигает последующие. Лишние события в двух партиях с неизвестной принадлежностью блокируют зачёт; известные высоты распределяются по уникальной партии, это не распознавание руки. Непрерывность: не более одной подряд несвоевременной группы и последняя своевременна — консервативный кандидат, требует педагогической апробации; остановку транспорта подтверждает адаптер. Естественные паузы не считаются пропущенными группами.",
+    "Удержания 65–120%, связки 80–120%; обязательные знаки проверяются по высоте, критический ритм по времени, синкопа также удержанием. Не считать MIDI доказательством чтения знака, аппликатуры, взгляда или понимания. Неизвестные темпы в тесте 45 BPM. В 6/8 минимум 35 BPM, пульс четверть с точкой.",
+    "Независимые резервные формы ещё не проверены, короткие карточки и свободные аккордовые ответы вне модуля; учебная намеренная ошибка 093.2 не контроль. Нет проверки реального MIDI, рендера, звука, Android. Node CLI отдельно не запускался, тесты выполнены в JS runtime теми же функциями. APK и CURRICULUM.md не изменены; assessmentEnabled=false."
+  ],
+  "assessmentEnabled": false
+}
