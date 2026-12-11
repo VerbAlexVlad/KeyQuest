@@ -1,0 +1,176 @@
+{
+  "version": "0.29.0",
+  "status": "candidate_criteria_patch_not_runtime",
+  "patches": [
+    {
+      "path": "LESSON_002_010_TASK_MAP.json",
+      "sourceBlob": "345f8ec45af548ba914a5da0bbfc551fbb5fb034",
+      "edits": [
+        {
+          "task": "002.06-T01",
+          "fields": [
+            {
+              "path": "criterion",
+              "before": "8 запросов, все семь имён присутствуют, минимум 7 правильных с первой попытки; любая октава.",
+              "after": "8 запросов, все семь имён присутствуют, минимум 7 правильных с первой попытки — результат серии. Для подтверждения всех имён требуется хотя бы один самостоятельный верный ответ на каждое имя; пропущенное имя проверить новым запросом."
+            },
+            {
+              "path": "payload.perNameEvidenceRequired",
+              "expectedAbsent": true,
+              "after": true
+            },
+            {
+              "path": "payload.unconfirmedNameFollowup",
+              "expectedAbsent": true,
+              "after": true
+            }
+          ]
+        },
+        {
+          "task": "006.04-T01",
+          "fields": [
+            {
+              "path": "criterion",
+              "before": "Сравнить четыре коротких и две длинных; ритм разный, пульс одинаков.",
+              "after": "Ответить отдельно: скорость щелчков одинаковая (да); рисунок звуков одинаковый (нет)."
+            },
+            {
+              "path": "payload.comparisonAnswers",
+              "expectedAbsent": true,
+              "after": [
+                true,
+                false
+              ]
+            },
+            {
+              "path": "payload.comparisonQuestions",
+              "expectedAbsent": true,
+              "after": [
+                "samePulseSpeed",
+                "sameSoundPattern"
+              ]
+            }
+          ]
+        },
+        {
+          "task": "010.06-T01",
+          "fields": [
+            {
+              "path": "payload.revealAnswerAfter",
+              "expectedAbsent": true,
+              "after": "locked_reading_attempt"
+            }
+          ]
+        },
+        {
+          "task": "010.06-T03",
+          "fields": [
+            {
+              "path": "criterion",
+              "before": "Два слуховых мотива без нот, первая высота первого дана; точный отдельный порог и подсказка второго требуют утверждения.",
+              "after": "Два слуховых мотива без нот, первая высота каждого дана; отдельный порог требует утверждения."
+            },
+            {
+              "path": "payload.firstNoteGiven",
+              "expectedAbsent": false,
+              "before": [
+                true,
+                null
+              ],
+              "after": [
+                true,
+                true
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "LESSON_014_020_TASK_MAP.json",
+      "sourceBlob": "3a6d408403283a32687dc1ef80eccba300053c5b",
+      "edits": [
+        {
+          "task": "015.05-T03",
+          "fields": [
+            {
+              "path": "payload.freshAudioRequired",
+              "expectedAbsent": true,
+              "after": true
+            },
+            {
+              "path": "payload.knownMaterialMode",
+              "expectedAbsent": true,
+              "after": "practice_only"
+            }
+          ]
+        },
+        {
+          "task": "020.05-T02",
+          "fields": [
+            {
+              "path": "criterion",
+              "before": "2/3 ритмов на слух, включая паузу.",
+              "after": "2/3 знакомых рисунков на слух — закрепление; для независимого зачёта нужен непредъявленный равноценный набор."
+            },
+            {
+              "path": "payload.knownMaterialMode",
+              "expectedAbsent": true,
+              "after": "practice_only"
+            },
+            {
+              "path": "payload.independentReserveRequired",
+              "expectedAbsent": true,
+              "after": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "LESSON_021_023_TASK_MAP.json",
+      "sourceBlob": "3cdc32c0334ad847444e226995302025d13a0917",
+      "edits": [
+        {
+          "task": "021.04-T02",
+          "fields": [
+            {
+              "path": "criterion",
+              "before": "4/5 сравнений на высоту, громкость, тембр.",
+              "after": "4/5 — результат серии; каждое из трёх свойств подтверждается самостоятельным ответом, ошибочное или непроверенное свойство — новой парой."
+            },
+            {
+              "path": "payload.requiredCategories",
+              "expectedAbsent": true,
+              "after": [
+                "pitch",
+                "loudness",
+                "timbre"
+              ]
+            },
+            {
+              "path": "payload.categoryEvidenceRequired",
+              "expectedAbsent": true,
+              "after": true
+            },
+            {
+              "path": "payload.freshCategoryFollowupRequired",
+              "expectedAbsent": true,
+              "after": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "tasks": 7,
+    "fields": 18
+  },
+  "limits": [
+    "New fields are proposed contract inputs, not implemented evaluators. Never enable assessment from this patch.",
+    "New listening reserves still need to be created and checked.",
+    "Per-category evidence and per-name evidence are candidate coverage rules, not calibrated mastery thresholds."
+  ],
+  "assessmentEnabled": false
+}
