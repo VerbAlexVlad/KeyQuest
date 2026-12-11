@@ -6,6 +6,7 @@ runpy.run_path(str(src/"catalog.py"))
 app=root/"app/src/main/java/ru/keyquest/app"
 core=root/"core/src/main/kotlin/ru/keyquest/core"
 shutil.copyfile(src/"MethodCourseLogic.kt",core/"MethodCourseLogic.kt")
+shutil.copyfile(src/"MethodCourseAssetsTest.kt",root/"app/src/androidTest/java/ru/keyquest/app/MethodCourseAssetsTest.kt")
 p=app/"MainActivity.kt"
 s=p.read_text(encoding="utf-8")
 def patch(old,new):

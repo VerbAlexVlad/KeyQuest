@@ -1,5 +1,5 @@
 from pathlib import Path
-import json, re, collections
+import json, re, collections, subprocess
 root=Path("KeyQuest-v2.0")
 data=Path("docs/methodology/data")
 gen=Path("docs/methodology/generated")
@@ -31,6 +31,32 @@ supported={
 "002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02",
 "002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02"}
 assert supported<=tasks.keys()
+# Guided pitch practice is a supplemental adapter, not the original task's full assessment.
+# No control, timing, ensemble, score reading or compound payload may be silently substituted.
+pitch_keys=set("sequences notes pitchClasses tempo octavePolicy display repetitions scoreRefs assessmentEnabled free noFingeringScore noReadingCredit releaseBetweenRepeated releaseBeforeTransfer noStretch noMastery tasteScored rejectSimultaneous handEvidence partGroupRefs pedal fingers hands spelling physicalToneAssessment".split())
+def pitch_drill(t):
+    p=t.get("payload") or {}
+    if t["id"].startswith("002.") or t["mode"] not in ("physical_practice","midi_practice","sequence","free_sequence"): return None
+    if set(p)-pitch_keys or p.get("tempo") is not None or p.get("free") is False or p.get("scoreRefs") or p.get("partGroupRefs") or p.get("pedal") not in (None,"off"): return None
+    seq=p.get("sequences")
+    if seq is None: seq=[p["notes"]] if p.get("notes") else [p["pitchClasses"]] if p.get("pitchClasses") else None
+    if not isinstance(seq,list) or not seq or not all(isinstance(a,list) and 0<len(a)<=32 and all(type(n) is int and 0<=n<=127 for n in a) for a in seq): return None
+    policy=p.get("octavePolicy")
+    if policy not in (None,"absolute","any","whole_sequence_shift"): return None
+    if p.get("pitchClasses") and (policy!="any" or not all(n<12 for n in p["pitchClasses"])): return None
+    if policy=="any" and not p.get("pitchClasses"): return None
+    reps=p.get("repetitions",1)
+    if type(reps) is not int or not 1<=reps<=4: return None
+    policy={"absolute":"exact",None:"exact","any":"pitch_class","whole_sequence_shift":"octave_shift"}[policy]
+    frames=[]
+    for i,a in enumerate(seq):
+        f={"notes":a}
+        hands=p.get("hands",[])
+        fingers=p.get("fingers",[])
+        if isinstance(hands,list) and len(hands)==len(seq) and hands[i] in ("RH","LH"): f["hand"]=hands[i]
+        if isinstance(fingers,list) and len(fingers)==len(seq) and isinstance(fingers[i],list) and len(fingers[i])==len(a) and all(type(n) is int and 1<=n<=5 for n in fingers[i]): f["fingers"]=fingers[i]
+        frames.append(f)
+    return {"patterns":frames*reps,"policy":policy,"noStretch":bool(p.get("noStretch"))}
 for lesson in route:
     lid=lesson["id"]
     cards=[]
@@ -58,14 +84,21 @@ for lesson in route:
             ready=t["id"] in supported
             entry={"id":t["id"],"mode":t["mode"],"ready":ready}
             if ready: entry["payload"]=t["payload"]
+            else:
+                drill=pitch_drill(t)
+                if drill:
+                    entry["adapter"]="pitch_drill"
+                    entry["payload"]=drill
+                    counts["pitchDrills"]+=1
             ts.append(entry)
         cards.append({"id":sid,"title":title,"text":text,"tasks":ts})
         counts["screens"]+=1
         counts["tasks"]+=len(ts)
     write(out/(lid+".json"),{"id":lid,"title":lesson["title"],"screens":cards})
-    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards)})
+    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"])})
 assert counts["screens"]==660 and counts["tasks"]==1238
-assert counts["learnerText"]>=500
-index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
+assert counts["learnerText"]==531 and counts["pitchDrills"]==84,counts
+index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
 write(out/"index.json",index)
+subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)
 print("Method course assets:",counts,"lesson 002 interactive:",len(supported))
