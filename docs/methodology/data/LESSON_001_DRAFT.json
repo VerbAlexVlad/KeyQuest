@@ -1,0 +1,316 @@
+{
+  "schemaVersion": "0.1.0",
+  "curriculumRevision": "17.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "draft_explicit_overlay_not_app_content",
+  "ppq": 480,
+  "lesson": "001",
+  "policy": {
+    "studentLabels": {
+      "default": "none",
+      "allowFrom001_07": [
+        "До"
+      ],
+      "allowFrom001_08": [
+        "До",
+        "Ре",
+        "Ми"
+      ],
+      "fingerNumbersFrom": "001.09",
+      "latin": false,
+      "octaveIndices": false,
+      "midiNumbers": false
+    },
+    "midiMissing": "not_verified",
+    "timingAssessment": "disabled_for_musical_mastery",
+    "deviceDisconnect": "abort_without_penalty"
+  },
+  "screens": [
+    {
+      "id": "001.01",
+      "sourceLine": 223,
+      "mode": "demo",
+      "scoreRef": "001.01-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "tempo": {
+        "bpm": 60,
+        "unit": "quarter"
+      },
+      "labels": [],
+      "assessment": null
+    },
+    {
+      "id": "001.02",
+      "mode": "self_check",
+      "criteria": [
+        "comfortable posture",
+        "no pain",
+        "feet supported"
+      ],
+      "midiRequired": false
+    },
+    {
+      "id": "001.03",
+      "mode": "concept_and_optional_midi",
+      "midi": {
+        "type": "repeated_press_release",
+        "count": 3,
+        "pitchPolicy": "any",
+        "required": false
+      },
+      "quiz": [
+        {
+          "prompt": "Что мы нажимаем: звук или клавишу?",
+          "answer": "клавишу"
+        },
+        {
+          "prompt": "Что слышим?",
+          "answer": "звук"
+        }
+      ]
+    },
+    {
+      "id": "001.04",
+      "mode": "device_diagnostic",
+      "midi": {
+        "type": "press_release_pair",
+        "pitchPolicy": "any",
+        "samePitchAndChannel": true
+      },
+      "awardMusicalMastery": false,
+      "allowContinueWithoutMidi": true
+    },
+    {
+      "id": "001.05",
+      "mode": "compare_pitch",
+      "midi": {
+        "type": "ordered_pitch_direction",
+        "directions": [
+          "ascending",
+          "descending"
+        ],
+        "minDistinct": 2
+      },
+      "audioQuiz": {
+        "count": 3,
+        "hideKeyboardUntilAnswer": true,
+        "compare": "pitch_not_velocity"
+      },
+      "demoPitches": [
+        [
+          48,
+          72
+        ]
+      ]
+    },
+    {
+      "id": "001.06",
+      "mode": "keyboard_groups",
+      "screenQuiz": {
+        "count": 5,
+        "groupSizes": [
+          2,
+          3
+        ]
+      },
+      "midi": {
+        "type": "pitch_class_patterns",
+        "patterns": [
+          [
+            1,
+            3
+          ],
+          [
+            6,
+            8,
+            10
+          ]
+        ],
+        "sameOctaveWithinGroup": true,
+        "order": "as_in_instruction",
+        "firstPatternDistinctLocations": 2
+      },
+      "studentLabels": []
+    },
+    {
+      "id": "001.07",
+      "mode": "find_note",
+      "studentLabels": [
+        "До"
+      ],
+      "midi": {
+        "type": "pitch_class",
+        "allowed": [
+          0
+        ],
+        "findAscendingDistinct": 3,
+        "minForRepeatConcept": 2,
+        "shortRange": "mark_limit"
+      },
+      "control": {
+        "screenFindCount": 2,
+        "instrumentFindCount": 1,
+        "hideTargetHighlight": true
+      }
+    },
+    {
+      "id": "001.08",
+      "mode": "find_notes",
+      "studentLabels": [
+        "До",
+        "Ре",
+        "Ми"
+      ],
+      "midi": {
+        "type": "pitch_class_and_patterns",
+        "classes": [
+          2,
+          4
+        ],
+        "patterns": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            64,
+            62,
+            60
+          ]
+        ],
+        "transposePolicy": "one_shared_octave_shift",
+        "fadeAfterSuccesses": 2
+      }
+    },
+    {
+      "id": "001.09",
+      "mode": "motor_practice",
+      "studentLabels": [
+        "До",
+        "Ре",
+        "Ми"
+      ],
+      "fingerNumbers": "diagram_only",
+      "midi": {
+        "type": "sequence",
+        "notes": [
+          60,
+          62,
+          64,
+          62,
+          60
+        ],
+        "transposePolicy": "one_shared_octave_shift",
+        "timeLimit": null
+      },
+      "fingerAssessment": "self_check_only"
+    },
+    {
+      "id": "001.10",
+      "sourceLine": 281,
+      "mode": "guided_to_unguided",
+      "scoreRef": "001.01-N001",
+      "midi": {
+        "type": "sequence",
+        "notes": [
+          60,
+          62,
+          64,
+          62,
+          60
+        ],
+        "transposePolicy": "one_shared_octave_shift",
+        "timeLimit": null,
+        "requireReleaseBeforeRepeatedPitch": true
+      },
+      "stages": [
+        "highlight",
+        "names_only",
+        "listen_then_play_without_cards"
+      ],
+      "finalHold": "feedback_only",
+      "demo": {
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 60,
+        "unit": "quarter"
+      }
+    },
+    {
+      "id": "001.11",
+      "sourceLine": 287,
+      "mode": "independent_control",
+      "quiz": {
+        "count": 5,
+        "minCorrect": 4,
+        "correctErrorsAfterwards": true
+      },
+      "midi": [
+        {
+          "type": "find_distinct_pitch_class",
+          "pitchClass": 0,
+          "count": 2
+        },
+        {
+          "type": "sequence",
+          "notes": [
+            60,
+            64,
+            62,
+            60
+          ],
+          "transposePolicy": "one_shared_octave_shift",
+          "timeLimit": null,
+          "exactOrder": true,
+          "hideHighlight": true
+        }
+      ],
+      "repeat": "alternate_after_review_required",
+      "note": "Alternative independent four-note motive not authored yet."
+    },
+    {
+      "id": "001.12",
+      "mode": "summary_and_repeat",
+      "sourceLine": 289,
+      "assessment": null
+    }
+  ],
+  "dynamicExamples": [
+    {
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "source": "Rh [один из D3/E3/G3]q C3 q",
+      "meter": [
+        4,
+        4
+      ],
+      "tempo": {
+        "range": [
+          45,
+          55
+        ],
+        "unit": "quarter"
+      },
+      "parts": {
+        "RH": "E4 q G4 q Rh",
+        "LH": {
+          "oneOf": [
+            "Rh D3 q C3 q",
+            "Rh E3 q C3 q",
+            "Rh G3 q C3 q"
+          ]
+        }
+      },
+      "role": "creative_choice",
+      "chooseAnyOne": true,
+      "assessment": "pitch_and_timing_not_taste",
+      "status": "manual_transcription_pending_review"
+    }
+  ]
+}
