@@ -1,0 +1,1370 @@
+{
+  "schemaVersion": "0.3.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "bankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "status": "draft_not_runtime",
+  "summary": {
+    "total": 48,
+    "controlCandidates": 12,
+    "backgroundTasks": 4,
+    "sourceLinkedFragments": 93,
+    "exceptions": 1
+  },
+  "tasks": [
+    {
+      "id": "023.01-T01",
+      "screen": "023.01",
+      "parts": {
+        "RH": "023.01-N001",
+        "LH": "023.01-N002"
+      },
+      "mode": "demo",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "023.02-T01",
+      "screen": "023.02",
+      "parts": {
+        "RH": "023.02-N001",
+        "LH": "023.02-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH"
+      ],
+      "assessmentStatus": "draft_not_scorable",
+      "backgroundParts": [
+        "LH"
+      ]
+    },
+    {
+      "id": "023.04-T01",
+      "screen": "023.04",
+      "parts": {
+        "RH": "023.03-N001",
+        "LH": "023.04-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 7680,
+      "attackGroups": {
+        "RH": 11,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          1920,
+          3840,
+          5760
+        ]
+      },
+      "studentParts": [
+        "RH"
+      ],
+      "assessmentStatus": "draft_not_scorable",
+      "backgroundParts": [
+        "LH"
+      ]
+    },
+    {
+      "id": "023.05-T01",
+      "screen": "023.05",
+      "parts": {
+        "RH": "023.05-N001",
+        "LH": "023.05-N002"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH"
+      ],
+      "assessmentStatus": "draft_not_scorable",
+      "backgroundParts": [
+        "LH"
+      ]
+    },
+    {
+      "id": "033.03-T01",
+      "screen": "033.03",
+      "parts": {
+        "RH": "033.03-N001",
+        "LH": "033.03-N002"
+      },
+      "mode": "demo",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 1,
+        "LH": 1,
+        "coincidentTicks": []
+      },
+      "studentParts": [],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "033.03-T02",
+      "screen": "033.03",
+      "parts": {
+        "RH": "033.03-N003",
+        "LH": "033.03-N004"
+      },
+      "mode": "demo",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 1,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "033.04-T01",
+      "screen": "033.04",
+      "parts": {
+        "RH": "033.04-N002",
+        "LH": "033.04-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 2,
+        "coincidentTicks": []
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "034.03-T01",
+      "screen": "034.03",
+      "parts": {
+        "RH": "034.03-N002",
+        "LH": "034.03-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          960,
+          1920,
+          2880
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "034.04-T01",
+      "screen": "034.04",
+      "parts": {
+        "RH": "034.04-N002",
+        "LH": "034.04-N001"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "036.02-T01",
+      "screen": "036.02",
+      "parts": {
+        "RH": "036.02-N001",
+        "LH": "036.02-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 2,
+        "coincidentTicks": []
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "036.03-T01",
+      "screen": "036.03",
+      "parts": {
+        "RH": "036.03-N002",
+        "LH": "036.03-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 4,
+        "coincidentTicks": []
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "036.04-T01",
+      "screen": "036.04",
+      "parts": {
+        "RH": "036.04-N003",
+        "LH": "036.04-N002"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 4,
+        "coincidentTicks": []
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.01-T01",
+      "screen": "035.01",
+      "parts": {
+        "RH": "035.01-N002",
+        "LH": "035.01-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        960
+      ],
+      "totalTicks": 960,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.02-T01",
+      "screen": "035.02",
+      "parts": {
+        "RH": "035.02-N002",
+        "LH": "035.02-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        960
+      ],
+      "totalTicks": 960,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.03-T01",
+      "screen": "035.03",
+      "parts": {
+        "RH": "035.03-N002",
+        "LH": "035.03-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.03-T02",
+      "screen": "035.03",
+      "parts": {
+        "RH": "035.03-N004",
+        "LH": "035.03-N003"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.04-T01",
+      "screen": "035.04",
+      "parts": {
+        "RH": "035.04-N002",
+        "LH": "035.04-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.04-T02",
+      "screen": "035.04",
+      "parts": {
+        "RH": "035.04-N004",
+        "LH": "035.04-N003"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 3,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "035.04-T03",
+      "screen": "035.04",
+      "parts": {
+        "RH": "035.04-N006",
+        "LH": "035.04-N005"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 3,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "037.01-T01",
+      "screen": "037.01",
+      "parts": {
+        "RH": "037.01-N002",
+        "LH": "037.01-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "037.02-T01",
+      "screen": "037.02",
+      "parts": {
+        "RH": "037.02-N002",
+        "LH": "037.02-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "037.02-T02",
+      "screen": "037.02",
+      "parts": {
+        "RH": "037.02-N004",
+        "LH": "037.02-N003"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "037.03-T01",
+      "screen": "037.03",
+      "parts": {
+        "RH": "037.03-N002",
+        "LH": "037.03-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "037.03-T02",
+      "screen": "037.03",
+      "parts": {
+        "RH": "037.03-N004",
+        "LH": "037.03-N003"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "037.04-T01",
+      "screen": "037.04",
+      "parts": {
+        "RH": "037.04-N002",
+        "LH": "037.04-N001"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 6,
+        "coincidentTicks": [
+          0,
+          960,
+          1920,
+          2880
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "039.03-T01",
+      "screen": "039.03",
+      "parts": {
+        "RH": "039.03-N001",
+        "LH": "039.02-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 7680,
+      "attackGroups": {
+        "RH": 11,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          1920,
+          3840,
+          5760
+        ]
+      },
+      "studentParts": [
+        "RH"
+      ],
+      "assessmentStatus": "draft_not_scorable",
+      "backgroundParts": [
+        "LH"
+      ]
+    },
+    {
+      "id": "039.04-T01",
+      "screen": "039.04",
+      "parts": {
+        "RH": "039.03-N001",
+        "LH": "039.02-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 7680,
+      "attackGroups": {
+        "RH": 11,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          1920,
+          3840,
+          5760
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "039.04-T02",
+      "screen": "039.04",
+      "parts": {
+        "RH": "039.04-N002",
+        "LH": "039.04-N001"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "038.04-T01",
+      "screen": "038.04",
+      "parts": {
+        "RH": "038.04-N003",
+        "LH": "038.04-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "038.04-T02",
+      "screen": "038.04",
+      "parts": {
+        "RH": "038.04-N003",
+        "LH": "038.04-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "038.04-T03",
+      "screen": "038.04",
+      "parts": {
+        "RH": "038.04-N005",
+        "LH": "038.04-N004"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 3,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "040.01-T01",
+      "screen": "040.01",
+      "parts": {
+        "RH": "040.01-N002",
+        "LH": "040.01-N001"
+      },
+      "mode": "demo",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 7680,
+      "attackGroups": {
+        "RH": 10,
+        "LH": 6,
+        "coincidentTicks": [
+          0,
+          1920,
+          2880,
+          5760
+        ]
+      },
+      "studentParts": [],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "040.04-T01",
+      "screen": "040.04",
+      "parts": {
+        "RH": "040.04-N002",
+        "LH": "040.04-N001"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 6,
+        "LH": 3,
+        "coincidentTicks": [
+          0,
+          960,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "040.04-T02",
+      "screen": "040.04",
+      "parts": {
+        "RH": "040.04-N004",
+        "LH": "040.04-N003"
+      },
+      "mode": "control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 5,
+        "LH": 3,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "057B.03-T01",
+      "screen": "057B.03",
+      "parts": {
+        "RH": "057B.03-N001",
+        "LH": "057B.03-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 7680,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          1920,
+          3840,
+          5760
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "058.03-T01",
+      "screen": "058.03",
+      "parts": {
+        "RH": "058.03-N002",
+        "LH": "058.03-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "058.04-T01",
+      "screen": "058.04",
+      "parts": {
+        "RH": "058.04-N002",
+        "LH": "058.04-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 5760,
+      "attackGroups": {
+        "RH": 3,
+        "LH": 3,
+        "coincidentTicks": [
+          0,
+          1920,
+          3840
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "059B.02-T01",
+      "screen": "059B.02",
+      "parts": {
+        "RH": "059B.02-N001",
+        "LH": "059B.02-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "059B.03-T01",
+      "screen": "059B.03",
+      "parts": {
+        "RH": "059B.03-N002",
+        "LH": "059B.03-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "059B.04-T01",
+      "screen": "059B.04",
+      "parts": {
+        "RH": "059B.04-N002",
+        "LH": "059B.04-N001"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 7680,
+      "attackGroups": {
+        "RH": 7,
+        "LH": 16,
+        "coincidentTicks": [
+          0,
+          960,
+          1920,
+          2880,
+          3840,
+          4800,
+          5760
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "028B.01-T01",
+      "screen": "028B.01",
+      "parts": {
+        "RH": "028B.01-N001",
+        "LH": "028B.01-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 3,
+        "LH": 1,
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "028B.02-T01",
+      "screen": "028B.02",
+      "parts": {
+        "RH": "028B.02-N001",
+        "LH": "028B.02-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 4,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "028B.02-T02",
+      "screen": "028B.02",
+      "parts": {
+        "RH": "028B.02-N003",
+        "LH": "028B.02-N004"
+      },
+      "mode": "practice",
+      "barTicks": [
+        960,
+        960
+      ],
+      "totalTicks": 1920,
+      "attackGroups": {
+        "RH": 2,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          960
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "030.02-T01",
+      "screen": "030.02",
+      "parts": {
+        "RH": "030.02-N001",
+        "LH": "030.02-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "totalTicks": 15360,
+      "attackGroups": {
+        "RH": 17,
+        "LH": 8,
+        "coincidentTicks": [
+          0,
+          1920,
+          3840,
+          5760,
+          7680,
+          9600,
+          11520,
+          13440
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "061B.3-T01",
+      "screen": "061B.3",
+      "parts": {
+        "RH": "061B.3-N001",
+        "LH": "061B.3-N002"
+      },
+      "mode": "demo",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 7,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "061B.4-T01",
+      "screen": "061B.4",
+      "parts": {
+        "RH": "061B.4-N001",
+        "LH": "061B.4-N002"
+      },
+      "mode": "practice_and_control_candidate",
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "totalTicks": 3840,
+      "attackGroups": {
+        "RH": 7,
+        "LH": 2,
+        "coincidentTicks": [
+          0,
+          1920
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "079B.4-T01",
+      "screen": "079B.4",
+      "parts": {
+        "RH": "079B.4-N001",
+        "LH": "079B.4-N002"
+      },
+      "mode": "practice",
+      "barTicks": [
+        1440,
+        1440
+      ],
+      "totalTicks": 2880,
+      "attackGroups": {
+        "RH": 8,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          720,
+          1440,
+          2160
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    },
+    {
+      "id": "079B.5-T01",
+      "screen": "079B.5",
+      "parts": {
+        "RH": "079B.5-N001",
+        "LH": "079B.5-N002"
+      },
+      "mode": "optional_control_candidate",
+      "barTicks": [
+        1440,
+        1440
+      ],
+      "totalTicks": 2880,
+      "attackGroups": {
+        "RH": 9,
+        "LH": 4,
+        "coincidentTicks": [
+          0,
+          720,
+          1440,
+          2160
+        ]
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentStatus": "draft_not_scorable"
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "060.03-T01",
+      "screen": "060.03",
+      "rh": "060.03-N001",
+      "lh": "060.02-N001",
+      "reason": "same pitch overlap: needs voice/role mapping",
+      "cross": [
+        {
+          "rhAt": 0,
+          "lhAt": 0,
+          "pitches": [
+            60
+          ]
+        },
+        {
+          "rhAt": 0,
+          "lhAt": 480,
+          "pitches": [
+            64
+          ]
+        },
+        {
+          "rhAt": 0,
+          "lhAt": 960,
+          "pitches": [
+            67
+          ]
+        },
+        {
+          "rhAt": 1920,
+          "lhAt": 1920,
+          "pitches": [
+            65
+          ]
+        },
+        {
+          "rhAt": 1920,
+          "lhAt": 2400,
+          "pitches": [
+            69
+          ]
+        },
+        {
+          "rhAt": 1920,
+          "lhAt": 2880,
+          "pitches": [
+            65
+          ]
+        },
+        {
+          "rhAt": 3840,
+          "lhAt": 3840,
+          "pitches": [
+            67
+          ]
+        }
+      ]
+    }
+  ]
+}
