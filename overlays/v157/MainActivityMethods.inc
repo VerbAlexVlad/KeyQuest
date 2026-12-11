@@ -197,6 +197,11 @@
                 }
                 record.put("answers",entries).put("score",indices.indices.count{answers[it]==expected[indices[it]]})
                 val edit=prefs.edit().putString("control_latest_"+id,record.toString())
+                if(phase=="initial"||phase=="full_retry"){
+                    edit.putString("control_last_full_"+id,record.toString())
+                    // Until all required components are corrected, this attempt needs review.
+                    edit.putString("state_"+id,"needs_review")
+                }
                 if(phase=="initial"){
                     if(!prefs.contains("control_first_"+id))edit.putString("control_first_"+id,record.toString())
                     if(!prefs.contains("control_first_"+variantId))edit.putString("control_first_"+variantId,record.toString())
@@ -227,7 +232,7 @@
                 feedback.text="Исправь ответ. Это повтор, не новая независимая проверка."
                 ask(i){answer->
                     if(!persist("correction",listOf(i),listOf(answer)))return@ask
-                    if(answer==expected[i])save("correct","Первый полный результат: 4 из 5 в этом проходе. Ошибка исправлена. Это учебная практика, а не новый независимый результат.")
+                    if(answer==expected[i])save("correct","Первоначальный результат этого прохода: 4 из 5. Ошибка исправлена. Это учебная практика, а не новый независимый результат.")
                     else{
                         activeContent.removeAllViews();explain(listOf(i))
                         button(activeContent,"Исправить ответ",true){if(live()&&!finished)correction(i)}
@@ -239,7 +244,7 @@
                 fun next(){
                     activeContent.removeAllViews()
                     if(answers.size<items.size){
-                        add(activeContent,method001Plain((if(fullRetry)"Повтор" else "Первый проход этого набора")+" · вопрос "+(answers.size+1)+" из 5",14f),4)
+                        add(activeContent,method001Plain((if(fullRetry)"Повтор всех вопросов" else "Текущий проход набора")+" · вопрос "+(answers.size+1)+" из 5",14f),4)
                         ask(answers.size){answer->answers.add(answer);next()}
                         return
                     }
