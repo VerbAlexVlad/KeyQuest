@@ -1,0 +1,111 @@
+{
+  "execution": "JS tool isolate, not Android/Node",
+  "tests": [
+    {
+      "name": "fresh",
+      "expected": "A",
+      "actual": {
+        "status": "available",
+        "variantId": "A"
+      }
+    },
+    {
+      "name": "shown answer",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "attempted no feedback",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "same family alternate ID",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "cross version",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "cross skill",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "wrong skill",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "wrong version",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "unapproved",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "missing family",
+      "expected": "B",
+      "actual": {
+        "status": "available",
+        "variantId": "B"
+      }
+    },
+    {
+      "name": "nonanswer metadata",
+      "expected": "A",
+      "actual": {
+        "status": "available",
+        "variantId": "A"
+      }
+    },
+    {
+      "name": "exhausted",
+      "expected": null,
+      "actual": {
+        "status": "no_independent_variant",
+        "variantId": null,
+        "allowPractice": true
+      }
+    },
+    {
+      "name": "empty",
+      "expected": null,
+      "actual": {
+        "status": "no_independent_variant",
+        "variantId": null,
+        "allowPractice": true
+      }
+    }
+  ]
+}
