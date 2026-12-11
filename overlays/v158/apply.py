@@ -41,3 +41,139 @@ t=t.replace(anchor,anchor+'\n    auditMethodEar { condition,message -> ok(condit
 t+="\n"+(src/"MethodCourseChecks.inc").read_text(encoding="utf-8")+"\n"+(src/"MethodTimingChecks.inc").read_text(encoding="utf-8")+"\n"+(src/"MethodEarChecks.inc").read_text(encoding="utf-8")
 test.write_text(t,encoding="utf-8")
 print("4.0.18 preview: ear, theory and dictation practice, no course credit.")
+
+
+# 4.0.19: the methodology catalogue is the only learner-facing curriculum.
+# Historical code/data stay available for migration and explicit Android test fixtures;
+# there is no UI switch back to the historical course.
+import re
+p=app/"MainActivity.kt"
+s=p.read_text(encoding="utf-8")
+def once(old,new):
+    global s
+    assert s.count(old)==1,(old[:160],s.count(old))
+    s=s.replace(old,new)
+a=s.index("    private fun methodCourseIntro(){")
+b=s.index("\n    private fun ",a+10)
+s=s[:a]+'''    private fun methodCourseIntro(){
+        val data=methodCourseData("index")
+        routedPage({methodCourseIntro()},true,"methodCourseIntro","Обучение","KEY QUEST")
+        val intro=card()
+        add(intro,method001Plain("Твой курс · "+data.getInt("lessons")+" занятия",20f),4)
+        add(intro,method001Plain("Начни с первого урока. Часть упражнений пока доступна только как учебный материал; самостоятельный зачёт ещё не подключён.",14f),4)
+        button(intro,"Начать / продолжить первый урок",true){method001Intro()}
+        button(intro,"Музыкальный словарь"){methodCourseGlossary()}
+        var ordinal=0
+        for(b in method001Objects(data.getJSONArray("blocks"))){
+            val c=card()
+            add(c,method001Plain(b.getString("title"),20f),4)
+            for(l in method001Objects(b.getJSONArray("lessons"))){
+                ordinal++
+                val id=l.getString("id")
+                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example").sumOf{l.optInt(it)}
+                val suffix=if(id=="001"||id=="002"||n>0)"" else " · материалы"
+                val item=button(c,ordinal.toString()+". "+l.getString("title")+suffix){
+                    if(id=="001")method001Intro() else methodCourseLesson(id)
+                }
+                item.tag="method-lesson-"+id
+            }
+        }
+    }
+'''+s[b:]
+once('        button(c,"К прежнему пробному курсу"){pilotIntro()}\n','')
+once('        button(c,"Все занятия нового курса"){methodCourseIntro()}\n','')
+once('routedPage({method001Intro()},false,"method001Intro","Первый урок нового курса","KEY QUEST · тестовая версия")',
+     'routedPage({method001Intro()},false,"method001Intro","Первый урок","KEY QUEST")')
+# Production routes cannot launch a legacy lesson. Keep their implementation
+# for historical records, and expose it only to explicit instrumentation fixtures.
+once('    private fun worldDetail(w:World){','''    private var legacyCourseFixture=false
+    private fun worldDetail(w:World){
+        if(!legacyCourseFixture){methodCourseIntro();return}''')
+def protect(name,required=True):
+    global s
+    pattern=r'(?m)^    private fun '+name+r'\([^{}\n]*\)\s*\{'
+    hits=list(re.finditer(pattern,s))
+    if not hits and not required: return
+    assert len(hits)==1,(name,len(hits))
+    i=hits[0].end()
+    s=s[:i]+'\n        if(!legacyCourseFixture){methodCourseIntro();return}'+s[i:]
+for name in ("home","studyLesson","guidedStart","legacyGuidedStart","pilotIntro"):
+    protect(name)
+for name in ("legacyWorldDetail","beginStudy","reviewRoute","pilotSecondIntro","pilotThirdIntro","pilotFourthIntro","pilotFifthIntro","pilotSixthIntro","pilotSeventhIntro"):
+    protect(name,False)
+p.write_text(s,encoding="utf-8")
+
+tests=root/"app/src/androidTest/java/ru/keyquest/app"
+# Retain the former ribbon/lesson tests as explicit historical fixtures, not
+# as assertions about the new default launch route.
+for f in tests.glob("*.kt"):
+    t=f.read_text(encoding="utf-8")
+    if not any(k in t for k in ('ribbon-lesson-','"legacyGuidedStart"','"pilotIntro"','"worldDetail"','"guidedStart"')):
+        continue
+    pattern=r'(\.onActivity\s*\{\s*(\w+)\s*->)'
+    t,n=re.subn(pattern,lambda m:m.group(1)+'\n                enableHistoricalCourseFixture('+m.group(2)+')',t)
+    if n: f.write_text(t,encoding="utf-8")
+(tests/"HistoricalCourseFixture.kt").write_text('''package ru.keyquest.app
+
+internal fun enableHistoricalCourseFixture(activity:MainActivity){
+    val flag=MainActivity::class.java.getDeclaredField("legacyCourseFixture").apply{isAccessible=true}
+    if(flag.getBoolean(activity))return
+    flag.setBoolean(activity,true)
+    MainActivity::class.java.getDeclaredMethod("home").apply{isAccessible=true}.invoke(activity)
+}
+''',encoding="utf-8")
+(tests/"MethodPrimaryCourseTest.kt").write_text('''package ru.keyquest.app
+
+import androidx.test.core.app.ActivityScenario
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import android.view.View
+import android.view.ViewGroup
+import android.widget.TextView
+import ru.keyquest.core.Skill
+
+@RunWith(AndroidJUnit4::class)
+class MethodPrimaryCourseTest {
+    private fun walk(v:View):Sequence<View> = sequence{
+        yield(v)
+        if(v is ViewGroup)for(i in 0 until v.childCount)yieldAll(walk(v.getChildAt(i)))
+    }
+    private fun screen(a:MainActivity)=MainActivity::class.java.getDeclaredField("screen").apply{isAccessible=true}.get(a)
+    private fun views(a:MainActivity)=walk(a.findViewById<View>(android.R.id.content)).toList()
+    @Test fun startupShowsOnlyTheNewCatalogueAndFirstLesson(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                assertEquals("methodCourseIntro",screen(a))
+                val nodes=views(a).filter{it.tag?.toString()?.startsWith("method-lesson-")==true}
+                assertEquals(153,nodes.size)
+                assertEquals(153,nodes.map{it.tag}.toSet().size)
+                assertFalse(views(a).any{it.tag?.toString()?.startsWith("ribbon-lesson-")==true})
+                assertTrue(nodes.first{it.tag=="method-lesson-001"}.performClick())
+                assertEquals("method001Intro",screen(a))
+                assertFalse(views(a).filterIsInstance<TextView>().any{it.text.toString().contains("прежнему пробному курсу")})
+                a.onBackPressed()
+                assertEquals("methodCourseIntro",screen(a))
+                assertTrue(views(a).first{it.tag=="method-lesson-002"}.performClick())
+                assertEquals("methodCourseLesson",screen(a))
+            }
+        }
+    }
+    @Test fun formerLessonEntryCannotOpenLegacyCourse(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                for(name in listOf("studyLesson","guidedStart","legacyGuidedStart")){
+                    MainActivity::class.java.getDeclaredMethod(name,Skill::class.java).apply{isAccessible=true}.invoke(a,Skill.SETUP)
+                    assertEquals("methodCourseIntro",screen(a))
+                }
+            }
+        }
+    }
+}
+''',encoding="utf-8")
+g=root/"app/build.gradle.kts"
+v=g.read_text(encoding="utf-8")
+assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.19-methodcourse-primary"').replace("versionCode = 162","versionCode = 163"),encoding="utf-8")
+print("4.0.19: new curriculum default; legacy course entry points blocked; explicit historical and new-route tests.")
