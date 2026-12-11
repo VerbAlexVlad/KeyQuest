@@ -1,0 +1,3017 @@
+{
+  "version": "0.21.1",
+  "sourceProfileBlob": "7ce7d67a95b7f2b653671cd55bb519ea8dc13690",
+  "rules": [
+    {
+      "id": "061A.4-T01/061A.4-N001",
+      "score": {
+        "id": "061A.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [],
+        "trends": [],
+        "contrast": {
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            3,
+            4,
+            5
+          ],
+          "direction": 1,
+          "min": 5,
+          "factor": 0.3
+        }
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "061A.4-T02/061A.4-N002",
+      "score": {
+        "id": "061A.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [],
+        "trends": [],
+        "contrast": {
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            3,
+            4,
+            5
+          ],
+          "direction": -1,
+          "min": 5,
+          "factor": 0.3
+        }
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "061A.4-T02/061A.4-N003",
+      "score": {
+        "id": "061A.4-N003",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [],
+        "trends": [],
+        "contrast": {
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            3,
+            4,
+            5
+          ],
+          "direction": 1,
+          "min": 5,
+          "factor": 0.3
+        }
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "063.3-T02/063.3-N001",
+      "score": {
+        "id": "063.3-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "staccatoIndices": [],
+        "accentIndices": [],
+        "minLegato": 4,
+        "trends": []
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "063.4-T01/063.4-N001",
+      "score": {
+        "id": "063.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "staccatoIndices": [],
+        "accentIndices": [],
+        "minLegato": 4,
+        "trends": []
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "063.4-T01/063.4-N002",
+      "score": {
+        "id": "063.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "staccatoIndices": [],
+        "accentIndices": [],
+        "minLegato": 4,
+        "trends": []
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "064.3-T02/064.3-N001",
+      "score": {
+        "id": "064.3-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "accentIndices": [],
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "064.4-T01/064.4-N001",
+      "score": {
+        "id": "064.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "staccatoIndices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "accentIndices": [],
+        "minLegato": 2,
+        "minStaccato": 3,
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "064.4-T01/064.4-N002",
+      "score": {
+        "id": "064.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            4,
+            7
+          ]
+        ],
+        "staccatoIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "accentIndices": [],
+        "minLegato": 2,
+        "minStaccato": 3,
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "065.3-T01/065.3-N001",
+      "score": {
+        "id": "065.3-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [
+          1,
+          6
+        ],
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "065.3-T01/065.3-N002",
+      "score": {
+        "id": "065.3-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [
+          2,
+          5
+        ],
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "065.4-T01/065.4-N001",
+      "score": {
+        "id": "065.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [
+          3,
+          5
+        ],
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": true
+    },
+    {
+      "id": "065.4-T01/065.4-N002",
+      "score": {
+        "id": "065.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [],
+        "staccatoIndices": [],
+        "accentIndices": [
+          1,
+          6
+        ],
+        "trends": []
+      },
+      "bpm": 55,
+      "assessmentEnabled": false,
+      "tempoPending": true
+    },
+    {
+      "id": "070.2-T01/070.2-N001",
+      "score": {
+        "id": "070.2-N001",
+        "totalTicks": 7680,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "staccatoIndices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "accentIndices": [
+          4
+        ],
+        "trends": [
+          {
+            "indices": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "direction": 1
+          }
+        ],
+        "contrast": {
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "direction": 1,
+          "min": 5,
+          "factor": 0.3
+        }
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "070.3-T01/070.3-N001",
+      "score": {
+        "id": "070.3-N001",
+        "totalTicks": 7680,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "staccatoIndices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "accentIndices": [
+          5
+        ],
+        "minLegato": 2,
+        "minStaccato": 3,
+        "minTimed": 11,
+        "trends": [
+          {
+            "indices": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "direction": 1
+          }
+        ],
+        "contrast": {
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "direction": 1,
+          "min": 5,
+          "factor": 0.3
+        }
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "070.3-T01/070.3-N002",
+      "score": {
+        "id": "070.3-N002",
+        "totalTicks": 7680,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "slurs": [
+          [
+            4,
+            7
+          ]
+        ],
+        "staccatoIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "accentIndices": [
+          0
+        ],
+        "minLegato": 2,
+        "minStaccato": 3,
+        "minTimed": 11,
+        "trends": [
+          {
+            "indices": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "direction": -1
+          }
+        ],
+        "contrast": {
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "direction": -1,
+          "min": 5,
+          "factor": 0.3
+        }
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "tempoPending": false
+    },
+    {
+      "id": "062.3-T01/062.3-N001",
+      "score": {
+        "id": "062.3-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "trends": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "direction": 1
+          },
+          {
+            "indices": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "direction": -1
+          }
+        ]
+      },
+      "bpm": 55,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.4-T01/062.4-N001",
+      "score": {
+        "id": "062.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "trends": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "direction": 1
+          },
+          {
+            "indices": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "direction": -1
+          }
+        ]
+      },
+      "bpm": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.4-T02/062.4-N002",
+      "score": {
+        "id": "062.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "trends": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "direction": 1
+          },
+          {
+            "indices": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "direction": -1
+          }
+        ]
+      },
+      "bpm": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.4-T02/062.4-N003",
+      "score": {
+        "id": "062.4-N003",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "trends": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "direction": -1
+          },
+          {
+            "indices": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "direction": 1
+          }
+        ]
+      },
+      "bpm": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.3-N001",
+      "score": {
+        "id": "066.3-N001",
+        "totalTicks": 7680,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [
+          {
+            "at": 2880,
+            "duration": 960
+          }
+        ],
+        "assessmentEnabled": false
+      },
+      "rule": {},
+      "bpm": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.4-N001",
+      "score": {
+        "id": "066.4-N001",
+        "totalTicks": 7680,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [
+          {
+            "at": 2880,
+            "duration": 960
+          }
+        ],
+        "assessmentEnabled": false
+      },
+      "rule": {},
+      "bpm": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.4-N002",
+      "score": {
+        "id": "066.4-N002",
+        "totalTicks": 7680,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [
+          {
+            "at": 2880,
+            "duration": 960
+          }
+        ],
+        "assessmentEnabled": false
+      },
+      "rule": {},
+      "bpm": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.3-balance",
+      "score": {
+        "id": "061B.3-balance",
+        "totalTicks": 3840,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 0,
+            "duration": 1920,
+            "midi": [
+              48
+            ],
+            "part": "LH"
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              67
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              64
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              62
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "midi": [
+              48
+            ],
+            "part": "LH"
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ],
+            "part": "RH"
+          }
+        ],
+        "rests": []
+      },
+      "rule": {
+        "balance": true,
+        "allowPolyphony": true
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "demoOrigin": true,
+      "tempoPending": false
+    },
+    {
+      "id": "061B.4-balance",
+      "score": {
+        "id": "061B.4-balance",
+        "totalTicks": 3840,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 0,
+            "duration": 1920,
+            "midi": [
+              48
+            ],
+            "part": "LH"
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              64
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              67
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "midi": [
+              48
+            ],
+            "part": "LH"
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              65
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              64
+            ],
+            "part": "RH"
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ],
+            "part": "RH"
+          }
+        ],
+        "rests": []
+      },
+      "rule": {
+        "balance": true,
+        "allowPolyphony": true
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "demoOrigin": false,
+      "tempoPending": true
+    },
+    {
+      "id": "067.4-T01/067.4-N001/no_pedal",
+      "score": {
+        "id": "067.4-N001",
+        "totalTicks": 1920,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [
+          {
+            "at": 480,
+            "duration": 1440
+          }
+        ],
+        "assessmentEnabled": false
+      },
+      "rule": {},
+      "bpm": 50,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.4-T01/067.4-N001",
+      "score": {
+        "id": "067.4-N001",
+        "totalTicks": 1920,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "rests": [
+          {
+            "at": 480,
+            "duration": 1440
+          }
+        ],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "single",
+          "down": 0.5,
+          "up": 3.5
+        },
+        "allowPolyphony": true,
+        "minTimed": 1
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "067.4-T02/067.4-N002",
+      "score": {
+        "id": "067.4-N002",
+        "totalTicks": 1920,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "rests": [
+          {
+            "at": 480,
+            "duration": 1440
+          }
+        ],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "single",
+          "down": 0.5,
+          "up": 2.5
+        },
+        "allowPolyphony": true,
+        "minTimed": 1
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "068A.3-T01/068A.3-N001",
+      "score": {
+        "id": "068A.3-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "before",
+          "down": [
+            0.25,
+            2.25,
+            4.25
+          ],
+          "up": [
+            1.75,
+            3.75,
+            7.75
+          ]
+        },
+        "allowPolyphony": true,
+        "minTimed": 3
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "068A.4-T01/068A.4-N001",
+      "score": {
+        "id": "068A.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              48,
+              53,
+              57
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "before",
+          "down": [
+            0.25,
+            2.25,
+            4.25,
+            6.25
+          ],
+          "up": [
+            1.75,
+            3.75,
+            5.75,
+            7.75
+          ]
+        },
+        "allowPolyphony": true,
+        "minTimed": 4
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "068A.4-T01/068A.4-N002",
+      "score": {
+        "id": "068A.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              45,
+              48,
+              52
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "before",
+          "down": [
+            0.25,
+            2.25,
+            4.25,
+            6.25
+          ],
+          "up": [
+            1.75,
+            3.75,
+            5.75,
+            7.75
+          ]
+        },
+        "allowPolyphony": true,
+        "minTimed": 4
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "068B.3-T01/068B.3-N001",
+      "score": {
+        "id": "068B.3-N001",
+        "totalTicks": 1920,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "after"
+        },
+        "allowPolyphony": true,
+        "minTimed": 2
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "068B.4-T01/068B.4-N001",
+      "score": {
+        "id": "068B.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              48,
+              53,
+              57
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "after"
+        },
+        "allowPolyphony": true,
+        "minTimed": 4
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "068B.4-T01/068B.4-N002",
+      "score": {
+        "id": "068B.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              45,
+              48,
+              52
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "after"
+        },
+        "allowPolyphony": true,
+        "minTimed": 3
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "070.4-T01/070.4-N001",
+      "score": {
+        "id": "070.4-N001",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              48,
+              53,
+              57
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "before",
+          "down": [
+            0.25,
+            2.25,
+            4.25,
+            6.25
+          ],
+          "up": [
+            1.75,
+            3.75,
+            5.75,
+            7.75
+          ]
+        },
+        "allowPolyphony": true,
+        "minTimed": 4
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    },
+    {
+      "id": "070.4-T01/070.4-N002",
+      "score": {
+        "id": "070.4-N002",
+        "totalTicks": 3840,
+        "meter": [
+          4,
+          4
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              45,
+              48,
+              52
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              48,
+              53,
+              57
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              47,
+              50,
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              48,
+              52,
+              55
+            ]
+          }
+        ],
+        "rests": [],
+        "assessmentEnabled": false
+      },
+      "rule": {
+        "pedal": {
+          "method": "after"
+        },
+        "allowPolyphony": true,
+        "minTimed": 4
+      },
+      "bpm": 50,
+      "assessmentEnabled": false,
+      "policyPending": true
+    }
+  ],
+  "assessmentEnabled": false
+}

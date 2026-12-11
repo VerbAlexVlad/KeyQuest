@@ -1,0 +1,355 @@
+{
+  "version": "0.21.1",
+  "sourceBlobs": {
+    "profiles": "7ce7d67a95b7f2b653671cd55bb519ea8dc13690",
+    "tasks": "acf7a6556a44b463292de5000ea58b4b97899bb5"
+  },
+  "execution": "JS runtime, same source functions as committed module",
+  "summary": {
+    "synthetic": 45,
+    "profiles": 36,
+    "total": 81,
+    "passed": 81
+  },
+  "checks": {
+    "synthetic": [
+      {
+        "name": "velocity_calibration_valid",
+        "pass": true
+      },
+      {
+        "name": "velocity_constant_rejected",
+        "pass": true
+      },
+      {
+        "name": "velocity_reversed_series_rejected",
+        "pass": true
+      },
+      {
+        "name": "velocity_overlapping_groups_rejected",
+        "pass": true
+      },
+      {
+        "name": "velocity_calibration_from_capture",
+        "pass": true
+      },
+      {
+        "name": "pedal_calibration_valid",
+        "pass": true
+      },
+      {
+        "name": "pedal_delayed_noteoff_rejected",
+        "pass": true
+      },
+      {
+        "name": "pedal_missing_pairs_rejected",
+        "pass": true
+      },
+      {
+        "name": "pedal_unconfirmed_rejected",
+        "pass": true
+      },
+      {
+        "name": "no_velocity_not_full_pass",
+        "pass": true
+      },
+      {
+        "name": "changed_touch_invalidates",
+        "pass": true
+      },
+      {
+        "name": "changed_tone_invalidates",
+        "pass": true
+      },
+      {
+        "name": "expired_calibration",
+        "pass": true
+      },
+      {
+        "name": "flat_dynamics_fails",
+        "pass": true
+      },
+      {
+        "name": "trend_reverse_fails",
+        "pass": true
+      },
+      {
+        "name": "trend_step_fails",
+        "pass": true
+      },
+      {
+        "name": "balance_equal_fails",
+        "pass": true
+      },
+      {
+        "name": "short_staccato_not_normal_hold_failure",
+        "pass": true
+      },
+      {
+        "name": "staccato_too_long",
+        "pass": true
+      },
+      {
+        "name": "legato_large_gap",
+        "pass": true
+      },
+      {
+        "name": "legato_one_bad_allowed",
+        "pass": true
+      },
+      {
+        "name": "legato_excess_overlap_fails",
+        "pass": true
+      },
+      {
+        "name": "staccato_one_bad_allowed",
+        "pass": true
+      },
+      {
+        "name": "missing_note_prevents_dynamics",
+        "pass": true
+      },
+      {
+        "name": "rhythm_not_compensated",
+        "pass": true
+      },
+      {
+        "name": "phrase_rest_violation",
+        "pass": true
+      },
+      {
+        "name": "final_hold_short",
+        "pass": true
+      },
+      {
+        "name": "pedal_on_during_articulation_aborts",
+        "pass": true
+      },
+      {
+        "name": "pedal_state_not_assumed",
+        "pass": true
+      },
+      {
+        "name": "simple_pedal_pass",
+        "pass": true
+      },
+      {
+        "name": "late_pedal_pass",
+        "pass": true
+      },
+      {
+        "name": "simple_does_not_pass_late",
+        "pass": true
+      },
+      {
+        "name": "late_does_not_pass_simple",
+        "pass": true
+      },
+      {
+        "name": "pedal_missing_events",
+        "pass": true
+      },
+      {
+        "name": "pedal_unverified",
+        "pass": true
+      },
+      {
+        "name": "pedal_final_on_incomplete",
+        "pass": true
+      },
+      {
+        "name": "holding_key_instead_of_pedal_fails",
+        "pass": true
+      },
+      {
+        "name": "pedal_new_chord_not_held",
+        "pass": true
+      },
+      {
+        "name": "single_service_grid_no_acoustic_silence",
+        "pass": true
+      },
+      {
+        "name": "old_attempt_ignored",
+        "pass": true
+      },
+      {
+        "name": "internal_sound_not_credit",
+        "pass": true
+      },
+      {
+        "name": "unverified_loopback",
+        "pass": true
+      },
+      {
+        "name": "missing_timing_calibration",
+        "pass": true
+      },
+      {
+        "name": "zero_velocity_off",
+        "pass": true
+      },
+      {
+        "name": "no_automatic_award",
+        "pass": true
+      }
+    ],
+    "profiles": [
+      {
+        "name": "061A.4-T01/061A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "061A.4-T02/061A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "061A.4-T02/061A.4-N003",
+        "pass": true
+      },
+      {
+        "name": "063.3-T02/063.3-N001",
+        "pass": true
+      },
+      {
+        "name": "063.4-T01/063.4-N001",
+        "pass": true
+      },
+      {
+        "name": "063.4-T01/063.4-N002",
+        "pass": true
+      },
+      {
+        "name": "064.3-T02/064.3-N001",
+        "pass": true
+      },
+      {
+        "name": "064.4-T01/064.4-N001",
+        "pass": true
+      },
+      {
+        "name": "064.4-T01/064.4-N002",
+        "pass": true
+      },
+      {
+        "name": "065.3-T01/065.3-N001",
+        "pass": true
+      },
+      {
+        "name": "065.3-T01/065.3-N002",
+        "pass": true
+      },
+      {
+        "name": "065.4-T01/065.4-N001",
+        "pass": true
+      },
+      {
+        "name": "065.4-T01/065.4-N002",
+        "pass": true
+      },
+      {
+        "name": "070.2-T01/070.2-N001",
+        "pass": true
+      },
+      {
+        "name": "070.3-T01/070.3-N001",
+        "pass": true
+      },
+      {
+        "name": "070.3-T01/070.3-N002",
+        "pass": true
+      },
+      {
+        "name": "062.3-T01/062.3-N001",
+        "pass": true
+      },
+      {
+        "name": "062.4-T01/062.4-N001",
+        "pass": true
+      },
+      {
+        "name": "062.4-T02/062.4-N002",
+        "pass": true
+      },
+      {
+        "name": "062.4-T02/062.4-N003",
+        "pass": true
+      },
+      {
+        "name": "066.3-N001",
+        "pass": true
+      },
+      {
+        "name": "066.4-N001",
+        "pass": true
+      },
+      {
+        "name": "066.4-N002",
+        "pass": true
+      },
+      {
+        "name": "061B.3-balance",
+        "pass": true
+      },
+      {
+        "name": "061B.4-balance",
+        "pass": true
+      },
+      {
+        "name": "067.4-T01/067.4-N001/no_pedal",
+        "pass": true
+      },
+      {
+        "name": "067.4-T01/067.4-N001",
+        "pass": true
+      },
+      {
+        "name": "067.4-T02/067.4-N002",
+        "pass": true
+      },
+      {
+        "name": "068A.3-T01/068A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "068A.4-T01/068A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "068A.4-T01/068A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "068B.3-T01/068B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "068B.4-T01/068B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "068B.4-T01/068B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "070.4-T01/070.4-N001",
+        "pass": true
+      },
+      {
+        "name": "070.4-T01/070.4-N002",
+        "pass": true
+      }
+    ]
+  },
+  "limitations": [
+    "Все оценки исследовательские, не дают зачёт. Физические события должны поступать от доверенного адаптера; самоподписанные поля не доказывают источник. Реальное оборудование, звук и Android не проверены.",
+    "Калибровка velocity: две серии, медианная разница >=8, предложенное консервативное неперекрытие групп и срок 24 часа; смена Touch/тембра/устройства инвалидирует. Требуются проверка удобства и апробация. Velocity не равна дБ.",
+    "Педальная диагностика: три пары без нот и отдельное подтверждение Note Off при включённой педали; 24 часа — проектное ограничение, подтверждение пользователем обязательно. Начальные/конечные окна .2 доли предложены.",
+    "Педаль: для запаздывающей смены выбран строгий порядок отпускания всех старых клавиш до новой атаки, хотя методика допускает неповторяющиеся до сброса. Требует согласования. Не измеряем звучание; служебная пауза 067 не означает акустическую тишину.",
+    "Обычное удержание 65–120%, стаккато 25–65%, legato внутренние переходы ±0.12 доли (до 150 мс), не более 0.25 доли перекрытия. Отдельные критерии; ошибки нот блокируют сопоставление velocity, ошибки ритма блокируют подтверждение динамики.",
+    "Сопоставление повторяющихся высот по порядковому номеру только при равных количествах; не диагностирует точное местоположение пропуска при лишней атаке той же высоты. Ритм и порядок проверяются отдельно.",
+    "Три градации 061B.2, свободные планы 069 и слуховые банки пока не подключены к оценщику; 070.2/3 контраст использует предварительный порог .3 диапазона. 061B.3 — репетиционный профиль, демонстрация не подтверждает навык.",
+    "Тесты выполнены в JS runtime, Node CLI не запускался. Все профили проверены синтетическими событиями; темпы с открытыми параметрами выбраны для теста, не утверждены. APK и CURRICULUM.md не изменены."
+  ],
+  "assessmentEnabled": false
+}
