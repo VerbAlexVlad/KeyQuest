@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "0.1.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "first_world_skill_mapping_proposal",
+  "skills": [
+    {
+      "id": "keyboard_concept",
+      "lesson": "001",
+      "title": "Клавиша, звук, направление высоты",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [],
+      "criterionText": "Тест 4/5 и исправление ошибки; включает несколько понятий, не отдельный независимый порог.",
+      "sourceLessonLine": 215,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "find_cde",
+      "lesson": "001",
+      "title": "Поиск До, Ре, Ми",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "keyboard_concept"
+      ],
+      "criterionText": "Две различные До; четыре высоты контрольного мотива по порядку, без таймера.",
+      "sourceLessonLine": 215,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "white_names",
+      "lesson": "002",
+      "title": "Семь русских имён",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "find_cde"
+      ],
+      "criterionText": "7/8 запросов, все семь имён в наборе, любая октава; теория 2/3 отдельно.",
+      "sourceLessonLine": 295,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "letter_translation",
+      "lesson": "003",
+      "title": "Перевод имён RU ↔ EN",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [
+        "white_names"
+      ],
+      "criterionText": "8/10 карточек, все семь имён охвачены.",
+      "sourceLessonLine": 329,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "letter_play",
+      "lesson": "003",
+      "title": "Игра по буквам",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "letter_translation"
+      ],
+      "criterionText": "Две последовательности по 4 высоты; область задана, абсолютная октава не оценивается, переход Си–До направлен верно.",
+      "sourceLessonLine": 329,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "octave_concept",
+      "lesson": "004",
+      "title": "Значение цифры октавы",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [
+        "letter_translation"
+      ],
+      "criterionText": "3/4 вопросов.",
+      "sourceLessonLine": 361,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "absolute_pitch",
+      "lesson": "004",
+      "title": "Поиск точного регистра",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "octave_concept",
+        "letter_play"
+      ],
+      "criterionText": "5/5 после коррекции, новый набор 4/4.",
+      "sourceLessonLine": 361,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "five_finger_position",
+      "lesson": "005",
+      "title": "Пять соседних клавиш в правой руке",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "find_cde",
+        "absolute_pitch"
+      ],
+      "criterionText": "Цель C4–G4; числовой порог пока не перенесён, пальцы MIDI не проверяет.",
+      "sourceLessonLine": 393,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "comfortable_motion",
+      "lesson": "005",
+      "title": "Удобное движение кисти",
+      "mode": "self_check",
+      "proposedSkillPrerequisites": [],
+      "criterionText": "Самооценка, без автоматического вывода о физической технике.",
+      "sourceLessonLine": 393,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "pulse_concept",
+      "lesson": "006",
+      "title": "Пульс, темп и отсчёт",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [
+        "keyboard_concept"
+      ],
+      "criterionText": "3/3 после обучения.",
+      "sourceLessonLine": 427,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "pulse_play",
+      "lesson": "006",
+      "title": "Четыре атаки на ровном пульсе",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "pulse_concept",
+        "five_finger_position"
+      ],
+      "criterionText": "4 высоты и 4 атаки в допуске; допустим 40 BPM, темп записывается.",
+      "sourceLessonLine": 427,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "staff_positions",
+      "lesson": "007",
+      "title": "Линии, промежутки, добавочная",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [],
+      "criterionText": "8/10 пространственных запросов, обязательны все три типа; не проверяет имена нот.",
+      "sourceLessonLine": 459,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "treble_cde",
+      "lesson": "008",
+      "title": "Чтение C4–E4",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [
+        "staff_positions",
+        "octave_concept"
+      ],
+      "criterionText": "8/10 случайных нот; запись До и Ре отдельно.",
+      "sourceLessonLine": 486,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "treble_play",
+      "lesson": "008",
+      "title": "Игра по карте высот",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "treble_cde",
+        "absolute_pitch"
+      ],
+      "criterionText": "5/5 в свободном темпе, не ритмическая партитура.",
+      "sourceLessonLine": 486,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "duration_concept",
+      "lesson": "009",
+      "title": "Четверть, половинная, целая",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [
+        "pulse_concept",
+        "staff_positions"
+      ],
+      "criterionText": "4/5 вопросов.",
+      "sourceLessonLine": 518,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "duration_play",
+      "lesson": "009",
+      "title": "Удержание и отдельные атаки",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "duration_concept",
+        "pulse_play",
+        "treble_play"
+      ],
+      "criterionText": "Все высоты и атаки, половинная в допуске; целая одна атака и четыре доли.",
+      "sourceLessonLine": 518,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "meter_intro",
+      "lesson": "010",
+      "title": "Начальное понимание 4/4",
+      "mode": "concept",
+      "proposedSkillPrerequisites": [
+        "duration_concept"
+      ],
+      "criterionText": "Обе цифры и заполнение h+q+q; отдельный числовой порог не назначен.",
+      "sourceLessonLine": 555,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "first_reading",
+      "lesson": "010",
+      "title": "Первое чтение короткой пьесы",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "meter_intro",
+        "duration_play"
+      ],
+      "criterionText": "Все высоты, 5/6 атак, обе половинные отдельно, без лишних нот; без предварительного аудио.",
+      "sourceLessonLine": 555,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    },
+    {
+      "id": "echo_sequence",
+      "lesson": "010",
+      "title": "Подбор коротких мотивов на слух",
+      "mode": "physical_midi",
+      "proposedSkillPrerequisites": [
+        "find_cde"
+      ],
+      "criterionText": "Первая высота дана для исходного мотива; второй мотив новый; точный отдельный порог требует уточнения.",
+      "sourceLessonLine": 555,
+      "assessmentStatus": "draft_criteria_not_runtime"
+    }
+  ],
+  "policy": {
+    "conceptProgress": "independent_from_midi",
+    "physicalProgress": "not_verified_without_instrument",
+    "selfCheck": "not_automatic_midi",
+    "lessonNavigation": "not_same_as_skill_mastery",
+    "prerequisites": "author proposals; no hard unlock rule",
+    "mixedQuiz": "do not assign whole quiz score to each individual skill without item mapping"
+  }
+}
