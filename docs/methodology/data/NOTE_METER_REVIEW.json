@@ -1,0 +1,612 @@
+{
+  "schemaVersion": "0.2.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "bankVersion": "0.1.0",
+  "contextBlob": "9dcdd73d9dfe07bb6d37f7388b5868419d2749cf",
+  "confirmed": [
+    {
+      "id": "001.01-N001",
+      "screen": "001.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 223,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "demo",
+      "assessmentStatus": "not_scored"
+    },
+    {
+      "id": "010.02-N001",
+      "screen": "010.02",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 567,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "010.06-N001",
+      "screen": "010.06",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 585,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "010.06-N002",
+      "screen": "010.06",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 585,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "011A.04-N001",
+      "screen": "011A.04",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 613,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "012.05-N001",
+      "screen": "012.05",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 670,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "014.02-N001",
+      "screen": "014.02",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 711,
+      "barTicks": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "014.03-N001",
+      "screen": "014.03",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 716,
+      "barTicks": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "015.03-N001",
+      "screen": "015.03",
+      "meter": [
+        3,
+        4
+      ],
+      "sourceLine": 738,
+      "barTicks": [
+        1440,
+        1440,
+        1440,
+        1440
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "015.04-N001",
+      "screen": "015.04",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 743,
+      "barTicks": [
+        960,
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "016.04-N001",
+      "screen": "016.04",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 770,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "016.06-N001",
+      "screen": "016.06",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 778,
+      "barTicks": [
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "017.04-N001",
+      "screen": "017.04",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 802,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "017.05-N001",
+      "screen": "017.05",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 805,
+      "barTicks": [
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "018A.01-N001",
+      "screen": "018A.01",
+      "meter": [
+        3,
+        4
+      ],
+      "sourceLine": 814,
+      "barTicks": [
+        1440,
+        1440
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "018A.02-N001",
+      "screen": "018A.02",
+      "meter": [
+        3,
+        4
+      ],
+      "sourceLine": 819,
+      "barTicks": [
+        1440,
+        1440
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "018A.02-N002",
+      "screen": "018A.02",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 819,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "018A.03-N001",
+      "screen": "018A.03",
+      "meter": [
+        3,
+        4
+      ],
+      "sourceLine": 824,
+      "barTicks": [
+        1440,
+        1440,
+        1440,
+        1440
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "019A.02-N001",
+      "screen": "019A.02",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 863,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "020.03-N002",
+      "screen": "020.03",
+      "meter": [
+        3,
+        4
+      ],
+      "sourceLine": 924,
+      "barTicks": [
+        1440,
+        1440
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "021.01-N001",
+      "screen": "021.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 949,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "021.04-N001",
+      "screen": "021.04",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 964,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "021.04-N002",
+      "screen": "021.04",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 964,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "022.03-N001",
+      "screen": "022.03",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 983,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "022.05-N001",
+      "screen": "022.05",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 993,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "035.01-N001",
+      "screen": "035.01",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 1179,
+      "barTicks": [
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "035.01-N002",
+      "screen": "035.01",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 1179,
+      "barTicks": [
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "040.01-N001",
+      "screen": "040.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 1275,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "040.01-N002",
+      "screen": "040.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 1275,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "040.01-N003",
+      "screen": "040.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 1275,
+      "barTicks": [
+        1920
+      ],
+      "scope": "replacement_measure_only",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "040.01-N004",
+      "screen": "040.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 1275,
+      "barTicks": [
+        1920
+      ],
+      "scope": "replacement_measure_only",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "028B.02-N001",
+      "screen": "028B.02",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 2130,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "028B.02-N002",
+      "screen": "028B.02",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 2130,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "028B.02-N003",
+      "screen": "028B.02",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 2130,
+      "barTicks": [
+        960,
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "028B.02-N004",
+      "screen": "028B.02",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 2130,
+      "barTicks": [
+        960,
+        960
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "029A.01-N001",
+      "screen": "029A.01",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 2149,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    },
+    {
+      "id": "109.1-N001",
+      "screen": "109.1",
+      "meter": [
+        4,
+        4
+      ],
+      "sourceLine": 3583,
+      "barTicks": [
+        1920
+      ],
+      "scope": "extracted_fragment",
+      "assessmentStatus": "not_scorable_until_full_task_mapping"
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "019B.03-N001",
+      "meter": [
+        2,
+        4
+      ],
+      "sourceLine": 888,
+      "reason": "Извлечены только такты 1–2; реприза и третий такт отсутствуют. Не использовать как полное упражнение.",
+      "notatedBars": [
+        "E4 q D4 q",
+        "C4 h",
+        "G4 h"
+      ],
+      "playOrder": [
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "expectedMidiAttacks": [
+        64,
+        62,
+        60,
+        64,
+        62,
+        60,
+        67
+      ],
+      "totalTicks": 4800,
+      "assessmentStatus": "requires_independent_variant_and_task_mapping"
+    }
+  ],
+  "summary": {
+    "confirmedAdditional": 37,
+    "repeatFragment": 1,
+    "remainingUnresolved": 293
+  }
+}
