@@ -58,6 +58,7 @@ def pitch_drill(t):
         frames.append(f)
     return {"patterns":frames*reps,"policy":policy,"noStretch":bool(p.get("noStretch"))}
 chord_drill,timed_drill=runpy.run_path("overlays/v158/timing_catalog.py")["make_adapters"](data,load)
+ear_adapt=runpy.run_path("overlays/v158/ear_catalog.py")["make_ear"](data,load)
 for lesson in route:
     lid=lesson["id"]
     cards=[]
@@ -102,15 +103,23 @@ for lesson in route:
                         entry["adapter"]="timed_drill"
                         entry["payload"]=timed
                         counts["timedDrills"]+=1
+                    else:
+                        ear=ear_adapt(t)
+                        if ear:
+                            entry["adapter"],entry["payload"]=ear
+                            counts[ear[0]]+=1
             ts.append(entry)
         cards.append({"id":sid,"title":title,"text":text,"tasks":ts})
         counts["screens"]+=1
         counts["tasks"]+=len(ts)
     write(out/(lid+".json"),{"id":lid,"title":lesson["title"],"screens":cards})
-    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"])})
+    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill")}})
 assert counts["screens"]==660 and counts["tasks"]==1238
 assert counts["learnerText"]==531 and counts["pitchDrills"]==84 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
 index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
+for k in ("theory_drill","ear_drill","echo_drill","dictation_drill"):
+    assert counts[k]>0,(k,counts)
+    index[k]=counts[k]
 write(out/"index.json",index)
 subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)
 print("Method course assets:",counts,"lesson 002 interactive:",len(supported))
