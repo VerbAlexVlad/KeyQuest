@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {compileGlossary,linkTerms,explainSymbol} from "./music-glossary.mjs";
+import {compileGlossary,linkTerms,explainSymbol,learnerDefinition} from "./music-glossary.mjs";
 const book=JSON.parse(readFileSync(new URL("./MUSIC_GLOSSARY_0292.json",import.meta.url)));
 const route=JSON.parse(readFileSync(new URL("../ROUTE.json",import.meta.url)));
 let count=0;const check=(name,fn)=>{fn();count++;console.log("PASS",name)};
@@ -46,4 +46,9 @@ check("dynamic after taught",()=>assert.ok(explainSymbol(c,"p","dynamic_symbol",
 check("unknown symbol fails closed",()=>assert.equal(explainSymbol(c,"X99","chord_symbol",ctx()),null));
 check("no assessment symbol hint",()=>assert.equal(explainSymbol(c,"D7","chord_symbol",ctx("120B.4",{surface:"assessment"})),null));
 check("all automatic aliases compile and return intact offsets",()=>{for(const t of book.terms)for(const a of t.autoAliases){const s="🎹 "+a.replace(/\*/g,"")+".";for(const x of linkTerms(c,s,ctx())){assert.ok(x.start>=0&&x.end<=s.length&&x.end>x.start);assert.ok(s.slice(x.start,x.end).trim().length>0);}}});
+check("beginner variant",()=>assert.equal(learnerDefinition(c,id("Размер"),ctx("010.01")).definition,book.terms.find(t=>t.title==="Размер").introDefinition));
+check("full reference",()=>assert.equal(learnerDefinition(c,id("Размер"),ctx("010.01",{surface:"reference"})).definition,book.terms.find(t=>t.title==="Размер").definition));
+check("no future definition",()=>assert.equal(learnerDefinition(c,id("Квинта"),ctx("001.06")),null));
+check("definition during introduction",()=>assert.ok(learnerDefinition(c,id("Квинта"),ctx("038.01",{explainedTermIds:[]}),{introduction:true})));
+check("no definition during assessment",()=>assert.equal(learnerDefinition(c,id("Размер"),ctx("120B.4",{surface:"assessment"})),null));
 console.log(count+" checks");
