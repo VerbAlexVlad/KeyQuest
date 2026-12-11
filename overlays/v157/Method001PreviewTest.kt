@@ -215,4 +215,37 @@ class Method001PreviewTest {
             idle()
         }
     }
+
+    @Test fun limitedRetentionSelectionAloneCannotClaimSuccess(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val prefs=a.getSharedPreferences("method001_preview_0294",Context.MODE_PRIVATE)
+                val state="state_001.11-T02"
+                val first="first_001.11-T02"
+                val beforeState=prefs.getString(state,null)
+                val beforeFirst=prefs.getString(first,null)
+                val data=a.assets.open("method001/content.json").bufferedReader().use{JSONObject(it.readText())}
+                val tasks=data.getJSONArray("tasks")
+                val idx=(0 until tasks.length()).first{tasks.getJSONObject(it).getString("id")=="001.11-T02"}
+                try{
+                    assertTrue(prefs.edit().remove(state).remove(first).commit())
+                    open(a,idx)
+                    assertTrue(clickableLabel(a,"На инструменте только одна До").performClick())
+                    assertFalse(prefs.contains(state))
+                    assertTrue(labels(a).any{it.contains("не полный результат")})
+                    assertTrue(clickableLabel(a,"Вернуться к двум До").performClick())
+                    assertTrue(labels(a).contains("На инструменте только одна До"))
+                    assertTrue(clickableLabel(a,"На инструменте только одна До").performClick())
+                    assertTrue(clickableLabel(a,"Пропустить игру").performClick())
+                    assertEquals("not_checked",prefs.getString(state,null))
+                }finally{
+                    val edit=prefs.edit()
+                    if(beforeState==null)edit.remove(state)else edit.putString(state,beforeState)
+                    if(beforeFirst==null)edit.remove(first)else edit.putString(first,beforeFirst)
+                    edit.commit()
+                }
+            }
+            idle()
+        }
+    }
 }
