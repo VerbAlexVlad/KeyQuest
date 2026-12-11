@@ -1,0 +1,389 @@
+{
+  "version": "0.19.1",
+  "execution": "JS runtime; same function source as saved module and fetched world4-polyphony source; Node CLI not executed",
+  "sourceBlobs": {
+    "notation": "1f59d8e4e515dc478c365dad932739fecb9f6efa",
+    "bank": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+    "polyphony": "ed26301723f39a9f25e0e7a793153588e3a21da2"
+  },
+  "checks": {
+    "synthetic": [
+      {
+        "name": "sharp_persists",
+        "pass": true
+      },
+      {
+        "name": "flat_persists",
+        "pass": true
+      },
+      {
+        "name": "natural_persists",
+        "pass": true
+      },
+      {
+        "name": "bar_reset_to_natural",
+        "pass": true
+      },
+      {
+        "name": "bar_reset_to_key",
+        "pass": true
+      },
+      {
+        "name": "key_all_octaves",
+        "pass": true
+      },
+      {
+        "name": "accidental_only_same_octave",
+        "pass": true
+      },
+      {
+        "name": "sharp_white_key",
+        "pass": true
+      },
+      {
+        "name": "flat_white_key",
+        "pass": true
+      },
+      {
+        "name": "enharmonic_pitch_not_spelling",
+        "pass": true
+      },
+      {
+        "name": "replace_not_add_accidental",
+        "pass": true
+      },
+      {
+        "name": "tie_across_bar_single_attack",
+        "pass": true
+      },
+      {
+        "name": "tie_does_not_change_new_attack_in_next_bar",
+        "pass": true
+      },
+      {
+        "name": "tie_does_not_cancel_key_for_new_attack",
+        "pass": true
+      },
+      {
+        "name": "tie_same_bar_local_accidental_remains",
+        "pass": true
+      },
+      {
+        "name": "tie_chain_three_bars",
+        "pass": true
+      },
+      {
+        "name": "untied_repeat_two_attacks",
+        "pass": true
+      },
+      {
+        "name": "reject_wrong_tie_spelling",
+        "pass": true
+      },
+      {
+        "name": "reject_dangling_tie",
+        "pass": true
+      },
+      {
+        "name": "reject_unpaired_tie",
+        "pass": true
+      },
+      {
+        "name": "reject_explicit_tie_continuation_outside_contract",
+        "pass": true
+      },
+      {
+        "name": "reject_short_bar",
+        "pass": true
+      },
+      {
+        "name": "reject_overfull_bar",
+        "pass": true
+      },
+      {
+        "name": "reject_bad_key",
+        "pass": true
+      },
+      {
+        "name": "reject_bad_sign",
+        "pass": true
+      },
+      {
+        "name": "reject_noninteger_octave",
+        "pass": true
+      },
+      {
+        "name": "reject_out_of_range",
+        "pass": true
+      },
+      {
+        "name": "reject_wrong_tick",
+        "pass": true
+      },
+      {
+        "name": "ignore_embedded_midi_as_input",
+        "pass": true
+      },
+      {
+        "name": "no_automatic_award",
+        "pass": true
+      },
+      {
+        "name": "reject_unsupported_meter",
+        "pass": true
+      },
+      {
+        "name": "reject_unknown_key",
+        "pass": true
+      },
+      {
+        "name": "wrong_transposition_interval",
+        "pass": true
+      },
+      {
+        "name": "wrong_rhythm_same_pitch",
+        "pass": true
+      },
+      {
+        "name": "enharmonic_wrong_target_spelling",
+        "pass": true
+      }
+    ],
+    "profiles": [
+      {
+        "name": "042.03-N001",
+        "pass": true
+      },
+      {
+        "name": "042.04-N001",
+        "pass": true
+      },
+      {
+        "name": "043.03-N001",
+        "pass": true
+      },
+      {
+        "name": "043.04-N001",
+        "pass": true
+      },
+      {
+        "name": "044.01-N001",
+        "pass": true
+      },
+      {
+        "name": "044.02-N001",
+        "pass": true
+      },
+      {
+        "name": "044.03-N001",
+        "pass": true
+      },
+      {
+        "name": "044.03-N002",
+        "pass": true
+      },
+      {
+        "name": "044.03-N003",
+        "pass": true
+      },
+      {
+        "name": "044.04-N001",
+        "pass": true
+      },
+      {
+        "name": "044.04-N002",
+        "pass": true
+      },
+      {
+        "name": "046.03-N001",
+        "pass": true
+      },
+      {
+        "name": "046.03-N002",
+        "pass": true
+      },
+      {
+        "name": "046.04-N001",
+        "pass": true
+      },
+      {
+        "name": "046.04-N002",
+        "pass": true
+      },
+      {
+        "name": "047.02-N001",
+        "pass": true
+      },
+      {
+        "name": "047.03-N001",
+        "pass": true
+      },
+      {
+        "name": "047.04-N001",
+        "pass": true
+      },
+      {
+        "name": "047.04-N002",
+        "pass": true
+      },
+      {
+        "name": "048.04-N001",
+        "pass": true
+      },
+      {
+        "name": "048.04-N002",
+        "pass": true
+      },
+      {
+        "name": "049.03-N001",
+        "pass": true
+      },
+      {
+        "name": "049.03-N002",
+        "pass": true
+      },
+      {
+        "name": "049.04-N001",
+        "pass": true
+      },
+      {
+        "name": "049.04-N002",
+        "pass": true
+      },
+      {
+        "name": "049.04-N003",
+        "pass": true
+      },
+      {
+        "name": "049.04-N004",
+        "pass": true
+      },
+      {
+        "name": "050.03-N001",
+        "pass": true
+      },
+      {
+        "name": "050.03-N002",
+        "pass": true
+      },
+      {
+        "name": "050.04-N001",
+        "pass": true
+      },
+      {
+        "name": "050.04-N002",
+        "pass": true
+      },
+      {
+        "name": "050.04-N003",
+        "pass": true
+      },
+      {
+        "name": "050.04-N004",
+        "pass": true
+      }
+    ],
+    "transpose": [
+      {
+        "name": "049.03-N001 -> 049.03-N002",
+        "pass": true
+      },
+      {
+        "name": "049.04-N001 -> 049.04-N002",
+        "pass": true
+      },
+      {
+        "name": "049.04-N003 -> 049.04-N004",
+        "pass": true
+      },
+      {
+        "name": "050.04-N001 -> 050.04-N002",
+        "pass": true
+      },
+      {
+        "name": "050.04-N003 -> 050.04-N004",
+        "pass": true
+      }
+    ],
+    "minor": [
+      {
+        "name": "background_plan_11_RH",
+        "pass": true
+      },
+      {
+        "name": "both_plan_15_notes",
+        "pass": true
+      },
+      {
+        "name": "bass_A3_four_wholes",
+        "pass": true
+      },
+      {
+        "name": "rh_only_with_internal_bass",
+        "pass": true
+      },
+      {
+        "name": "both_performance",
+        "pass": true
+      },
+      {
+        "name": "rh_only_cannot_pass_both",
+        "pass": true
+      },
+      {
+        "name": "internal_bass_cannot_pass_both",
+        "pass": true
+      },
+      {
+        "name": "extra_physical_bass_in_background_mode",
+        "pass": true
+      },
+      {
+        "name": "short_bass",
+        "pass": true
+      },
+      {
+        "name": "late_bass",
+        "pass": true
+      },
+      {
+        "name": "four_distinct_bass_attacks",
+        "pass": true
+      },
+      {
+        "name": "bass_missing_one_bar",
+        "pass": true
+      },
+      {
+        "name": "unverified_source_no_pass",
+        "pass": true
+      },
+      {
+        "name": "pedal_aborts",
+        "pass": true
+      },
+      {
+        "name": "no_automatic_award",
+        "pass": true
+      }
+    ]
+  },
+  "summary": {
+    "synthetic": 35,
+    "profiles": 33,
+    "transpose": 5,
+    "minor": 15,
+    "total": 88,
+    "passed": 88
+  },
+  "limitations": [
+    "Модуль рассчитан на одноголосные нотные профили мира 5, размеры 2/4, 3/4, 4/4; только C, G, F major и Am, одинарные знаки, без пауз и многоголосной нотации, поддержка остальных тональностей не заявлена.",
+    "Явный случайный знак у продолжения лиги отклоняется как вне текущего контракта; предупредительные знаки после лиги разрешены на новой атаке. Нет визуального движка и проверки реальной гравировки.",
+    "Проверка переноса сравнивает написанные ступени, MIDI-высоты, длительности и лиги для диатонического мажорного материала, не доказывает независимость контрольных мотивов.",
+    "Проверка MIDI высоты не устанавливает нотную орфографию, физическую руку и аппликатуру.",
+    "048.04: темп репетиции не указан в методике, 50 BPM использован только в синтетическом тесте, строгая политика оценщика мира 4 не утверждена для этого урока. Профили практики не дают зачёт; контроль RH 048.04-N002 отдельный и не превращён в двухручный.",
+    "Для аппаратного режима доверенный адаптер обязан подтвердить изоляцию источников, непрерывную регистрацию и калибровку. Реальные MIDI, звук, Android и APK не проверены и не менялись.",
+    "Тесты выполнены в JS с исходником существующего оценщика, CLI Node не запускался. Резервы и критерии миров 2–5 остаются открыты."
+  ],
+  "assessmentEnabled": false
+}
