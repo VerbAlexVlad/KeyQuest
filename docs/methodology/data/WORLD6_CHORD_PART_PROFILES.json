@@ -1,0 +1,1669 @@
+{
+  "version": "0.20.0",
+  "sourceBankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "sourceGroupBlobs": [
+    "1e2699b31eac5b1cc0c46d0af29a24104beda024",
+    "9e0fe249c377f19f986edbeb5c0fa235f7429721"
+  ],
+  "ppq": 480,
+  "chordProfiles": [
+    {
+      "id": "055A.04-N001",
+      "totalTicks": 5760,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            53,
+            57,
+            60
+          ],
+          "bass": 53,
+          "pitchClasses": [
+            0,
+            5,
+            9
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.02-N001",
+      "totalTicks": 5760,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            55,
+            59,
+            62
+          ],
+          "bass": 55,
+          "pitchClasses": [
+            2,
+            7,
+            11
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.03-N001",
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            53,
+            57,
+            60
+          ],
+          "bass": 53,
+          "pitchClasses": [
+            0,
+            5,
+            9
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            55,
+            59,
+            62
+          ],
+          "bass": 55,
+          "pitchClasses": [
+            2,
+            7,
+            11
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.02-N002",
+      "totalTicks": 5760,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            59,
+            62
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            11
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            60,
+            64
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.02-N003",
+      "totalTicks": 5760,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            67
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            7,
+            11
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.03-N001",
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            60,
+            65,
+            69
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            5,
+            9
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            67
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            7,
+            11
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.04-N001",
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            65,
+            69
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            5,
+            9
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            67
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            7,
+            11
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.03-N002",
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            65
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            5,
+            11
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.04-N002",
+      "totalTicks": 5760,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            65
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            5,
+            11
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.03-N001",
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "groups": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            60,
+            65,
+            69
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            5,
+            9
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            67
+          ],
+          "bass": 59,
+          "pitchClasses": [
+            2,
+            7,
+            11
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ],
+          "bass": 60,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "partProfiles": [
+    {
+      "id": "057B.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 7680,
+      "parts": {
+        "RH": {
+          "ref": "057B.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                60,
+                65,
+                69
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                59,
+                62,
+                67
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "057B.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 3840,
+      "parts": {
+        "RH": {
+          "ref": "058.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                59,
+                62,
+                65
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "058.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.04-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 5760,
+      "parts": {
+        "RH": {
+          "ref": "058.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                59,
+                62,
+                65
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "058.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.02-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 1920,
+      "parts": {
+        "RH": {
+          "ref": "059B.02-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "059B.02-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 1920,
+      "parts": {
+        "RH": {
+          "ref": "059B.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                69
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                65
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "059B.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                57
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                57
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.04-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 7680,
+      "parts": {
+        "RH": {
+          "ref": "059B.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                69
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 960,
+              "midi": [
+                74
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                72
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "059B.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                57
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                57
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 4320,
+              "duration": 480,
+              "midi": [
+                59
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 5280,
+              "duration": 480,
+              "midi": [
+                59
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 6240,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 6720,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 7200,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.03-background-RH",
+      "mode": "practice",
+      "studentParts": [
+        "LH"
+      ],
+      "backgroundParts": [
+        "RH"
+      ],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 7680,
+      "parts": {
+        "RH": {
+          "ref": "057B.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                60,
+                65,
+                69
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                59,
+                62,
+                67
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                60,
+                64,
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "057B.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false,
+      "adaptation": true
+    },
+    {
+      "id": "059B.04-adapted-LH",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "meter": [
+        4,
+        4
+      ],
+      "totalTicks": 7680,
+      "parts": {
+        "RH": {
+          "ref": "059B.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                69
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 960,
+              "midi": [
+                74
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                72
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": null,
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false,
+      "adaptation": true
+    }
+  ],
+  "heldVoiceProfiles": [
+    {
+      "id": "057B.02-held-common",
+      "totalTicks": 5760,
+      "meter": [
+        4,
+        4
+      ],
+      "voices": {
+        "common": [
+          {
+            "at": 0,
+            "duration": 5760,
+            "midi": [
+              67
+            ]
+          }
+        ],
+        "changing": [
+          {
+            "at": 0,
+            "duration": 1920,
+            "midi": [
+              60,
+              64
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "midi": [
+              59,
+              62
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 1920,
+            "midi": [
+              60,
+              64
+            ]
+          }
+        ]
+      },
+      "optional": true,
+      "assessmentEnabled": false
+    }
+  ],
+  "ensembleProfiles": [
+    {
+      "id": "060.03-ensemble",
+      "studentRef": "060.03-N001",
+      "backgroundRef": "060.02-N001",
+      "student": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            60,
+            65,
+            69
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            59,
+            62,
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ]
+        }
+      ],
+      "background": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            74
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "totalTicks": 7680,
+      "bpm": 45,
+      "overlapPolicy": "trusted_source_not_pitch",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.04-A",
+      "backgroundRef": "060.04-N001",
+      "background": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "totalTicks": 5760,
+      "studentSymbols": [
+        "C",
+        "G",
+        "C"
+      ],
+      "studentVoicingsPending": true,
+      "bpm": 45,
+      "overlapPolicy": "trusted_source_not_pitch",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.04-B",
+      "backgroundRef": "060.04-N002",
+      "background": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "totalTicks": 5760,
+      "studentSymbols": [
+        "F",
+        "G",
+        "C"
+      ],
+      "studentVoicingsPending": true,
+      "bpm": 45,
+      "overlapPolicy": "trusted_source_not_pitch",
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Уровень урока: связи skillCandidates не являются доказательством отдельного навыка; пороги не утверждены.",
+    "Свободное одновременное нажатие, разрешённые обращения и басовый класс требуют отдельного оценщика; точные наборы нельзя подменять только классами высот.",
+    "057B.02: удерживаемый G4 — голос, а не отдельная физическая рука; нужна проверка независимых голосов без требования переатаки общей ноты.",
+    "060.03–04: общие MIDI-высоты фона и ученика допустимы только при доверенном разделении источников; текущий world4 makePlan отвергает общие высоты партий, поэтому профили ансамбля не подключены к нему.",
+    "060.04: допустимые расположения Dm/G7 и аккордов под фрагментами не перечислены исходником; приведённые наборы кандидаты, нельзя отвергать другие корректные обращения до согласования.",
+    "Критерии групп атак, удержания, слуховые банки и независимость контрольных вариантов требуют проверки; 80% от нот и 80% от групп — не одно и то же.",
+    "054B.02: рисунок исходника '3+6' неоднозначен/ошибочен для обращения малой терции; следует 3+9=12 полутонов. CURRICULUM.md не изменён.",
+    "056A.04: третья карточка B→C не задаёт ложную альтернативу, не выдумана; фон G/C в примерах — проектная интерпретация.",
+    "058.04 и 059A.02/04: контрольные фрагменты требуют независимых резервов; 057B.04 политика повторных атак не полностью задана.",
+    "Слуховой контент, редактор, реальный MIDI, Android и APK не реализованы на этом этапе; 060.05 художественное качество не оценивается."
+  ],
+  "assessmentEnabled": false
+}

@@ -1,0 +1,1093 @@
+{
+  "version": "0.20.0",
+  "type": "executed static JS checks",
+  "passed": 261,
+  "total": 261,
+  "checks": [
+    {
+      "name": "16 lessons",
+      "pass": true
+    },
+    {
+      "name": "64 screens",
+      "pass": true
+    },
+    {
+      "name": "34 skills",
+      "pass": true
+    },
+    {
+      "name": "all note records covered",
+      "pass": true
+    },
+    {
+      "name": "source lines",
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "assessment disabled",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "055A.04-N001 complete",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.02-N001 complete",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 3 MIDI",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 chord 3 tick",
+      "pass": true
+    },
+    {
+      "name": "056B.03-N001 complete",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N002 complete",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.02-N003 complete",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 3 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 chord 3 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.03-N001 complete",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 3 MIDI",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 chord 3 tick",
+      "pass": true
+    },
+    {
+      "name": "057B.04-N001 complete",
+      "pass": true
+    },
+    {
+      "name": "058.03-N002 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "058.03-N002 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "058.03-N002 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "058.03-N002 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "058.03-N002 complete",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "058.04-N002 complete",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 0 MIDI",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 0 tick",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 1 MIDI",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 1 tick",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 2 MIDI",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 2 tick",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 3 MIDI",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 chord 3 tick",
+      "pass": true
+    },
+    {
+      "name": "060.03-N001 complete",
+      "pass": true
+    },
+    {
+      "name": "057B.03-T01 equal length",
+      "pass": true
+    },
+    {
+      "name": "057B.03-T01 disjoint pitches",
+      "pass": true
+    },
+    {
+      "name": "058.03-T01 equal length",
+      "pass": true
+    },
+    {
+      "name": "058.03-T01 disjoint pitches",
+      "pass": true
+    },
+    {
+      "name": "058.04-T01 equal length",
+      "pass": true
+    },
+    {
+      "name": "058.04-T01 disjoint pitches",
+      "pass": true
+    },
+    {
+      "name": "059B.02-T01 equal length",
+      "pass": true
+    },
+    {
+      "name": "059B.02-T01 disjoint pitches",
+      "pass": true
+    },
+    {
+      "name": "059B.03-T01 equal length",
+      "pass": true
+    },
+    {
+      "name": "059B.03-T01 disjoint pitches",
+      "pass": true
+    },
+    {
+      "name": "059B.04-T01 equal length",
+      "pass": true
+    },
+    {
+      "name": "059B.04-T01 disjoint pitches",
+      "pass": true
+    },
+    {
+      "name": "common held exactly 12 beats",
+      "pass": true
+    },
+    {
+      "name": "rearticulation version three G attacks",
+      "pass": true
+    },
+    {
+      "name": "ensemble simultaneous shared pitch exists",
+      "pass": true
+    },
+    {
+      "name": "ensemble timelines equal",
+      "pass": true
+    },
+    {
+      "name": "major/minor formulas",
+      "pass": true
+    },
+    {
+      "name": "G7 formula",
+      "pass": true
+    },
+    {
+      "name": "slash bass exact",
+      "pass": true
+    },
+    {
+      "name": "051.01-T01 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "051.01-T01 input [62,65]",
+      "pass": true
+    },
+    {
+      "name": "051.01-T02 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "051.01-T02 input [62,65]",
+      "pass": true
+    },
+    {
+      "name": "051.02-T02 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "051.02-T02 input [64,67]",
+      "pass": true
+    },
+    {
+      "name": "051.03-T01 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "051.03-T01 input [62,65]",
+      "pass": true
+    },
+    {
+      "name": "051.03-T01 input [64,65]",
+      "pass": true
+    },
+    {
+      "name": "051.04-T01 input [65,69]",
+      "pass": true
+    },
+    {
+      "name": "051.04-T01 input [67,71]",
+      "pass": true
+    },
+    {
+      "name": "051.04-T01 input [69,72]",
+      "pass": true
+    },
+    {
+      "name": "051.04-T01 input [71,72]",
+      "pass": true
+    },
+    {
+      "name": "052A.01-T01 input [64,65]",
+      "pass": true
+    },
+    {
+      "name": "052A.01-T01 input [60,62]",
+      "pass": true
+    },
+    {
+      "name": "052A.01-T01 input [71,72]",
+      "pass": true
+    },
+    {
+      "name": "052A.01-T01 input [65,67]",
+      "pass": true
+    },
+    {
+      "name": "052A.02-T01 input [62,63]",
+      "pass": true
+    },
+    {
+      "name": "052A.02-T01 input [69,70]",
+      "pass": true
+    },
+    {
+      "name": "052A.02-T01 input [67,69]",
+      "pass": true
+    },
+    {
+      "name": "052A.03-T01 input [60,61]",
+      "pass": true
+    },
+    {
+      "name": "052A.03-T01 input [60,62]",
+      "pass": true
+    },
+    {
+      "name": "052B.01-T01 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "052B.01-T01 input [60,63]",
+      "pass": true
+    },
+    {
+      "name": "052B.01-T01 input [62,65]",
+      "pass": true
+    },
+    {
+      "name": "052B.01-T01 input [65,69]",
+      "pass": true
+    },
+    {
+      "name": "052B.02-T01 input [65,68]",
+      "pass": true
+    },
+    {
+      "name": "052B.02-T01 input [62,66]",
+      "pass": true
+    },
+    {
+      "name": "052B.02-T01 input [69,72]",
+      "pass": true
+    },
+    {
+      "name": "053.01-T01 input [60,60]",
+      "pass": true
+    },
+    {
+      "name": "053.01-T01 input [60,72]",
+      "pass": true
+    },
+    {
+      "name": "053.01-T01 input [62,74]",
+      "pass": true
+    },
+    {
+      "name": "053.01-T01 input [55,67]",
+      "pass": true
+    },
+    {
+      "name": "053.02-T01 input [60,65]",
+      "pass": true
+    },
+    {
+      "name": "053.02-T01 input [60,67]",
+      "pass": true
+    },
+    {
+      "name": "053.02-T01 input [62,67]",
+      "pass": true
+    },
+    {
+      "name": "053.02-T01 input [62,69]",
+      "pass": true
+    },
+    {
+      "name": "053.02-T01 input [55,62]",
+      "pass": true
+    },
+    {
+      "name": "053.02-T03 input [60,67]",
+      "pass": true
+    },
+    {
+      "name": "053.03-T01 input [65,70]",
+      "pass": true
+    },
+    {
+      "name": "053.03-T01 input [65,71]",
+      "pass": true
+    },
+    {
+      "name": "053.03-T01 input [59,66]",
+      "pass": true
+    },
+    {
+      "name": "053.04-T01 input [67,72]",
+      "pass": true
+    },
+    {
+      "name": "053.04-T01 input [65,72]",
+      "pass": true
+    },
+    {
+      "name": "053.04-T01 input [64,76]",
+      "pass": true
+    },
+    {
+      "name": "053.04-T01 input [69,69]",
+      "pass": true
+    },
+    {
+      "name": "054A.01-T01 input [60,68]",
+      "pass": true
+    },
+    {
+      "name": "054A.01-T01 input [60,69]",
+      "pass": true
+    },
+    {
+      "name": "054A.01-T01 input [62,70]",
+      "pass": true
+    },
+    {
+      "name": "054A.01-T01 input [62,71]",
+      "pass": true
+    },
+    {
+      "name": "054A.02-T01 input [60,71]",
+      "pass": true
+    },
+    {
+      "name": "054A.02-T01 input [60,70]",
+      "pass": true
+    },
+    {
+      "name": "054A.02-T01 input [62,73]",
+      "pass": true
+    },
+    {
+      "name": "054A.02-T01 input [62,72]",
+      "pass": true
+    },
+    {
+      "name": "054A.03-T01 input [65,74]",
+      "pass": true
+    },
+    {
+      "name": "054A.03-T01 input [65,73]",
+      "pass": true
+    },
+    {
+      "name": "054A.03-T01 input [67,77]",
+      "pass": true
+    },
+    {
+      "name": "054A.03-T01 input [67,78]",
+      "pass": true
+    },
+    {
+      "name": "054A.03-T02 input [55,64]",
+      "pass": true
+    },
+    {
+      "name": "054A.03-T02 input [64,74]",
+      "pass": true
+    },
+    {
+      "name": "054B.01-T01 input [65,71]",
+      "pass": true
+    },
+    {
+      "name": "054B.01-T01 input [59,65]",
+      "pass": true
+    },
+    {
+      "name": "054B.01-T01 input [60,66]",
+      "pass": true
+    },
+    {
+      "name": "054B.01-T01 input [60,66]",
+      "pass": true
+    },
+    {
+      "name": "054B.02-T01 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "054B.02-T01 input [64,72]",
+      "pass": true
+    },
+    {
+      "name": "054B.02-T01 input [62,65]",
+      "pass": true
+    },
+    {
+      "name": "054B.02-T01 input [65,74]",
+      "pass": true
+    },
+    {
+      "name": "054B.02-T01 input [60,67]",
+      "pass": true
+    },
+    {
+      "name": "054B.02-T01 input [67,72]",
+      "pass": true
+    },
+    {
+      "name": "054B.03-T01 input [64,65]",
+      "pass": true
+    },
+    {
+      "name": "054B.03-T01 input [65,76]",
+      "pass": true
+    },
+    {
+      "name": "054B.03-T01 input [65,71]",
+      "pass": true
+    },
+    {
+      "name": "054B.03-T01 input [71,77]",
+      "pass": true
+    },
+    {
+      "name": "054B.04-T01 input [60,61]",
+      "pass": true
+    },
+    {
+      "name": "054B.04-T01 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "054B.04-T01 input [60,67]",
+      "pass": true
+    },
+    {
+      "name": "054B.04-T01 input [60,70]",
+      "pass": true
+    },
+    {
+      "name": "055A.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055A.01-T02 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055A.02-T01 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "055A.02-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "055A.02-T02 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "055A.02-T02 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "055A.03-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055A.03-T01 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "055A.03-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "055A.04-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055A.04-T01 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "055A.04-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T01 input [60,63,67]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T01 input [55,58,62]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T02 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T02 input [60,63,67]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T02 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "055B.01-T02 input [55,58,62]",
+      "pass": true
+    },
+    {
+      "name": "055B.02-T01 input [57,60,64]",
+      "pass": true
+    },
+    {
+      "name": "055B.02-T01 input [62,65,69]",
+      "pass": true
+    },
+    {
+      "name": "055B.02-T01 input [62,66,69]",
+      "pass": true
+    },
+    {
+      "name": "055B.03-T01 input [60,63,66]",
+      "pass": true
+    },
+    {
+      "name": "055B.03-T01 input [60,64,68]",
+      "pass": true
+    },
+    {
+      "name": "055B.03-T02 input [60,63,66]",
+      "pass": true
+    },
+    {
+      "name": "055B.03-T02 input [60,64,68]",
+      "pass": true
+    },
+    {
+      "name": "055B.04-T02 input [62,65,69]",
+      "pass": true
+    },
+    {
+      "name": "055B.04-T02 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "055B.04-T02 input [57,60,64]",
+      "pass": true
+    },
+    {
+      "name": "055B.04-T02 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "056A.01-T01 input [60,62,64,62]",
+      "pass": true
+    },
+    {
+      "name": "056A.01-T01 input [60,62,64,62,60]",
+      "pass": true
+    },
+    {
+      "name": "056A.02-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "056A.02-T01 input [71,72]",
+      "pass": true
+    },
+    {
+      "name": "056A.02-T01 input [65,64]",
+      "pass": true
+    },
+    {
+      "name": "056A.02-T01 input [62,60]",
+      "pass": true
+    },
+    {
+      "name": "056A.02-T01 input [69,67]",
+      "pass": true
+    },
+    {
+      "name": "056A.03-T01 input [71,72]",
+      "pass": true
+    },
+    {
+      "name": "056A.03-T01 input [66,67]",
+      "pass": true
+    },
+    {
+      "name": "056A.03-T01 input [69,67]",
+      "pass": true
+    },
+    {
+      "name": "056B.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "056B.01-T01 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "056B.01-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "056B.01-T02 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "056B.01-T02 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "056B.01-T02 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "056B.03-T02 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "056B.03-T02 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "056B.03-T02 input [62,66,69]",
+      "pass": true
+    },
+    {
+      "name": "056B.03-T02 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "056B.04-T01 input [53,57,60]",
+      "pass": true
+    },
+    {
+      "name": "056B.04-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "056B.04-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "056B.04-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "056B.04-T01 input [62,66,69]",
+      "pass": true
+    },
+    {
+      "name": "056B.04-T01 input [55,59,62]",
+      "pass": true
+    },
+    {
+      "name": "057A.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "057A.01-T01 input [64,67,72]",
+      "pass": true
+    },
+    {
+      "name": "057A.02-T01 input [55,60,64]",
+      "pass": true
+    },
+    {
+      "name": "057A.02-T01 input [57,60,64]",
+      "pass": true
+    },
+    {
+      "name": "057A.02-T01 input [60,64,69]",
+      "pass": true
+    },
+    {
+      "name": "057A.04-T01 input [64,67,72]",
+      "pass": true
+    },
+    {
+      "name": "057A.04-T01 input [59,62,67]",
+      "pass": true
+    },
+    {
+      "name": "057A.04-T01 input [52,57,60]",
+      "pass": true
+    },
+    {
+      "name": "057A.04-T01 input [57,60,65]",
+      "pass": true
+    },
+    {
+      "name": "057B.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "057B.01-T01 input [60,65,69]",
+      "pass": true
+    },
+    {
+      "name": "057B.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "058.01-T01 input [55,59,62,65]",
+      "pass": true
+    },
+    {
+      "name": "058.01-T02 input [55,59,62,65]",
+      "pass": true
+    },
+    {
+      "name": "058.02-T01 input [59,60]",
+      "pass": true
+    },
+    {
+      "name": "058.02-T01 input [65,64]",
+      "pass": true
+    },
+    {
+      "name": "058.02-T02 input [59,65]",
+      "pass": true
+    },
+    {
+      "name": "058.02-T02 input [60,64]",
+      "pass": true
+    },
+    {
+      "name": "058.02-T02 input [55,59,62,65]",
+      "pass": true
+    },
+    {
+      "name": "059A.01-T01 input [60,64,67]",
+      "pass": true
+    },
+    {
+      "name": "059A.01-T02 input [60,64,67,64]",
+      "pass": true
+    },
+    {
+      "name": "060.04-T02 input [62,65,69]",
+      "pass": true
+    },
+    {
+      "name": "060.04-T02 input [64,67,72]",
+      "pass": true
+    },
+    {
+      "name": "060.04-T02 input [55,59,62,65]",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 16,
+    "screens": 64,
+    "tasks": 131,
+    "noteRefs": 33,
+    "skillCandidates": 34,
+    "chordProfiles": 10,
+    "partProfiles": 8,
+    "heldVoiceProfiles": 1,
+    "ensembleProfiles": 3,
+    "byLesson": {
+      "051": 9,
+      "052A": 9,
+      "052B": 8,
+      "053": 9,
+      "054A": 8,
+      "054B": 8,
+      "055A": 9,
+      "055B": 9,
+      "056A": 8,
+      "056B": 11,
+      "057A": 6,
+      "057B": 8,
+      "058": 9,
+      "059A": 5,
+      "059B": 6,
+      "060": 9
+    }
+  },
+  "limitations": [
+    "Уровень урока: связи skillCandidates не являются доказательством отдельного навыка; пороги не утверждены.",
+    "Свободное одновременное нажатие, разрешённые обращения и басовый класс требуют отдельного оценщика; точные наборы нельзя подменять только классами высот.",
+    "057B.02: удерживаемый G4 — голос, а не отдельная физическая рука; нужна проверка независимых голосов без требования переатаки общей ноты.",
+    "060.03–04: общие MIDI-высоты фона и ученика допустимы только при доверенном разделении источников; текущий world4 makePlan отвергает общие высоты партий, поэтому профили ансамбля не подключены к нему.",
+    "060.04: допустимые расположения Dm/G7 и аккордов под фрагментами не перечислены исходником; приведённые наборы кандидаты, нельзя отвергать другие корректные обращения до согласования.",
+    "Критерии групп атак, удержания, слуховые банки и независимость контрольных вариантов требуют проверки; 80% от нот и 80% от групп — не одно и то же.",
+    "054B.02: рисунок исходника '3+6' неоднозначен/ошибочен для обращения малой терции; следует 3+9=12 полутонов. CURRICULUM.md не изменён.",
+    "056A.04: третья карточка B→C не задаёт ложную альтернативу, не выдумана; фон G/C в примерах — проектная интерпретация.",
+    "058.04 и 059A.02/04: контрольные фрагменты требуют независимых резервов; 057B.04 политика повторных атак не полностью задана.",
+    "Слуховой контент, редактор, реальный MIDI, Android и APK не реализованы на этом этапе; 060.05 художественное качество не оценивается."
+  ]
+}

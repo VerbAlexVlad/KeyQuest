@@ -1,0 +1,4451 @@
+{
+  "version": "0.20.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 16,
+    "screens": 64,
+    "tasks": 131,
+    "noteRefs": 33,
+    "skillCandidates": 34,
+    "chordProfiles": 10,
+    "partProfiles": 8,
+    "heldVoiceProfiles": 1,
+    "ensembleProfiles": 3,
+    "byLesson": {
+      "051": 9,
+      "052A": 9,
+      "052B": 8,
+      "053": 9,
+      "054A": 8,
+      "054B": 8,
+      "055A": 9,
+      "055B": 9,
+      "056A": 8,
+      "056B": 11,
+      "057A": 6,
+      "057B": 8,
+      "058": 9,
+      "059A": 5,
+      "059B": 6,
+      "060": 9
+    }
+  },
+  "tasks": [
+    {
+      "id": "051.01-T01",
+      "lesson": "051",
+      "screen": "051.01",
+      "sourceLines": [
+        1606,
+        1610
+      ],
+      "mode": "sequence",
+      "criterion": "Два звука по очереди.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64
+          ],
+          [
+            62,
+            65
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.01-T02",
+      "lesson": "051",
+      "screen": "051.01",
+      "sourceLines": [
+        1606,
+        1610
+      ],
+      "mode": "chord",
+      "criterion": "Те же звуки одновременно.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64
+          ],
+          [
+            62,
+            65
+          ]
+        ],
+        "syncMsPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.01-T03",
+      "lesson": "051",
+      "screen": "051.01",
+      "sourceLines": [
+        1606,
+        1610
+      ],
+      "mode": "quiz",
+      "criterion": "Два звука вместе — гармонический интервал.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answer": "harmonic",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.02-T01",
+      "lesson": "051",
+      "screen": "051.02",
+      "sourceLines": [
+        1611,
+        1615
+      ],
+      "mode": "quiz",
+      "criterion": "Считать оба крайних имени.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "pairs": [
+          "C-D",
+          "C-E",
+          "E-G",
+          "D-G"
+        ],
+        "answers": [
+          2,
+          3,
+          3,
+          4
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.02-T02",
+      "lesson": "051",
+      "screen": "051.02",
+      "sourceLines": [
+        1611,
+        1615
+      ],
+      "mode": "sequence",
+      "criterion": "Сыграть две терции.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64
+          ],
+          [
+            64,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.03-T01",
+      "lesson": "051",
+      "screen": "051.03",
+      "sourceLines": [
+        1616,
+        1620
+      ],
+      "mode": "sequence",
+      "criterion": "Сравнить расстояния на клавиатуре.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64
+          ],
+          [
+            62,
+            65
+          ],
+          [
+            64,
+            65
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.03-T02",
+      "lesson": "051",
+      "screen": "051.03",
+      "sourceLines": [
+        1616,
+        1620
+      ],
+      "mode": "quiz",
+      "criterion": "Число имён и полутонов — разные величины.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.04-T01",
+      "lesson": "051",
+      "screen": "051.04",
+      "sourceLines": [
+        1621,
+        1625
+      ],
+      "mode": "sequence_control",
+      "criterion": "Новые пары, все высоты точные.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            69
+          ],
+          [
+            67,
+            71
+          ],
+          [
+            69,
+            72
+          ],
+          [
+            71,
+            72
+          ]
+        ],
+        "allPitches": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "051.04-T02",
+      "lesson": "051",
+      "screen": "051.04",
+      "sourceLines": [
+        1621,
+        1625
+      ],
+      "mode": "quiz_control",
+      "criterion": "Для каждой пары назвать оба числа, 3/4.",
+      "skillCandidates": [
+        "S-051-01",
+        "S-051-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "minCorrect": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.01-T01",
+      "lesson": "052A",
+      "screen": "052A.01",
+      "sourceLines": [
+        1630,
+        1634
+      ],
+      "mode": "sequence",
+      "criterion": "Малая и большая секунды.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65
+          ],
+          [
+            60,
+            62
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            65,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.01-T02",
+      "lesson": "052A",
+      "screen": "052A.01",
+      "sourceLines": [
+        1630,
+        1634
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать интервалы.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "m2",
+          "M2",
+          "m2",
+          "M2"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.02-T01",
+      "lesson": "052A",
+      "screen": "052A.02",
+      "sourceLines": [
+        1635,
+        1639
+      ],
+      "mode": "sequence",
+      "criterion": "Построить секунды.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            63
+          ],
+          [
+            69,
+            70
+          ],
+          [
+            67,
+            69
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.02-T02",
+      "lesson": "052A",
+      "screen": "052A.02",
+      "sourceLines": [
+        1635,
+        1639
+      ],
+      "mode": "spelling",
+      "criterion": "Выбрать правильное имя верхней ноты.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "Eb4",
+          "Bb4",
+          "A4"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.03-T01",
+      "lesson": "052A",
+      "screen": "052A.03",
+      "sourceLines": [
+        1640,
+        1644
+      ],
+      "mode": "listen_practice",
+      "criterion": "Сравнить полутон и тон от До.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61
+          ],
+          [
+            60,
+            62
+          ]
+        ],
+        "audioOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.03-T02",
+      "lesson": "052A",
+      "screen": "052A.03",
+      "sourceLines": [
+        1640,
+        1644
+      ],
+      "mode": "listen_control",
+      "criterion": "8 случайных пар, 6/8.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "roots": [
+          62,
+          64,
+          65,
+          67,
+          69
+        ],
+        "intervals": [
+          1,
+          2
+        ],
+        "range": [
+          60,
+          72
+        ],
+        "count": 8,
+        "minCorrect": 6,
+        "bankPending": true,
+        "audioOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.04-T01",
+      "lesson": "052A",
+      "screen": "052A.04",
+      "sourceLines": [
+        1645,
+        1649
+      ],
+      "mode": "timed_practice",
+      "criterion": "Мелодия с Eb.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "scoreRefs": [
+          "052A.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.04-T02",
+      "lesson": "052A",
+      "screen": "052A.04",
+      "sourceLines": [
+        1645,
+        1649
+      ],
+      "mode": "timed_control",
+      "criterion": "Новая мелодия, точные высоты, 80% атак и половинные.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 50,
+        "minAttackRatio": 0.8,
+        "requiredHoldNotation": [
+          "h"
+        ],
+        "allPitches": true,
+        "scoreRefs": [
+          "052A.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052A.04-T03",
+      "lesson": "052A",
+      "screen": "052A.04",
+      "sourceLines": [
+        1645,
+        1649
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать E–F и F–G.",
+      "skillCandidates": [
+        "S-052A-01",
+        "S-052A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "m2",
+          "M2"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.01-T01",
+      "lesson": "052B",
+      "screen": "052B.01",
+      "sourceLines": [
+        1654,
+        1658
+      ],
+      "mode": "sequence",
+      "criterion": "Сравнить малую и большую терции.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64
+          ],
+          [
+            60,
+            63
+          ],
+          [
+            62,
+            65
+          ],
+          [
+            65,
+            69
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.01-T02",
+      "lesson": "052B",
+      "screen": "052B.01",
+      "sourceLines": [
+        1654,
+        1658
+      ],
+      "mode": "quiz",
+      "criterion": "Классифицировать терции.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "M3",
+          "m3",
+          "m3",
+          "M3"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.02-T01",
+      "lesson": "052B",
+      "screen": "052B.02",
+      "sourceLines": [
+        1659,
+        1663
+      ],
+      "mode": "sequence",
+      "criterion": "Три построения.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            68
+          ],
+          [
+            62,
+            66
+          ],
+          [
+            69,
+            72
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.02-T02",
+      "lesson": "052B",
+      "screen": "052B.02",
+      "sourceLines": [
+        1659,
+        1663
+      ],
+      "mode": "spelling",
+      "criterion": "Выбрать написание, не только высоту.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "Ab4",
+          "F#4",
+          "C5"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.03-T01",
+      "lesson": "052B",
+      "screen": "052B.03",
+      "sourceLines": [
+        1664,
+        1668
+      ],
+      "mode": "listen_control",
+      "criterion": "8 примеров, поровну малые/большие и последовательные/совместные.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "roots": [
+          60,
+          62,
+          65,
+          67
+        ],
+        "intervals": [
+          3,
+          4
+        ],
+        "count": 8,
+        "minCorrect": 6,
+        "balance": {
+          "quality": [
+            4,
+            4
+          ],
+          "presentation": [
+            4,
+            4
+          ]
+        },
+        "bankPending": true,
+        "audioOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.04-T01",
+      "lesson": "052B",
+      "screen": "052B.04",
+      "sourceLines": [
+        1669,
+        1673
+      ],
+      "mode": "timed_practice",
+      "criterion": "Терции внутри фразы.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "scoreRefs": [
+          "052B.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.04-T02",
+      "lesson": "052B",
+      "screen": "052B.04",
+      "sourceLines": [
+        1669,
+        1673
+      ],
+      "mode": "timed_control",
+      "criterion": "Новая мелодия, 50 BPM.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 50,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "scoreRefs": [
+          "052B.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "052B.04-T03",
+      "lesson": "052B",
+      "screen": "052B.04",
+      "sourceLines": [
+        1669,
+        1673
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать D–F и E–G.",
+      "skillCandidates": [
+        "S-052B-01",
+        "S-052B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "m3",
+          "m3"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.01-T01",
+      "lesson": "053",
+      "screen": "053.01",
+      "sourceLines": [
+        1678,
+        1682
+      ],
+      "mode": "sequence",
+      "criterion": "Прима и октава, по очереди, два нажатия даже для примы.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            60
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            62,
+            74
+          ],
+          [
+            55,
+            67
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.01-T02",
+      "lesson": "053",
+      "screen": "053.01",
+      "sourceLines": [
+        1678,
+        1682
+      ],
+      "mode": "quiz",
+      "criterion": "Прима и октава в полутонах.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          0,
+          12
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.02-T01",
+      "lesson": "053",
+      "screen": "053.02",
+      "sourceLines": [
+        1683,
+        1687
+      ],
+      "mode": "sequence",
+      "criterion": "Кварты и квинты.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            65
+          ],
+          [
+            60,
+            67
+          ],
+          [
+            62,
+            67
+          ],
+          [
+            62,
+            69
+          ],
+          [
+            55,
+            62
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.02-T02",
+      "lesson": "053",
+      "screen": "053.02",
+      "sourceLines": [
+        1683,
+        1687
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать пять интервалов.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "P4",
+          "P5",
+          "P4",
+          "P5",
+          "P5"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.02-T03",
+      "lesson": "053",
+      "screen": "053.02",
+      "sourceLines": [
+        1683,
+        1687
+      ],
+      "mode": "chord_optional",
+      "criterion": "Квинта одновременно при удобстве.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            67
+          ]
+        ],
+        "noStretch": true,
+        "noMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.03-T01",
+      "lesson": "053",
+      "screen": "053.03",
+      "sourceLines": [
+        1688,
+        1692
+      ],
+      "mode": "sequence",
+      "criterion": "Сравнить F–Bb и F–B, построить B–F#.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            70
+          ],
+          [
+            65,
+            71
+          ],
+          [
+            59,
+            66
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.03-T02",
+      "lesson": "053",
+      "screen": "053.03",
+      "sourceLines": [
+        1688,
+        1692
+      ],
+      "mode": "spelling",
+      "criterion": "Чистая кварта от F и квинта от B.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "Bb4",
+          "F#4"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.04-T01",
+      "lesson": "053",
+      "screen": "053.04",
+      "sourceLines": [
+        1693,
+        1697
+      ],
+      "mode": "sequence_control",
+      "criterion": "Четыре чистых интервала без карты.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            72
+          ],
+          [
+            65,
+            72
+          ],
+          [
+            64,
+            76
+          ],
+          [
+            69,
+            69
+          ]
+        ],
+        "allPitches": true,
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "053.04-T02",
+      "lesson": "053",
+      "screen": "053.04",
+      "sourceLines": [
+        1693,
+        1697
+      ],
+      "mode": "listen_control",
+      "criterion": "Кварта/квинта, 4/6.",
+      "skillCandidates": [
+        "S-053-01",
+        "S-053-02"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "intervals": [
+          5,
+          7
+        ],
+        "count": 6,
+        "minCorrect": 4,
+        "bankPending": true,
+        "audioOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.01-T01",
+      "lesson": "054A",
+      "screen": "054A.01",
+      "sourceLines": [
+        1702,
+        1706
+      ],
+      "mode": "sequence",
+      "criterion": "Сексты последовательно.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            68
+          ],
+          [
+            60,
+            69
+          ],
+          [
+            62,
+            70
+          ],
+          [
+            62,
+            71
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.01-T02",
+      "lesson": "054A",
+      "screen": "054A.01",
+      "sourceLines": [
+        1702,
+        1706
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать четыре сексты.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "m6",
+          "M6",
+          "m6",
+          "M6"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.02-T01",
+      "lesson": "054A",
+      "screen": "054A.02",
+      "sourceLines": [
+        1707,
+        1711
+      ],
+      "mode": "sequence",
+      "criterion": "Септимы последовательно.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            71
+          ],
+          [
+            60,
+            70
+          ],
+          [
+            62,
+            73
+          ],
+          [
+            62,
+            72
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.02-T02",
+      "lesson": "054A",
+      "screen": "054A.02",
+      "sourceLines": [
+        1707,
+        1711
+      ],
+      "mode": "spelling",
+      "criterion": "Большая септима от Ре.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answer": "C#5",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.02-T03",
+      "lesson": "054A",
+      "screen": "054A.02",
+      "sourceLines": [
+        1707,
+        1711
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать септимы.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "M7",
+          "m7",
+          "M7",
+          "m7"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.03-T01",
+      "lesson": "054A",
+      "screen": "054A.03",
+      "sourceLines": [
+        1712,
+        1716
+      ],
+      "mode": "sequence",
+      "criterion": "Четыре широких интервала.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            74
+          ],
+          [
+            65,
+            73
+          ],
+          [
+            67,
+            77
+          ],
+          [
+            67,
+            78
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.03-T02",
+      "lesson": "054A",
+      "screen": "054A.03",
+      "sourceLines": [
+        1712,
+        1716
+      ],
+      "mode": "sequence_control",
+      "criterion": "Большая секста от G3, малая септима от E4.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            55,
+            64
+          ],
+          [
+            64,
+            74
+          ]
+        ],
+        "allPitches": true,
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054A.03-T03",
+      "lesson": "054A",
+      "screen": "054A.03",
+      "sourceLines": [
+        1712,
+        1716
+      ],
+      "mode": "quiz_control",
+      "criterion": "5 карточек, 4/5.",
+      "skillCandidates": [
+        "S-054A-01",
+        "S-054A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "count": 5,
+        "minCorrect": 4,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.01-T01",
+      "lesson": "054B",
+      "screen": "054B.01",
+      "sourceLines": [
+        1721,
+        1725
+      ],
+      "mode": "sequence",
+      "criterion": "Тритоны по очереди.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            71
+          ],
+          [
+            59,
+            65
+          ],
+          [
+            60,
+            66
+          ],
+          [
+            60,
+            66
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.01-T02",
+      "lesson": "054B",
+      "screen": "054B.01",
+      "sourceLines": [
+        1721,
+        1725
+      ],
+      "mode": "spelling",
+      "criterion": "C–F# и C–Gb различаются именами.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "A4",
+          "d5"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.02-T01",
+      "lesson": "054B",
+      "screen": "054B.02",
+      "sourceLines": [
+        1726,
+        1730
+      ],
+      "mode": "sequence",
+      "criterion": "Перенос нижнего звука на октаву.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64
+          ],
+          [
+            64,
+            72
+          ],
+          [
+            62,
+            65
+          ],
+          [
+            65,
+            74
+          ],
+          [
+            60,
+            67
+          ],
+          [
+            67,
+            72
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.02-T02",
+      "lesson": "054B",
+      "screen": "054B.02",
+      "sourceLines": [
+        1726,
+        1730
+      ],
+      "mode": "quiz",
+      "criterion": "Обращения терций и квинты.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            "M3",
+            "m6"
+          ],
+          [
+            "m3",
+            "M6"
+          ],
+          [
+            "P5",
+            "P4"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.03-T01",
+      "lesson": "054B",
+      "screen": "054B.03",
+      "sourceLines": [
+        1731,
+        1735
+      ],
+      "mode": "sequence",
+      "criterion": "Обратить секунду и тритон.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65
+          ],
+          [
+            65,
+            76
+          ],
+          [
+            65,
+            71
+          ],
+          [
+            71,
+            77
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.03-T02",
+      "lesson": "054B",
+      "screen": "054B.03",
+      "sourceLines": [
+        1731,
+        1735
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать обращения.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            "m2",
+            "M7"
+          ],
+          [
+            "A4",
+            "d5"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.04-T01",
+      "lesson": "054B",
+      "screen": "054B.04",
+      "sourceLines": [
+        1736,
+        1740
+      ],
+      "mode": "sequence_control",
+      "criterion": "Построить четыре интервала от До.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            61
+          ],
+          [
+            60,
+            64
+          ],
+          [
+            60,
+            67
+          ],
+          [
+            60,
+            70
+          ]
+        ],
+        "allPitches": true,
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "054B.04-T02",
+      "lesson": "054B",
+      "screen": "054B.04",
+      "sourceLines": [
+        1736,
+        1740
+      ],
+      "mode": "quiz_control",
+      "criterion": "6 карточек; четыре построения и два названия.",
+      "skillCandidates": [
+        "S-054B-01",
+        "S-054B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "Db4",
+          "E4",
+          "G4",
+          "Bb4",
+          "A4",
+          "m6"
+        ],
+        "minCorrect": 5,
+        "spellingIndependent": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.01-T01",
+      "lesson": "055A",
+      "screen": "055A.01",
+      "sourceLines": [
+        1745,
+        1749
+      ],
+      "mode": "sequence",
+      "criterion": "Три звука по очереди.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.01-T02",
+      "lesson": "055A",
+      "screen": "055A.01",
+      "sourceLines": [
+        1745,
+        1749
+      ],
+      "mode": "chord",
+      "criterion": "Три звука одновременно.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "syncMs": 180,
+        "fingeringSelfCheck": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.02-T01",
+      "lesson": "055A",
+      "screen": "055A.02",
+      "sourceLines": [
+        1750,
+        1754
+      ],
+      "mode": "sequence",
+      "criterion": "Построить F и G по формуле 4+3.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.02-T02",
+      "lesson": "055A",
+      "screen": "055A.02",
+      "sourceLines": [
+        1750,
+        1754
+      ],
+      "mode": "chord",
+      "criterion": "Точные наборы и нижний звук.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "bass": [
+          53,
+          55
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.02-T03",
+      "lesson": "055A",
+      "screen": "055A.02",
+      "sourceLines": [
+        1750,
+        1754
+      ],
+      "mode": "quiz",
+      "criterion": "Большая и малая терции.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answer": [
+          4,
+          3
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.03-T01",
+      "lesson": "055A",
+      "screen": "055A.03",
+      "sourceLines": [
+        1755,
+        1759
+      ],
+      "mode": "chord",
+      "criterion": "Три символа аккордов без темпа.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "symbols": [
+          "C",
+          "F",
+          "G"
+        ],
+        "allPitches": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.03-T02",
+      "lesson": "055A",
+      "screen": "055A.03",
+      "sourceLines": [
+        1755,
+        1759
+      ],
+      "mode": "quiz",
+      "criterion": "C4 — высота, C над тактом — аккорд.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "pitch",
+          "chord_symbol"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.04-T01",
+      "lesson": "055A",
+      "screen": "055A.04",
+      "sourceLines": [
+        1760,
+        1764
+      ],
+      "mode": "chord",
+      "criterion": "Репетиция C–F–C без темпа.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "releaseAll": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055A.04-T02",
+      "lesson": "055A",
+      "screen": "055A.04",
+      "sourceLines": [
+        1760,
+        1764
+      ],
+      "mode": "timed_chord_control",
+      "criterion": "C–F–C, 40 BPM, новые атаки всех нот.",
+      "skillCandidates": [
+        "S-055A-01",
+        "S-055A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 40,
+        "allPitches": true,
+        "allHolds": true,
+        "releaseAll": true,
+        "allAttackGroups": true,
+        "shortGapAllowed": true,
+        "scoreRefs": [
+          "055A.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.01-T01",
+      "lesson": "055B",
+      "screen": "055B.01",
+      "sourceLines": [
+        1769,
+        1773
+      ],
+      "mode": "chord",
+      "criterion": "C→Cm и G→Gm.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            63,
+            67
+          ],
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            55,
+            58,
+            62
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.01-T02",
+      "lesson": "055B",
+      "screen": "055B.01",
+      "sourceLines": [
+        1769,
+        1773
+      ],
+      "mode": "listen_practice",
+      "criterion": "Сравнить звучание при одинаковых условиях.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            63,
+            67
+          ],
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            55,
+            58,
+            62
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.02-T01",
+      "lesson": "055B",
+      "screen": "055B.02",
+      "sourceLines": [
+        1774,
+        1778
+      ],
+      "mode": "chord",
+      "criterion": "Am, Dm, D.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            57,
+            60,
+            64
+          ],
+          [
+            62,
+            65,
+            69
+          ],
+          [
+            62,
+            66,
+            69
+          ]
+        ],
+        "allPitches": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.02-T02",
+      "lesson": "055B",
+      "screen": "055B.02",
+      "sourceLines": [
+        1774,
+        1778
+      ],
+      "mode": "quiz",
+      "criterion": "Формулы трезвучий.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.03-T01",
+      "lesson": "055B",
+      "screen": "055B.03",
+      "sourceLines": [
+        1779,
+        1783
+      ],
+      "mode": "sequence_optional",
+      "criterion": "Уменьшённое и увеличенное трезвучие.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            63,
+            66
+          ],
+          [
+            60,
+            64,
+            68
+          ]
+        ],
+        "noMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.03-T02",
+      "lesson": "055B",
+      "screen": "055B.03",
+      "sourceLines": [
+        1779,
+        1783
+      ],
+      "mode": "chord_optional",
+      "criterion": "Те же звуки вместе при удобстве.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            63,
+            66
+          ],
+          [
+            60,
+            64,
+            68
+          ]
+        ],
+        "noStretch": true,
+        "noMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.03-T03",
+      "lesson": "055B",
+      "screen": "055B.03",
+      "sourceLines": [
+        1779,
+        1783
+      ],
+      "mode": "quiz_optional",
+      "criterion": "Две одинаковые терции.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "noMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.04-T01",
+      "lesson": "055B",
+      "screen": "055B.04",
+      "sourceLines": [
+        1784,
+        1788
+      ],
+      "mode": "listen_control",
+      "criterion": "8 мажорных/минорных примеров, 6/8.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "roots": [
+          "C",
+          "D",
+          "F",
+          "G",
+          "A"
+        ],
+        "qualities": [
+          "major",
+          "minor"
+        ],
+        "count": 8,
+        "minCorrect": 6,
+        "bankPending": true,
+        "audioOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "055B.04-T02",
+      "lesson": "055B",
+      "screen": "055B.04",
+      "sourceLines": [
+        1784,
+        1788
+      ],
+      "mode": "chord_control",
+      "criterion": "Четыре точных аккорда по символам.",
+      "skillCandidates": [
+        "S-055B-01",
+        "S-055B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            62,
+            65,
+            69
+          ],
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            57,
+            60,
+            64
+          ],
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "symbols": [
+          "Dm",
+          "G",
+          "Am",
+          "C"
+        ],
+        "minCorrect": 4,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.01-T01",
+      "lesson": "056A",
+      "screen": "056A.01",
+      "sourceLines": [
+        1793,
+        1797
+      ],
+      "mode": "listen_practice",
+      "criterion": "Открытая и завершённая фразы в контексте C3.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62
+          ],
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ]
+        ],
+        "backgroundNote": 48,
+        "audioFirst": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.01-T02",
+      "lesson": "056A",
+      "screen": "056A.01",
+      "sourceLines": [
+        1793,
+        1797
+      ],
+      "mode": "quiz",
+      "criterion": "Выбрать учебное завершение, не личный вкус.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answer": 1,
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.02-T01",
+      "lesson": "056A",
+      "screen": "056A.02",
+      "sourceLines": [
+        1798,
+        1802
+      ],
+      "mode": "sequence",
+      "criterion": "Опорные ступени и учебные разрешения.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            62,
+            60
+          ],
+          [
+            69,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.02-T02",
+      "lesson": "056A",
+      "screen": "056A.02",
+      "sourceLines": [
+        1798,
+        1802
+      ],
+      "mode": "quiz",
+      "criterion": "I III V; VII→I, IV→III.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            71,
+            72
+          ],
+          [
+            65,
+            64
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.03-T01",
+      "lesson": "056A",
+      "screen": "056A.03",
+      "sourceLines": [
+        1803,
+        1807
+      ],
+      "mode": "sequence",
+      "criterion": "Разрешение в C и G.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            71,
+            72
+          ],
+          [
+            66,
+            67
+          ],
+          [
+            69,
+            67
+          ]
+        ],
+        "backgroundNotes": [
+          48,
+          55,
+          55
+        ],
+        "internalBackground": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.03-T02",
+      "lesson": "056A",
+      "screen": "056A.03",
+      "sourceLines": [
+        1803,
+        1807
+      ],
+      "mode": "quiz",
+      "criterion": "VII→I в двух тональностях.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            "B",
+            "C"
+          ],
+          [
+            "F#",
+            "G"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.04-T01",
+      "lesson": "056A",
+      "screen": "056A.04",
+      "sourceLines": [
+        1808,
+        1812
+      ],
+      "mode": "listen_midi_control",
+      "criterion": "Три учебных разрешения, выбрать и сыграть.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "prompts": [
+          [
+            60,
+            64,
+            67,
+            65
+          ],
+          [
+            67,
+            69,
+            71,
+            69
+          ],
+          [
+            71
+          ]
+        ],
+        "answers": [
+          64,
+          67,
+          72
+        ],
+        "distractors": [
+          66,
+          73,
+          null
+        ],
+        "backgroundNotes": [
+          48,
+          55,
+          48
+        ],
+        "minCorrect": 3,
+        "reasonRequired": true,
+        "internalPrompt": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056A.04-T02",
+      "lesson": "056A",
+      "screen": "056A.04",
+      "sourceLines": [
+        1808,
+        1812
+      ],
+      "mode": "creative",
+      "criterion": "Свободные открытая и завершённая фразы.",
+      "skillCandidates": [
+        "S-056A-01",
+        "S-056A-02",
+        "S-056A-03"
+      ],
+      "feedback": "Проверить технические условия и дать возможность послушать результат; не оценивать художественный вкус.",
+      "payload": {
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.01-T01",
+      "lesson": "056B",
+      "screen": "056B.01",
+      "sourceLines": [
+        1817,
+        1821
+      ],
+      "mode": "sequence",
+      "criterion": "Построить I IV V.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.01-T02",
+      "lesson": "056B",
+      "screen": "056B.01",
+      "sourceLines": [
+        1817,
+        1821
+      ],
+      "mode": "chord",
+      "criterion": "Три главных аккорда.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.01-T03",
+      "lesson": "056B",
+      "screen": "056B.01",
+      "sourceLines": [
+        1817,
+        1821
+      ],
+      "mode": "quiz",
+      "criterion": "I=C IV=F V=G.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "C",
+          "F",
+          "G"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.02-T01",
+      "lesson": "056B",
+      "screen": "056B.02",
+      "sourceLines": [
+        1822,
+        1826
+      ],
+      "mode": "timed_chord",
+      "criterion": "T–D–T, 40 BPM.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 40,
+        "scoreRefs": [
+          "056B.02-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.02-T02",
+      "lesson": "056B",
+      "screen": "056B.02",
+      "sourceLines": [
+        1822,
+        1826
+      ],
+      "mode": "timed_chord",
+      "criterion": "T–S–T, 40 BPM.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "derivedRef": "055A.04-N001",
+        "bpm": 40,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.02-T03",
+      "lesson": "056B",
+      "screen": "056B.02",
+      "sourceLines": [
+        1822,
+        1826
+      ],
+      "mode": "quiz",
+      "criterion": "Средняя функция в двух оборотах.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "D",
+          "S"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.03-T01",
+      "lesson": "056B",
+      "screen": "056B.03",
+      "sourceLines": [
+        1827,
+        1831
+      ],
+      "mode": "timed_chord",
+      "criterion": "Полный оборот в C.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "scoreRefs": [
+          "056B.03-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.03-T02",
+      "lesson": "056B",
+      "screen": "056B.03",
+      "sourceLines": [
+        1827,
+        1831
+      ],
+      "mode": "chord",
+      "criterion": "Перенос T–S–D–T в G.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            62,
+            66,
+            69
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "allPitches": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.03-T03",
+      "lesson": "056B",
+      "screen": "056B.03",
+      "sourceLines": [
+        1827,
+        1831
+      ],
+      "mode": "quiz",
+      "criterion": "I IV V в G.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "G",
+          "C",
+          "D"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.04-T01",
+      "lesson": "056B",
+      "screen": "056B.04",
+      "sourceLines": [
+        1832,
+        1836
+      ],
+      "mode": "chord_control",
+      "criterion": "S–D–T в C и T–D–T в G.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            62,
+            66,
+            69
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "allPitches": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "056B.04-T02",
+      "lesson": "056B",
+      "screen": "056B.04",
+      "sourceLines": [
+        1832,
+        1836
+      ],
+      "mode": "quiz_control",
+      "criterion": "Пять теоретических ответов, 4/5.",
+      "skillCandidates": [
+        "S-056B-01",
+        "S-056B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "count": 5,
+        "minCorrect": 4,
+        "knownQuestion": {
+          "key": "C",
+          "chord": "F",
+          "answer": "S"
+        },
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057A.01-T01",
+      "lesson": "057A",
+      "screen": "057A.01",
+      "sourceLines": [
+        1841,
+        1845
+      ],
+      "mode": "chord",
+      "criterion": "Основной вид и первое обращение C.",
+      "skillCandidates": [
+        "S-057A-01",
+        "S-057A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            64,
+            67,
+            72
+          ]
+        ],
+        "bass": [
+          60,
+          64
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057A.01-T02",
+      "lesson": "057A",
+      "screen": "057A.01",
+      "sourceLines": [
+        1841,
+        1845
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать обращения.",
+      "skillCandidates": [
+        "S-057A-01",
+        "S-057A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          0,
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057A.02-T01",
+      "lesson": "057A",
+      "screen": "057A.02",
+      "sourceLines": [
+        1846,
+        1850
+      ],
+      "mode": "chord",
+      "criterion": "Второе обращение C, основной Am, первое Am.",
+      "skillCandidates": [
+        "S-057A-01",
+        "S-057A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            55,
+            60,
+            64
+          ],
+          [
+            57,
+            60,
+            64
+          ],
+          [
+            60,
+            64,
+            69
+          ]
+        ],
+        "bass": [
+          55,
+          57,
+          60
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057A.02-T02",
+      "lesson": "057A",
+      "screen": "057A.02",
+      "sourceLines": [
+        1846,
+        1850
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать виды.",
+      "skillCandidates": [
+        "S-057A-01",
+        "S-057A-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          2,
+          0,
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057A.03-T01",
+      "lesson": "057A",
+      "screen": "057A.03",
+      "sourceLines": [
+        1851,
+        1855
+      ],
+      "mode": "chord",
+      "criterion": "C/E с удвоением или без; C/G.",
+      "skillCandidates": [
+        "S-057A-01",
+        "S-057A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "alternatives": [
+          [
+            [
+              52,
+              55,
+              60,
+              64
+            ],
+            [
+              52,
+              55,
+              60
+            ]
+          ],
+          [
+            [
+              55,
+              60,
+              64
+            ]
+          ]
+        ],
+        "bass": [
+          52,
+          55
+        ],
+        "pitchClasses": [
+          0,
+          4,
+          7
+        ],
+        "noHandInference": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057A.04-T01",
+      "lesson": "057A",
+      "screen": "057A.04",
+      "sourceLines": [
+        1856,
+        1860
+      ],
+      "mode": "chord_control",
+      "criterion": "Четыре обращения по символам, 4/4.",
+      "skillCandidates": [
+        "S-057A-01",
+        "S-057A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            64,
+            67,
+            72
+          ],
+          [
+            59,
+            62,
+            67
+          ],
+          [
+            52,
+            57,
+            60
+          ],
+          [
+            57,
+            60,
+            65
+          ]
+        ],
+        "symbols": [
+          "C/E",
+          "G/B",
+          "Am/E",
+          "F/A"
+        ],
+        "bass": [
+          64,
+          59,
+          52,
+          57
+        ],
+        "minCorrect": 4,
+        "alternativePolicy": "explicit_whitelist_only",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.01-T01",
+      "lesson": "057B",
+      "screen": "057B.01",
+      "sourceLines": [
+        1865,
+        1869
+      ],
+      "mode": "chord",
+      "criterion": "Близкое расположение C–F/C–C.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            65,
+            69
+          ],
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "free": true,
+        "holdCommonOptional": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.02-T01",
+      "lesson": "057B",
+      "screen": "057B.02",
+      "sourceLines": [
+        1870,
+        1874
+      ],
+      "mode": "timed_chord",
+      "criterion": "Повторить все звуки каждого аккорда.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 40,
+        "releaseAll": true,
+        "scoreRefs": [
+          "057B.02-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.02-T02",
+      "lesson": "057B",
+      "screen": "057B.02",
+      "sourceLines": [
+        1870,
+        1874
+      ],
+      "mode": "timed_voice_optional",
+      "criterion": "Удержать G4 на 12 долей, переиграть два других звука.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "voices": [
+          "common",
+          "changing"
+        ],
+        "bpmPending": true,
+        "noMastery": true,
+        "holdCommon": true,
+        "voiceEvaluatorPending": true,
+        "scoreRefs": [
+          "057B.02-N001",
+          "057B.02-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.03-T01",
+      "lesson": "057B",
+      "screen": "057B.03",
+      "sourceLines": [
+        1875,
+        1879
+      ],
+      "mode": "part_practice",
+      "criterion": "Репетиция отдельно RH и LH.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "phases": [
+          "RH_only",
+          "LH_only"
+        ],
+        "bpm": 40,
+        "scoreRefs": [
+          "057B.03-N001",
+          "057B.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.03-T02",
+      "lesson": "057B",
+      "screen": "057B.03",
+      "sourceLines": [
+        1875,
+        1879
+      ],
+      "mode": "two_part",
+      "criterion": "Обе партии, четыре такта.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "group": "057B.03-T01",
+        "bpm": 40,
+        "allPitches": true,
+        "releaseAll": true,
+        "scoreRefs": [
+          "057B.03-N001",
+          "057B.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.03-T03",
+      "lesson": "057B",
+      "screen": "057B.03",
+      "sourceLines": [
+        1875,
+        1879
+      ],
+      "mode": "part_practice",
+      "criterion": "Упрощение: внутренний RH, ученик LH.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "studentParts": [
+          "LH"
+        ],
+        "backgroundParts": [
+          "RH"
+        ],
+        "bpm": 40,
+        "noEquivalentMastery": true,
+        "scoreRefs": [
+          "057B.03-N001",
+          "057B.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.04-T01",
+      "lesson": "057B",
+      "screen": "057B.04",
+      "sourceLines": [
+        1880,
+        1884
+      ],
+      "mode": "timed_chord_control",
+      "criterion": "F/C–C–G/B–C, 45 BPM.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 45,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "releasePolicyPending": true,
+        "scoreRefs": [
+          "057B.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "057B.04-T02",
+      "lesson": "057B",
+      "screen": "057B.04",
+      "sourceLines": [
+        1880,
+        1884
+      ],
+      "mode": "quiz",
+      "criterion": "Общий звук первых двух аккордов.",
+      "skillCandidates": [
+        "S-057B-01",
+        "S-057B-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answer": "C",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.01-T01",
+      "lesson": "058",
+      "screen": "058.01",
+      "sourceLines": [
+        1889,
+        1893
+      ],
+      "mode": "sequence",
+      "criterion": "Четыре звука G7 по очереди.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            55,
+            59,
+            62,
+            65
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.01-T02",
+      "lesson": "058",
+      "screen": "058.01",
+      "sourceLines": [
+        1889,
+        1893
+      ],
+      "mode": "chord",
+      "criterion": "G7 вместе, удобным способом двумя руками.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            55,
+            59,
+            62,
+            65
+          ]
+        ],
+        "bass": [
+          55
+        ],
+        "noStretch": true,
+        "noHandInference": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.02-T01",
+      "lesson": "058",
+      "screen": "058.02",
+      "sourceLines": [
+        1894,
+        1898
+      ],
+      "mode": "sequence",
+      "criterion": "Разрешение B→C и F→E.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            59,
+            60
+          ],
+          [
+            65,
+            64
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.02-T02",
+      "lesson": "058",
+      "screen": "058.02",
+      "sourceLines": [
+        1894,
+        1898
+      ],
+      "mode": "chord",
+      "criterion": "Пара тритона и её разрешение, затем G7.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            59,
+            65
+          ],
+          [
+            60,
+            64
+          ],
+          [
+            55,
+            59,
+            62,
+            65
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.02-T03",
+      "lesson": "058",
+      "screen": "058.02",
+      "sourceLines": [
+        1894,
+        1898
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать два разрешения.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          [
+            "B",
+            "C"
+          ],
+          [
+            "F",
+            "E"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.03-T01",
+      "lesson": "058",
+      "screen": "058.03",
+      "sourceLines": [
+        1899,
+        1903
+      ],
+      "mode": "part_practice",
+      "criterion": "Раздельно LH и RH.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "phases": [
+          "LH_only",
+          "RH_only"
+        ],
+        "bpm": 40,
+        "scoreRefs": [
+          "058.03-N001",
+          "058.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.03-T02",
+      "lesson": "058",
+      "screen": "058.03",
+      "sourceLines": [
+        1899,
+        1903
+      ],
+      "mode": "two_part",
+      "criterion": "Полный G7–C, низ G3→C3.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "group": "058.03-T01",
+        "bpm": 40,
+        "allPitches": true,
+        "bass": [
+          55,
+          48
+        ],
+        "scoreRefs": [
+          "058.03-N001",
+          "058.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.04-T01",
+      "lesson": "058",
+      "screen": "058.04",
+      "sourceLines": [
+        1904,
+        1908
+      ],
+      "mode": "two_part_control",
+      "criterion": "C–G7–C, точные высоты, 80% атак.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "group": "058.04-T01",
+        "bpm": 45,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "ratioUnitPending": true,
+        "scoreRefs": [
+          "058.04-N001",
+          "058.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "058.04-T02",
+      "lesson": "058",
+      "screen": "058.04",
+      "sourceLines": [
+        1904,
+        1908
+      ],
+      "mode": "quiz",
+      "criterion": "F, а не F#; B→C/F→E.",
+      "skillCandidates": [
+        "S-058-01",
+        "S-058-02"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "F",
+          [
+            "B",
+            "C"
+          ],
+          [
+            "F",
+            "E"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059A.01-T01",
+      "lesson": "059A",
+      "screen": "059A.01",
+      "sourceLines": [
+        1913,
+        1917
+      ],
+      "mode": "chord",
+      "criterion": "Вертикальный C.",
+      "skillCandidates": [
+        "S-059A-01",
+        "S-059A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059A.01-T02",
+      "lesson": "059A",
+      "screen": "059A.01",
+      "sourceLines": [
+        1913,
+        1917
+      ],
+      "mode": "sequence",
+      "criterion": "Разложенный C.",
+      "skillCandidates": [
+        "S-059A-01",
+        "S-059A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67,
+            64
+          ]
+        ],
+        "rejectSimultaneous": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059A.02-T01",
+      "lesson": "059A",
+      "screen": "059A.02",
+      "sourceLines": [
+        1918,
+        1922
+      ],
+      "mode": "timed_control",
+      "criterion": "Два рисунка C, 50 BPM.",
+      "skillCandidates": [
+        "S-059A-01",
+        "S-059A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 50,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "rejectSimultaneous": true,
+        "scoreRefs": [
+          "059A.02-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059A.03-T01",
+      "lesson": "059A",
+      "screen": "059A.03",
+      "sourceLines": [
+        1923,
+        1927
+      ],
+      "mode": "timed_practice",
+      "criterion": "Рисунок Am/F по клавиатурной карте.",
+      "skillCandidates": [
+        "S-059A-01",
+        "S-059A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          45,
+          50
+        ],
+        "allPitches": true,
+        "keyboardMap": true,
+        "scoreRefs": [
+          "059A.03-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059A.04-T01",
+      "lesson": "059A",
+      "screen": "059A.04",
+      "sourceLines": [
+        1928,
+        1932
+      ],
+      "mode": "timed_control",
+      "criterion": "Восемь высот G/Dm, 45 BPM.",
+      "skillCandidates": [
+        "S-059A-01",
+        "S-059A-02"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 45,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "pattern": [
+          1,
+          3,
+          5,
+          3
+        ],
+        "numbersAreNotFingers": true,
+        "scoreRefs": [
+          "059A.04-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.01-T01",
+      "lesson": "059B",
+      "screen": "059B.01",
+      "sourceLines": [
+        1937,
+        1941
+      ],
+      "mode": "timed_practice",
+      "criterion": "Разложенный бас, 40 BPM.",
+      "skillCandidates": [
+        "S-059B-01"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 40,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "fingeringSelfCheck": true,
+        "scoreRefs": [
+          "059B.01-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.02-T01",
+      "lesson": "059B",
+      "screen": "059B.02",
+      "sourceLines": [
+        1942,
+        1946
+      ],
+      "mode": "part_practice",
+      "criterion": "Отдельные партии, высоты и длительности.",
+      "skillCandidates": [
+        "S-059B-01"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "phases": [
+          "RH_only",
+          "LH_only"
+        ],
+        "bpm": 40,
+        "scoreRefs": [
+          "059B.02-N001",
+          "059B.02-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.02-T02",
+      "lesson": "059B",
+      "screen": "059B.02",
+      "sourceLines": [
+        1942,
+        1946
+      ],
+      "mode": "two_part",
+      "criterion": "Совпадение на 1 и 3 долях, удержание RH.",
+      "skillCandidates": [
+        "S-059B-01"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "group": "059B.02-T01",
+        "bpm": 40,
+        "allPitches": true,
+        "allHolds": true,
+        "scoreRefs": [
+          "059B.02-N001",
+          "059B.02-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.03-T01",
+      "lesson": "059B",
+      "screen": "059B.03",
+      "sourceLines": [
+        1947,
+        1951
+      ],
+      "mode": "two_part",
+      "criterion": "Разложенный F и мелодия.",
+      "skillCandidates": [
+        "S-059B-01"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "group": "059B.03-T01",
+        "bpm": 40,
+        "allPitches": true,
+        "scoreRefs": [
+          "059B.03-N001",
+          "059B.03-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.04-T01",
+      "lesson": "059B",
+      "screen": "059B.04",
+      "sourceLines": [
+        1952,
+        1956
+      ],
+      "mode": "two_part_control",
+      "criterion": "Четыре такта, 80% атак отдельно по партиям.",
+      "skillCandidates": [
+        "S-059B-01"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "group": "059B.04-T01",
+        "bpm": 40,
+        "allPitches": true,
+        "minAttackRatioPerPart": 0.8,
+        "holdsSeparate": true,
+        "scoreRefs": [
+          "059B.04-N001",
+          "059B.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "059B.04-T02",
+      "lesson": "059B",
+      "screen": "059B.04",
+      "sourceLines": [
+        1952,
+        1956
+      ],
+      "mode": "two_part_adapted",
+      "criterion": "Упрощённый бас целыми.",
+      "skillCandidates": [
+        "S-059B-01"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "derivedLH": {
+          "notes": [
+            48,
+            53,
+            55,
+            48
+          ],
+          "duration": 1920
+        },
+        "bpm": 40,
+        "noEquivalentMastery": true,
+        "scoreRefs": [
+          "059B.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.01-T01",
+      "lesson": "060",
+      "screen": "060.01",
+      "sourceLines": [
+        1961,
+        1965
+      ],
+      "mode": "listen_practice",
+      "criterion": "Сравнить C/F и F/G под двумя фразами.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "После ответа дать контрастный пример с тем же исходным звуком.",
+      "payload": {
+        "choices": [
+          [
+            "C",
+            "F"
+          ],
+          [
+            "F",
+            "G"
+          ]
+        ],
+        "internalAudio": true,
+        "scoreRefs": [
+          "060.01-N001",
+          "060.01-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.01-T02",
+      "lesson": "060",
+      "screen": "060.01",
+      "sourceLines": [
+        1961,
+        1965
+      ],
+      "mode": "quiz",
+      "criterion": "Учебный выбор C,F по опорным звукам.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Разобрать имена нот и расстояния отдельно; MIDI не подтверждает написание.",
+      "payload": {
+        "answers": [
+          "C",
+          "F"
+        ],
+        "reasonRequired": true,
+        "freeHarmonyNotScored": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.02-T01",
+      "lesson": "060",
+      "screen": "060.02",
+      "sourceLines": [
+        1966,
+        1970
+      ],
+      "mode": "harmony_practice",
+      "criterion": "Учебное условие I–IV–V–I.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "answer": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "freeAlternative": [
+          "C",
+          "F",
+          "G7",
+          "C"
+        ],
+        "tasteScored": false,
+        "scoreRefs": [
+          "060.02-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.03-T01",
+      "lesson": "060",
+      "screen": "060.03",
+      "sourceLines": [
+        1971,
+        1975
+      ],
+      "mode": "ensemble_control",
+      "criterion": "Аккорды ученика под внутреннюю мелодию.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "backgroundRef": "060.02-N001",
+        "bpm": 45,
+        "allPitches": true,
+        "minAttackRatio": 0.8,
+        "studentSets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            65,
+            69
+          ],
+          [
+            59,
+            62,
+            67
+          ],
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "sourceIsolationRequired": true,
+        "sharedPitchAcrossSources": true,
+        "scoreRefs": [
+          "060.03-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.04-T01",
+      "lesson": "060",
+      "screen": "060.04",
+      "sourceLines": [
+        1976,
+        1980
+      ],
+      "mode": "harmony_control",
+      "criterion": "Два мотива, заданные функции.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "conditions": [
+          [
+            "T",
+            "D",
+            "T"
+          ],
+          [
+            "S",
+            "D",
+            "T"
+          ]
+        ],
+        "answers": [
+          [
+            "C",
+            "G",
+            "C"
+          ],
+          [
+            "F",
+            "G",
+            "C"
+          ]
+        ],
+        "scoreRefs": [
+          "060.04-N001",
+          "060.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.04-T02",
+      "lesson": "060",
+      "screen": "060.04",
+      "sourceLines": [
+        1976,
+        1980
+      ],
+      "mode": "chord_control",
+      "criterion": "Построить Dm, C/E, G7.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "sets": [
+          [
+            62,
+            65,
+            69
+          ],
+          [
+            64,
+            67,
+            72
+          ],
+          [
+            55,
+            59,
+            62,
+            65
+          ]
+        ],
+        "symbols": [
+          "Dm",
+          "C/E",
+          "G7"
+        ],
+        "bassPolicy": [
+          null,
+          4,
+          null
+        ],
+        "acceptancePending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.04-T03",
+      "lesson": "060",
+      "screen": "060.04",
+      "sourceLines": [
+        1976,
+        1980
+      ],
+      "mode": "ensemble_control",
+      "criterion": "Два фрагмента с внутренней мелодией, точные аккорды и 80% атак.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Показать пропущенные/лишние клавиши, момент атаки и удержание; не оценивать пальцы по MIDI.",
+      "payload": {
+        "bpm": 45,
+        "minAttackRatio": 0.8,
+        "allPitches": true,
+        "hideAnswer": true,
+        "studentSymbols": [
+          [
+            "C",
+            "G",
+            "C"
+          ],
+          [
+            "F",
+            "G",
+            "C"
+          ]
+        ],
+        "voicingPolicyPending": true,
+        "sourceIsolationRequired": true,
+        "sharedPitchAcrossSources": true,
+        "scoreRefs": [
+          "060.04-N001",
+          "060.04-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.05-T01",
+      "lesson": "060",
+      "screen": "060.05",
+      "sourceLines": [
+        1981,
+        1985
+      ],
+      "mode": "creative_editor",
+      "criterion": "Создать четыре такта 4/4, белые клавиши C4–G5, q/h/w и паузы.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Проверить технические условия и дать возможность послушать результат; не оценивать художественный вкус.",
+      "payload": {
+        "bars": 4,
+        "meter": [
+          4,
+          4
+        ],
+        "durations": [
+          480,
+          960,
+          1920
+        ],
+        "restsAllowed": true,
+        "allowedNotes": [
+          60,
+          62,
+          64,
+          65,
+          67,
+          69,
+          71,
+          72,
+          74,
+          76,
+          77,
+          79
+        ],
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "060.05-T02",
+      "lesson": "060",
+      "screen": "060.05",
+      "sourceLines": [
+        1981,
+        1985
+      ],
+      "mode": "creative_midi",
+      "criterion": "Исполнить свою мелодию под выбранными аккордами.",
+      "skillCandidates": [
+        "S-060-01",
+        "S-060-02",
+        "S-060-03",
+        "S-060-04"
+      ],
+      "feedback": "Проверить технические условия и дать возможность послушать результат; не оценивать художественный вкус.",
+      "payload": {
+        "studentSource": "saved_own_score",
+        "backgroundSource": "chosen_chords",
+        "requireValidSavedScore": true,
+        "tasteScored": false,
+        "criteriaPending": true,
+        "sourceIsolationRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Уровень урока: связи skillCandidates не являются доказательством отдельного навыка; пороги не утверждены.",
+    "Свободное одновременное нажатие, разрешённые обращения и басовый класс требуют отдельного оценщика; точные наборы нельзя подменять только классами высот.",
+    "057B.02: удерживаемый G4 — голос, а не отдельная физическая рука; нужна проверка независимых голосов без требования переатаки общей ноты.",
+    "060.03–04: общие MIDI-высоты фона и ученика допустимы только при доверенном разделении источников; текущий world4 makePlan отвергает общие высоты партий, поэтому профили ансамбля не подключены к нему.",
+    "060.04: допустимые расположения Dm/G7 и аккордов под фрагментами не перечислены исходником; приведённые наборы кандидаты, нельзя отвергать другие корректные обращения до согласования.",
+    "Критерии групп атак, удержания, слуховые банки и независимость контрольных вариантов требуют проверки; 80% от нот и 80% от групп — не одно и то же.",
+    "054B.02: рисунок исходника '3+6' неоднозначен/ошибочен для обращения малой терции; следует 3+9=12 полутонов. CURRICULUM.md не изменён.",
+    "056A.04: третья карточка B→C не задаёт ложную альтернативу, не выдумана; фон G/C в примерах — проектная интерпретация.",
+    "058.04 и 059A.02/04: контрольные фрагменты требуют независимых резервов; 057B.04 политика повторных атак не полностью задана.",
+    "Слуховой контент, редактор, реальный MIDI, Android и APK не реализованы на этом этапе; 060.05 художественное качество не оценивается."
+  ]
+}
