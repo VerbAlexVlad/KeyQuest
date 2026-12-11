@@ -128,4 +128,57 @@ class Method001PreviewTest {
             idle()
         }
     }
+
+    @Test fun controlTheoryCorrectionPreservesFirstAnswersAndExhaustionIsExplicit(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val prefs=a.getSharedPreferences("method001_preview_0294",Context.MODE_PRIVATE)
+                val id="001.11-T01"
+                val q1="001.11-T01-Q1"
+                val q2="001.11-T01-Q2"
+                val keys=listOf("state_"+id,"first_"+id,"control_first_"+id,"control_first_"+q1,
+                    "control_first_"+q2,"control_latest_"+id,"control_last_full_"+id,"shown_"+q1,"shown_"+q2)
+                val before=prefs.all.filterKeys{it in keys}
+                try{
+                    val reset=prefs.edit()
+                    keys.forEach{reset.remove(it)}
+                    assertTrue(reset.commit())
+                    open(a,18)
+                    assertFalse("Opening a route must not expose questions",prefs.getBoolean("shown_"+q1,false))
+                    assertTrue(clickableLabel(a,"Начать пробную проверку").performClick())
+                    assertTrue("Reserve must be recorded before questions",prefs.getBoolean("shown_"+q1,false))
+                    for(label in listOf("Клавишу","Чтобы договориться, какой звук сыграть","Стала ниже","Да","Имя")){
+                        assertTrue("Choice not handled: "+label,clickableLabel(a,label).performClick())
+                    }
+                    val first=prefs.getString("control_first_"+id,null)!!
+                    assertEquals(4,JSONObject(first).getInt("score"))
+                    assertEquals("needs_review",prefs.getString("state_"+id,null))
+                    assertTrue(clickableLabel(a,"Исправить ответ").performClick())
+                    assertTrue(clickableLabel(a,"Стала выше").performClick())
+                    assertEquals("correct",prefs.getString("state_"+id,null))
+                    assertEquals("First full answers must remain immutable",first,prefs.getString("control_first_"+id,null))
+                    assertEquals(4,JSONObject(prefs.getString("control_last_full_"+id,null)!!).getInt("score"))
+                    assertEquals("correction",JSONObject(prefs.getString("control_latest_"+id,null)!!).getString("phase"))
+                    assertTrue(prefs.edit().putBoolean("shown_"+q2,true).commit())
+                    open(a,18)
+                    assertTrue(labels(a).contains("Повторить знакомый вариант"))
+                    assertFalse(labels(a).contains("Начать пробную проверку"))
+                    assertFalse(labels(a).contains("Что можно потрогать пальцем?"))
+                    assertEquals(first,prefs.getString("control_first_"+id,null))
+                }finally{
+                    val edit=prefs.edit()
+                    keys.forEach{edit.remove(it)}
+                    for((key,value) in before){
+                        when(value){
+                            is String->edit.putString(key,value)
+                            is Boolean->edit.putBoolean(key,value)
+                            else->throw AssertionError("Unexpected test preference type: "+key)
+                        }
+                    }
+                    edit.commit()
+                }
+            }
+            idle()
+        }
+    }
 }
