@@ -8,7 +8,7 @@ private fun auditMethod001(ok:(Boolean,String)->Unit){
         Triple("001.07-T01",listOf(48,60,72),0),
         Triple("001.07-T01",listOf(60,72),1),
         Triple("001.07-T03",listOf(72),0),
-        Triple("001.08-T01",listOf(62,64,60,62,64,76,74,72),0),
+        Triple("001.08-T01",listOf(62,64,60,62,64,64,62,60),0),
         Triple("001.09-T01",listOf(72,74,76,74,72),0),
         Triple("001.10-T01",listOf(60,62,64,62,60),0),
         Triple("001.11-T02",listOf(72,60),0)
@@ -23,6 +23,25 @@ private fun auditMethod001(ok:(Boolean,String)->Unit){
     ok(!m.evaluate("001.06-T02",listOf(49,51,51,49,66,68,70)).passed,"two distinct pairs")
     ok(!m.evaluate("001.11-T02",listOf(60,60)).passed,"two distinct C")
     ok(!m.evaluate("001.05-T02",listOf(60,60,64,60)).passed,"direction not equality")
+    ok(!m.evaluate("001.08-T01",listOf(62,64,60,62,64,76,74,72)).passed,"ascending and descending share one octave")
+    ok(m.evaluate("001.08-T01",listOf(62,64,72,74,76,76,74,72)).passed,"whole phrase transposed together")
+    val pattern=listOf(60,62,64,62,60)
+    ok(m.matchesPrefix(emptyList(),pattern),"empty guided prefix")
+    ok(m.matchesPrefix(listOf(72,74,76),pattern),"correct guided prefix at another octave")
+    ok(!m.matchesPrefix(listOf(72,76),pattern),"wrong second note cannot advance hint")
+    ok(!m.matchesPrefix(listOf(72,62),pattern),"octave jump cannot advance hint")
+    ok(!m.matchesPrefix(listOf(62),pattern),"wrong first note cannot advance hint")
+    ok(!m.matchesPrefix(pattern+60,pattern),"extra note cannot advance hint")
+    val timed=ru.keyquest.core.Method001Logic.Capture(2)
+    timed.on(60,0,64,100L);timed.off(60,0,300L)
+    timed.on(62,0,64,500L);timed.on(62,0,0,1100L)
+    ok(timed.complete&&timed.holdSnapshot()==listOf(200L,600L),"hold timing incl zero velocity")
+    ok(m.finalHoldLonger(timed.holdSnapshot())==true,"last note longer feedback")
+    ok(m.finalHoldLonger(listOf(200L,200L))==false,"equal holds feedback")
+    ok(m.finalHoldLonger(listOf(200L,0L))==null,"missing timing not assessed")
+    val backwards=ru.keyquest.core.Method001Logic.Capture(1)
+    backwards.on(60,0,64,100L);backwards.off(60,0,99L)
+    ok(backwards.invalid&&!backwards.complete,"backwards timestamp invalid")
     val cap=ru.keyquest.core.Method001Logic.Capture(2)
     cap.on(60,0,64);cap.off(60,0);cap.on(60,0,64);cap.on(60,0,0)
     ok(cap.complete&&cap.snapshot()==listOf(60,60),"repeat release and zero velocity")
