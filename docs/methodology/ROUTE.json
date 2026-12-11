@@ -1,6 +1,6 @@
 {
   "revision": "17.0",
-  "curriculum_git_blob": "ed78ec8928c286672dcd0d85002b641a1f3cfbac",
+  "curriculum_git_blob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
   "status": "all lessons received author content review; not a fully validated prerequisite DAG or implemented course",
   "rule": "previous/next denote document order, not mastery gates; diagnostic/optional branches and skill dependencies require further review",
   "first_appearance": {
