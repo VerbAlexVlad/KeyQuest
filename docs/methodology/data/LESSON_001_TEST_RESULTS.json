@@ -1,0 +1,136 @@
+{
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "execution": "reference functions executed in JS tool isolate; not Node or Android",
+  "tests": [
+    {
+      "name": "exact",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "octave_up",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "octave_down",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "wrong_first_name",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "mixed_octaves",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "extra_attack",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "missing_attack",
+      "expected": "incomplete",
+      "actual": "incomplete"
+    },
+    {
+      "name": "zero_velocity_off",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "repeated_pitch_separate",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "overlap",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "no_release",
+      "expected": "incomplete",
+      "actual": "incomplete"
+    },
+    {
+      "name": "retrigger",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "unrelated_device",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "unrelated_channel",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "disconnect",
+      "expected": "aborted",
+      "actual": "aborted"
+    },
+    {
+      "name": "no_connection",
+      "expected": "not_verified",
+      "actual": "not_verified"
+    },
+    {
+      "name": "wrong_octave_fixed",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "invalid_note",
+      "expected": "invalid_input",
+      "actual": "invalid_input"
+    },
+    {
+      "name": "three_C",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "two_C_adapted",
+      "expected": "passed",
+      "actual": "passed"
+    },
+    {
+      "name": "one_C_range_limit",
+      "expected": "range_limited",
+      "actual": "range_limited"
+    },
+    {
+      "name": "same_C_repeated",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "descending_when_ascending_required",
+      "expected": "failed",
+      "actual": "failed"
+    },
+    {
+      "name": "unknown_range",
+      "expected": "not_verified",
+      "actual": "not_verified"
+    },
+    {
+      "name": "unconnected_range",
+      "expected": "not_verified",
+      "actual": "not_verified"
+    },
+    {
+      "name": "range_disconnect",
+      "expected": "aborted",
+      "actual": "aborted"
+    }
+  ]
+}
