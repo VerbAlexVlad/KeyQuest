@@ -1,0 +1,731 @@
+{
+  "version": "0.23.1",
+  "sourceBlobs": {
+    "data/WORLD9_EAR_DICTATION_PROFILES.json": "c7d2be5daafe20f7bbe0bf11170724d8227c1f62",
+    "data/LESSON_081_090_TASK_MAP.json": "09019173a9de98c0f364443540572301cef342ad",
+    "data/world8-rhythm.mjs": "686ee3d28520e6c050695903d0f8c1405d37b3f0",
+    "data/world7-expression.mjs": "9ae0c381d29b34851bd2572361ba01c69500b3a1"
+  },
+  "execution": "JS runtime, same source functions as committed module",
+  "summary": {
+    "synthetic": 39,
+    "dictation": 60,
+    "controlChecks": 65,
+    "timed": 9,
+    "controls": 40,
+    "total": 173,
+    "passed": 173
+  },
+  "checks": {
+    "synthetic": [
+      {
+        "name": "session_hides_answers",
+        "pass": true
+      },
+      {
+        "name": "stage1_locked",
+        "pass": true
+      },
+      {
+        "name": "stage2_locked_no_reveal",
+        "pass": true
+      },
+      {
+        "name": "stage3_unlocks",
+        "pass": true
+      },
+      {
+        "name": "cannot_resubmit",
+        "pass": true
+      },
+      {
+        "name": "no_response_before_play",
+        "pass": true
+      },
+      {
+        "name": "stale_audio_callback",
+        "pass": true
+      },
+      {
+        "name": "stop_not_full_play",
+        "pass": true
+      },
+      {
+        "name": "third_start_practice",
+        "pass": true
+      },
+      {
+        "name": "silence_5_seconds",
+        "pass": true
+      },
+      {
+        "name": "interrupt_not_failure",
+        "pass": true
+      },
+      {
+        "name": "hint_practice_only",
+        "pass": true
+      },
+      {
+        "name": "response_window_only",
+        "pass": true
+      },
+      {
+        "name": "class_threshold_not_total_only",
+        "pass": true
+      },
+      {
+        "name": "weak_class_retest",
+        "pass": true
+      },
+      {
+        "name": "practice_answer_not_credit",
+        "pass": true
+      },
+      {
+        "name": "unknown_card_rejected",
+        "pass": true
+      },
+      {
+        "name": "free_sequence_order",
+        "pass": true
+      },
+      {
+        "name": "free_octave_not_equal",
+        "pass": true
+      },
+      {
+        "name": "free_repeat_correct",
+        "pass": true
+      },
+      {
+        "name": "free_internal_ignored",
+        "pass": true
+      },
+      {
+        "name": "free_overlap_rejected",
+        "pass": true
+      },
+      {
+        "name": "equivalent_tie_accepted",
+        "pass": true
+      },
+      {
+        "name": "reattack_not_equivalent",
+        "pass": true
+      },
+      {
+        "name": "underfilled_bar_rejected",
+        "pass": true
+      },
+      {
+        "name": "overfilled_bar_rejected",
+        "pass": true
+      },
+      {
+        "name": "correct_key_implicit_sharp",
+        "pass": true
+      },
+      {
+        "name": "wrong_key_sound_correct_separate",
+        "pass": true
+      },
+      {
+        "name": "enharmonic_sound_correct_spelling_wrong",
+        "pass": true
+      },
+      {
+        "name": "accidental_persists_until_cancelled",
+        "pass": true
+      },
+      {
+        "name": "wrong_pitch_keeps_rhythm",
+        "pass": true
+      },
+      {
+        "name": "wrong_clef_separate",
+        "pass": true
+      },
+      {
+        "name": "cross_bar_tie_valid",
+        "pass": true
+      },
+      {
+        "name": "dangling_tie_rejected",
+        "pass": true
+      },
+      {
+        "name": "triplet_160",
+        "pass": true
+      },
+      {
+        "name": "6_8_not_3_4",
+        "pass": true
+      },
+      {
+        "name": "no_award",
+        "pass": true
+      },
+      {
+        "name": "response_window_invalidated_by_replay",
+        "pass": true
+      },
+      {
+        "name": "clock_cannot_go_backwards",
+        "pass": true
+      }
+    ],
+    "dictation": [
+      {
+        "name": "082.3-N001",
+        "pass": true
+      },
+      {
+        "name": "082.3-N002",
+        "pass": true
+      },
+      {
+        "name": "082.4-N001",
+        "pass": true
+      },
+      {
+        "name": "083.3-N001",
+        "pass": true
+      },
+      {
+        "name": "083.3-N002",
+        "pass": true
+      },
+      {
+        "name": "086B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "086B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "086B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "086B.3-N002",
+        "pass": true
+      },
+      {
+        "name": "086B.3-N003",
+        "pass": true
+      },
+      {
+        "name": "086B.3-N004",
+        "pass": true
+      },
+      {
+        "name": "086B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "086B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "086B.4-N003",
+        "pass": true
+      },
+      {
+        "name": "086B.4-N004",
+        "pass": true
+      },
+      {
+        "name": "086B.4-N005",
+        "pass": true
+      },
+      {
+        "name": "086B.4-N006",
+        "pass": true
+      },
+      {
+        "name": "087B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "087B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "087B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "087B.3-N002",
+        "pass": true
+      },
+      {
+        "name": "087B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "087B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "088A.1-N001",
+        "pass": true
+      },
+      {
+        "name": "088A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "088A.2-N002",
+        "pass": true
+      },
+      {
+        "name": "088A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "088A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "088A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "088A.4-N003",
+        "pass": true
+      },
+      {
+        "name": "088A.4-N004",
+        "pass": true
+      },
+      {
+        "name": "088B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "088B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "088B.1-N003",
+        "pass": true
+      },
+      {
+        "name": "088B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "088B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "088B.3-N002",
+        "pass": true
+      },
+      {
+        "name": "088B.3-N003",
+        "pass": true
+      },
+      {
+        "name": "088B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "088B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "088B.4-N003",
+        "pass": true
+      },
+      {
+        "name": "088B.4-N004",
+        "pass": true
+      },
+      {
+        "name": "088B.4-N005",
+        "pass": true
+      },
+      {
+        "name": "089A.1-N001",
+        "pass": true
+      },
+      {
+        "name": "089A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "089A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "089A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "089A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "089B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "089B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "089B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "089B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "089B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "089B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "090.1-N001",
+        "pass": true
+      },
+      {
+        "name": "090.1-N002",
+        "pass": true
+      },
+      {
+        "name": "090.2-N001",
+        "pass": true
+      },
+      {
+        "name": "090.3-N001",
+        "pass": true
+      },
+      {
+        "name": "090.3-N002",
+        "pass": true
+      },
+      {
+        "name": "090.4-N001",
+        "pass": true
+      }
+    ],
+    "control": [
+      {
+        "name": "081.4-T01",
+        "pass": true
+      },
+      {
+        "name": "081.4-T02",
+        "pass": true
+      },
+      {
+        "name": "082.4-T01",
+        "pass": true
+      },
+      {
+        "name": "082.4-T02",
+        "pass": true
+      },
+      {
+        "name": "083.4-T01",
+        "pass": true
+      },
+      {
+        "name": "083.4-T02",
+        "pass": true
+      },
+      {
+        "name": "084A.4-T01",
+        "pass": true
+      },
+      {
+        "name": "084A.4-T02",
+        "pass": true
+      },
+      {
+        "name": "084B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "084B.4-T02",
+        "pass": true
+      },
+      {
+        "name": "085.4-T01",
+        "pass": true
+      },
+      {
+        "name": "085.4-T02",
+        "pass": true
+      },
+      {
+        "name": "086A.4-T01",
+        "pass": true
+      },
+      {
+        "name": "086A.4-T02",
+        "pass": true
+      },
+      {
+        "name": "086A.4-T03",
+        "pass": true
+      },
+      {
+        "name": "086B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "086B.4-T02",
+        "pass": true
+      },
+      {
+        "name": "087A.4-T01",
+        "pass": true
+      },
+      {
+        "name": "087A.4-T02",
+        "pass": true
+      },
+      {
+        "name": "087A.4-T03",
+        "pass": true
+      },
+      {
+        "name": "087B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "087B.4-T02",
+        "pass": true
+      },
+      {
+        "name": "087B.4-T03",
+        "pass": true
+      },
+      {
+        "name": "088A.4-T01",
+        "pass": true
+      },
+      {
+        "name": "088A.4-T02",
+        "pass": true
+      },
+      {
+        "name": "088B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "088B.4-T02",
+        "pass": true
+      },
+      {
+        "name": "089A.4-T01",
+        "pass": true
+      },
+      {
+        "name": "089A.4-T02",
+        "pass": true
+      },
+      {
+        "name": "089B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "089B.4-T02",
+        "pass": true
+      },
+      {
+        "name": "089B.4-T03",
+        "pass": true
+      },
+      {
+        "name": "090.2-T01",
+        "pass": true
+      },
+      {
+        "name": "090.2-T02",
+        "pass": true
+      },
+      {
+        "name": "090.2-T03",
+        "pass": true
+      },
+      {
+        "name": "090.3-T01",
+        "pass": true
+      },
+      {
+        "name": "090.3-T02",
+        "pass": true
+      },
+      {
+        "name": "090.3-T03",
+        "pass": true
+      },
+      {
+        "name": "090.4-T01",
+        "pass": true
+      },
+      {
+        "name": "090.4-T02",
+        "pass": true
+      },
+      {
+        "name": "081.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "081.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "082.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "083.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "083.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "084A.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "084A.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "084B.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "084B.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "085.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "085.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "086A.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "086A.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "086B.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "086B.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "087A.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "087A.4-T02 exact batch",
+        "pass": true
+      },
+      {
+        "name": "087B.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "087B.4-T03 exact batch",
+        "pass": true
+      },
+      {
+        "name": "089A.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "089B.4-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "090.2-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "090.3-T01 exact batch",
+        "pass": true
+      },
+      {
+        "name": "090.3-T03 exact batch",
+        "pass": true
+      },
+      {
+        "name": "090.4-T02 exact batch",
+        "pass": true
+      }
+    ],
+    "timed": [
+      {
+        "name": "082.4-T02-C1",
+        "pass": true
+      },
+      {
+        "name": "087B.4-T02-C1",
+        "pass": true
+      },
+      {
+        "name": "088A.4-T02-C1",
+        "pass": true
+      },
+      {
+        "name": "088B.4-T02-C1",
+        "pass": true
+      },
+      {
+        "name": "088B.4-T02-C2",
+        "pass": true
+      },
+      {
+        "name": "089B.4-T02-C1",
+        "pass": true
+      },
+      {
+        "name": "089B.4-T02-C2",
+        "pass": true
+      },
+      {
+        "name": "090.2-T03-C1",
+        "pass": true
+      },
+      {
+        "name": "090.3-T02-C1",
+        "pass": true
+      }
+    ]
+  },
+  "limitations": [
+    "Эталон сессии, не Android. Доверенный вызывающий адаптер обязан связывать аудиотокен, завершение воспроизведения, часы, окно ответа, физические MIDI-события и eligibility. publicView не раскрывает ответ, но сам объект сессии и внутренние профили нельзя передавать в UI. Не проверены реальные утечки доступности/аудио/уведомлений.",
+    "Частичный повтор не считается полным; предварительно каждый старт расходует лимит контрольного режима, третий старт переводит в тренировку. Это консервативная защита от частичных повторов, требует педагогического согласования. 090.2 отдельные этапы, общий reveal только после последнего. 089A/B связь стадий и распределение лимитов между ответами пока не подключены автоматически.",
+    "Проверка памяти по таймеру требует доверенных монотонных часов. Не измеряет пение, реальную слышимость, акустический баланс и тембр. Фиксация первого ответа не заменяет хранение прогресса.",
+    "Диктант: точные атаки и удержания, метр и сумма; паузы следуют из заполнения такта и отсутствия атак. Связанные эквиваленты принимаются, повторная атака не принимается. Монодия, C/G/F, 4/4,3/4,6/8, известные длительности; нет аккордовой записи, двойных знаков, произвольных tuplets, проверки рёбер/метрической читаемости или настоящего нотного редактора. Энгармоническая орфография отделена от высоты.",
+    "Профили всех control-задач скомпилированы; совместные аккордовые ответы помечены chord_pending, не проверены событиями; прямой gradeBatch только для классификации и свободных последовательностей. Функции и каденции требуют реального звука и утверждения расположений. Слабый класс 085.4 требует независимого ретеста, банк не подготовлен.",
+    "Временная проверка повторно использует мир 8, все обычные удержания 65–120%, связки 80–120%; неизвестные темпы 50 BPM, пороги .8 — кандидаты. Полная проверка слуховой сессии вместе с MIDI/редактором и автоматическая оценка высотной записи отдельно ещё не интегрированы.",
+    "Первый прогон: ошибочный энгармонический тест заменил F# на Gb без отмены бемоля перед последующей G в том же такте. Исправлено явным бекаром; добавлен отрицательный тест без бекары. Проверки выполнены в JS runtime на синтетических событиях, Node CLI отдельно не запускался. APK, Android, CURRICULUM.md не изменены; assessmentEnabled=false."
+  ],
+  "assessmentEnabled": false
+}

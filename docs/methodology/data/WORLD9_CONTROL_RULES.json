@@ -1,0 +1,2549 @@
+{
+  "version": "0.23.1",
+  "sourceProfileBlob": "c7d2be5daafe20f7bbe0bf11170724d8227c1f62",
+  "controls": [
+    {
+      "taskId": "081.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "081.4-T01-C1",
+          "answer": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "081.4-T01-C2",
+          "answer": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "id": "081.4-T01-C3",
+          "answer": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "081.4-T01-C4",
+          "answer": [
+            1,
+            -1
+          ]
+        },
+        {
+          "id": "081.4-T01-C5",
+          "answer": [
+            -1,
+            1
+          ]
+        },
+        {
+          "id": "081.4-T01-C6",
+          "answer": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "081.4-T01-C7",
+          "answer": [
+            -1,
+            0
+          ]
+        },
+        {
+          "id": "081.4-T01-C8",
+          "answer": [
+            1,
+            -1
+          ]
+        },
+        {
+          "id": "081.4-T01-C9",
+          "answer": [
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "081.4-T01-C10",
+          "answer": [
+            1,
+            0
+          ]
+        }
+      ],
+      "minCorrect": 8,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "081.4-T02",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "081.4-T02-C1",
+          "answer": [
+            62,
+            67,
+            64
+          ]
+        },
+        {
+          "id": "081.4-T02-C2",
+          "answer": [
+            65,
+            64,
+            67
+          ]
+        },
+        {
+          "id": "081.4-T02-C3",
+          "answer": [
+            67,
+            67,
+            64
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "082.4-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "082.4-T01-C1",
+          "answer": [
+            65,
+            67,
+            65
+          ]
+        },
+        {
+          "id": "082.4-T01-C2",
+          "answer": [
+            67,
+            64,
+            67
+          ]
+        },
+        {
+          "id": "082.4-T01-C3",
+          "answer": [
+            62,
+            62,
+            65
+          ]
+        },
+        {
+          "id": "082.4-T01-C4",
+          "answer": [
+            64,
+            65,
+            62
+          ]
+        },
+        {
+          "id": "082.4-T01-C5",
+          "answer": [
+            60,
+            65,
+            64
+          ]
+        }
+      ],
+      "minCorrect": 4,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "082.4-T02",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "082.4-T02-C1",
+          "ref": "082.4-N001",
+          "bpm": 50,
+          "plan": {
+            "id": "082.4-T02/082.4-N001",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 3840,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 480,
+                "note": 62
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 480,
+                "duration": 960,
+                "note": 64
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 1440,
+                "duration": 480,
+                "note": 62
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 1920,
+                "duration": 960,
+                "note": 65
+              },
+              {
+                "id": "solo.4",
+                "part": "solo",
+                "i": 4,
+                "at": 2880,
+                "duration": 480,
+                "note": 64
+              },
+              {
+                "id": "solo.5",
+                "part": "solo",
+                "i": 5,
+                "at": 3360,
+                "duration": 480,
+                "note": 65
+              }
+            ],
+            "rests": [],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 480,
+                  "note": 62
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 480,
+                  "duration": 960,
+                  "note": 64
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 1440,
+                  "duration": 480,
+                  "note": 62
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 1920,
+                  "duration": 960,
+                  "note": 65
+                },
+                {
+                  "id": "solo.4",
+                  "part": "solo",
+                  "i": 4,
+                  "at": 2880,
+                  "duration": 480,
+                  "note": 64
+                },
+                {
+                  "id": "solo.5",
+                  "part": "solo",
+                  "i": 5,
+                  "at": 3360,
+                  "duration": 480,
+                  "note": 65
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 5
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "minTimed": 5,
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": false,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "083.4-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "083.4-T01-C1",
+          "answer": [
+            60,
+            64,
+            62,
+            64,
+            60
+          ]
+        },
+        {
+          "id": "083.4-T01-C2",
+          "answer": [
+            67,
+            65,
+            64,
+            62,
+            60
+          ]
+        },
+        {
+          "id": "083.4-T01-C3",
+          "answer": [
+            64,
+            67,
+            64,
+            62,
+            60
+          ]
+        },
+        {
+          "id": "083.4-T01-C4",
+          "answer": [
+            62,
+            65,
+            64,
+            62,
+            65
+          ]
+        },
+        {
+          "id": "083.4-T01-C5",
+          "answer": [
+            60,
+            62,
+            64,
+            60,
+            62,
+            64
+          ]
+        }
+      ],
+      "minCorrect": 4,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "083.4-T02",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "083.4-T02-C1",
+          "answer": 4
+        },
+        {
+          "id": "083.4-T02-C2",
+          "answer": 0
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "084A.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "084A.4-T01-C1",
+          "answer": "m2",
+          "class": "m2"
+        },
+        {
+          "id": "084A.4-T01-C2",
+          "answer": "m2",
+          "class": "m2"
+        },
+        {
+          "id": "084A.4-T01-C3",
+          "answer": "m2",
+          "class": "m2"
+        },
+        {
+          "id": "084A.4-T01-C4",
+          "answer": "m2",
+          "class": "m2"
+        },
+        {
+          "id": "084A.4-T01-C5",
+          "answer": "m2",
+          "class": "m2"
+        },
+        {
+          "id": "084A.4-T01-C6",
+          "answer": "M2",
+          "class": "M2"
+        },
+        {
+          "id": "084A.4-T01-C7",
+          "answer": "M2",
+          "class": "M2"
+        },
+        {
+          "id": "084A.4-T01-C8",
+          "answer": "M2",
+          "class": "M2"
+        },
+        {
+          "id": "084A.4-T01-C9",
+          "answer": "M2",
+          "class": "M2"
+        },
+        {
+          "id": "084A.4-T01-C10",
+          "answer": "M2",
+          "class": "M2"
+        }
+      ],
+      "minCorrect": 8,
+      "minByClass": 4,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "084A.4-T02",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "084A.4-T02-C1",
+          "answer": [
+            65,
+            64
+          ]
+        },
+        {
+          "id": "084A.4-T02-C2",
+          "answer": [
+            60,
+            62
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "084B.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "084B.4-T01-C1",
+          "answer": "m3",
+          "class": "m3"
+        },
+        {
+          "id": "084B.4-T01-C2",
+          "answer": "m3",
+          "class": "m3"
+        },
+        {
+          "id": "084B.4-T01-C3",
+          "answer": "m3",
+          "class": "m3"
+        },
+        {
+          "id": "084B.4-T01-C4",
+          "answer": "M3",
+          "class": "M3"
+        },
+        {
+          "id": "084B.4-T01-C5",
+          "answer": "M3",
+          "class": "M3"
+        },
+        {
+          "id": "084B.4-T01-C6",
+          "answer": "M3",
+          "class": "M3"
+        },
+        {
+          "id": "084B.4-T01-C7",
+          "answer": "P4",
+          "class": "P4"
+        },
+        {
+          "id": "084B.4-T01-C8",
+          "answer": "P4",
+          "class": "P4"
+        },
+        {
+          "id": "084B.4-T01-C9",
+          "answer": "P4",
+          "class": "P4"
+        }
+      ],
+      "minCorrect": 7,
+      "minByClass": 2,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "084B.4-T02",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "084B.4-T02-C1",
+          "answer": [
+            64,
+            69,
+            67
+          ]
+        },
+        {
+          "id": "084B.4-T02-C2",
+          "answer": [
+            62,
+            66,
+            64
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "085.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "085.4-T01-C1",
+          "answer": "P5",
+          "class": "P5"
+        },
+        {
+          "id": "085.4-T01-C2",
+          "answer": "P5",
+          "class": "P5"
+        },
+        {
+          "id": "085.4-T01-C3",
+          "answer": "m6",
+          "class": "m6"
+        },
+        {
+          "id": "085.4-T01-C4",
+          "answer": "m6",
+          "class": "m6"
+        },
+        {
+          "id": "085.4-T01-C5",
+          "answer": "M6",
+          "class": "M6"
+        },
+        {
+          "id": "085.4-T01-C6",
+          "answer": "M6",
+          "class": "M6"
+        },
+        {
+          "id": "085.4-T01-C7",
+          "answer": "m7",
+          "class": "m7"
+        },
+        {
+          "id": "085.4-T01-C8",
+          "answer": "m7",
+          "class": "m7"
+        },
+        {
+          "id": "085.4-T01-C9",
+          "answer": "M7",
+          "class": "M7"
+        },
+        {
+          "id": "085.4-T01-C10",
+          "answer": "M7",
+          "class": "M7"
+        },
+        {
+          "id": "085.4-T01-C11",
+          "answer": "P8",
+          "class": "P8"
+        },
+        {
+          "id": "085.4-T01-C12",
+          "answer": "P8",
+          "class": "P8"
+        }
+      ],
+      "minCorrect": 10,
+      "minByClass": 1,
+      "weakClassRetest": 2,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "085.4-T02",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "085.4-T02-C1",
+          "answer": [
+            59,
+            66
+          ]
+        },
+        {
+          "id": "085.4-T02-C2",
+          "answer": [
+            62,
+            74
+          ]
+        },
+        {
+          "id": "085.4-T02-C3",
+          "answer": [
+            60,
+            69
+          ]
+        }
+      ],
+      "minCorrect": 3,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "086A.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "086A.4-T01-C1",
+          "answer": "major",
+          "class": "major"
+        },
+        {
+          "id": "086A.4-T01-C2",
+          "answer": "major",
+          "class": "major"
+        },
+        {
+          "id": "086A.4-T01-C3",
+          "answer": "major",
+          "class": "major"
+        },
+        {
+          "id": "086A.4-T01-C4",
+          "answer": "major",
+          "class": "major"
+        },
+        {
+          "id": "086A.4-T01-C5",
+          "answer": "major",
+          "class": "major"
+        },
+        {
+          "id": "086A.4-T01-C6",
+          "answer": "major",
+          "class": "major"
+        },
+        {
+          "id": "086A.4-T01-C7",
+          "answer": "minor",
+          "class": "minor"
+        },
+        {
+          "id": "086A.4-T01-C8",
+          "answer": "minor",
+          "class": "minor"
+        },
+        {
+          "id": "086A.4-T01-C9",
+          "answer": "minor",
+          "class": "minor"
+        },
+        {
+          "id": "086A.4-T01-C10",
+          "answer": "minor",
+          "class": "minor"
+        },
+        {
+          "id": "086A.4-T01-C11",
+          "answer": "minor",
+          "class": "minor"
+        },
+        {
+          "id": "086A.4-T01-C12",
+          "answer": "minor",
+          "class": "minor"
+        }
+      ],
+      "minCorrect": 10,
+      "minByClass": 5,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "086A.4-T02",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "086A.4-T02-C1",
+          "answer": "minor",
+          "class": "minor"
+        },
+        {
+          "id": "086A.4-T02-C2",
+          "answer": "major",
+          "class": "major"
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "086A.4-T03",
+      "kind": "chord_pending",
+      "cards": [
+        {
+          "id": "086A.4-T03-C1",
+          "answer": [
+            64,
+            67,
+            71
+          ]
+        },
+        {
+          "id": "086A.4-T03-C2",
+          "answer": [
+            58,
+            62,
+            65
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "policyPending": true,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "086B.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "086B.4-T01-C1",
+          "answer": "major",
+          "class": "major",
+          "ref": "086B.4-N001"
+        },
+        {
+          "id": "086B.4-T01-C2",
+          "answer": "minor",
+          "class": "minor",
+          "ref": "086B.4-N002"
+        },
+        {
+          "id": "086B.4-T01-C3",
+          "answer": "major",
+          "class": "major",
+          "ref": "086B.4-N003"
+        },
+        {
+          "id": "086B.4-T01-C4",
+          "answer": "minor",
+          "class": "minor",
+          "ref": "086B.4-N004"
+        },
+        {
+          "id": "086B.4-T01-C5",
+          "answer": "major",
+          "class": "major",
+          "ref": "086B.4-N005"
+        },
+        {
+          "id": "086B.4-T01-C6",
+          "answer": "minor",
+          "class": "minor",
+          "ref": "086B.4-N006"
+        }
+      ],
+      "minCorrect": 5,
+      "minByClass": 2,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "086B.4-T02",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "086B.4-T02-C1",
+          "answer": [
+            67,
+            69,
+            70,
+            69,
+            67
+          ]
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "087A.4-T01",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "087A.4-T01-C1",
+          "answer": "S",
+          "class": "S"
+        },
+        {
+          "id": "087A.4-T01-C2",
+          "answer": "D",
+          "class": "D"
+        },
+        {
+          "id": "087A.4-T01-C3",
+          "answer": "T",
+          "class": "T"
+        },
+        {
+          "id": "087A.4-T01-C4",
+          "answer": "D",
+          "class": "D"
+        },
+        {
+          "id": "087A.4-T01-C5",
+          "answer": "S",
+          "class": "S"
+        },
+        {
+          "id": "087A.4-T01-C6",
+          "answer": "T",
+          "class": "T"
+        }
+      ],
+      "minCorrect": 5,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "087A.4-T02",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "087A.4-T02-C1",
+          "answer": false
+        },
+        {
+          "id": "087A.4-T02-C2",
+          "answer": true
+        },
+        {
+          "id": "087A.4-T02-C3",
+          "answer": false
+        },
+        {
+          "id": "087A.4-T02-C4",
+          "answer": true
+        }
+      ],
+      "minCorrect": 3,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "policyPending": true,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "087A.4-T03",
+      "kind": "chord_pending",
+      "cards": [
+        {
+          "id": "087A.4-T03-C1",
+          "answer": [
+            [
+              55,
+              59,
+              62
+            ],
+            [
+              60,
+              64,
+              67
+            ]
+          ]
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "policyPending": true,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "087B.4-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "087B.4-T01-C1",
+          "answer": [
+            55,
+            48,
+            50,
+            55
+          ]
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "087B.4-T02",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "087B.4-T02-C1",
+          "ref": "087B.4-N001",
+          "bpm": 55,
+          "plan": {
+            "id": "087B.4-T02/087B.4-N001",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 7680,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 1920,
+                "note": 55
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 1920,
+                "duration": 1920,
+                "note": 48
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 3840,
+                "duration": 1920,
+                "note": 50
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 5760,
+                "duration": 1920,
+                "note": 55
+              }
+            ],
+            "rests": [],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 1920,
+                  "note": 55
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 1920,
+                  "duration": 1920,
+                  "note": 48
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 3840,
+                  "duration": 1920,
+                  "note": 50
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 5760,
+                  "duration": 1920,
+                  "note": 55
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 4
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "minTimed": 4,
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": false,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "087B.4-T03",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "087B.4-T03-C1",
+          "answer": [
+            53
+          ]
+        },
+        {
+          "id": "087B.4-T03-C2",
+          "answer": [
+            57
+          ]
+        },
+        {
+          "id": "087B.4-T03-C3",
+          "answer": [
+            50
+          ]
+        },
+        {
+          "id": "087B.4-T03-C4",
+          "answer": [
+            54
+          ]
+        }
+      ],
+      "minCorrect": 3,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "088A.4-T01",
+      "kind": "rhythm_dictation_control",
+      "cards": [
+        {
+          "id": "088A.4-T01-C1",
+          "ref": "088A.4-N001",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "088A.4-T01-C2",
+          "ref": "088A.4-N002",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "088A.4-T01-C3",
+          "ref": "088A.4-N003",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        }
+      ],
+      "minCorrect": 3,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "088A.4-T02",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "088A.4-T02-C1",
+          "ref": "088A.4-N004",
+          "bpm": 50,
+          "plan": {
+            "id": "088A.4-T02/088A.4-N004",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 1920,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 240,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 480,
+                "duration": 960,
+                "note": 60
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 1440,
+                "duration": 480,
+                "note": 60
+              }
+            ],
+            "rests": [],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 240,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 480,
+                  "duration": 960,
+                  "note": 60
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 1440,
+                  "duration": 480,
+                  "note": 60
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 4
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "minTimed": 4,
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": true,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "088B.4-T01",
+      "kind": "rhythm_dictation_control",
+      "cards": [
+        {
+          "id": "088B.4-T01-C1",
+          "ref": "088B.4-N001",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "088B.4-T01-C2",
+          "ref": "088B.4-N002",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "088B.4-T01-C3",
+          "ref": "088B.4-N003",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "088B.4-T01-C4",
+          "ref": "088B.4-N004",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "088B.4-T01-C5",
+          "ref": "088B.4-N005",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        }
+      ],
+      "minCorrect": 5,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "088B.4-T02",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "088B.4-T02-C1",
+          "ref": "088B.4-N002",
+          "bpm": 50,
+          "plan": {
+            "id": "088B.4-T02/088B.4-N002",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 1920,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 480,
+                "note": 60
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 720,
+                "duration": 480,
+                "note": 60
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 1200,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 1440,
+                "duration": 480,
+                "note": 60
+              }
+            ],
+            "rests": [
+              {
+                "at": 480,
+                "duration": 240,
+                "part": "solo"
+              }
+            ],
+            "ties": [
+              {
+                "attackAt": 720,
+                "continuationAt": 960,
+                "crossBar": false,
+                "midi": 60,
+                "id": "solo.1",
+                "part": "solo"
+              }
+            ],
+            "critical": [
+              {
+                "part": "solo",
+                "kind": "tie_attack",
+                "ids": [
+                  "solo.1"
+                ]
+              }
+            ],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 480,
+                  "note": 60
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 720,
+                  "duration": 480,
+                  "note": 60
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 1200,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 1440,
+                  "duration": 480,
+                  "note": 60
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 4
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "minTimed": 4,
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": true,
+          "answer": "timed_performance"
+        },
+        {
+          "id": "088B.4-T02-C2",
+          "ref": "088B.4-N004",
+          "bpm": 50,
+          "plan": {
+            "id": "088B.4-T02/088B.4-N004",
+            "meter": [
+              6,
+              8
+            ],
+            "pulseTicks": 720,
+            "barTicks": 1440,
+            "totalTicks": 1440,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 240,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 480,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 720,
+                "duration": 480,
+                "note": 60
+              },
+              {
+                "id": "solo.4",
+                "part": "solo",
+                "i": 4,
+                "at": 1200,
+                "duration": 240,
+                "note": 60
+              }
+            ],
+            "rests": [],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 240,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 480,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 720,
+                  "duration": 480,
+                  "note": 60
+                },
+                {
+                  "id": "solo.4",
+                  "part": "solo",
+                  "i": 4,
+                  "at": 1200,
+                  "duration": 240,
+                  "note": 60
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 5
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "minTimed": 5,
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": true,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "089A.4-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "089A.4-T01-C1",
+          "answer": [
+            67,
+            64,
+            65,
+            62,
+            64,
+            62,
+            60,
+            60
+          ]
+        },
+        {
+          "id": "089A.4-T01-C2",
+          "answer": [
+            48,
+            50,
+            53,
+            52,
+            55,
+            53,
+            52,
+            48
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "089A.4-T02",
+      "kind": "pitch_dictation_control",
+      "cards": [
+        {
+          "id": "089A.4-T02-C1",
+          "ref": "089A.4-N001",
+          "key": "C",
+          "clef": "treble",
+          "answer": [
+            67,
+            64,
+            65,
+            62,
+            64,
+            62,
+            60,
+            60
+          ]
+        },
+        {
+          "id": "089A.4-T02-C2",
+          "ref": "089A.4-N002",
+          "key": "C",
+          "clef": "bass",
+          "answer": [
+            48,
+            50,
+            53,
+            52,
+            55,
+            53,
+            52,
+            48
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "089B.4-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "089B.4-T01-C1",
+          "answer": [
+            64,
+            62,
+            60,
+            60,
+            62,
+            64,
+            67,
+            64,
+            65,
+            64,
+            62,
+            60
+          ]
+        },
+        {
+          "id": "089B.4-T01-C2",
+          "answer": [
+            67,
+            71,
+            69,
+            66,
+            67
+          ]
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "089B.4-T02",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "089B.4-T02-C1",
+          "ref": "089B.4-N001",
+          "bpm": 50,
+          "plan": {
+            "id": "089B.4-T02/089B.4-N001",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 7680,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 480,
+                "note": 64
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 480,
+                "duration": 480,
+                "note": 62
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 960,
+                "duration": 960,
+                "note": 60
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 1920,
+                "duration": 240,
+                "note": 60
+              },
+              {
+                "id": "solo.4",
+                "part": "solo",
+                "i": 4,
+                "at": 2160,
+                "duration": 240,
+                "note": 62
+              },
+              {
+                "id": "solo.5",
+                "part": "solo",
+                "i": 5,
+                "at": 2400,
+                "duration": 480,
+                "note": 64
+              },
+              {
+                "id": "solo.6",
+                "part": "solo",
+                "i": 6,
+                "at": 2880,
+                "duration": 480,
+                "note": 67
+              },
+              {
+                "id": "solo.7",
+                "part": "solo",
+                "i": 7,
+                "at": 3360,
+                "duration": 480,
+                "note": 64
+              },
+              {
+                "id": "solo.8",
+                "part": "solo",
+                "i": 8,
+                "at": 3840,
+                "duration": 480,
+                "note": 65
+              },
+              {
+                "id": "solo.9",
+                "part": "solo",
+                "i": 9,
+                "at": 4320,
+                "duration": 480,
+                "note": 64
+              },
+              {
+                "id": "solo.10",
+                "part": "solo",
+                "i": 10,
+                "at": 4800,
+                "duration": 480,
+                "note": 62
+              },
+              {
+                "id": "solo.11",
+                "part": "solo",
+                "i": 11,
+                "at": 5760,
+                "duration": 1920,
+                "note": 60
+              }
+            ],
+            "rests": [
+              {
+                "at": 5280,
+                "duration": 480,
+                "part": "solo"
+              }
+            ],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 480,
+                  "note": 64
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 480,
+                  "duration": 480,
+                  "note": 62
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 960,
+                  "duration": 960,
+                  "note": 60
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 1920,
+                  "duration": 240,
+                  "note": 60
+                },
+                {
+                  "id": "solo.4",
+                  "part": "solo",
+                  "i": 4,
+                  "at": 2160,
+                  "duration": 240,
+                  "note": 62
+                },
+                {
+                  "id": "solo.5",
+                  "part": "solo",
+                  "i": 5,
+                  "at": 2400,
+                  "duration": 480,
+                  "note": 64
+                },
+                {
+                  "id": "solo.6",
+                  "part": "solo",
+                  "i": 6,
+                  "at": 2880,
+                  "duration": 480,
+                  "note": 67
+                },
+                {
+                  "id": "solo.7",
+                  "part": "solo",
+                  "i": 7,
+                  "at": 3360,
+                  "duration": 480,
+                  "note": 64
+                },
+                {
+                  "id": "solo.8",
+                  "part": "solo",
+                  "i": 8,
+                  "at": 3840,
+                  "duration": 480,
+                  "note": 65
+                },
+                {
+                  "id": "solo.9",
+                  "part": "solo",
+                  "i": 9,
+                  "at": 4320,
+                  "duration": 480,
+                  "note": 64
+                },
+                {
+                  "id": "solo.10",
+                  "part": "solo",
+                  "i": 10,
+                  "at": 4800,
+                  "duration": 480,
+                  "note": 62
+                },
+                {
+                  "id": "solo.11",
+                  "part": "solo",
+                  "i": 11,
+                  "at": 5760,
+                  "duration": 1920,
+                  "note": 60
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 10
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": false,
+          "answer": "timed_performance"
+        },
+        {
+          "id": "089B.4-T02-C2",
+          "ref": "089B.4-N002",
+          "bpm": 50,
+          "plan": {
+            "id": "089B.4-T02/089B.4-N002",
+            "meter": [
+              3,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1440,
+            "totalTicks": 2880,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 480,
+                "note": 67
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 480,
+                "duration": 480,
+                "note": 71
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 960,
+                "duration": 480,
+                "note": 69
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 1440,
+                "duration": 480,
+                "note": 66
+              },
+              {
+                "id": "solo.4",
+                "part": "solo",
+                "i": 4,
+                "at": 1920,
+                "duration": 960,
+                "note": 67
+              }
+            ],
+            "rests": [],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 480,
+                  "note": 67
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 480,
+                  "duration": 480,
+                  "note": 71
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 960,
+                  "duration": 480,
+                  "note": 69
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 1440,
+                  "duration": 480,
+                  "note": 66
+                },
+                {
+                  "id": "solo.4",
+                  "part": "solo",
+                  "i": 4,
+                  "at": 1920,
+                  "duration": 960,
+                  "note": 67
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 4
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": false,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "089B.4-T03",
+      "kind": "full_dictation_control",
+      "cards": [
+        {
+          "id": "089B.4-T03-C1",
+          "ref": "089B.4-N001",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        },
+        {
+          "id": "089B.4-T03-C2",
+          "ref": "089B.4-N002",
+          "key": "G",
+          "clef": "treble",
+          "answer": "written_score"
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.2-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "090.2-T01-C1",
+          "answer": [
+            67,
+            69,
+            71,
+            74,
+            72,
+            71,
+            69,
+            66,
+            69,
+            67,
+            66,
+            67
+          ]
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.2-T02",
+      "kind": "rhythm_dictation_control",
+      "cards": [
+        {
+          "id": "090.2-T02-C1",
+          "ref": "090.2-N001",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.2-T03",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "090.2-T03-C1",
+          "ref": "090.2-N001",
+          "bpm": 55,
+          "plan": {
+            "id": "090.2-T03/090.2-N001",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 7680,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 480,
+                "note": 67
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 480,
+                "duration": 240,
+                "note": 69
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 720,
+                "duration": 240,
+                "note": 71
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 960,
+                "duration": 960,
+                "note": 74
+              },
+              {
+                "id": "solo.4",
+                "part": "solo",
+                "i": 4,
+                "at": 1920,
+                "duration": 480,
+                "note": 72
+              },
+              {
+                "id": "solo.5",
+                "part": "solo",
+                "i": 5,
+                "at": 2400,
+                "duration": 480,
+                "note": 71
+              },
+              {
+                "id": "solo.6",
+                "part": "solo",
+                "i": 6,
+                "at": 2880,
+                "duration": 480,
+                "note": 69
+              },
+              {
+                "id": "solo.7",
+                "part": "solo",
+                "i": 7,
+                "at": 3840,
+                "duration": 480,
+                "note": 66
+              },
+              {
+                "id": "solo.8",
+                "part": "solo",
+                "i": 8,
+                "at": 4320,
+                "duration": 480,
+                "note": 69
+              },
+              {
+                "id": "solo.9",
+                "part": "solo",
+                "i": 9,
+                "at": 4800,
+                "duration": 480,
+                "note": 67
+              },
+              {
+                "id": "solo.10",
+                "part": "solo",
+                "i": 10,
+                "at": 5280,
+                "duration": 480,
+                "note": 66
+              },
+              {
+                "id": "solo.11",
+                "part": "solo",
+                "i": 11,
+                "at": 5760,
+                "duration": 1920,
+                "note": 67
+              }
+            ],
+            "rests": [
+              {
+                "at": 3360,
+                "duration": 480,
+                "part": "solo"
+              }
+            ],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 480,
+                  "note": 67
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 480,
+                  "duration": 240,
+                  "note": 69
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 720,
+                  "duration": 240,
+                  "note": 71
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 960,
+                  "duration": 960,
+                  "note": 74
+                },
+                {
+                  "id": "solo.4",
+                  "part": "solo",
+                  "i": 4,
+                  "at": 1920,
+                  "duration": 480,
+                  "note": 72
+                },
+                {
+                  "id": "solo.5",
+                  "part": "solo",
+                  "i": 5,
+                  "at": 2400,
+                  "duration": 480,
+                  "note": 71
+                },
+                {
+                  "id": "solo.6",
+                  "part": "solo",
+                  "i": 6,
+                  "at": 2880,
+                  "duration": 480,
+                  "note": 69
+                },
+                {
+                  "id": "solo.7",
+                  "part": "solo",
+                  "i": 7,
+                  "at": 3840,
+                  "duration": 480,
+                  "note": 66
+                },
+                {
+                  "id": "solo.8",
+                  "part": "solo",
+                  "i": 8,
+                  "at": 4320,
+                  "duration": 480,
+                  "note": 69
+                },
+                {
+                  "id": "solo.9",
+                  "part": "solo",
+                  "i": 9,
+                  "at": 4800,
+                  "duration": 480,
+                  "note": 67
+                },
+                {
+                  "id": "solo.10",
+                  "part": "solo",
+                  "i": 10,
+                  "at": 5280,
+                  "duration": 480,
+                  "note": 66
+                },
+                {
+                  "id": "solo.11",
+                  "part": "solo",
+                  "i": 11,
+                  "at": 5760,
+                  "duration": 1920,
+                  "note": 67
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 10
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": false,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.3-T01",
+      "kind": "free_sequence",
+      "cards": [
+        {
+          "id": "090.3-T01-C1",
+          "answer": [
+            53,
+            46,
+            48,
+            53
+          ]
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.3-T02",
+      "kind": "timed",
+      "cards": [
+        {
+          "id": "090.3-T02-C1",
+          "ref": "090.3-N002",
+          "bpm": 50,
+          "plan": {
+            "id": "090.3-T02/090.3-N002",
+            "meter": [
+              4,
+              4
+            ],
+            "pulseTicks": 480,
+            "barTicks": 1920,
+            "totalTicks": 7680,
+            "expected": [
+              {
+                "id": "solo.0",
+                "part": "solo",
+                "i": 0,
+                "at": 0,
+                "duration": 1920,
+                "note": 53
+              },
+              {
+                "id": "solo.1",
+                "part": "solo",
+                "i": 1,
+                "at": 1920,
+                "duration": 1920,
+                "note": 46
+              },
+              {
+                "id": "solo.2",
+                "part": "solo",
+                "i": 2,
+                "at": 3840,
+                "duration": 1920,
+                "note": 48
+              },
+              {
+                "id": "solo.3",
+                "part": "solo",
+                "i": 3,
+                "at": 5760,
+                "duration": 1920,
+                "note": 53
+              }
+            ],
+            "rests": [],
+            "ties": [],
+            "critical": [],
+            "byPart": {
+              "solo": [
+                {
+                  "id": "solo.0",
+                  "part": "solo",
+                  "i": 0,
+                  "at": 0,
+                  "duration": 1920,
+                  "note": 53
+                },
+                {
+                  "id": "solo.1",
+                  "part": "solo",
+                  "i": 1,
+                  "at": 1920,
+                  "duration": 1920,
+                  "note": 46
+                },
+                {
+                  "id": "solo.2",
+                  "part": "solo",
+                  "i": 2,
+                  "at": 3840,
+                  "duration": 1920,
+                  "note": 48
+                },
+                {
+                  "id": "solo.3",
+                  "part": "solo",
+                  "i": 3,
+                  "at": 5760,
+                  "duration": 1920,
+                  "note": 53
+                }
+              ]
+            },
+            "ratios": {
+              "solo": 4
+            },
+            "pairs": [],
+            "minSync": 0,
+            "minPairTimed": 0,
+            "policy": {
+              "minTimed": 4,
+              "ratio": 0.8,
+              "knownMaterial": false
+            },
+            "assessmentEnabled": false
+          },
+          "tempoPending": true,
+          "answer": "timed_performance"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.3-T03",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "090.3-T03-C1",
+          "answer": "F"
+        },
+        {
+          "id": "090.3-T03-C2",
+          "answer": "C"
+        }
+      ],
+      "minCorrect": 2,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "policyPending": false,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.4-T01",
+      "kind": "full_dictation_control",
+      "cards": [
+        {
+          "id": "090.4-T01-C1",
+          "ref": "090.4-N001",
+          "key": "C",
+          "clef": "treble",
+          "answer": "written_score"
+        }
+      ],
+      "minCorrect": 1,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "090.4-T02",
+      "kind": "classification",
+      "cards": [
+        {
+          "id": "090.4-T02-C1",
+          "answer": "m2",
+          "class": "m2"
+        },
+        {
+          "id": "090.4-T02-C2",
+          "answer": "M2",
+          "class": "M2"
+        },
+        {
+          "id": "090.4-T02-C3",
+          "answer": "m3",
+          "class": "m3"
+        },
+        {
+          "id": "090.4-T02-C4",
+          "answer": "M3",
+          "class": "M3"
+        },
+        {
+          "id": "090.4-T02-C5",
+          "answer": "P4",
+          "class": "P4"
+        },
+        {
+          "id": "090.4-T02-C6",
+          "answer": "P5",
+          "class": "P5"
+        },
+        {
+          "id": "090.4-T02-C7",
+          "answer": "M7",
+          "class": "M7"
+        },
+        {
+          "id": "090.4-T02-C8",
+          "answer": "P8",
+          "class": "P8"
+        }
+      ],
+      "minCorrect": 7,
+      "minByClass": 0,
+      "weakClassRetest": 0,
+      "assessmentEnabled": false
+    }
+  ],
+  "assessmentEnabled": false
+}
