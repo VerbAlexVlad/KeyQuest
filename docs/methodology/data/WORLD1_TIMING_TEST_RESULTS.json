@@ -1,0 +1,213 @@
+{
+  "version": "0.13.0",
+  "environment": "JS tool isolate; exact reference source executed; no Node/Android or physical MIDI",
+  "passed": 47,
+  "total": 47,
+  "tests": [
+    {
+      "name": "calibration_12_samples",
+      "passed": true
+    },
+    {
+      "name": "no_human_tap_calibration",
+      "passed": true
+    },
+    {
+      "name": "too_few_samples",
+      "passed": true
+    },
+    {
+      "name": "unstable",
+      "passed": true
+    },
+    {
+      "name": "negative_offset",
+      "passed": true
+    },
+    {
+      "name": "unapproved_calibration",
+      "passed": true
+    },
+    {
+      "name": "wrong_device_calibration",
+      "passed": true
+    },
+    {
+      "name": "wrong_clock_calibration",
+      "passed": true
+    },
+    {
+      "name": "no_midi",
+      "passed": true
+    },
+    {
+      "name": "pedal_preflight",
+      "passed": true
+    },
+    {
+      "name": "keys_held_preflight",
+      "passed": true
+    },
+    {
+      "name": "perfect",
+      "passed": true
+    },
+    {
+      "name": "corrected_latency",
+      "passed": true
+    },
+    {
+      "name": "no_automatic_award",
+      "passed": true
+    },
+    {
+      "name": "late_within",
+      "passed": true
+    },
+    {
+      "name": "late_outside",
+      "passed": true
+    },
+    {
+      "name": "early_inside",
+      "passed": true
+    },
+    {
+      "name": "one_timing_miss_allowed",
+      "passed": true
+    },
+    {
+      "name": "half_too_short",
+      "passed": true
+    },
+    {
+      "name": "half_at_lower_limit",
+      "passed": true
+    },
+    {
+      "name": "half_at_upper_limit",
+      "passed": true
+    },
+    {
+      "name": "half_too_long",
+      "passed": true
+    },
+    {
+      "name": "hold_not_required_for_pulse",
+      "passed": true
+    },
+    {
+      "name": "wrong_pitch",
+      "passed": true
+    },
+    {
+      "name": "extra_note",
+      "passed": true
+    },
+    {
+      "name": "missing_note",
+      "passed": true
+    },
+    {
+      "name": "zero_velocity_off",
+      "passed": true
+    },
+    {
+      "name": "missing_release",
+      "passed": true
+    },
+    {
+      "name": "unmatched_release",
+      "passed": true
+    },
+    {
+      "name": "repeat_without_release",
+      "passed": true
+    },
+    {
+      "name": "overlap",
+      "passed": true
+    },
+    {
+      "name": "count_in_not_credit",
+      "passed": true
+    },
+    {
+      "name": "held_across_start",
+      "passed": true
+    },
+    {
+      "name": "early_first_held_across_start",
+      "passed": true
+    },
+    {
+      "name": "foreign_device_ignored",
+      "passed": true
+    },
+    {
+      "name": "foreign_channel_ignored",
+      "passed": true
+    },
+    {
+      "name": "internal_audio_ignored",
+      "passed": true
+    },
+    {
+      "name": "simulator_ignored",
+      "passed": true
+    },
+    {
+      "name": "disconnect",
+      "passed": true
+    },
+    {
+      "name": "reset",
+      "passed": true
+    },
+    {
+      "name": "pedal_during",
+      "passed": true
+    },
+    {
+      "name": "nonmonotonic",
+      "passed": true
+    },
+    {
+      "name": "wrong_clock",
+      "passed": true
+    },
+    {
+      "name": "whole_note_single_attack",
+      "passed": true
+    },
+    {
+      "name": "two_real_repeat_attacks",
+      "passed": true
+    },
+    {
+      "name": "no_time_rebase",
+      "passed": true
+    },
+    {
+      "name": "40_bpm_cap_250",
+      "passed": true
+    }
+  ],
+  "staticChecks": [
+    "all nine open issues covered",
+    "half count 009.07-N001",
+    "monophonic 009.07-N001",
+    "half count 009.07-R01",
+    "monophonic 009.07-R01",
+    "half count 009.07-R02",
+    "monophonic 009.07-R02",
+    "half count 010.06-N001",
+    "monophonic 010.06-N001",
+    "half count 010.06-N002",
+    "monophonic 010.06-N002",
+    "half count 010.06-R01",
+    "monophonic 010.06-R01",
+    "half count 010.06-R02",
+    "monophonic 010.06-R02"
+  ]
+}

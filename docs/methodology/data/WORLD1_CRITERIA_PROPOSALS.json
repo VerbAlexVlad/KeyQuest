@@ -1,0 +1,393 @@
+{
+  "version": "0.13.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "proposed_not_approved_not_runtime",
+  "sourceLines": [
+    62,
+    64,
+    66
+  ],
+  "rules": {
+    "attackBeatFraction": 0.2,
+    "attackCapMs": 250,
+    "nearestIntervalFraction": 0.4,
+    "holdRatio": [
+      0.65,
+      1.2
+    ],
+    "calibration": {
+      "minSamples": 12,
+      "maxOffsetMs": 150,
+      "maxDeviationMs": 30,
+      "referenceKind": "measured_same_clock",
+      "status": "engineering_proposal_not_measured",
+      "approvalRequired": true
+    },
+    "countIn": "No credit before start; key held crossing start aborts; no inferred rebase",
+    "systematicDrift": "reported, final gating rule pending",
+    "scope": "straight-quarter monophonic World 1, no pedal; strict release before next attack is provisional; no additional calibrated hold margin yet"
+  },
+  "decisions": [
+    {
+      "screen": "006.02",
+      "resolution": "Разделить условную схему 4 и 8 ударов за 4 секунды (60/120 BPM) и аудио 50/80. Аудио рисовать по фактическим моментам щелчков, числа до 006.03 не показывать.",
+      "schematicBpm": [
+        60,
+        120
+      ],
+      "audioBpm": [
+        50,
+        80
+      ],
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "006.06",
+      "resolution": "Наследовать допуск из строки 64. Четыре высоты и четыре атаки, без оценки удержания. Темп 40 или 50–60 до старта.",
+      "task": "006.06-T02",
+      "minTimed": 4,
+      "requiredHoldIndices": [],
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "007.05",
+      "resolution": "8/10 и хотя бы один верный ответ каждого типа. Два дополнительных вопроса после коррекции. Эхо не проверяет чтение.",
+      "echoCandidates": [
+        [
+          62,
+          64,
+          65
+        ],
+        [
+          67,
+          65,
+          62
+        ]
+      ],
+      "firstNoteGiven": true,
+      "noReadingCredit": true,
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "009.01",
+      "resolution": "Две отдельные E4 с отпусканием; отношение 1.5–2.5 только для качественной обратной связи, без зачёта.",
+      "ratioRange": [
+        1.5,
+        2.5
+      ],
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "009.07",
+      "resolution": "Все три атаки и удержание половинной; отдельная целая — одна атака и 4 доли. Индекс половинной зависит от варианта. Без размера до 010.",
+      "tasks": [
+        "009.07-T02",
+        "009.07-T03"
+      ],
+      "holdRatio": [
+        0.65,
+        1.2
+      ],
+      "meter": null,
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "010.06",
+      "resolution": "Все 6 высот, 5/6 атак, обе половинные, без лишних. Ответ о первой ноте из выбранного варианта. Эхо: обе первые ноты даны, по 4 верных высоты, свободно, без нотной подсказки.",
+      "echo": {
+        "firstNotesGiven": [
+          true,
+          true
+        ],
+        "exactPitchCount": [
+          4,
+          4
+        ],
+        "tempo": null
+      },
+      "minTimed": 5,
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "003.06",
+      "resolution": "Два обязательных слота — обычный мотив и восходящий Си–До; общий перенос на октаву, не каждой ноты отдельно.",
+      "reserveSlots": [
+        [
+          "003.06-R01",
+          "003.06-R03"
+        ],
+        [
+          "003.06-R02",
+          "003.06-R04"
+        ]
+      ],
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "002.06",
+      "resolution": "Раздельные доказательства: MIDI 7/8, теория 2/3. Одно не заменяет другое. Поиск имён — повторяемый навык, не независимое чтение.",
+      "status": "proposed_not_approved"
+    },
+    {
+      "screen": "005.02",
+      "resolution": "Номера пальцев — проверка экранной схемы; техника, удобство и посадка — самоотчёт. MIDI проверяет только нажатия и высоты.",
+      "status": "proposed_not_approved"
+    }
+  ],
+  "profiles": [
+    {
+      "task": "009.07-T02",
+      "ref": "009.07-N001",
+      "expected": [
+        {
+          "note": 64,
+          "beat": 0,
+          "holdBeats": 1
+        },
+        {
+          "note": 60,
+          "beat": 1,
+          "holdBeats": 1
+        },
+        {
+          "note": 62,
+          "beat": 2,
+          "holdBeats": 2
+        }
+      ],
+      "minTimed": 3,
+      "requiredHoldIndices": [
+        2
+      ],
+      "firstNote": 64,
+      "assessmentEnabled": false
+    },
+    {
+      "task": "009.07-T02",
+      "ref": "009.07-R01",
+      "expected": [
+        {
+          "note": 62,
+          "beat": 0,
+          "holdBeats": 2
+        },
+        {
+          "note": 60,
+          "beat": 2,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 3,
+          "holdBeats": 1
+        }
+      ],
+      "minTimed": 3,
+      "requiredHoldIndices": [
+        0
+      ],
+      "firstNote": 62,
+      "assessmentEnabled": false
+    },
+    {
+      "task": "009.07-T02",
+      "ref": "009.07-R02",
+      "expected": [
+        {
+          "note": 62,
+          "beat": 0,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 1,
+          "holdBeats": 2
+        },
+        {
+          "note": 60,
+          "beat": 3,
+          "holdBeats": 1
+        }
+      ],
+      "minTimed": 3,
+      "requiredHoldIndices": [
+        1
+      ],
+      "firstNote": 62,
+      "assessmentEnabled": false
+    },
+    {
+      "task": "010.06-T02",
+      "ref": "010.06-N001",
+      "expected": [
+        {
+          "note": 64,
+          "beat": 0,
+          "holdBeats": 1
+        },
+        {
+          "note": 60,
+          "beat": 1,
+          "holdBeats": 1
+        },
+        {
+          "note": 62,
+          "beat": 2,
+          "holdBeats": 2
+        },
+        {
+          "note": 60,
+          "beat": 4,
+          "holdBeats": 1
+        },
+        {
+          "note": 62,
+          "beat": 5,
+          "holdBeats": 2
+        },
+        {
+          "note": 64,
+          "beat": 7,
+          "holdBeats": 1
+        }
+      ],
+      "minTimed": 5,
+      "requiredHoldIndices": [
+        2,
+        4
+      ],
+      "firstNote": 64,
+      "assessmentEnabled": false
+    },
+    {
+      "task": "010.06-T02",
+      "ref": "010.06-N002",
+      "expected": [
+        {
+          "note": 60,
+          "beat": 0,
+          "holdBeats": 2
+        },
+        {
+          "note": 62,
+          "beat": 2,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 3,
+          "holdBeats": 1
+        },
+        {
+          "note": 62,
+          "beat": 4,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 5,
+          "holdBeats": 1
+        },
+        {
+          "note": 60,
+          "beat": 6,
+          "holdBeats": 2
+        }
+      ],
+      "minTimed": 5,
+      "requiredHoldIndices": [
+        0,
+        5
+      ],
+      "firstNote": 60,
+      "assessmentEnabled": false
+    },
+    {
+      "task": "010.06-T02",
+      "ref": "010.06-R01",
+      "expected": [
+        {
+          "note": 62,
+          "beat": 0,
+          "holdBeats": 2
+        },
+        {
+          "note": 60,
+          "beat": 2,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 3,
+          "holdBeats": 1
+        },
+        {
+          "note": 62,
+          "beat": 4,
+          "holdBeats": 1
+        },
+        {
+          "note": 60,
+          "beat": 5,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 6,
+          "holdBeats": 2
+        }
+      ],
+      "minTimed": 5,
+      "requiredHoldIndices": [
+        0,
+        5
+      ],
+      "firstNote": 62,
+      "assessmentEnabled": false
+    },
+    {
+      "task": "010.06-T02",
+      "ref": "010.06-R02",
+      "expected": [
+        {
+          "note": 62,
+          "beat": 0,
+          "holdBeats": 1
+        },
+        {
+          "note": 64,
+          "beat": 1,
+          "holdBeats": 1
+        },
+        {
+          "note": 60,
+          "beat": 2,
+          "holdBeats": 2
+        },
+        {
+          "note": 64,
+          "beat": 4,
+          "holdBeats": 2
+        },
+        {
+          "note": 60,
+          "beat": 6,
+          "holdBeats": 1
+        },
+        {
+          "note": 62,
+          "beat": 7,
+          "holdBeats": 1
+        }
+      ],
+      "minTimed": 5,
+      "requiredHoldIndices": [
+        2,
+        3
+      ],
+      "firstNote": 62,
+      "assessmentEnabled": false
+    }
+  ],
+  "assessmentEnabled": false
+}
