@@ -1,0 +1,335 @@
+{
+  "version": "0.18.0",
+  "type": "static checks executed in JS",
+  "passed": 74,
+  "total": 74,
+  "checks": [
+    {
+      "name": "45 screens exactly",
+      "pass": true
+    },
+    {
+      "name": "11 lessons",
+      "pass": true
+    },
+    {
+      "name": "unique tasks",
+      "pass": true
+    },
+    {
+      "name": "all bank refs",
+      "pass": true
+    },
+    {
+      "name": "all disabled",
+      "pass": true
+    },
+    {
+      "name": "all group refs",
+      "pass": true
+    },
+    {
+      "name": "all source starts",
+      "pass": true
+    },
+    {
+      "name": "all skill candidates",
+      "pass": true
+    },
+    {
+      "name": "033.03-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "033.03-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "033.03-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "033.03-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "033.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "033.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "034.03-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "034.03-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "034.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "034.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "036.02-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "036.02-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "036.03-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "036.03-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "036.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "036.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.01-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.01-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.02-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.02-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.03-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.03-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.03-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.03-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.04-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.04-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "035.04-T03 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "035.04-T03 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "037.01-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "037.01-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "037.02-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "037.02-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "037.02-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "037.02-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "037.03-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "037.03-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "037.03-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "037.03-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "037.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "037.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "039.03-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "039.03-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "039.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "039.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "039.04-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "039.04-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "038.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "038.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "038.04-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "038.04-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "038.04-T03 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "038.04-T03 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "040.01-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "040.01-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "040.04-T01 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "040.04-T01 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "040.04-T02 attack bounds",
+      "pass": true
+    },
+    {
+      "name": "040.04-T02 rests bounds",
+      "pass": true
+    },
+    {
+      "name": "040.01-variant-B attack bounds",
+      "pass": true
+    },
+    {
+      "name": "040.01-variant-B rests bounds",
+      "pass": true
+    },
+    {
+      "name": "B exact prefix and final fifth",
+      "pass": true
+    },
+    {
+      "name": "B RH unchanged",
+      "pass": true
+    },
+    {
+      "name": "039 background isolated",
+      "pass": true
+    },
+    {
+      "name": "2/4 fragments",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 11,
+    "screens": 45,
+    "tasks": 83,
+    "noteRefs": 76,
+    "skillCandidates": 22,
+    "sourcePartGroups": 30,
+    "compiledProfiles": 31,
+    "byLesson": {
+      "031": 7,
+      "032A": 9,
+      "032B": 7,
+      "033": 10,
+      "034": 6,
+      "036": 7,
+      "035": 6,
+      "037": 7,
+      "039": 7,
+      "038": 9,
+      "040": 8
+    }
+  },
+  "limitations": [
+    "Привязки навыков на уровне урока являются кандидатами, а не утверждёнными свидетельствами конкретной задачи.",
+    "Новые варианты контроля, банки вопросов, критерии для свободных пар и конструктора требуют отдельной вычитки; фиксированные исходные контрольные примеры не гарантируют независимость.",
+    "Порог синхронности 150–180 мс предварительный; физическая рука и аппликатура из MIDI не выводятся.",
+    "Оценщик полифонии, повторных атак, пауз, отпусканий и аппаратная калибровка ещё не реализованы.",
+    "Границы пауз, проценты атак по партиям и критерии адаптированного баса требуют уточнения.",
+    "Для 038.04 адаптированный новый такт описан как кандидат, не отдельная запись банка; для 040.01 B проверен состав, не исполнение.",
+    "Учебные материалы и APK не изменены; все задания запрещены для автоматического зачёта."
+  ]
+}

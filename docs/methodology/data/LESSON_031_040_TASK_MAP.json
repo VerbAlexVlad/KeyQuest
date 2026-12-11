@@ -1,0 +1,2904 @@
+{
+  "version": "0.18.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 11,
+    "screens": 45,
+    "tasks": 83,
+    "noteRefs": 76,
+    "skillCandidates": 22,
+    "sourcePartGroups": 30,
+    "compiledProfiles": 31,
+    "byLesson": {
+      "031": 7,
+      "032A": 9,
+      "032B": 7,
+      "033": 10,
+      "034": 6,
+      "036": 7,
+      "035": 6,
+      "037": 7,
+      "039": 7,
+      "038": 9,
+      "040": 8
+    }
+  },
+  "tasks": [
+    {
+      "id": "031.01-T01",
+      "screen": "031.01",
+      "lesson": "031",
+      "sourceLines": [
+        1032,
+        1036
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "Сравнить C3 и C4, одна октава; C3 слева.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "notes": [
+          48,
+          60
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "031.01-T02",
+      "screen": "031.01",
+      "lesson": "031",
+      "sourceLines": [
+        1032,
+        1036
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "C4 C3 C4 C3 в указанном порядке; перенос позиции только как адаптация.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequence": [
+          60,
+          48,
+          60,
+          48
+        ],
+        "adaptedNotEvidence": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "031.02-T01",
+      "screen": "031.02",
+      "lesson": "031",
+      "sourceLines": [
+        1037,
+        1041
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "Назвать пальцы на C3/G3/E3: 5/1/3.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answers": [
+          5,
+          1,
+          3
+        ],
+        "notes": [
+          48,
+          55,
+          52
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "031.02-T02",
+      "screen": "031.02",
+      "lesson": "031",
+      "sourceLines": [
+        1037,
+        1041
+      ],
+      "mode": "self_check",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "Проверить удобство кисти; при необходимости три клавиши вместо пяти.",
+      "feedback": "При дискомфорте сделать паузу и упростить движение.",
+      "payload": {
+        "noMidiInference": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "031.03-T01",
+      "screen": "031.03",
+      "lesson": "031",
+      "sourceLines": [
+        1042,
+        1046
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "Два мотива по одной клавише после отпускания, затем третий без подсветки.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "phases": [
+          "guided",
+          "guided",
+          "unhighlighted"
+        ],
+        "free": true,
+        "scoreRefs": [
+          "031.03-N001",
+          "031.03-N002",
+          "031.03-N003"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "031.04-T01",
+      "screen": "031.04",
+      "lesson": "031",
+      "sourceLines": [
+        1047,
+        1051
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "Мелодия по именам, затем с пульсом.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "031.04-N001"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "031.04-T02",
+      "screen": "031.04",
+      "lesson": "031",
+      "sourceLines": [
+        1047,
+        1051
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-031-01",
+        "S-031-02"
+      ],
+      "criterion": "Свободный мотив и отдельный двухтактовый контроль без подсветки.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "freeRefs": [
+          2
+        ],
+        "allPitches": true,
+        "noExtras": true,
+        "hold": true,
+        "scoreRefs": [
+          "031.04-N002",
+          "031.04-N003"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.01-T01",
+      "screen": "032A.01",
+      "lesson": "032A",
+      "sourceLines": [
+        1056,
+        1060
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "F3 в двух ключах звучит одинаково.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "notes": [
+          53,
+          53
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.01-T02",
+      "screen": "032A.01",
+      "lesson": "032A",
+      "sourceLines": [
+        1056,
+        1060
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Изменилась высота? Нет.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": false,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.02-T01",
+      "screen": "032A.02",
+      "lesson": "032A",
+      "sourceLines": [
+        1061,
+        1065
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Найти F3 по клавиатуре, затем по стану.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequence": [
+          53,
+          53
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.02-T02",
+      "screen": "032A.02",
+      "lesson": "032A",
+      "sourceLines": [
+        1061,
+        1065
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Четвёртая линия снизу, Фа малой октавы.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answers": [
+          4,
+          "F3"
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.03-T01",
+      "screen": "032A.03",
+      "lesson": "032A",
+      "sourceLines": [
+        1066,
+        1070
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Мотивы E3/F3/G3, с именами затем без них.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "free": true,
+        "scoreRefs": [
+          "032A.03-N001",
+          "032A.03-N002"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.04-T01",
+      "screen": "032A.04",
+      "lesson": "032A",
+      "sourceLines": [
+        1071,
+        1075
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Два такта басового ключа.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "032A.04-N001"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.04-T02",
+      "screen": "032A.04",
+      "lesson": "032A",
+      "sourceLines": [
+        1071,
+        1075
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "9 карточек, каждая нота минимум дважды, 8/9.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "pool": [
+          52,
+          53,
+          55
+        ],
+        "count": 9,
+        "minEach": 2,
+        "minCorrect": 8,
+        "clef": "bass",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.04-T03",
+      "screen": "032A.04",
+      "lesson": "032A",
+      "sourceLines": [
+        1071,
+        1075
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Новый такт: все высоты, длительности и пульс.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "allPitches": true,
+        "hold": true,
+        "scoreRefs": [
+          "032A.04-N002"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032A.04-T04",
+      "screen": "032A.04",
+      "lesson": "032A",
+      "sourceLines": [
+        1071,
+        1075
+      ],
+      "mode": "notation_practice",
+      "skillCandidates": [
+        "S-032A-01",
+        "S-032A-02"
+      ],
+      "criterion": "Разместить три головки в басовом ключе.",
+      "feedback": "Подсветить неверное место, затем предложить повтор.",
+      "payload": {
+        "notes": [
+          53,
+          52,
+          55
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.01-T01",
+      "screen": "032B.01",
+      "lesson": "032B",
+      "sourceLines": [
+        1080,
+        1084
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "F3 E3 D3 C3, затем C3 D3 E3 F3 G3, после показа только стан.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequences": [
+          [
+            53,
+            52,
+            50,
+            48
+          ],
+          [
+            48,
+            50,
+            52,
+            53,
+            55
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.02-T01",
+      "screen": "032B.02",
+      "lesson": "032B",
+      "sourceLines": [
+        1085,
+        1089
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "Различить линии и промежутки пяти нот.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "notes": [
+          48,
+          50,
+          52,
+          53,
+          55
+        ],
+        "answers": [
+          "space",
+          "line",
+          "space",
+          "line",
+          "space"
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.02-T02",
+      "screen": "032B.02",
+      "lesson": "032B",
+      "sourceLines": [
+        1085,
+        1089
+      ],
+      "mode": "notation_practice",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "Разместить D3 C3 G3 и прослушать.",
+      "feedback": "Подсветить неверное место, затем предложить повтор.",
+      "payload": {
+        "notes": [
+          50,
+          48,
+          55
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.03-T01",
+      "screen": "032B.03",
+      "lesson": "032B",
+      "sourceLines": [
+        1090,
+        1094
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "Скачки без промежуточных атак, затем два такта.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "freeRefs": [
+          1
+        ],
+        "bpm": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "032B.03-N001",
+          "032B.03-N002"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.04-T01",
+      "screen": "032B.04",
+      "lesson": "032B",
+      "sourceLines": [
+        1095,
+        1099
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "Нижняя дорожка, выбор трудного такта.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          50,
+          50
+        ],
+        "scoreRefs": [
+          "032B.04-N001"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.04-T02",
+      "screen": "032B.04",
+      "lesson": "032B",
+      "sourceLines": [
+        1095,
+        1099
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "10 одиночных нот, каждая дважды, 8/10.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "pool": [
+          48,
+          50,
+          52,
+          53,
+          55
+        ],
+        "count": 10,
+        "minEach": 2,
+        "minCorrect": 8,
+        "clef": "bass",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "032B.04-T03",
+      "screen": "032B.04",
+      "lesson": "032B",
+      "sourceLines": [
+        1095,
+        1099
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-032B-01",
+        "S-032B-02"
+      ],
+      "criterion": "Новая мелодия без названий и подсветки.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "032B.04-N002"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.01-T01",
+      "screen": "033.01",
+      "lesson": "033",
+      "sourceLines": [
+        1104,
+        1108
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Нижний ключ басовый; найти E4 и E3.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": "bass",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.01-T02",
+      "screen": "033.01",
+      "lesson": "033",
+      "sourceLines": [
+        1104,
+        1108
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "E4 затем E3, назначение рук только самопроверка.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequence": [
+          64,
+          52
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.02-T01",
+      "screen": "033.02",
+      "lesson": "033",
+      "sourceLines": [
+        1109,
+        1113
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Четыре карточки C4 в чередующихся ключах, одна и та же клавиша.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequence": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "clefs": [
+          "treble",
+          "bass",
+          "treble",
+          "bass"
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.02-T02",
+      "screen": "033.02",
+      "lesson": "033",
+      "sourceLines": [
+        1109,
+        1113
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Нужно ли менять клавишу? Нет.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": false,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.03-T01",
+      "screen": "033.03",
+      "lesson": "033",
+      "sourceLines": [
+        1114,
+        1118
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Два варианта: последовательно и одновременно.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "scoreRefs": [
+          "033.03-N001",
+          "033.03-N002",
+          "033.03-N003",
+          "033.03-N004"
+        ],
+        "partGroupRefs": [
+          "033.03-T01",
+          "033.03-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.03-T02",
+      "screen": "033.03",
+      "lesson": "033",
+      "sourceLines": [
+        1114,
+        1118
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Выбрать второй вариант.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": 2,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.03-T03",
+      "screen": "033.03",
+      "lesson": "033",
+      "sourceLines": [
+        1114,
+        1118
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Сначала C3 E4, затем пара C3+E4.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequences": [
+          [
+            48,
+            64
+          ],
+          [
+            [
+              48,
+              64
+            ]
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.04-T01",
+      "screen": "033.04",
+      "lesson": "033",
+      "sourceLines": [
+        1119,
+        1123
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Две партии по очереди; свободно или с пульсом.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequence": [
+          48,
+          64,
+          67,
+          55
+        ],
+        "bpm": [
+          45,
+          50
+        ],
+        "freeAlternative": true,
+        "scoreRefs": [
+          "033.04-N002",
+          "033.04-N001"
+        ],
+        "partGroupRefs": [
+          "033.04-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.04-T02",
+      "screen": "033.04",
+      "lesson": "033",
+      "sourceLines": [
+        1119,
+        1123
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "8 карточек двух ключей, 7/8.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "cards": [
+          [
+            48,
+            "bass"
+          ],
+          [
+            50,
+            "bass"
+          ],
+          [
+            52,
+            "bass"
+          ],
+          [
+            53,
+            "bass"
+          ],
+          [
+            55,
+            "bass"
+          ],
+          [
+            60,
+            "bass"
+          ],
+          [
+            60,
+            "treble"
+          ],
+          [
+            64,
+            "treble"
+          ]
+        ],
+        "minCorrect": 7,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.04-T03",
+      "screen": "033.04",
+      "lesson": "033",
+      "sourceLines": [
+        1119,
+        1123
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-033-01",
+        "S-033-02",
+        "S-033-03"
+      ],
+      "criterion": "Два примера на одновременность, 2/2; независимые формы нужны.",
+      "feedback": "После ответа объяснить ошибку; повтор не считать независимым.",
+      "payload": {
+        "count": 2,
+        "minCorrect": 2,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.01-T01",
+      "screen": "034.01",
+      "lesson": "034",
+      "sourceLines": [
+        1128,
+        1132
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-034-01"
+      ],
+      "criterion": "Три пары C3+C4 с полным отпусканием между.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "pairs": [
+          [
+            48,
+            60
+          ],
+          [
+            48,
+            60
+          ],
+          [
+            48,
+            60
+          ]
+        ],
+        "syncMsProposal": 180,
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.02-T01",
+      "screen": "034.02",
+      "lesson": "034",
+      "sourceLines": [
+        1133,
+        1137
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-034-01"
+      ],
+      "criterion": "Сравнить совместное и задержанное начало.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "delayBeats": 0.5,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.02-T02",
+      "screen": "034.02",
+      "lesson": "034",
+      "sourceLines": [
+        1133,
+        1137
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-034-01"
+      ],
+      "criterion": "Четыре пары, сначала подсветка, затем ноты.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "pairs": [
+          [
+            48,
+            64
+          ],
+          [
+            50,
+            62
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            55,
+            60
+          ]
+        ],
+        "syncMsProposal": 180,
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.03-T01",
+      "screen": "034.03",
+      "lesson": "034",
+      "sourceLines": [
+        1138,
+        1142
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-034-01"
+      ],
+      "criterion": "Четыре пары половинных, отдельно синхронность и пульс.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "syncMsProposal": 150,
+        "scoreRefs": [
+          "034.03-N002",
+          "034.03-N001"
+        ],
+        "partGroupRefs": [
+          "034.03-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.04-T01",
+      "screen": "034.04",
+      "lesson": "034",
+      "sourceLines": [
+        1143,
+        1147
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-034-01"
+      ],
+      "criterion": "Две пары в темпе, обе половинные, все высоты.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "syncMsProposal": 150,
+        "hold": true,
+        "scoreRefs": [
+          "034.04-N002",
+          "034.04-N001"
+        ],
+        "partGroupRefs": [
+          "034.04-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.04-T02",
+      "screen": "034.04",
+      "lesson": "034",
+      "sourceLines": [
+        1143,
+        1147
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-034-01"
+      ],
+      "criterion": "Свободная пара F3+F4.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "pairs": [
+          [
+            53,
+            65
+          ]
+        ],
+        "free": true,
+        "syncMsProposal": 150,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.01-T01",
+      "screen": "036.01",
+      "lesson": "036",
+      "sourceLines": [
+        1152,
+        1156
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Диалог верхнего и нижнего голоса.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "sequence": [
+          67,
+          64,
+          62,
+          55,
+          52,
+          48
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.01-T02",
+      "screen": "036.01",
+      "lesson": "036",
+      "sourceLines": [
+        1152,
+        1156
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Два диалога в обе стороны, строго последовательно.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            64,
+            62,
+            55,
+            52,
+            48
+          ],
+          [
+            48,
+            50,
+            52,
+            64,
+            62,
+            60
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.02-T01",
+      "screen": "036.02",
+      "lesson": "036",
+      "sourceLines": [
+        1157,
+        1161
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Левая вступает на третьей доле.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.02-T02",
+      "screen": "036.02",
+      "lesson": "036",
+      "sourceLines": [
+        1157,
+        1161
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Каждая партия с паузами, затем обе.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "phases": [
+          "RH",
+          "LH",
+          "both"
+        ],
+        "rests": true,
+        "scoreRefs": [
+          "036.02-N001",
+          "036.02-N002"
+        ],
+        "partGroupRefs": [
+          "036.02-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.03-T01",
+      "screen": "036.03",
+      "lesson": "036",
+      "sourceLines": [
+        1162,
+        1166
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Передача на границе второй и третьей доли.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          50,
+          50
+        ],
+        "rests": true,
+        "scoreRefs": [
+          "036.03-N002",
+          "036.03-N001"
+        ],
+        "partGroupRefs": [
+          "036.03-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.04-T01",
+      "screen": "036.04",
+      "lesson": "036",
+      "sourceLines": [
+        1167,
+        1171
+      ],
+      "mode": "creative_practice",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Верхняя фраза, ответ D3/E3/G3 и C3; выбор свободный.",
+      "feedback": "Проверить допустимые высоты и порядок, не оценивать вкус.",
+      "payload": {
+        "upper": [
+          64,
+          67
+        ],
+        "lowerPool": [
+          50,
+          52,
+          55
+        ],
+        "last": 48,
+        "bpm": [
+          45,
+          55
+        ],
+        "tasteScored": false,
+        "scoreRefs": [
+          "036.04-N001"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.04-T02",
+      "screen": "036.04",
+      "lesson": "036",
+      "sourceLines": [
+        1167,
+        1171
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-036-01",
+        "S-036-02"
+      ],
+      "criterion": "Восемь атак и паузы, минимум 80% атак в допуске.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "minAttackRatio": 0.8,
+        "rests": true,
+        "scoreRefs": [
+          "036.04-N003",
+          "036.04-N002"
+        ],
+        "partGroupRefs": [
+          "036.04-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.01-T01",
+      "screen": "035.01",
+      "lesson": "035",
+      "sourceLines": [
+        1176,
+        1180
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-035-01"
+      ],
+      "criterion": "Две доли: удерживать бас, пока верх играет две четверти.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "meter": [
+          2,
+          4
+        ],
+        "bpm": [
+          45,
+          50
+        ],
+        "phases": [
+          "LH",
+          "RH",
+          "both"
+        ],
+        "hold": true,
+        "scoreRefs": [
+          "035.01-N002",
+          "035.01-N001"
+        ],
+        "partGroupRefs": [
+          "035.01-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.02-T01",
+      "screen": "035.02",
+      "lesson": "035",
+      "sourceLines": [
+        1181,
+        1185
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-035-01"
+      ],
+      "criterion": "Выбрать одну атаку вместо двух.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": "one_attack",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.02-T02",
+      "screen": "035.02",
+      "lesson": "035",
+      "sourceLines": [
+        1181,
+        1185
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-035-01"
+      ],
+      "criterion": "Проверка физического отпускания баса, педаль выключена.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "meter": [
+          2,
+          4
+        ],
+        "bpm": [
+          45,
+          50
+        ],
+        "hold": true,
+        "scoreRefs": [
+          "035.02-N002",
+          "035.02-N001"
+        ],
+        "partGroupRefs": [
+          "035.02-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.03-T01",
+      "screen": "035.03",
+      "lesson": "035",
+      "sourceLines": [
+        1186,
+        1190
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-035-01"
+      ],
+      "criterion": "Два варианта целого баса под четырьмя четвертями.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "hold": true,
+        "scoreRefs": [
+          "035.03-N002",
+          "035.03-N001",
+          "035.03-N004",
+          "035.03-N003"
+        ],
+        "partGroupRefs": [
+          "035.03-T01",
+          "035.03-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.04-T01",
+      "screen": "035.04",
+      "lesson": "035",
+      "sourceLines": [
+        1191,
+        1195
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-035-01"
+      ],
+      "criterion": "Длинная тень, сначала отдельные партии.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          50,
+          50
+        ],
+        "scoreRefs": [
+          "035.04-N002",
+          "035.04-N001"
+        ],
+        "partGroupRefs": [
+          "035.04-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.04-T02",
+      "screen": "035.04",
+      "lesson": "035",
+      "sourceLines": [
+        1191,
+        1195
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-035-01"
+      ],
+      "criterion": "Два новых такта, бас без повторной атаки внутри такта, удержание и синхронность.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          50,
+          50
+        ],
+        "minRhAttackRatio": 0.8,
+        "hold": true,
+        "noExtraBass": true,
+        "scoreRefs": [
+          "035.04-N004",
+          "035.04-N003",
+          "035.04-N006",
+          "035.04-N005"
+        ],
+        "partGroupRefs": [
+          "035.04-T02",
+          "035.04-T03"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.01-T01",
+      "screen": "037.01",
+      "lesson": "037",
+      "sourceLines": [
+        1200,
+        1204
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Общие начала на 1 и 3.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answers": [
+          1,
+          3
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.01-T02",
+      "screen": "037.01",
+      "lesson": "037",
+      "sourceLines": [
+        1200,
+        1204
+      ],
+      "mode": "self_check",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Ритм двумя руками без автоматической оценки.",
+      "feedback": "При дискомфорте сделать паузу и упростить движение.",
+      "payload": {
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.01-T03",
+      "screen": "037.01",
+      "lesson": "037",
+      "sourceLines": [
+        1200,
+        1204
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Две атаки баса и четыре верхних в одном такте.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          50
+        ],
+        "scoreRefs": [
+          "037.01-N002",
+          "037.01-N001"
+        ],
+        "partGroupRefs": [
+          "037.01-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.02-T01",
+      "screen": "037.02",
+      "lesson": "037",
+      "sourceLines": [
+        1205,
+        1209
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Два варианта высот, сначала партии отдельно.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "037.02-N002",
+          "037.02-N001",
+          "037.02-N004",
+          "037.02-N003"
+        ],
+        "partGroupRefs": [
+          "037.02-T01",
+          "037.02-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.03-T01",
+      "screen": "037.03",
+      "lesson": "037",
+      "sourceLines": [
+        1210,
+        1214
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Поменять ритмические роли: низ четыре, верх две атаки.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          50
+        ],
+        "scoreRefs": [
+          "037.03-N002",
+          "037.03-N001",
+          "037.03-N004",
+          "037.03-N003"
+        ],
+        "partGroupRefs": [
+          "037.03-T01",
+          "037.03-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.04-T01",
+      "screen": "037.04",
+      "lesson": "037",
+      "sourceLines": [
+        1215,
+        1219
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Больше атак: первый такт RH, второй LH.",
+      "feedback": "После ответа объяснить ошибку; повтор не считать независимым.",
+      "payload": {
+        "answers": [
+          "RH",
+          "LH"
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.04-T02",
+      "screen": "037.04",
+      "lesson": "037",
+      "sourceLines": [
+        1215,
+        1219
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-037-01",
+        "S-037-02"
+      ],
+      "criterion": "Два такта со сменой ролей, все высоты и длительности, без лишних атак.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "minAttackRatio": 0.8,
+        "hold": true,
+        "noExtras": true,
+        "scoreRefs": [
+          "037.04-N002",
+          "037.04-N001"
+        ],
+        "partGroupRefs": [
+          "037.04-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.01-T01",
+      "screen": "039.01",
+      "lesson": "039",
+      "sourceLines": [
+        1224,
+        1228
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Один верхний G4 над двумя басами.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "pairs": [
+          [
+            48,
+            67
+          ],
+          [
+            55,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.01-T02",
+      "screen": "039.01",
+      "lesson": "039",
+      "sourceLines": [
+        1224,
+        1228
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Три пары свободно.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "pairs": [
+          [
+            48,
+            67
+          ],
+          [
+            55,
+            67
+          ],
+          [
+            48,
+            67
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.01-T03",
+      "screen": "039.01",
+      "lesson": "039",
+      "sourceLines": [
+        1224,
+        1228
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Меняется нижняя часть.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": "LH",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.02-T01",
+      "screen": "039.02",
+      "lesson": "039",
+      "sourceLines": [
+        1229,
+        1233
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Четыре целые ноты баса, подготовка смены.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "phases": [
+          "free",
+          "count_in",
+          "unhighlighted"
+        ],
+        "hold": true,
+        "scoreRefs": [
+          "039.02-N001"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.03-T01",
+      "screen": "039.03",
+      "lesson": "039",
+      "sourceLines": [
+        1234,
+        1238
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Сначала верх отдельно, затем с внутренним басом.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          50,
+          50
+        ],
+        "studentParts": [
+          "RH"
+        ],
+        "backgroundParts": [
+          "LH"
+        ],
+        "phases": [
+          "RH_only",
+          "RH_with_background"
+        ],
+        "scoreRefs": [
+          "039.03-N001",
+          "039.02-N001"
+        ],
+        "partGroupRefs": [
+          "039.03-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.04-T01",
+      "screen": "039.04",
+      "lesson": "039",
+      "sourceLines": [
+        1239,
+        1243
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Обе партии, четыре опоры, обязательная смена на границе.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "hold": true,
+        "scoreRefs": [
+          "039.03-N001",
+          "039.02-N001"
+        ],
+        "partGroupRefs": [
+          "039.04-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.04-T02",
+      "screen": "039.04",
+      "lesson": "039",
+      "sourceLines": [
+        1239,
+        1243
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-039-01"
+      ],
+      "criterion": "Два новых такта, оба басовых начала, длительности.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "minAttackRatio": 0.8,
+        "hold": true,
+        "scoreRefs": [
+          "039.04-N002",
+          "039.04-N001"
+        ],
+        "partGroupRefs": [
+          "039.04-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.01-T01",
+      "screen": "038.01",
+      "lesson": "038",
+      "sourceLines": [
+        1248,
+        1252
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "C3 G3, G3 C3 по очереди.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequences": [
+          [
+            48,
+            55
+          ],
+          [
+            55,
+            48
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.01-T02",
+      "screen": "038.01",
+      "lesson": "038",
+      "sourceLines": [
+        1248,
+        1252
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Пять имён включительно; C3–G3 шире C3–D3.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answers": [
+          5,
+          "C3-G3"
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.02-T01",
+      "screen": "038.02",
+      "lesson": "038",
+      "sourceLines": [
+        1253,
+        1257
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Последовательно и одновременно, двумя руками допустимо.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "sequences": [
+          [
+            48,
+            55
+          ],
+          [
+            [
+              48,
+              55
+            ]
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.02-T02",
+      "screen": "038.02",
+      "lesson": "038",
+      "sourceLines": [
+        1253,
+        1257
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Вертикаль означает одновременность.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answer": "vertical",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.03-T01",
+      "screen": "038.03",
+      "lesson": "038",
+      "sourceLines": [
+        1258,
+        1262
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Две атаки квинты или адаптированный одиночный бас.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          50
+        ],
+        "variants": [
+          "fifth",
+          "adapted_single"
+        ],
+        "separateEvidence": true,
+        "scoreRefs": [
+          "038.03-N001",
+          "038.03-N002"
+        ],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T01",
+      "screen": "038.04",
+      "lesson": "038",
+      "sourceLines": [
+        1263,
+        1267
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Сравнить одиночный и двойной бас с одинаковым верхом.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "separateEvidence": true,
+        "scoreRefs": [
+          "038.04-N003",
+          "038.04-N001",
+          "038.04-N002"
+        ],
+        "partGroupRefs": [
+          "038.04-T01",
+          "038.04-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T02",
+      "screen": "038.04",
+      "lesson": "038",
+      "sourceLines": [
+        1263,
+        1267
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Три вопроса: интервал, квинта, вертикаль.",
+      "feedback": "После ответа объяснить ошибку; повтор не считать независимым.",
+      "payload": {
+        "answers": [
+          "interval",
+          "fifth",
+          "simultaneous"
+        ],
+        "minCorrect": 3,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T03",
+      "screen": "038.04",
+      "lesson": "038",
+      "sourceLines": [
+        1263,
+        1267
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Последовательность и пара; двумя руками допустимо.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "sequences": [
+          [
+            48,
+            55
+          ],
+          [
+            [
+              48,
+              55
+            ]
+          ]
+        ],
+        "free": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T04",
+      "screen": "038.04",
+      "lesson": "038",
+      "sourceLines": [
+        1263,
+        1267
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-038-01",
+        "S-038-02",
+        "S-038-03"
+      ],
+      "criterion": "Новый такт с квинтой либо одиночным C3.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "adaptedLower": {
+          "midi": [
+            48
+          ],
+          "at": 0,
+          "duration": 1920
+        },
+        "separateEvidence": true,
+        "scoreRefs": [
+          "038.04-N005",
+          "038.04-N004"
+        ],
+        "partGroupRefs": [
+          "038.04-T03"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.01-T01",
+      "screen": "040.01",
+      "lesson": "040",
+      "sourceLines": [
+        1272,
+        1276
+      ],
+      "mode": "demonstration",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "Свет в окне, полная партитура A/B и отдельные дорожки.",
+      "feedback": "Повторить образец, не начислять зачёт.",
+      "payload": {
+        "fullScoreVariantB": true,
+        "bpm": [
+          50,
+          50
+        ],
+        "scoreRefs": [
+          "040.01-N003",
+          "040.01-N004",
+          "040.01-N002",
+          "040.01-N001"
+        ],
+        "partGroupRefs": [
+          "040.01-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.01-T02",
+      "screen": "040.01",
+      "lesson": "040",
+      "sourceLines": [
+        1272,
+        1276
+      ],
+      "mode": "guided_quiz",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "Смена баса во втором, ответ в третьем, завершение в четвёртом.",
+      "feedback": "Пояснить правило и дать повторную попытку.",
+      "payload": {
+        "answers": [
+          2,
+          3,
+          4
+        ],
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.02-T01",
+      "screen": "040.02",
+      "lesson": "040",
+      "sourceLines": [
+        1277,
+        1281
+      ],
+      "mode": "physical_practice",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "Репетиции отдельных партий, целых тактов и пар тактов.",
+      "feedback": "Показать конкретную неверную высоту или долю; вернуться к короткому фрагменту.",
+      "payload": {
+        "externalGroup": "040.01-T01",
+        "fullScoreVariantB": true,
+        "bpm": [
+          40,
+          55
+        ],
+        "phases": [
+          "RH",
+          "LH",
+          "both"
+        ],
+        "noMastery": true,
+        "scoreRefs": [
+          "040.01-N002",
+          "040.01-N001",
+          "040.01-N003",
+          "040.01-N004"
+        ],
+        "partGroupRefs": [
+          "040.01-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.03-T01",
+      "screen": "040.03",
+      "lesson": "040",
+      "sourceLines": [
+        1282,
+        1286
+      ],
+      "mode": "performance_control_candidate",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "Подготовленное исполнение A/B, не независимое чтение.",
+      "feedback": "Показать ошибки обеих партий; предложить репетицию конкретного такта.",
+      "payload": {
+        "externalGroup": "040.01-T01",
+        "fullScoreVariantB": true,
+        "bpm": [
+          45,
+          60
+        ],
+        "minAttackRatioEachPart": 0.8,
+        "allPitches": true,
+        "noExtras": true,
+        "rests": true,
+        "hold": true,
+        "noMissingBar": true,
+        "knownMaterial": true,
+        "scoreRefs": [
+          "040.01-N002",
+          "040.01-N001",
+          "040.01-N003",
+          "040.01-N004"
+        ],
+        "partGroupRefs": [
+          "040.01-T01"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.04-T01",
+      "screen": "040.04",
+      "lesson": "040",
+      "sourceLines": [
+        1287,
+        1291
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "Новый двухтактовый вариант A, B после разбора A; без образца.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "bpm": [
+          45,
+          55
+        ],
+        "minAttackRatioEachPart": 0.8,
+        "hold": true,
+        "rests": true,
+        "allBassChanges": true,
+        "previewSeconds": [
+          30,
+          60
+        ],
+        "noAudioPreview": true,
+        "independencePending": true,
+        "scoreRefs": [
+          "040.04-N002",
+          "040.04-N001",
+          "040.04-N004",
+          "040.04-N003"
+        ],
+        "partGroupRefs": [
+          "040.04-T01",
+          "040.04-T02"
+        ],
+        "pedal": "off",
+        "handEvidence": "not_inferable",
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.04-T02",
+      "screen": "040.04",
+      "lesson": "040",
+      "sourceLines": [
+        1287,
+        1291
+      ],
+      "mode": "physical_control_candidate",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "10 карточек двух ключей, по одной каждой высоты, 8/10.",
+      "feedback": "После попытки показать ошибки раздельно; новый вариант после разбора, не засчитывать подсказку.",
+      "payload": {
+        "cards": [
+          [
+            48,
+            "bass"
+          ],
+          [
+            50,
+            "bass"
+          ],
+          [
+            52,
+            "bass"
+          ],
+          [
+            53,
+            "bass"
+          ],
+          [
+            55,
+            "bass"
+          ],
+          [
+            60,
+            "treble"
+          ],
+          [
+            62,
+            "treble"
+          ],
+          [
+            64,
+            "treble"
+          ],
+          [
+            65,
+            "treble"
+          ],
+          [
+            67,
+            "treble"
+          ]
+        ],
+        "minCorrect": 8,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.04-T03",
+      "screen": "040.04",
+      "lesson": "040",
+      "sourceLines": [
+        1287,
+        1291
+      ],
+      "mode": "quiz_control_candidate",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "C4 в басу на добавочной линии над станом.",
+      "feedback": "После ответа объяснить ошибку; повтор не считать независимым.",
+      "payload": {
+        "answer": "ledger_above",
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.05-T01",
+      "screen": "040.05",
+      "lesson": "040",
+      "sourceLines": [
+        1292,
+        1297
+      ],
+      "mode": "self_check",
+      "skillCandidates": [
+        "S-040-01",
+        "S-040-02",
+        "S-040-03"
+      ],
+      "criterion": "Показать только подтверждённые навыки; посадка и пальцы отдельно.",
+      "feedback": "При дискомфорте сделать паузу и упростить движение.",
+      "payload": {
+        "noMidiInference": true,
+        "optionalFifth": true,
+        "scoreRefs": [],
+        "partGroupRefs": [],
+        "pedal": "off",
+        "handEvidence": "not_inferable"
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Привязки навыков на уровне урока являются кандидатами, а не утверждёнными свидетельствами конкретной задачи.",
+    "Новые варианты контроля, банки вопросов, критерии для свободных пар и конструктора требуют отдельной вычитки; фиксированные исходные контрольные примеры не гарантируют независимость.",
+    "Порог синхронности 150–180 мс предварительный; физическая рука и аппликатура из MIDI не выводятся.",
+    "Оценщик полифонии, повторных атак, пауз, отпусканий и аппаратная калибровка ещё не реализованы.",
+    "Границы пауз, проценты атак по партиям и критерии адаптированного баса требуют уточнения.",
+    "Для 038.04 адаптированный новый такт описан как кандидат, не отдельная запись банка; для 040.01 B проверен состав, не исполнение.",
+    "Учебные материалы и APK не изменены; все задания запрещены для автоматического зачёта."
+  ]
+}

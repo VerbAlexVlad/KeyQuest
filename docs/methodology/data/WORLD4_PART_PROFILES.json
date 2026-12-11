@@ -1,0 +1,2561 @@
+{
+  "version": "0.18.0",
+  "ppq": 480,
+  "status": "static_profiles_not_evaluator",
+  "sourceBankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "profiles": [
+    {
+      "id": "033.03-T01",
+      "mode": "demo",
+      "studentParts": [],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "033.03-N001",
+          "attacks": [
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 0,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "033.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.03-T02",
+      "mode": "demo",
+      "studentParts": [],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "033.03-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "033.03-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "033.04-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "033.04-N002",
+          "attacks": [
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 0,
+              "duration": 960
+            },
+            {
+              "at": 2880,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "033.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            },
+            {
+              "at": 1920,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "034.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "034.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                50
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "034.04-T01",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "034.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "034.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.02-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "036.02-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "036.02-N002",
+          "attacks": [
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                50
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 0,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "036.03-N002",
+          "attacks": [
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 0,
+              "duration": 960
+            },
+            {
+              "at": 2880,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "036.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                50
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            },
+            {
+              "at": 1920,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "036.04-T01",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "036.04-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 960,
+              "duration": 960
+            },
+            {
+              "at": 1920,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "036.04-N002",
+          "attacks": [
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                50
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                53
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 0,
+              "duration": 960
+            },
+            {
+              "at": 2880,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.01-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 960,
+      "meter": [
+        2,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.01-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.01-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.02-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 960,
+      "meter": [
+        2,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.02-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.02-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                52
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.03-T02",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.03-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.03-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.04-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.04-T02",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.04-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.04-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "035.04-T03",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "035.04-N006",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "035.04-N005",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.01-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "037.01-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "037.01-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.02-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "037.02-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "037.02-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.02-T02",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "037.02-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "037.02-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "037.03-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "037.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.03-T02",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "037.03-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "037.03-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                50
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "037.04-T01",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "037.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "037.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.03-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH"
+      ],
+      "backgroundParts": [
+        "LH"
+      ],
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "039.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 4320,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 6720,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "039.02-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.04-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "039.03-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 4320,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 6720,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "039.02-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                53
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "039.04-T02",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "039.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "039.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T01",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "038.04-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "038.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T02",
+      "mode": "practice",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "038.04-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "038.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48,
+                55
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                48,
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "038.04-T03",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 1920,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "038.04-N005",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1440,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "038.04-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48,
+                55
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.01-T01",
+      "mode": "demo",
+      "studentParts": [],
+      "backgroundParts": [],
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "040.01-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 4320,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 4800,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "040.01-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 5280,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 3840,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.04-T01",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "040.04-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                65
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            }
+          ],
+          "rests": []
+        },
+        "LH": {
+          "ref": "040.04-N001",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 1920,
+              "midi": [
+                52
+              ]
+            }
+          ],
+          "rests": []
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.04-T02",
+      "mode": "control_candidate",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "backgroundParts": [],
+      "totalTicks": 3840,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "040.04-N004",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 1920,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": "040.04-N003",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                50
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 2880,
+              "duration": 960
+            }
+          ]
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "040.01-variant-B",
+      "mode": "demo",
+      "studentParts": [],
+      "backgroundParts": [],
+      "totalTicks": 7680,
+      "meter": [
+        4,
+        4
+      ],
+      "parts": {
+        "RH": {
+          "ref": "040.01-N002",
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 480,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 960,
+              "duration": 960,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 2400,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 480,
+              "midi": [
+                62
+              ]
+            },
+            {
+              "at": 3360,
+              "duration": 480,
+              "midi": [
+                60
+              ]
+            },
+            {
+              "at": 3840,
+              "duration": 480,
+              "midi": [
+                64
+              ]
+            },
+            {
+              "at": 4320,
+              "duration": 480,
+              "midi": [
+                67
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                60
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 4800,
+              "duration": 960
+            }
+          ]
+        },
+        "LH": {
+          "ref": null,
+          "attacks": [
+            {
+              "at": 0,
+              "duration": 1920,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 1920,
+              "duration": 960,
+              "midi": [
+                55
+              ]
+            },
+            {
+              "at": 2880,
+              "duration": 960,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 4800,
+              "duration": 480,
+              "midi": [
+                52
+              ]
+            },
+            {
+              "at": 5280,
+              "duration": 480,
+              "midi": [
+                48
+              ]
+            },
+            {
+              "at": 5760,
+              "duration": 1920,
+              "midi": [
+                48,
+                55
+              ]
+            }
+          ],
+          "rests": [
+            {
+              "at": 3840,
+              "duration": 960
+            }
+          ],
+          "sourceRefs": [
+            "040.01-N001",
+            "040.01-N003"
+          ]
+        }
+      },
+      "assessmentEnabled": false,
+      "derivedFrom": "040.01-T01"
+    }
+  ],
+  "pending": [
+    "Привязки навыков на уровне урока являются кандидатами, а не утверждёнными свидетельствами конкретной задачи.",
+    "Новые варианты контроля, банки вопросов, критерии для свободных пар и конструктора требуют отдельной вычитки; фиксированные исходные контрольные примеры не гарантируют независимость.",
+    "Порог синхронности 150–180 мс предварительный; физическая рука и аппликатура из MIDI не выводятся.",
+    "Оценщик полифонии, повторных атак, пауз, отпусканий и аппаратная калибровка ещё не реализованы.",
+    "Границы пауз, проценты атак по партиям и критерии адаптированного баса требуют уточнения.",
+    "Для 038.04 адаптированный новый такт описан как кандидат, не отдельная запись банка; для 040.01 B проверен состав, не исполнение.",
+    "Учебные материалы и APK не изменены; все задания запрещены для автоматического зачёта."
+  ]
+}
