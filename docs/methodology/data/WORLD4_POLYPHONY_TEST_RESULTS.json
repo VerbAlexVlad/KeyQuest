@@ -1,0 +1,497 @@
+{
+  "version": "0.18.1",
+  "sourceProfileBlob": "9dab2137a597e2ecb28b8b54ac2b67b26f8cfc70",
+  "execution": "JS function runtime; same function source as saved module; Node CLI not executed",
+  "synthetic": {
+    "passed": 64,
+    "total": 64,
+    "checks": [
+      {
+        "name": "held_bass_four_notes",
+        "pass": true
+      },
+      {
+        "name": "bass_early_release",
+        "pass": true
+      },
+      {
+        "name": "bass_overhold",
+        "pass": true
+      },
+      {
+        "name": "bass_repeated_inside_bar",
+        "pass": true
+      },
+      {
+        "name": "missing_bass_not_rescued_by_rh",
+        "pass": true
+      },
+      {
+        "name": "four_repeated_rh_attacks",
+        "pass": true
+      },
+      {
+        "name": "repeat_same_pitch_without_release",
+        "pass": true
+      },
+      {
+        "name": "simultaneous_order_independent",
+        "pass": true
+      },
+      {
+        "name": "off_on_same_timestamp",
+        "pass": true
+      },
+      {
+        "name": "velocity_zero_release",
+        "pass": true
+      },
+      {
+        "name": "sync_separate_from_pulse",
+        "pass": true
+      },
+      {
+        "name": "sync_boundary_150",
+        "pass": true
+      },
+      {
+        "name": "both_late_but_together",
+        "pass": true
+      },
+      {
+        "name": "no_time_rebase",
+        "pass": true
+      },
+      {
+        "name": "correct_alternating_rests",
+        "pass": true
+      },
+      {
+        "name": "right_rest_not_violated_by_left",
+        "pass": true
+      },
+      {
+        "name": "left_rest_not_violated_by_right",
+        "pass": true
+      },
+      {
+        "name": "overlap_into_rest",
+        "pass": true
+      },
+      {
+        "name": "extra_in_own_rest",
+        "pass": true
+      },
+      {
+        "name": "unknown_pitch_extra",
+        "pass": true
+      },
+      {
+        "name": "fifth_two_keys_one_group",
+        "pass": true
+      },
+      {
+        "name": "fifth_missing_one_key",
+        "pass": true
+      },
+      {
+        "name": "fifth_spread",
+        "pass": true
+      },
+      {
+        "name": "background_not_expected",
+        "pass": true
+      },
+      {
+        "name": "background_ignored",
+        "pass": true
+      },
+      {
+        "name": "physical_background_extra",
+        "pass": true
+      },
+      {
+        "name": "background_alone_no_pass",
+        "pass": true
+      },
+      {
+        "name": "rh_only_phase",
+        "pass": true
+      },
+      {
+        "name": "demo_rejected",
+        "pass": true
+      },
+      {
+        "name": "unrelated_performance_rejected",
+        "pass": true
+      },
+      {
+        "name": "final_a",
+        "pass": true
+      },
+      {
+        "name": "final_b",
+        "pass": true
+      },
+      {
+        "name": "final_b_cannot_pass_a",
+        "pass": true
+      },
+      {
+        "name": "bass_change_required",
+        "pass": true
+      },
+      {
+        "name": "cancel",
+        "pass": true
+      },
+      {
+        "name": "disconnected",
+        "pass": true
+      },
+      {
+        "name": "unverified_loopback",
+        "pass": true
+      },
+      {
+        "name": "unverified_capture",
+        "pass": true
+      },
+      {
+        "name": "calibration_wrong_clock",
+        "pass": true
+      },
+      {
+        "name": "calibration_not_approved",
+        "pass": true
+      },
+      {
+        "name": "short_count_in",
+        "pass": true
+      },
+      {
+        "name": "short_capture_even_if_released",
+        "pass": true
+      },
+      {
+        "name": "missing_release",
+        "pass": true
+      },
+      {
+        "name": "unmatched_release",
+        "pass": true
+      },
+      {
+        "name": "held_across_start",
+        "pass": true
+      },
+      {
+        "name": "count_in_completed_note_ignored",
+        "pass": true
+      },
+      {
+        "name": "pedal_mid",
+        "pass": true
+      },
+      {
+        "name": "pedal_up",
+        "pass": true
+      },
+      {
+        "name": "bad_cc",
+        "pass": true
+      },
+      {
+        "name": "reset",
+        "pass": true
+      },
+      {
+        "name": "disconnect",
+        "pass": true
+      },
+      {
+        "name": "stale_attempt",
+        "pass": true
+      },
+      {
+        "name": "stale_generation",
+        "pass": true
+      },
+      {
+        "name": "simulator_ignored",
+        "pass": true
+      },
+      {
+        "name": "other_channel_ignored",
+        "pass": true
+      },
+      {
+        "name": "other_device_ignored",
+        "pass": true
+      },
+      {
+        "name": "wrong_clock",
+        "pass": true
+      },
+      {
+        "name": "nonmonotonic",
+        "pass": true
+      },
+      {
+        "name": "outside_capture",
+        "pass": true
+      },
+      {
+        "name": "wrong_pitch_replaced",
+        "pass": true
+      },
+      {
+        "name": "no_award_no_hand_claim",
+        "pass": true
+      },
+      {
+        "name": "invalid_score_shared_pitch",
+        "pass": true
+      },
+      {
+        "name": "invalid_score_gap",
+        "pass": true
+      },
+      {
+        "name": "invalid_score_duplicate_pitch",
+        "pass": true
+      }
+    ]
+  },
+  "profiles": {
+    "passed": 31,
+    "total": 31,
+    "checks": [
+      {
+        "id": "033.03-T01",
+        "phase": "demo",
+        "pass": true
+      },
+      {
+        "id": "033.03-T02",
+        "phase": "demo",
+        "pass": true
+      },
+      {
+        "id": "033.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 4
+      },
+      {
+        "id": "034.03-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 8
+      },
+      {
+        "id": "034.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 4
+      },
+      {
+        "id": "036.02-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 4
+      },
+      {
+        "id": "036.03-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 8
+      },
+      {
+        "id": "036.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 8
+      },
+      {
+        "id": "035.01-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 3
+      },
+      {
+        "id": "035.02-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 3
+      },
+      {
+        "id": "035.03-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 5
+      },
+      {
+        "id": "035.03-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 5
+      },
+      {
+        "id": "035.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 8
+      },
+      {
+        "id": "035.04-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 4
+      },
+      {
+        "id": "035.04-T03",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 4
+      },
+      {
+        "id": "037.01-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 6
+      },
+      {
+        "id": "037.02-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 6
+      },
+      {
+        "id": "037.02-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 6
+      },
+      {
+        "id": "037.03-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 6
+      },
+      {
+        "id": "037.03-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 6
+      },
+      {
+        "id": "037.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 12
+      },
+      {
+        "id": "039.03-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 11
+      },
+      {
+        "id": "039.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 15
+      },
+      {
+        "id": "039.04-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 6
+      },
+      {
+        "id": "038.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 8
+      },
+      {
+        "id": "038.04-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 10
+      },
+      {
+        "id": "038.04-T03",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 5
+      },
+      {
+        "id": "040.01-T01",
+        "phase": "performance",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 16
+      },
+      {
+        "id": "040.04-T01",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 9
+      },
+      {
+        "id": "040.04-T02",
+        "phase": "student",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 8
+      },
+      {
+        "id": "040.01-variant-B",
+        "phase": "performance",
+        "pass": true,
+        "reason": "reference_criteria_met",
+        "expectedKeys": 17
+      }
+    ]
+  },
+  "limitations": [
+    "Синтетические проверки в JS, не Android и не физический MIDI.",
+    "Партии разделены по непересекающимся наборам MIDI-высот; общие высоты двух партий отвергаются, фактическая рука и аппликатура не определяются.",
+    "Допуски: сопоставление ±min(0.5 доли, 49% соседнего интервала той же высоты), атака ±min(20% доли, 250 мс, 40% соседнего начала партии), синхронность 150 мс, удержание 65–120%, границы паузы min(80 мс, 10% доли, 20% паузы). Предварительные, требуют апробации.",
+    "Группа атаки партии засчитывается только при своевременности всех её нот. Все совместные начала и удержания обязательны; 039.04-T02 и 040 требуют все начала баса, включая первое. Консервативная редакционная гипотеза, не утверждённые пороги.",
+    "Свободные пары, отдельные партии на репетиции (кроме 039.03 RH_only), адаптированный бас 038.04 и независимые резервы не реализованы.",
+    "Вход до компенсированного начала не засчитывается; удержание через границу старта отменяет попытку. Политика ранней первой атаки требует апробации.",
+    "Аппаратное сопровождение или MIDI-эхо на том же канале невозможно отличить от физического нажатия. Доверенный адаптер обязан подтвердить изоляцию, непрерывность и калибровку. Флаги сами по себе не доказательство.",
+    "Нет автоматического зачёта, проверки позы и художественного качества. Реальный планировщик и Android не изменены."
+  ],
+  "assessmentEnabled": false
+}
