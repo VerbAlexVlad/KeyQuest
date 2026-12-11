@@ -1,0 +1,4261 @@
+{
+  "version": "0.24.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 14,
+    "screens": 56,
+    "tasks": 95,
+    "noteRefs": 63,
+    "skillCandidates": 30,
+    "scoreProfiles": 63,
+    "partProfiles": 11,
+    "controlProfiles": 29,
+    "firstReadingProfiles": 27,
+    "byLesson": {
+      "100": 10,
+      "091": 7,
+      "092": 8,
+      "093": 6,
+      "094": 8,
+      "095A": 6,
+      "095B": 6,
+      "096A": 5,
+      "096B": 7,
+      "097": 8,
+      "098A": 6,
+      "098B": 6,
+      "099A": 6,
+      "099B": 6
+    }
+  },
+  "tasks": [
+    {
+      "id": "091.1-T01",
+      "lesson": "091",
+      "screen": "091.1",
+      "sourceLines": [
+        3098,
+        3101
+      ],
+      "mode": "demo",
+      "criterion": "Разбор и первое чтение известного примера.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.1-T02",
+      "lesson": "091",
+      "screen": "091.1",
+      "sourceLines": [
+        3098,
+        3101
+      ],
+      "mode": "quiz",
+      "criterion": "Повторять такт в разборе; в чтении сохранять пульс.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": "practice",
+        "safeStopAllowed": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.2-T01",
+      "lesson": "091",
+      "screen": "091.2",
+      "sourceLines": [
+        3102,
+        3105
+      ],
+      "mode": "preview",
+      "criterion": "Два стана G мажор, 3/4, знаки, старт, пауза.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "091.2-T01",
+        "answers": [
+          3,
+          "F#",
+          "bar2 beat3",
+          [
+            67,
+            55
+          ]
+        ],
+        "scoreRefs": [
+          "091.2-N001",
+          "091.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.3-T01",
+      "lesson": "091",
+      "screen": "091.3",
+      "sourceLines": [
+        3106,
+        3109
+      ],
+      "mode": "preview_checklist",
+      "criterion": "Ключи/знаки, метр, старт, трудность, конец.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "manual": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.3-T02",
+      "lesson": "091",
+      "screen": "091.3",
+      "sourceLines": [
+        3106,
+        3109
+      ],
+      "mode": "part_practice",
+      "criterion": "Репетиция ранее просмотренного примера.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "externalRefs": [
+          "091.2-N001",
+          "091.2-N002"
+        ],
+        "group": "091.2-T01",
+        "bpmRange": [
+          45,
+          60
+        ],
+        "knownMaterial": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": true,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.4-T01",
+      "lesson": "091",
+      "screen": "091.4",
+      "sourceLines": [
+        3110,
+        3112
+      ],
+      "mode": "preview_control",
+      "criterion": "Четыре ответа для выбранного варианта.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answersByRef": [
+          [
+            [
+              4,
+              4
+            ],
+            "E4",
+            [],
+            "bar2 beat3"
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            "F4",
+            [
+              "Bb"
+            ],
+            "bar2 beat2"
+          ]
+        ],
+        "minCorrect": 4,
+        "scoreRefs": [
+          "091.4-N001",
+          "091.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "091.4-T02",
+      "lesson": "091",
+      "screen": "091.4",
+      "sourceLines": [
+        3110,
+        3112
+      ],
+      "mode": "reading_control",
+      "criterion": "Новый A или B, пауза обязательна.",
+      "skillCandidates": [
+        "S-091-01",
+        "S-091-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "chooseOne": true,
+        "bpmRange": [
+          40,
+          60
+        ],
+        "restsMandatory": true,
+        "scoreRefs": [
+          "091.4-N001",
+          "091.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.1-T01",
+      "lesson": "092",
+      "screen": "092.1",
+      "sourceLines": [
+        3117,
+        3120
+      ],
+      "mode": "pattern_demo",
+      "criterion": "Соседи, две терции, повтор.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            67,
+            64,
+            60
+          ],
+          [
+            65,
+            65,
+            65
+          ]
+        ],
+        "answer": 1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.1-T02",
+      "lesson": "092",
+      "screen": "092.1",
+      "sourceLines": [
+        3117,
+        3120
+      ],
+      "mode": "free_read",
+      "criterion": "Три рисунка, отдельные атаки F4.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            67,
+            64,
+            60
+          ],
+          [
+            65,
+            65,
+            65
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.2-T01",
+      "lesson": "092",
+      "screen": "092.2",
+      "sourceLines": [
+        3121,
+        3124
+      ],
+      "mode": "pattern_quiz",
+      "criterion": "Направление одинаково, интервалы 2+2 или 2+1.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            65,
+            67,
+            69
+          ],
+          [
+            62,
+            64,
+            65
+          ]
+        ],
+        "answers": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.2-T02",
+      "lesson": "092",
+      "screen": "092.2",
+      "sourceLines": [
+        3121,
+        3124
+      ],
+      "mode": "free_read",
+      "criterion": "Два рисунка без подписей.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            67,
+            69,
+            67,
+            65
+          ],
+          [
+            71,
+            72,
+            74,
+            72,
+            71
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.3-T01",
+      "lesson": "092",
+      "screen": "092.3",
+      "sourceLines": [
+        3125,
+        3128
+      ],
+      "mode": "preview",
+      "criterion": "Третий такт изменяет половинную на две четверти.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": "two_quarters",
+        "scoreRefs": [
+          "092.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.3-T02",
+      "lesson": "092",
+      "screen": "092.3",
+      "sourceLines": [
+        3125,
+        3128
+      ],
+      "mode": "timed_practice",
+      "criterion": "Ритм одной клавишей, затем высоты.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpm": 50,
+        "rhythmOnlyFirst": true,
+        "scoreRefs": [
+          "092.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.4-T01",
+      "lesson": "092",
+      "screen": "092.4",
+      "sourceLines": [
+        3129,
+        3131
+      ],
+      "mode": "preview_control",
+      "criterion": "Рисунок соседей или терций.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answers": [
+          "steps",
+          "thirds"
+        ],
+        "scoreRefs": [
+          "092.4-N001",
+          "092.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "092.4-T02",
+      "lesson": "092",
+      "screen": "092.4",
+      "sourceLines": [
+        3129,
+        3131
+      ],
+      "mode": "reading_control",
+      "criterion": "Новая запись, повтор G4 — две атаки.",
+      "skillCandidates": [
+        "S-092-01",
+        "S-092-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRange": [
+          45,
+          60
+        ],
+        "chooseOne": true,
+        "criticalPitchesByRef": [
+          [],
+          [
+            66
+          ]
+        ],
+        "reattackRequired": true,
+        "scoreRefs": [
+          "092.4-N001",
+          "092.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.1-T01",
+      "lesson": "093",
+      "screen": "093.1",
+      "sourceLines": [
+        3136,
+        3139
+      ],
+      "mode": "preview",
+      "criterion": "Следующая нота после половинной — доля 3.",
+      "skillCandidates": [
+        "S-093-01",
+        "S-093-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [
+          "093.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.1-T02",
+      "lesson": "093",
+      "screen": "093.1",
+      "sourceLines": [
+        3136,
+        3139
+      ],
+      "mode": "timed_practice",
+      "criterion": "Удержание и мысленный просмотр.",
+      "skillCandidates": [
+        "S-093-01",
+        "S-093-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmPending": true,
+        "scoreRefs": [
+          "093.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.2-T01",
+      "lesson": "093",
+      "screen": "093.2",
+      "sourceLines": [
+        3140,
+        3143
+      ],
+      "mode": "demo",
+      "criterion": "Сравнить пропуск с остановкой на две доли.",
+      "skillCandidates": [
+        "S-093-01",
+        "S-093-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "skipTick": 960,
+        "delayBeats": 2,
+        "scoreRefs": [
+          "093.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.2-T02",
+      "lesson": "093",
+      "screen": "093.2",
+      "sourceLines": [
+        3140,
+        3143
+      ],
+      "mode": "recovery_practice",
+      "criterion": "Намеренно пропустить E4, вернуться на F4.",
+      "skillCandidates": [
+        "S-093-01",
+        "S-093-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "intentionalSkipTicks": [
+          960
+        ],
+        "resumeTick": 1440,
+        "noAccuracyCredit": true,
+        "bpmPending": true,
+        "scoreRefs": [
+          "093.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.3-T01",
+      "lesson": "093",
+      "screen": "093.3",
+      "sourceLines": [
+        3144,
+        3147
+      ],
+      "mode": "recovery_practice",
+      "criterion": "Начала тактов, затем вся запись.",
+      "skillCandidates": [
+        "S-093-01",
+        "S-093-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "landmarkTicks": [
+          0,
+          1920,
+          3840,
+          5760
+        ],
+        "separateLandmarks": true,
+        "answer": "bar3 G4",
+        "bpmPending": true,
+        "scoreRefs": [
+          "093.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "093.4-T01",
+      "lesson": "093",
+      "screen": "093.4",
+      "sourceLines": [
+        3148,
+        3150
+      ],
+      "mode": "reading_control",
+      "criterion": "Новый пример без перезапуска, естественные паузы допустимы.",
+      "skillCandidates": [
+        "S-093-01",
+        "S-093-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRange": [
+          45,
+          60
+        ],
+        "chooseOne": true,
+        "recoveryObservation": true,
+        "noForcedError": true,
+        "scoreRefs": [
+          "093.4-N001",
+          "093.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.1-T01",
+      "lesson": "094",
+      "screen": "094.1",
+      "sourceLines": [
+        3155,
+        3158
+      ],
+      "mode": "rhythm_demo",
+      "criterion": "Четверть 480, восьмая 240, шестнадцатая 120, триоль 160.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "scoreRefs": [
+          "094.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.1-T02",
+      "lesson": "094",
+      "screen": "094.1",
+      "sourceLines": [
+        3155,
+        3158
+      ],
+      "mode": "timed_practice",
+      "criterion": "Ритм одной клавишей, затем мелодия.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "rhythmOnlyFirst": true,
+        "criticalTriplets": true,
+        "criticalSixteenths": true,
+        "scoreRefs": [
+          "094.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.2-T01",
+      "lesson": "094",
+      "screen": "094.2",
+      "sourceLines": [
+        3159,
+        3162
+      ],
+      "mode": "preview",
+      "criterion": "Связанный G4 через такт: одна атака.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": 1,
+        "scoreRefs": [
+          "094.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.2-T02",
+      "lesson": "094",
+      "screen": "094.2",
+      "sourceLines": [
+        3159,
+        3162
+      ],
+      "mode": "timed_practice",
+      "criterion": "Ритм и мелодия, лига без переатаки.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "rhythmOnlyFirst": true,
+        "tiesMandatory": true,
+        "bpmPending": true,
+        "scoreRefs": [
+          "094.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.3-T01",
+      "lesson": "094",
+      "screen": "094.3",
+      "sourceLines": [
+        3163,
+        3166
+      ],
+      "mode": "audio_demo",
+      "criterion": "3/4 и 6/8 с равными восьмыми, разными акцентами.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "equalEighthDuration": true,
+        "pulseTicksByRef": [
+          480,
+          720
+        ],
+        "accentTicks": [
+          [
+            0,
+            480,
+            960
+          ],
+          [
+            0,
+            720
+          ]
+        ],
+        "scoreRefs": [
+          "094.3-N001",
+          "094.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.3-T02",
+      "lesson": "094",
+      "screen": "094.3",
+      "sourceLines": [
+        3163,
+        3166
+      ],
+      "mode": "timed_practice",
+      "criterion": "6/8, четверть с точкой.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          35,
+          45
+        ],
+        "pulseTicks": 720,
+        "answer": 3,
+        "scoreRefs": [
+          "094.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.4-T01",
+      "lesson": "094",
+      "screen": "094.4",
+      "sourceLines": [
+        3167,
+        3169
+      ],
+      "mode": "preview_control",
+      "criterion": "A шестнадцатые и смещённая D4; B пауза.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "criticalTicksByRef": [
+          [
+            0,
+            120,
+            240,
+            360,
+            2160
+          ],
+          []
+        ],
+        "scoreRefs": [
+          "094.4-N001",
+          "094.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "094.4-T02",
+      "lesson": "094",
+      "screen": "094.4",
+      "sourceLines": [
+        3167,
+        3169
+      ],
+      "mode": "reading_control",
+      "criterion": "Два метра, два результата.",
+      "skillCandidates": [
+        "S-094-01",
+        "S-094-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRanges": [
+          [
+            40,
+            50
+          ],
+          [
+            35,
+            45
+          ]
+        ],
+        "pulseTicksByRef": [
+          480,
+          720
+        ],
+        "criticalTicksByRef": [
+          [
+            0,
+            120,
+            240,
+            360,
+            2160
+          ],
+          []
+        ],
+        "restsMandatory": true,
+        "scoreRefs": [
+          "094.4-N001",
+          "094.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.1-T01",
+      "lesson": "095A",
+      "screen": "095A.1",
+      "sourceLines": [
+        3174,
+        3177
+      ],
+      "mode": "chord_read",
+      "criterion": "Три вертикальные фигуры, точные наборы.",
+      "skillCandidates": [
+        "S-095A-01",
+        "S-095A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            62,
+            65,
+            69
+          ],
+          [
+            65,
+            69,
+            72
+          ]
+        ],
+        "answer": "minor",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.2-T01",
+      "lesson": "095A",
+      "screen": "095A.2",
+      "sourceLines": [
+        3178,
+        3181
+      ],
+      "mode": "chord_read",
+      "criterion": "Основной вид и два обращения C.",
+      "skillCandidates": [
+        "S-095A-01",
+        "S-095A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            64,
+            67,
+            72
+          ],
+          [
+            67,
+            72,
+            76
+          ]
+        ],
+        "answer": [
+          "G4",
+          "second_inversion"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.3-T01",
+      "lesson": "095A",
+      "screen": "095A.3",
+      "sourceLines": [
+        3182,
+        3185
+      ],
+      "mode": "chord_read",
+      "criterion": "C, Cm, D.",
+      "skillCandidates": [
+        "S-095A-01",
+        "S-095A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            63,
+            67
+          ],
+          [
+            62,
+            66,
+            69
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.3-T02",
+      "lesson": "095A",
+      "screen": "095A.3",
+      "sourceLines": [
+        3182,
+        3185
+      ],
+      "mode": "timed_chord_practice",
+      "criterion": "Четыре аккорда, общие ноты переатакуются.",
+      "skillCandidates": [
+        "S-095A-01",
+        "S-095A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "releaseCommon": true,
+        "qualities": [
+          "major",
+          "minor",
+          "major",
+          "major"
+        ],
+        "scoreRefs": [
+          "095A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.4-T01",
+      "lesson": "095A",
+      "screen": "095A.4",
+      "sourceLines": [
+        3186,
+        3188
+      ],
+      "mode": "chord_control",
+      "criterion": "Четыре точных свободных набора выбранного примера.",
+      "skillCandidates": [
+        "S-095A-01",
+        "S-095A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "chooseOne": true,
+        "minExactGroups": 4,
+        "answers": [
+          "C/E",
+          "D/F#"
+        ],
+        "scoreRefs": [
+          "095A.4-N001",
+          "095A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095A.4-T02",
+      "lesson": "095A",
+      "screen": "095A.4",
+      "sourceLines": [
+        3186,
+        3188
+      ],
+      "mode": "timed_chord_control",
+      "criterion": "3/4 своевременных полных аккордов; признаки обращения.",
+      "skillCandidates": [
+        "S-095A-01",
+        "S-095A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "minTimedGroups": 3,
+        "criticalByRef": [
+          [
+            {
+              "at": 960,
+              "notes": [
+                64,
+                72
+              ]
+            }
+          ],
+          [
+            {
+              "at": 960,
+              "notes": [
+                66
+              ]
+            }
+          ]
+        ],
+        "releaseCommon": true,
+        "knownMaterial": true,
+        "notIndependentFirstReading": true,
+        "scoreRefs": [
+          "095A.4-N001",
+          "095A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": true,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.1-T01",
+      "lesson": "095B",
+      "screen": "095B.1",
+      "sourceLines": [
+        3193,
+        3196
+      ],
+      "mode": "preview",
+      "criterion": "Совпадения; LH C3 в такте2 на доле3.",
+      "skillCandidates": [
+        "S-095B-01",
+        "S-095B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "095B.1-T01",
+        "answer": 3,
+        "scoreRefs": [
+          "095B.1-N001",
+          "095B.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.1-T02",
+      "lesson": "095B",
+      "screen": "095B.1",
+      "sourceLines": [
+        3193,
+        3196
+      ],
+      "mode": "part_practice",
+      "criterion": "Свободные колонки, затем вместе.",
+      "skillCandidates": [
+        "S-095B-01",
+        "S-095B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "095B.1-T01",
+        "bpmRange": [
+          40,
+          55
+        ],
+        "freeColumnsFirst": true,
+        "scoreRefs": [
+          "095B.1-N001",
+          "095B.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.2-T01",
+      "lesson": "095B",
+      "screen": "095B.2",
+      "sourceLines": [
+        3197,
+        3200
+      ],
+      "mode": "part_practice",
+      "criterion": "LH, RH, вместе; пауза баса.",
+      "skillCandidates": [
+        "S-095B-01",
+        "S-095B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "095B.2-T01",
+        "restsMandatory": true,
+        "bpmPending": true,
+        "answer": "bar3 beats3-4",
+        "scoreRefs": [
+          "095B.2-N001",
+          "095B.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.3-T01",
+      "lesson": "095B",
+      "screen": "095B.3",
+      "sourceLines": [
+        3201,
+        3204
+      ],
+      "mode": "part_practice",
+      "criterion": "Независимые удержания, верхний звук длинный в такте2.",
+      "skillCandidates": [
+        "S-095B-01",
+        "S-095B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "095B.3-T01",
+        "bpmRange": [
+          40,
+          50
+        ],
+        "answer": 2,
+        "scoreRefs": [
+          "095B.3-N001",
+          "095B.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.4-T01",
+      "lesson": "095B",
+      "screen": "095B.4",
+      "sourceLines": [
+        3205,
+        3207
+      ],
+      "mode": "preview_control",
+      "criterion": "Найти совместные атаки.",
+      "skillCandidates": [
+        "S-095B-01",
+        "S-095B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "groups": [
+          "095B.4-T01",
+          "095B.4-T02"
+        ],
+        "chooseOne": true,
+        "scoreRefs": [
+          "095B.4-N001",
+          "095B.4-N002",
+          "095B.4-N003",
+          "095B.4-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "095B.4-T02",
+      "lesson": "095B",
+      "screen": "095B.4",
+      "sourceLines": [
+        3205,
+        3207
+      ],
+      "mode": "part_reading_control",
+      "criterion": "Новая система; оценка партий отдельно.",
+      "skillCandidates": [
+        "S-095B-01",
+        "S-095B-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "groups": [
+          "095B.4-T01",
+          "095B.4-T02"
+        ],
+        "chooseOne": true,
+        "bpmRange": [
+          40,
+          55
+        ],
+        "holdsMandatory": true,
+        "syncMandatory": true,
+        "noRecordedRests": true,
+        "scoreRefs": [
+          "095B.4-N001",
+          "095B.4-N002",
+          "095B.4-N003",
+          "095B.4-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096A.1-T01",
+      "lesson": "096A",
+      "screen": "096A.1",
+      "sourceLines": [
+        3212,
+        3215
+      ],
+      "mode": "staff_demo",
+      "criterion": "F5–C6, позиции 8–12 относительно E4.",
+      "skillCandidates": [
+        "S-096A-01",
+        "S-096A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "notes": [
+          77,
+          79,
+          81,
+          83,
+          84
+        ],
+        "positions": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "ledgerCounts": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "answer": "C6",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096A.2-T01",
+      "lesson": "096A",
+      "screen": "096A.2",
+      "sourceLines": [
+        3216,
+        3219
+      ],
+      "mode": "staff_practice",
+      "criterion": "Точные высоты, подписи скрыть после обучения.",
+      "skillCandidates": [
+        "S-096A-01",
+        "S-096A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            77,
+            81,
+            84
+          ],
+          [
+            83,
+            79,
+            81,
+            84,
+            77,
+            79
+          ]
+        ],
+        "clef": "treble",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096A.3-T01",
+      "lesson": "096A",
+      "screen": "096A.3",
+      "sourceLines": [
+        3220,
+        3223
+      ],
+      "mode": "timed_practice",
+      "criterion": "Перенос руки, диапазон до C6.",
+      "skillCandidates": [
+        "S-096A-01",
+        "S-096A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          40,
+          55
+        ],
+        "instrumentRangeRequired": true,
+        "comfortSelfCheck": true,
+        "scoreRefs": [
+          "096A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096A.4-T01",
+      "lesson": "096A",
+      "screen": "096A.4",
+      "sourceLines": [
+        3224,
+        3226
+      ],
+      "mode": "staff_control",
+      "criterion": "10 карточек, 8/10, A5 B5 C6 хотя бы по одному.",
+      "skillCandidates": [
+        "S-096A-01",
+        "S-096A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "notes": [
+          81,
+          84,
+          79,
+          83,
+          77,
+          84,
+          81,
+          83,
+          79,
+          77
+        ],
+        "minCorrect": 8,
+        "requiredPitches": [
+          81,
+          83,
+          84
+        ],
+        "clef": "treble",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096A.4-T02",
+      "lesson": "096A",
+      "screen": "096A.4",
+      "sourceLines": [
+        3224,
+        3226
+      ],
+      "mode": "reading_control",
+      "criterion": "Новая высокая фраза, C6 обязательно.",
+      "skillCandidates": [
+        "S-096A-01",
+        "S-096A-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRange": [
+          40,
+          55
+        ],
+        "criticalPitches": [
+          84
+        ],
+        "instrumentRangeRequired": true,
+        "scoreRefs": [
+          "096A.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.1-T01",
+      "lesson": "096B",
+      "screen": "096B.1",
+      "sourceLines": [
+        3231,
+        3234
+      ],
+      "mode": "staff_demo",
+      "criterion": "E2–C3, позиции −2…3 от G2.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "notes": [
+          40,
+          41,
+          43,
+          45,
+          47,
+          48
+        ],
+        "positions": [
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "ledgerCounts": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "answer": "F2",
+        "screenFallbackSeparate": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.2-T01",
+      "lesson": "096B",
+      "screen": "096B.2",
+      "sourceLines": [
+        3235,
+        3238
+      ],
+      "mode": "staff_practice",
+      "criterion": "C4 в обоих ключах, одна клавиша.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            57,
+            59,
+            60
+          ],
+          [
+            43,
+            41,
+            40
+          ]
+        ],
+        "clef": "bass",
+        "answer": "E4",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.3-T01",
+      "lesson": "096B",
+      "screen": "096B.3",
+      "sourceLines": [
+        3239,
+        3242
+      ],
+      "mode": "timed_practice",
+      "criterion": "Нижняя фраза.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          40,
+          55
+        ],
+        "instrumentRangeRequired": true,
+        "scoreRefs": [
+          "096B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.3-T02",
+      "lesson": "096B",
+      "screen": "096B.3",
+      "sourceLines": [
+        3239,
+        3242
+      ],
+      "mode": "free_read",
+      "criterion": "A3 B3 C4.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            57,
+            59,
+            60
+          ]
+        ],
+        "clef": "bass",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.4-T01",
+      "lesson": "096B",
+      "screen": "096B.4",
+      "sourceLines": [
+        3243,
+        3245
+      ],
+      "mode": "staff_control",
+      "criterion": "10 карточек, 8/10, обязательны E2 F2 G2 C4.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "notes": [
+          40,
+          43,
+          47,
+          41,
+          45,
+          48,
+          57,
+          59,
+          60,
+          41
+        ],
+        "requiredPitches": [
+          40,
+          41,
+          43,
+          60
+        ],
+        "minCorrect": 8,
+        "clef": "bass",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.4-T02",
+      "lesson": "096B",
+      "screen": "096B.4",
+      "sourceLines": [
+        3243,
+        3245
+      ],
+      "mode": "reading_control",
+      "criterion": "Новая нижняя запись.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRange": [
+          40,
+          55
+        ],
+        "instrumentRangeRequired": true,
+        "screenFallbackSeparate": true,
+        "scoreRefs": [
+          "096B.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "096B.4-T03",
+      "lesson": "096B",
+      "screen": "096B.4",
+      "sourceLines": [
+        3243,
+        3245
+      ],
+      "mode": "quiz",
+      "criterion": "C4 обоих ключей одна клавиша.",
+      "skillCandidates": [
+        "S-096B-01",
+        "S-096B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.1-T01",
+      "lesson": "097",
+      "screen": "097.1",
+      "sourceLines": [
+        3250,
+        3253
+      ],
+      "mode": "circle_demo",
+      "criterion": "C→G→D→A, F# C# G#.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "keys": [
+          "C",
+          "G",
+          "D",
+          "A"
+        ],
+        "signs": [
+          [],
+          [
+            "F#"
+          ],
+          [
+            "F#",
+            "C#"
+          ],
+          [
+            "F#",
+            "C#",
+            "G#"
+          ]
+        ],
+        "answer": [
+          "F#",
+          "C#"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.1-T02",
+      "lesson": "097",
+      "screen": "097.1",
+      "sourceLines": [
+        3250,
+        3253
+      ],
+      "mode": "free_sequence",
+      "criterion": "Квинтовые направления.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            67,
+            74
+          ],
+          [
+            62,
+            69
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.2-T01",
+      "lesson": "097",
+      "screen": "097.2",
+      "sourceLines": [
+        3254,
+        3257
+      ],
+      "mode": "circle_demo",
+      "criterion": "C→F→Bb→Eb, Bb Eb Ab; обязательны 0–3 знака.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "keys": [
+          "C",
+          "F",
+          "Bb",
+          "Eb"
+        ],
+        "signs": [
+          [],
+          [
+            "Bb"
+          ],
+          [
+            "Bb",
+            "Eb"
+          ],
+          [
+            "Bb",
+            "Eb",
+            "Ab"
+          ]
+        ],
+        "sharpOrder": [
+          "F",
+          "C",
+          "G",
+          "D",
+          "A",
+          "E",
+          "B"
+        ],
+        "flatOrder": [
+          "B",
+          "E",
+          "A",
+          "D",
+          "G",
+          "C",
+          "F"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.2-T02",
+      "lesson": "097",
+      "screen": "097.2",
+      "sourceLines": [
+        3254,
+        3257
+      ],
+      "mode": "free_sequence",
+      "criterion": "Вниз по квинтам; Bb3→Eb4 вверх кварта.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            72,
+            65,
+            58
+          ],
+          [
+            58,
+            63
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.3-T01",
+      "lesson": "097",
+      "screen": "097.3",
+      "sourceLines": [
+        3258,
+        3261
+      ],
+      "mode": "quiz",
+      "criterion": "Параллельные G/Em, Bb/Gm, D/Bm.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answers": [
+          [
+            "G",
+            "Em"
+          ],
+          [
+            "Bb",
+            "Gm"
+          ],
+          [
+            "D",
+            "Bm"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.3-T02",
+      "lesson": "097",
+      "screen": "097.3",
+      "sourceLines": [
+        3258,
+        3261
+      ],
+      "mode": "free_sequence",
+      "criterion": "Нисходящие малые терции.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            64
+          ],
+          [
+            70,
+            67
+          ],
+          [
+            62,
+            59
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.4-T01",
+      "lesson": "097",
+      "screen": "097.4",
+      "sourceLines": [
+        3262,
+        3264
+      ],
+      "mode": "quiz_control",
+      "criterion": "Восемь вопросов, пары целиком, 7/8.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answers": [
+          [
+            "G",
+            "Em"
+          ],
+          [
+            "D",
+            "Bm"
+          ],
+          [
+            "A",
+            "F#m"
+          ],
+          [
+            "F",
+            "Dm"
+          ],
+          [
+            "Bb",
+            "Gm"
+          ],
+          [
+            "Eb",
+            "Cm"
+          ],
+          [
+            "F#",
+            "C#"
+          ],
+          [
+            "Bb",
+            "Eb"
+          ]
+        ],
+        "minCorrect": 7,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "097.4-T02",
+      "lesson": "097",
+      "screen": "097.4",
+      "sourceLines": [
+        3262,
+        3264
+      ],
+      "mode": "free_control",
+      "criterion": "Две последовательности точно, написание Bb отдельно.",
+      "skillCandidates": [
+        "S-097-01"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            67,
+            74
+          ],
+          [
+            72,
+            65,
+            58
+          ]
+        ],
+        "spellingAnswer": "Bb",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.1-T01",
+      "lesson": "098A",
+      "screen": "098A.1",
+      "sourceLines": [
+        3269,
+        3272
+      ],
+      "mode": "scale_practice",
+      "criterion": "D major вверх/вниз, F# C#.",
+      "skillCandidates": [
+        "S-098A-01",
+        "S-098A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            64,
+            66,
+            67,
+            69,
+            71,
+            73,
+            74
+          ],
+          [
+            74,
+            73,
+            71,
+            69,
+            67,
+            66,
+            64,
+            62
+          ]
+        ],
+        "fingersRH": [
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "answer": [
+          "F#",
+          "C#"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.2-T01",
+      "lesson": "098A",
+      "screen": "098A.2",
+      "sourceLines": [
+        3273,
+        3276
+      ],
+      "mode": "notation_practice",
+      "criterion": "Бекар в своей октаве до конца такта; ключ во всех.",
+      "skillCandidates": [
+        "S-098A-01",
+        "S-098A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "cards": [
+          61,
+          66,
+          73,
+          78
+        ],
+        "answers": [
+          "F4",
+          "F#4"
+        ],
+        "scoreRefs": [
+          "098A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.2-T02",
+      "lesson": "098A",
+      "screen": "098A.2",
+      "sourceLines": [
+        3273,
+        3276
+      ],
+      "mode": "free_read",
+      "criterion": "Точные высоты после чтения.",
+      "skillCandidates": [
+        "S-098A-01",
+        "S-098A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "scoreRefs": [
+          "098A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.3-T01",
+      "lesson": "098A",
+      "screen": "098A.3",
+      "sourceLines": [
+        3277,
+        3280
+      ],
+      "mode": "timed_practice",
+      "criterion": "Ре мажор, повтор D5 через такт отдельно.",
+      "skillCandidates": [
+        "S-098A-01",
+        "S-098A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          45,
+          55
+        ],
+        "answer": "bar3 beat3-4",
+        "scoreRefs": [
+          "098A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.4-T01",
+      "lesson": "098A",
+      "screen": "098A.4",
+      "sourceLines": [
+        3281,
+        3283
+      ],
+      "mode": "preview_control",
+      "criterion": "Два диеза и III ступень.",
+      "skillCandidates": [
+        "S-098A-01",
+        "S-098A-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answers": [
+          [
+            "F#",
+            "C#"
+          ],
+          "F#"
+        ],
+        "scoreRefs": [
+          "098A.4-N001",
+          "098A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098A.4-T02",
+      "lesson": "098A",
+      "screen": "098A.4",
+      "sourceLines": [
+        3281,
+        3283
+      ],
+      "mode": "reading_control",
+      "criterion": "Новая запись D major, все F# C# обязательны.",
+      "skillCandidates": [
+        "S-098A-01",
+        "S-098A-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRange": [
+          40,
+          55
+        ],
+        "chooseOne": true,
+        "criticalPitchClasses": [
+          6,
+          1
+        ],
+        "scoreRefs": [
+          "098A.4-N001",
+          "098A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.1-T01",
+      "lesson": "098B",
+      "screen": "098B.1",
+      "sourceLines": [
+        3288,
+        3291
+      ],
+      "mode": "scale_practice",
+      "criterion": "Bb major, IV ступень Eb; написание отдельно.",
+      "skillCandidates": [
+        "S-098B-01",
+        "S-098B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            58,
+            60,
+            62,
+            63,
+            65,
+            67,
+            69,
+            70
+          ]
+        ],
+        "answer": "Eb",
+        "comfortSelfCheck": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.2-T01",
+      "lesson": "098B",
+      "screen": "098B.2",
+      "sourceLines": [
+        3292,
+        3295
+      ],
+      "mode": "notation_practice",
+      "criterion": "Бекар E4, затем новый бемоль; ключ Bb Eb.",
+      "skillCandidates": [
+        "S-098B-01",
+        "S-098B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "cards": [
+          58,
+          63,
+          70,
+          75
+        ],
+        "answer": "restore_flat",
+        "scoreRefs": [
+          "098B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.2-T02",
+      "lesson": "098B",
+      "screen": "098B.2",
+      "sourceLines": [
+        3292,
+        3295
+      ],
+      "mode": "timed_practice",
+      "criterion": "Свободно, затем 45 BPM.",
+      "skillCandidates": [
+        "S-098B-01",
+        "S-098B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpm": 45,
+        "freeFirst": true,
+        "scoreRefs": [
+          "098B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.3-T01",
+      "lesson": "098B",
+      "screen": "098B.3",
+      "sourceLines": [
+        3296,
+        3299
+      ],
+      "mode": "part_practice",
+      "criterion": "Мелодия и бас с бемолями, раздельно и вместе.",
+      "skillCandidates": [
+        "S-098B-01",
+        "S-098B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "098B.3-T01",
+        "bpmRange": [
+          40,
+          50
+        ],
+        "answer": "Eb",
+        "scoreRefs": [
+          "098B.3-N001",
+          "098B.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.4-T01",
+      "lesson": "098B",
+      "screen": "098B.4",
+      "sourceLines": [
+        3300,
+        3302
+      ],
+      "mode": "preview_control",
+      "criterion": "Два бемоля, параллельный Gm.",
+      "skillCandidates": [
+        "S-098B-01",
+        "S-098B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answers": [
+          [
+            "Bb",
+            "Eb"
+          ],
+          "Gm"
+        ],
+        "scoreRefs": [
+          "098B.4-N001",
+          "098B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "098B.4-T02",
+      "lesson": "098B",
+      "screen": "098B.4",
+      "sourceLines": [
+        3300,
+        3302
+      ],
+      "mode": "reading_control",
+      "criterion": "Новая запись Bb major, все Bb Eb обязательны.",
+      "skillCandidates": [
+        "S-098B-01",
+        "S-098B-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "bpmRange": [
+          40,
+          55
+        ],
+        "chooseOne": true,
+        "criticalPitchClasses": [
+          10,
+          3
+        ],
+        "scoreRefs": [
+          "098B.4-N001",
+          "098B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.1-T01",
+      "lesson": "099A",
+      "screen": "099A.1",
+      "sourceLines": [
+        3307,
+        3310
+      ],
+      "mode": "scale_practice",
+      "criterion": "Натуральный и гармонический Am, повышена VII.",
+      "skillCandidates": [
+        "S-099A-01",
+        "S-099A-02",
+        "S-099A-03"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            67,
+            69
+          ],
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            65,
+            68,
+            69
+          ]
+        ],
+        "answer": [
+          "VII",
+          "G#4"
+        ],
+        "augmentedSecondSemitones": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.2-T01",
+      "lesson": "099A",
+      "screen": "099A.2",
+      "sourceLines": [
+        3311,
+        3314
+      ],
+      "mode": "chord_read",
+      "criterion": "Em→Am и E→Am.",
+      "skillCandidates": [
+        "S-099A-01",
+        "S-099A-02",
+        "S-099A-03"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sets": [
+          [
+            64,
+            67,
+            71
+          ],
+          [
+            57,
+            60,
+            64
+          ],
+          [
+            64,
+            68,
+            71
+          ],
+          [
+            57,
+            60,
+            64
+          ]
+        ],
+        "answer": "E major",
+        "releaseCommon": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.3-T01",
+      "lesson": "099A",
+      "screen": "099A.3",
+      "sourceLines": [
+        3315,
+        3318
+      ],
+      "mode": "notation_practice",
+      "criterion": "Случайный знак заканчивается с тактом.",
+      "skillCandidates": [
+        "S-099A-01",
+        "S-099A-02",
+        "S-099A-03"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": 2,
+        "scoreRefs": [
+          "099A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.3-T02",
+      "lesson": "099A",
+      "screen": "099A.3",
+      "sourceLines": [
+        3315,
+        3318
+      ],
+      "mode": "timed_practice",
+      "criterion": "Читать G/G# по записи.",
+      "skillCandidates": [
+        "S-099A-01",
+        "S-099A-02",
+        "S-099A-03"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "099A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.4-T01",
+      "lesson": "099A",
+      "screen": "099A.4",
+      "sourceLines": [
+        3319,
+        3321
+      ],
+      "mode": "preview_control",
+      "criterion": "G# в обоих вариантах, G только в A.",
+      "skillCandidates": [
+        "S-099A-01",
+        "S-099A-02",
+        "S-099A-03"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answersByRef": [
+          [
+            "G#",
+            "G"
+          ],
+          [
+            "G#"
+          ]
+        ],
+        "answer": "two_letter_names",
+        "scoreRefs": [
+          "099A.4-N001",
+          "099A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099A.4-T02",
+      "lesson": "099A",
+      "screen": "099A.4",
+      "sourceLines": [
+        3319,
+        3321
+      ],
+      "mode": "reading_control",
+      "criterion": "Новый минор, все встречающиеся G/G# обязательны.",
+      "skillCandidates": [
+        "S-099A-01",
+        "S-099A-02",
+        "S-099A-03"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "chooseOne": true,
+        "bpmRange": [
+          40,
+          55
+        ],
+        "criticalPitchClassesByRef": [
+          [
+            7,
+            8
+          ],
+          [
+            8
+          ]
+        ],
+        "scoreRefs": [
+          "099A.4-N001",
+          "099A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.1-T01",
+      "lesson": "099B",
+      "screen": "099B.1",
+      "sourceLines": [
+        3326,
+        3329
+      ],
+      "mode": "scale_practice",
+      "criterion": "Три окончания E–A, повышены VI VII.",
+      "skillCandidates": [
+        "S-099B-01",
+        "S-099B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65,
+            67,
+            69
+          ],
+          [
+            64,
+            65,
+            68,
+            69
+          ],
+          [
+            64,
+            66,
+            68,
+            69
+          ]
+        ],
+        "answer": [
+          "VI",
+          "VII"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.2-T01",
+      "lesson": "099B",
+      "screen": "099B.2",
+      "sourceLines": [
+        3330,
+        3333
+      ],
+      "mode": "scale_practice",
+      "criterion": "Традиционный подъём и спуск; читать знаки.",
+      "skillCandidates": [
+        "S-099B-01",
+        "S-099B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "sequences": [
+          [
+            57,
+            59,
+            60,
+            62,
+            64,
+            66,
+            68,
+            69
+          ],
+          [
+            69,
+            67,
+            65,
+            64,
+            62,
+            60,
+            59,
+            57
+          ],
+          [
+            69,
+            68,
+            66,
+            64
+          ]
+        ],
+        "answer": "F#",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.3-T01",
+      "lesson": "099B",
+      "screen": "099B.3",
+      "sourceLines": [
+        3334,
+        3337
+      ],
+      "mode": "notation_practice",
+      "criterion": "Три формы, такт3 повышены VI/VII.",
+      "skillCandidates": [
+        "S-099B-01",
+        "S-099B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [
+          "099B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.3-T02",
+      "lesson": "099B",
+      "screen": "099B.3",
+      "sourceLines": [
+        3334,
+        3337
+      ],
+      "mode": "timed_practice",
+      "criterion": "Читать местные знаки.",
+      "skillCandidates": [
+        "S-099B-01",
+        "S-099B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "bpmRange": [
+          45,
+          55
+        ],
+        "scoreRefs": [
+          "099B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.4-T01",
+      "lesson": "099B",
+      "screen": "099B.4",
+      "sourceLines": [
+        3338,
+        3340
+      ],
+      "mode": "preview_control",
+      "criterion": "A вниз с диезами, B вниз с натуральными.",
+      "skillCandidates": [
+        "S-099B-01",
+        "S-099B-02"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answersByRef": [
+          true,
+          [
+            "G",
+            "F"
+          ]
+        ],
+        "scoreRefs": [
+          "099B.4-N001",
+          "099B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "099B.4-T02",
+      "lesson": "099B",
+      "screen": "099B.4",
+      "sourceLines": [
+        3338,
+        3340
+      ],
+      "mode": "reading_control",
+      "criterion": "Все F/F# G/G# обязательны.",
+      "skillCandidates": [
+        "S-099B-01",
+        "S-099B-02"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "chooseOne": true,
+        "criticalPitchClasses": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "bpmPending": true,
+        "scoreRefs": [
+          "099B.4-N001",
+          "099B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.1-T01",
+      "lesson": "100",
+      "screen": "100.1",
+      "sourceLines": [
+        3345,
+        3348
+      ],
+      "mode": "preview_checklist",
+      "criterion": "Самостоятельный просмотр; самооценка.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "100.1-T01",
+        "manual": true,
+        "scoreRefs": [
+          "100.1-N001",
+          "100.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.1-T02",
+      "lesson": "100",
+      "screen": "100.1",
+      "sourceLines": [
+        3345,
+        3348
+      ],
+      "mode": "part_practice",
+      "criterion": "Репетиция, не контроль.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "group": "100.1-T01",
+        "bpmRange": [
+          40,
+          60
+        ],
+        "knownMaterial": true,
+        "scoreRefs": [
+          "100.1-N001",
+          "100.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": true,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.2-T01",
+      "lesson": "100",
+      "screen": "100.2",
+      "sourceLines": [
+        3349,
+        3351
+      ],
+      "mode": "preview_control",
+      "criterion": "Знаки, метр, пауза, выбранный новый A.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answersByRef": [
+          [
+            [
+              "F#",
+              "C#"
+            ],
+            [
+              4,
+              4
+            ],
+            "bar2 beat4"
+          ],
+          [
+            [
+              "Bb",
+              "Eb"
+            ],
+            [
+              4,
+              4
+            ],
+            "bar2 beat4"
+          ]
+        ],
+        "scoreRefs": [
+          "100.2-N001",
+          "100.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.2-T02",
+      "lesson": "100",
+      "screen": "100.2",
+      "sourceLines": [
+        3349,
+        3351
+      ],
+      "mode": "reading_control",
+      "criterion": "A1/A2, все целевые знаки и пауза.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "chooseOne": true,
+        "bpmRange": [
+          40,
+          55
+        ],
+        "criticalPitchClassesByRef": [
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            3
+          ]
+        ],
+        "restsMandatory": true,
+        "scoreRefs": [
+          "100.2-N001",
+          "100.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.3-T01",
+      "lesson": "100",
+      "screen": "100.3",
+      "sourceLines": [
+        3352,
+        3354
+      ],
+      "mode": "part_reading_control",
+      "criterion": "B1/B2, новая запись, обе партии отдельно.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "groups": [
+          "100.3-T01",
+          "100.3-T02"
+        ],
+        "chooseOne": true,
+        "bpmRange": [
+          40,
+          55
+        ],
+        "holdsMandatory": true,
+        "syncMandatory": true,
+        "finalHoldBoth": true,
+        "scoreRefs": [
+          "100.3-N001",
+          "100.3-N002",
+          "100.3-N003",
+          "100.3-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.3-T02",
+      "lesson": "100",
+      "screen": "100.3",
+      "sourceLines": [
+        3352,
+        3354
+      ],
+      "mode": "part_reading_control",
+      "criterion": "Отдельная басовая пауза.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "group": "100.3-T03",
+        "bpmRange": [
+          40,
+          55
+        ],
+        "restsMandatory": true,
+        "criticalRestPart": "LH",
+        "criticalRestTicks": [
+          960,
+          1920
+        ],
+        "criticalHold": {
+          "part": "LH",
+          "at": 1920,
+          "note": 48,
+          "duration": 1920
+        },
+        "syncMandatory": true,
+        "scoreRefs": [
+          "100.3-N005",
+          "100.3-N006"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.4-T01",
+      "lesson": "100",
+      "screen": "100.4",
+      "sourceLines": [
+        3355,
+        3359
+      ],
+      "mode": "staff_control",
+      "criterion": "Восемь карточек 7/8; пропущенное новое положение перепроверить.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "notes": [
+          83,
+          81,
+          84,
+          79,
+          40,
+          41,
+          43,
+          60
+        ],
+        "clefs": [
+          "treble",
+          "treble",
+          "treble",
+          "treble",
+          "bass",
+          "bass",
+          "bass",
+          "bass"
+        ],
+        "minCorrect": 7,
+        "newPositionRetest": true,
+        "screenFallbackSeparate": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.4-T02",
+      "lesson": "100",
+      "screen": "100.4",
+      "sourceLines": [
+        3355,
+        3359
+      ],
+      "mode": "preview_control",
+      "criterion": "Найти повышенные и натуральные VI/VII.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "answersByRef": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "scoreRefs": [
+          "100.4-N001",
+          "100.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.4-T03",
+      "lesson": "100",
+      "screen": "100.4",
+      "sourceLines": [
+        3355,
+        3359
+      ],
+      "mode": "reading_control",
+      "criterion": "C1/C2, точные VI/VII.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "После попытки показать конкретный пропуск, лишнюю атаку, знак, паузу или возврат в сетку; повтор не считать новым чтением.",
+      "payload": {
+        "chooseOne": true,
+        "bpmRange": [
+          40,
+          55
+        ],
+        "criticalPitchClasses": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "scoreRefs": [
+          "100.4-N001",
+          "100.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": true,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": true,
+        "exposureRecordedAtPreview": true,
+        "firstAttemptOnly": true,
+        "noMovingHints": true,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "100.4-T04",
+      "lesson": "100",
+      "screen": "100.4",
+      "sourceLines": [
+        3355,
+        3359
+      ],
+      "mode": "self_check",
+      "criterion": "Отдельные результаты, повтор на новых примерах.",
+      "skillCandidates": [
+        "S-100-01",
+        "S-100-02",
+        "S-100-03",
+        "S-100-04"
+      ],
+      "feedback": "Объяснить рисунок, дать короткий разбор.",
+      "payload": {
+        "repeatDays": [
+          1,
+          3,
+          7
+        ],
+        "noCompositeScore": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "independentCandidate": false,
+        "knownMaterial": false,
+        "previewAllowed": true,
+        "noTargetAudioBeforeFirst": false,
+        "exposureRecordedAtPreview": false,
+        "firstAttemptOnly": false,
+        "noMovingHints": false,
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Все профили кандидаты, assessmentEnabled=false. Связи навыков пока на уровне урока. Не оценивать взгляд, физическую руку, аппликатуру или художественность через MIDI.",
+    "Предъявление нот в preview и исполнение составляют одну сессию первого чтения. Экранные вопросы не раскрывают эталон до исполнения; при объяснении с подсказкой сохранить как разбор. Нужен журнал предъявления по устойчивому ID и отпечатку партитуры. Повтор после прерывания не независимый.",
+    "85/80/10 проценты применены к группам атак в профиле. Для 095A.4 отдельные свободные 4/4 и ритмические 3/4, ритмическая попытка после свободной не является новым чтением. Для фрагментов до 6 атак исключение одной неточной не утверждено: пороги по умолчанию консервативны.",
+    "В отличие от предыдущих MIDI-оценщиков чтение допускает отдельные пропуски/лишние атаки. Нужен алгоритм, который не сдвигает все дальнейшие события, и раздельная оценка продолжения после ошибки. 093.2 намеренный пропуск не зачёт точности.",
+    "091.3 учебный просмотр ранее предъявленной записи; 095B.4 A/B без записанных пауз. Для 100.3 отдельная басовая пауза N006 обязательна; RH продолжает звучать.",
+    "Ключи D/Bb/Am расширяют прежний резолвер знаков; знаки в профилях рассчитаны из эталонных имен с локальной областью действия. Предупредительные знаки, гравировка и графическое расположение ещё не реализованы.",
+    "В 096A/B физический диапазон проверять до старта, при отсутствии клавиш отдельный экранный статус. 097 круг до 3 знаков обязателен, остальные справочно. Карточки не являются независимыми резервами только потому, что переставлены.",
+    "099B.4 темп не задан явно, оставлен pending. Для 094.2/093.1–3 и ряда тренировок также оставлены открытые темпы. Выбор A/B трактуется как один контрольный вариант там, где текст предусматривает альтернативу.",
+    "095B.4/100.3 совместность и удержания отдельно; точный численный порог совместности/удержаний не утверждён. Независимость контрольных резервов не доказана. Звук, нотный рендер, UI, реальный MIDI и APK не изменялись. CURRICULUM.md не менялся.",
+    "Первый прогон выявил неверный критерий натуральной G для 099A.4-N002; исправлен по источнику, добавлена отдельная проверка."
+  ]
+}
