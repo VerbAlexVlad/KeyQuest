@@ -7,8 +7,9 @@
   "summary": {
     "variants": 23,
     "lessons": 9,
-    "sourceMatches": 2,
-    "internalDuplicates": 0
+    "sourceMatches": 0,
+    "internalDuplicates": 0,
+    "replacedAfterMatch": 2
   },
   "entries": [
     {
@@ -203,15 +204,15 @@
       "variant": "reserve_letters_2",
       "payload": {
         "pitches": [
+          "F4",
           "E4",
           "G4",
-          "F4",
           "E4"
         ],
         "notes": [
+          65,
           64,
           67,
-          65,
           64
         ]
       },
@@ -223,7 +224,7 @@
       "assessmentStatus": "not_runtime_review_required",
       "display": "letters_only",
       "transposePolicy": "single_octave_shift_candidate",
-      "exactMatchStatus": "source_match_review_required"
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
     },
     {
       "id": "003.06-R04",
@@ -1042,15 +1043,15 @@
       "variant": "reserve_echo_2",
       "payload": {
         "pitches": [
-          "D4",
           "C4",
           "D4",
+          "C4",
           "E4"
         ],
         "notes": [
-          62,
           60,
           62,
+          60,
           64
         ]
       },
@@ -1063,7 +1064,7 @@
       "display": "first_pitch_only",
       "audioBeforeAttempt": true,
       "task": "ear_echo",
-      "exactMatchStatus": "source_match_review_required"
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
     }
   ],
   "checks": [
@@ -1094,8 +1095,9 @@
     },
     {
       "id": "003.06-R03",
-      "exactSourceMatch": true,
-      "internalDuplicate": false
+      "exactSourceMatch": false,
+      "internalDuplicate": false,
+      "replacedAfterMatch": true
     },
     {
       "id": "003.06-R04",
@@ -1179,8 +1181,9 @@
     },
     {
       "id": "010.06-R04",
-      "exactSourceMatch": true,
-      "internalDuplicate": false
+      "exactSourceMatch": false,
+      "internalDuplicate": false,
+      "replacedAfterMatch": true
     }
   ],
   "policy": [
