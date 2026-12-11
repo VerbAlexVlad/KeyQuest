@@ -541,7 +541,25 @@
             "001.11-T01"->{
                 controlCandidate("quiz"){v->controlTheory(v)}
             }
-            "001.11-T02"->midiPractice(2)
+            "001.11-T02"->{
+                fun fullRange(){
+                    midiPractice(2)
+                    add(activeContent,method001Plain("Найди две разные До в любой последовательности. Рисунок с ответом не показывается."),4)
+                    button(activeContent,"На инструменте только одна До"){
+                        if(live()&&!finished&&!active){
+                            midiPractice(1,phase=1,after={passed,_->
+                                if(passed)save("range_limited","Одна До найдена. Ограничение диапазона указано тобой; проверка двух разных До не выполнена.")
+                                else feedback.text="Это не До. Попробуй снова."
+                            })
+                            add(activeContent,method001Plain("Сыграй одну доступную До. Это проверка с ограничением, не полный результат."),4)
+                            button(activeContent,"Вернуться к двум До"){
+                                if(live()&&!finished&&!active)fullRange()
+                            }
+                        }
+                    }
+                }
+                fullRange()
+            }
             "001.11-T03"->{
                 controlCandidate("sequence"){v->
                     val target=method001Ints(v.getJSONArray("notes"))
