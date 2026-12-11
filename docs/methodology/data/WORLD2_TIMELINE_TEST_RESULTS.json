@@ -1,0 +1,312 @@
+{
+  "version": "0.16.0",
+  "environment": "JS tool isolate; exact reference module; source profile and synthetic checks; not Android",
+  "passed": 45,
+  "total": 45,
+  "tests": [
+    {
+      "name": "rest_windows",
+      "passed": true
+    },
+    {
+      "name": "all_rest_compiles",
+      "passed": true
+    },
+    {
+      "name": "tie_merged",
+      "passed": true
+    },
+    {
+      "name": "repeat_order",
+      "passed": true
+    },
+    {
+      "name": "pickup_count_in_separate",
+      "passed": true
+    },
+    {
+      "name": "cell_repeat",
+      "passed": true
+    },
+    {
+      "name": "dotted_attack",
+      "passed": true
+    },
+    {
+      "name": "reject_overfull",
+      "passed": true
+    },
+    {
+      "name": "reject_underfull",
+      "passed": true
+    },
+    {
+      "name": "reject_bad_tie",
+      "passed": true
+    },
+    {
+      "name": "reject_dangling",
+      "passed": true
+    },
+    {
+      "name": "reject_bad_route",
+      "passed": true
+    },
+    {
+      "name": "reject_wrong_pickup",
+      "passed": true
+    },
+    {
+      "name": "reject_unknown_notation",
+      "passed": true
+    },
+    {
+      "name": "correct_rest",
+      "passed": true
+    },
+    {
+      "name": "held_into_rest",
+      "passed": true
+    },
+    {
+      "name": "extra_in_rest",
+      "passed": true
+    },
+    {
+      "name": "rest_boundary_margin",
+      "passed": true
+    },
+    {
+      "name": "trailing_rest_capture",
+      "passed": true
+    },
+    {
+      "name": "silent_explicit",
+      "passed": true
+    },
+    {
+      "name": "silent_not_explicit",
+      "passed": true
+    },
+    {
+      "name": "silent_too_early",
+      "passed": true
+    },
+    {
+      "name": "silent_attack",
+      "passed": true
+    },
+    {
+      "name": "silent_no_continuity",
+      "passed": true
+    },
+    {
+      "name": "silent_disconnect",
+      "passed": true
+    },
+    {
+      "name": "tie_correct",
+      "passed": true
+    },
+    {
+      "name": "tie_short",
+      "passed": true
+    },
+    {
+      "name": "tie_retrigger",
+      "passed": true
+    },
+    {
+      "name": "repeat_correct",
+      "passed": true
+    },
+    {
+      "name": "repeat_missing",
+      "passed": true
+    },
+    {
+      "name": "pickup_correct",
+      "passed": true
+    },
+    {
+      "name": "pickup_held_from_count_in",
+      "passed": true
+    },
+    {
+      "name": "dotted_correct",
+      "passed": true
+    },
+    {
+      "name": "dotted_mistimed_required",
+      "passed": true
+    },
+    {
+      "name": "half_beat_tolerance",
+      "passed": true
+    },
+    {
+      "name": "wrong_pitch",
+      "passed": true
+    },
+    {
+      "name": "zero_velocity_off",
+      "passed": true
+    },
+    {
+      "name": "pedal",
+      "passed": true
+    },
+    {
+      "name": "no_midi",
+      "passed": true
+    },
+    {
+      "name": "internal_audio",
+      "passed": true
+    },
+    {
+      "name": "wrong_device",
+      "passed": true
+    },
+    {
+      "name": "capture_timestamp",
+      "passed": true
+    },
+    {
+      "name": "no_calibration",
+      "passed": true
+    },
+    {
+      "name": "never_runtime_award",
+      "passed": true
+    },
+    {
+      "name": "65_bpm",
+      "passed": true
+    }
+  ],
+  "profileChecks": [
+    "total 011A.04-N001",
+    "attack agreement 011A.04-N001",
+    "total 011A.05-N001",
+    "attack agreement 011A.05-N001",
+    "total 011B.04-N001",
+    "attack agreement 011B.04-N001",
+    "total 011B.04-N002",
+    "attack agreement 011B.04-N002",
+    "total 011B.04-N003",
+    "attack agreement 011B.04-N003",
+    "total 011B.05-N001",
+    "attack agreement 011B.05-N001",
+    "total 012.03-N001",
+    "attack agreement 012.03-N001",
+    "total 012.05-N001",
+    "attack agreement 012.05-N001",
+    "total 013.01-N001",
+    "attack agreement 013.01-N001",
+    "total 013.02-N001",
+    "attack agreement 013.02-N001",
+    "total 013.02-N002",
+    "attack agreement 013.02-N002",
+    "total 013.03-N001",
+    "attack agreement 013.03-N001",
+    "total 013.03-N002",
+    "attack agreement 013.03-N002",
+    "total 013.05-N001",
+    "attack agreement 013.05-N001",
+    "total 013.05-N002",
+    "attack agreement 013.05-N002",
+    "total 014.02-N001",
+    "attack agreement 014.02-N001",
+    "total 014.03-N001",
+    "attack agreement 014.03-N001",
+    "total 014.04-N001",
+    "attack agreement 014.04-N001",
+    "total 015.02-N001",
+    "attack agreement 015.02-N001",
+    "total 015.03-N001",
+    "attack agreement 015.03-N001",
+    "total 015.04-N001",
+    "attack agreement 015.04-N001",
+    "total 015.04-N002",
+    "attack agreement 015.04-N002",
+    "total 015.05-N001",
+    "attack agreement 015.05-N001",
+    "total 016.03-N001",
+    "attack agreement 016.03-N001",
+    "total 016.03-N002",
+    "attack agreement 016.03-N002",
+    "total 016.04-N001",
+    "attack agreement 016.04-N001",
+    "total 016.06-N001",
+    "attack agreement 016.06-N001",
+    "total 017.02-N001",
+    "total 017.03-N001",
+    "total 017.04-N001",
+    "attack agreement 017.04-N001",
+    "total 017.05-N001",
+    "attack agreement 017.05-N001",
+    "total 017.05-N002",
+    "total 018A.01-N001",
+    "attack agreement 018A.01-N001",
+    "total 018A.02-N001",
+    "attack agreement 018A.02-N001",
+    "total 018A.02-N002",
+    "attack agreement 018A.02-N002",
+    "total 018A.03-N001",
+    "attack agreement 018A.03-N001",
+    "total 018A.04-N001",
+    "attack agreement 018A.04-N001",
+    "total 018B.01-N001",
+    "attack agreement 018B.01-N001",
+    "total 018B.01-N002",
+    "attack agreement 018B.01-N002",
+    "total 018B.01-N003",
+    "attack agreement 018B.01-N003",
+    "total 018B.02-N001",
+    "attack agreement 018B.02-N001",
+    "total 018B.03-N001",
+    "attack agreement 018B.03-N001",
+    "total 018B.04-N001",
+    "attack agreement 018B.04-N001",
+    "total 019A.01-N001",
+    "attack agreement 019A.01-N001",
+    "total 019A.01-N002",
+    "attack agreement 019A.01-N002",
+    "total 019A.02-N001",
+    "attack agreement 019A.02-N001",
+    "total 019A.03-N001",
+    "attack agreement 019A.03-N001",
+    "total 019A.04-N001",
+    "attack agreement 019A.04-N001",
+    "total 019B.01-N001",
+    "total 019B.02-N001",
+    "total 019B.03-N001",
+    "restored repeat pitches",
+    "total 019C.01-N002",
+    "attack agreement 019C.01-N002",
+    "pickup 019C.01-N002",
+    "total 019C.02-N001",
+    "attack agreement 019C.02-N001",
+    "pickup 019C.02-N001",
+    "total 019C.02-N002",
+    "attack agreement 019C.02-N002",
+    "pickup 019C.02-N002",
+    "total 019C.03-N001",
+    "attack agreement 019C.03-N001",
+    "pickup 019C.03-N001",
+    "total 020.01-N001",
+    "attack agreement 020.01-N001",
+    "total 020.03-N001",
+    "attack agreement 020.03-N001",
+    "total 020.03-N002",
+    "attack agreement 020.03-N002",
+    "total 020.03-N003",
+    "attack agreement 020.03-N003",
+    "total 020.04-N001",
+    "attack agreement 020.04-N001",
+    "total 020.04-N002",
+    "attack agreement 020.04-N002",
+    "coverage 66"
+  ]
+}

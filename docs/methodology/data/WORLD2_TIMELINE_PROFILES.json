@@ -1,0 +1,7459 @@
+{
+  "version": "0.16.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "reference_timelines_not_runtime",
+  "summary": {
+    "bankRecords": 66,
+    "compiled": 61,
+    "blocked": 5,
+    "withRests": 20,
+    "withTies": 5
+  },
+  "profiles": [
+    {
+      "id": "011A.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 3840,
+          "end": 5760
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 67,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 5760
+    },
+    {
+      "id": "011A.05-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "011B.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "011B.04-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 69,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 71,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 72,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 69,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 71,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 72,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "011B.04-N003",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 69,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 71,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 72,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 72,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 71,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 69,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 71,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 72,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 72,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 71,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "011B.05-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 69,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 71,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 72,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 71,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 69,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 67,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 69,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 71,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 72,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 71,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 69,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 67,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "012.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 67,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "012.05-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "013.01-N001",
+      "origin": "bank_segments",
+      "meterStatus": "timeline_or_editorial",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 480,
+          "end": 960
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "013.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "editorial_meter",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 480,
+          "end": 960
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "013.02-N002",
+      "origin": "bank_segments",
+      "meterStatus": "editorial_meter",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 0,
+          "end": 480
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "013.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": null,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 60,
+          "notation": "w",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 960,
+          "end": 1920
+        }
+      ],
+      "totalTicks": 3840
+    },
+    {
+      "id": "013.03-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 3840,
+          "end": 5760
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 60,
+          "notation": "w",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": null,
+          "notation": "w",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "note": 62,
+          "notation": "w",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "note": 62,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "totalTicks": 5760
+    },
+    {
+      "id": "013.05-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": null,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 480,
+          "end": 960
+        },
+        {
+          "start": 1920,
+          "end": 2880
+        }
+      ],
+      "totalTicks": 3840
+    },
+    {
+      "id": "013.05-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 0,
+          "end": 480
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "014.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 1920,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 2880,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 1920,
+          "end": 2400
+        }
+      ],
+      "totalTicks": 3840
+    },
+    {
+      "id": "014.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 1920,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 2880,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "014.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 1920,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 2880,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 67,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 2400,
+          "end": 2880
+        }
+      ],
+      "totalTicks": 3840
+    },
+    {
+      "id": "015.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 4320
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 62,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 2880,
+          "end": 3360
+        }
+      ],
+      "totalTicks": 4320
+    },
+    {
+      "id": "015.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440,
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 4320
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 4320,
+          "end": 5760
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 960,
+          "note": 65,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4320,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 960,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 4320,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 5280,
+          "end": 5760
+        }
+      ],
+      "totalTicks": 5760
+    },
+    {
+      "id": "015.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "015.04-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 2880
+    },
+    {
+      "id": "015.05-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 4320
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 960,
+          "note": 65,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 960,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 3840,
+          "end": 4320
+        }
+      ],
+      "totalTicks": 4320
+    },
+    {
+      "id": "016.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "016.03-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "016.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "016.06-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "017.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 4,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        480
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 480
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 480,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 960,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 1440,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1680,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 240,
+          "end": 480
+        },
+        {
+          "start": 720,
+          "end": 960
+        },
+        {
+          "start": 1200,
+          "end": 1440
+        },
+        {
+          "start": 1680,
+          "end": 1920
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "017.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 4,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        480
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 480
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 480,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 960,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 1440,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1680,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1680,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 0,
+          "end": 240
+        },
+        {
+          "start": 480,
+          "end": 720
+        },
+        {
+          "start": 960,
+          "end": 1200
+        },
+        {
+          "start": 1440,
+          "end": 1680
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "017.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3120,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3120,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 0,
+          "end": 240
+        },
+        {
+          "start": 1200,
+          "end": 1440
+        },
+        {
+          "start": 2160,
+          "end": 2400
+        },
+        {
+          "start": 2880,
+          "end": 3120
+        }
+      ],
+      "totalTicks": 3840
+    },
+    {
+      "id": "017.05-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 0,
+          "end": 240
+        },
+        {
+          "start": 720,
+          "end": 960
+        }
+      ],
+      "totalTicks": 1920
+    },
+    {
+      "id": "017.05-N002",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 2,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        480
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 480
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 480,
+          "end": 960
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": null,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 240,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 0,
+          "end": 240
+        },
+        {
+          "start": 480,
+          "end": 720
+        }
+      ],
+      "totalTicks": 960
+    },
+    {
+      "id": "018A.01-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 60,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 64,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 2880
+    },
+    {
+      "id": "018A.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 67,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 65,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 65,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 2880
+    },
+    {
+      "id": "018A.02-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 64,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 60,
+          "notation": "w",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "018A.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440,
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 4320
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 4320,
+          "end": 5760
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 67,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4320,
+          "duration": 1440,
+          "note": 60,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 4320,
+          "duration": 1440,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 5760
+    },
+    {
+      "id": "018A.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 4320
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 64,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 1440,
+          "note": 60,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 1440,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 4320
+    },
+    {
+      "id": "018B.01-N001",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 960
+    },
+    {
+      "id": "018B.01-N002",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 960
+    },
+    {
+      "id": "018B.01-N003",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 960
+    },
+    {
+      "id": "018B.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 720,
+          "note": 62,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1680,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 720,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1680,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "018B.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 62,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 720,
+          "note": 67,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3600,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 720,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 3600,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "018B.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 67,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "019A.01-N001",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": true
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": true,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 60,
+          "tied": true
+        }
+      ],
+      "rests": [],
+      "totalTicks": 960
+    },
+    {
+      "id": "019A.01-N002",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 960
+    },
+    {
+      "id": "019A.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": true
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": true,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 960,
+          "note": 67,
+          "tied": true
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "019A.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": true
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": true,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 64,
+          "tied": true
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "019A.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": true
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": true,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 1440,
+          "note": 60,
+          "tied": true
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "019B.01-N001",
+      "origin": "reviewed_full_repeat_structure",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 1920,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 2880,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "019B.02-N001",
+      "origin": "reviewed_full_repeat_structure",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 1920,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 2880,
+          "end": 3840
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 3840,
+          "end": 4800
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 4800,
+          "end": 5760
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 5760
+    },
+    {
+      "id": "019B.03-N001",
+      "origin": "reviewed_full_repeat_structure",
+      "meterStatus": "incomplete_extraction",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        2,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        960,
+        960,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 1,
+          "start": 1920,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 2880,
+          "end": 3840
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 3840,
+          "end": 4800
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "note": 67,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "note": 67,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 4800
+    },
+    {
+      "id": "019C.01-N002",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": true,
+      "countInTicks": 960,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        480,
+        1440,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 480
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 480,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 1920,
+          "end": 2880
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 2880
+    },
+    {
+      "id": "019C.02-N001",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": true,
+      "countInTicks": 1440,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        480,
+        1920,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 480
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 480,
+          "end": 2400
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2400,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "019C.02-N002",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": true,
+      "countInTicks": 960,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        960,
+        1920,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 960
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 960,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 3840
+    },
+    {
+      "id": "019C.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "special_structure",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": true,
+      "countInTicks": 960,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3
+      ],
+      "sourceMeasureTicks": [
+        480,
+        1440,
+        960
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 480
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 480,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 1920,
+          "end": 2880
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 2880
+    },
+    {
+      "id": "020.01-N001",
+      "origin": "bank_segments",
+      "meterStatus": "editorial_meter_needs_visible_signature",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "020.03-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "note": 60,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "note": 60,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 960,
+          "end": 1440
+        }
+      ],
+      "totalTicks": 3840
+    },
+    {
+      "id": "020.03-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 60,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 1440,
+          "end": 1920
+        }
+      ],
+      "totalTicks": 2880
+    },
+    {
+      "id": "020.03-N003",
+      "origin": "bank_segments",
+      "meterStatus": "non_score_timeline",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": null,
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1
+      ],
+      "sourceMeasureTicks": [
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": true
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": true,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "note": 60,
+          "tied": true
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 1920
+    },
+    {
+      "id": "020.04-N001",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        4,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1920
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1920,
+          "end": 3840
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 3840,
+          "end": 5760
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 5760,
+          "end": 7680
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": null,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "note": 65,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "note": 67,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 720,
+          "note": 62,
+          "notation": "dq",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4560,
+          "duration": 240,
+          "note": 64,
+          "notation": "e",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "note": 60,
+          "notation": "w",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 720,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 4560,
+          "duration": 240,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [
+        {
+          "start": 480,
+          "end": 960
+        }
+      ],
+      "totalTicks": 7680
+    },
+    {
+      "id": "020.04-N002",
+      "origin": "bank_segments",
+      "meterStatus": "source_context_confirmed",
+      "assessmentEnabled": false,
+      "approvalPending": true,
+      "ppq": 480,
+      "meter": [
+        3,
+        4
+      ],
+      "pickup": false,
+      "countInTicks": 0,
+      "repeatCell": 1,
+      "playOrder": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sourceMeasureTicks": [
+        1440,
+        1440,
+        1440,
+        1440
+      ],
+      "playedSegments": [
+        {
+          "sourceMeasure": 1,
+          "start": 0,
+          "end": 1440
+        },
+        {
+          "sourceMeasure": 2,
+          "start": 1440,
+          "end": 2880
+        },
+        {
+          "sourceMeasure": 3,
+          "start": 2880,
+          "end": 4320
+        },
+        {
+          "sourceMeasure": 4,
+          "start": 4320,
+          "end": 5760
+        }
+      ],
+      "segments": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 1440,
+          "duration": 960,
+          "note": 67,
+          "notation": "h",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 64,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 62,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 60,
+          "notation": "q",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        },
+        {
+          "at": 4320,
+          "duration": 1440,
+          "note": 60,
+          "notation": "dh",
+          "tieFromPrevious": false,
+          "tieToNext": false
+        }
+      ],
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 1440,
+          "duration": 960,
+          "note": 67,
+          "tied": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 65,
+          "tied": false
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "note": 64,
+          "tied": false
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "note": 62,
+          "tied": false
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "note": 60,
+          "tied": false
+        },
+        {
+          "at": 4320,
+          "duration": 1440,
+          "note": 60,
+          "tied": false
+        }
+      ],
+      "rests": [],
+      "totalTicks": 5760
+    }
+  ],
+  "blocked": [
+    {
+      "id": "019B.02-N002",
+      "reason": "reference_component_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N003",
+      "reason": "reference_component_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N004",
+      "reason": "reference_component_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N005",
+      "reason": "reference_component_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.01-N001",
+      "reason": "illustrative_fragment_only",
+      "assessmentEnabled": false
+    }
+  ],
+  "assessmentEnabled": false
+}
