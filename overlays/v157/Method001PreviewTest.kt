@@ -2,12 +2,12 @@ package ru.keyquest.app
 
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.*
 import org.junit.Test
 import org.junit.runner.RunWith
 import android.view.View
 import android.view.ViewGroup
-import android.widget.Button
 import android.widget.TextView
 import android.content.Context
 import org.json.JSONObject
@@ -19,6 +19,8 @@ class Method001PreviewTest {
         if(v is ViewGroup)for(i in 0 until v.childCount)yieldAll(walk(v.getChildAt(i)))
     }
     private fun root(a:MainActivity)=a.findViewById<View>(android.R.id.content)
+    private fun texts(a:MainActivity)=walk(root(a)).filterIsInstance<TextView>().toList()
+    private fun labels(a:MainActivity)=texts(a).map{it.text.toString()}
     private fun screen(a:MainActivity):String {
         val f=MainActivity::class.java.getDeclaredField("screen").apply{isAccessible=true}
         return f.get(a) as String
@@ -26,46 +28,104 @@ class Method001PreviewTest {
     private fun open(a:MainActivity,i:Int){
         MainActivity::class.java.getDeclaredMethod("method001Task",Int::class.javaPrimitiveType).apply{isAccessible=true}.invoke(a,i)
     }
-    @Test fun allTaskRoutesOpenWithoutDuplicateParent(){
-        ActivityScenario.launch(MainActivity::class.java).use{scenario->
-            scenario.onActivity{a->
-                val json=a.assets.open("method001/content.json").bufferedReader().use{JSONObject(it.readText())}
-                assertEquals(12,json.getJSONArray("screens").length())
-                val tasks=json.getJSONArray("tasks")
-                assertEquals(22,tasks.length())
-                for(i in 0 until tasks.length()){
-                    open(a,i)
-                    assertEquals("method001Task",screen(a))
-                    assertTrue(walk(root(a)).filterIsInstance<TextView>().any{it.text.toString()=="Задание "+(i+1)+" из 22"})
-                }
+    private fun intro(a:MainActivity){
+        MainActivity::class.java.getDeclaredMethod("method001Intro").apply{isAccessible=true}.invoke(a)
+    }
+    private fun clickableLabel(a:MainActivity,label:String):View{
+        val matches=texts(a).filter{it.text.toString()==label}
+        for(v in matches){
+            var current:View?=v
+            while(current!=null&&current!==root(a)){
+                if(current.isClickable&&current.isEnabled&&current.visibility==View.VISIBLE)return current
+                current=current.parent as? View
             }
         }
+        throw AssertionError("No clickable label '$label' on "+screen(a)+"; rendered labels="+labels(a))
     }
+    private fun idle()=InstrumentationRegistry.getInstrumentation().waitForIdleSync()
+
+    @Test fun allTaskRoutesOpenWithoutDuplicateParent(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            var total=0
+            scenario.onActivity{a->
+                val json=a.assets.open("method001/content.json").bufferedReader().use{JSONObject(it.readText())}
+                assertEquals("Screen count",12,json.getJSONArray("screens").length())
+                total=json.getJSONArray("tasks").length()
+                assertEquals("Task count",22,total)
+            }
+            // Yield between pages so detached WebViews can release renderer resources.
+            for(i in 0 until total){
+                scenario.onActivity{a->
+                    open(a,i)
+                    assertEquals("Route index $i","method001Task",screen(a))
+                    assertTrue("Missing progress label on route $i: "+labels(a),
+                        labels(a).any{it=="Задание "+(i+1)+" из "+total})
+                }
+                idle()
+            }
+            scenario.onActivity{a->intro(a)}
+            idle()
+        }
+    }
+
     @Test fun previewIntroAndFirstScreenHaveNoPrematureLabels(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
-                MainActivity::class.java.getDeclaredMethod("method001Intro").apply{isAccessible=true}.invoke(a)
-                assertEquals("method001Intro",screen(a))
-                assertTrue(walk(root(a)).filterIsInstance<Button>().any{it.text.toString()=="Начать / продолжить"})
-                open(a,0)
-                val strings=walk(root(a)).filterIsInstance<TextView>().map{it.text.toString()}.toList()
-                assertFalse(strings.any{Regex("\\b[A-G][0-9]\\b").containsMatchIn(it)})
+                val prefs=a.getSharedPreferences("method001_preview_0294",Context.MODE_PRIVATE)
+                val previousCursor=prefs.getInt("cursor",0)
+                val hadCursor=prefs.contains("cursor")
+                assertTrue("Reset cursor",prefs.edit().putInt("cursor",0).commit())
+                try{
+                    intro(a)
+                    assertEquals("Intro route","method001Intro",screen(a))
+                    assertTrue("Start action was not handled",clickableLabel(a,"Начать / продолжить").performClick())
+                    assertEquals("Start action must open first task","method001Task",screen(a))
+                    assertTrue("Expected first task",labels(a).contains("Задание 1 из 22"))
+                    val regex=Regex("\\b[A-G][0-9]\\b")
+                    val unexpected=labels(a).filter{regex.containsMatchIn(it)}
+                    assertTrue("Unexpected note labels on first screen: $unexpected",unexpected.isEmpty())
+                    // The WebView artwork is not a TextView, so check the actual SVG asset too.
+                    val data=a.assets.open("method001/content.json").bufferedReader().use{JSONObject(it.readText())}
+                    val file=data.getJSONArray("screens").getJSONObject(0).getString("visual")
+                    val svg=a.assets.open("method001/"+file).bufferedReader().use{it.readText()}
+                    val artworkText=Regex("<(?:text|title)\\b[^>]*>(.*?)</(?:text|title)>",RegexOption.DOT_MATCHES_ALL)
+                        .findAll(svg).map{it.groupValues[1]}.toList()
+                    assertTrue("SVG labels must be checked",artworkText.isNotEmpty())
+                    assertTrue("Unexpected note labels in artwork: $artworkText",artworkText.none{regex.containsMatchIn(it)})
+                }finally{
+                    val edit=prefs.edit()
+                    if(hadCursor)edit.putInt("cursor",previousCursor)else edit.remove("cursor")
+                    edit.commit()
+                }
             }
+            idle()
         }
     }
+
     @Test fun skippingMidiWithoutInputDoesNotClaimSuccess(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
                 val prefs=a.getSharedPreferences("method001_preview_0294",Context.MODE_PRIVATE)
-                prefs.edit().remove("state_001.03-T02").remove("first_001.03-T02").commit()
-                open(a,3)
-                assertEquals("method001Task",screen(a))
-                val skip=walk(root(a)).filterIsInstance<Button>().first{it.text.toString()=="Пропустить игру"}
-                skip.performClick()
-                assertEquals("not_checked",prefs.getString("state_001.03-T02",null))
-                assertEquals("not_checked",prefs.getString("first_001.03-T02",null))
-                assertTrue(walk(root(a)).filterIsInstance<TextView>().any{it.text.toString().contains("Игра не проверена")})
+                val state="state_001.03-T02"
+                val first="first_001.03-T02"
+                val beforeState=prefs.getString(state,null)
+                val beforeFirst=prefs.getString(first,null)
+                try{
+                    assertTrue(prefs.edit().remove(state).remove(first).commit())
+                    open(a,3)
+                    assertEquals("method001Task",screen(a))
+                    assertTrue("Skip action not handled",clickableLabel(a,"Пропустить игру").performClick())
+                    assertEquals("Current state","not_checked",prefs.getString(state,null))
+                    assertEquals("First attempt","not_checked",prefs.getString(first,null))
+                    assertTrue("Missing honest feedback: "+labels(a),labels(a).any{it.contains("Игра не проверена")})
+                }finally{
+                    val edit=prefs.edit()
+                    if(beforeState==null)edit.remove(state)else edit.putString(state,beforeState)
+                    if(beforeFirst==null)edit.remove(first)else edit.putString(first,beforeFirst)
+                    edit.commit()
+                }
             }
+            idle()
         }
     }
 }
