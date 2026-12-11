@@ -14,14 +14,15 @@
   "summary": {
     "existingReserves": 23,
     "existingLesson1": 5,
-    "newVariants": 20,
-    "total": 48,
+    "newVariants": 22,
+    "total": 50,
     "quizSets": 12,
     "sourceInventory": 102,
     "priorMatchCandidates": 3,
     "peerMatchCandidates": 11,
-    "checks": 193,
-    "evidenceGapProposals": 5
+    "checks": 219,
+    "evidenceGapProposals": 5,
+    "initialChecks": 193
   },
   "entries": [
     {
@@ -2147,7 +2148,7 @@
           {
             "id": "e",
             "component": "reattack",
-            "prompt": "Две одинаковые четвертные ноты подряд без дуги. Сколько нажатий?",
+            "prompt": "Две отдельно написанные одинаковые четвертные ноты подряд. Сколько нажатий?",
             "choices": [
               "Одно",
               "Два",
@@ -2584,15 +2585,15 @@
       "notes": [
         60,
         64,
-        60,
-        62
+        62,
+        64
       ],
       "payload": {
         "notes": [
           60,
           64,
-          60,
-          62
+          62,
+          64
         ],
         "octavePolicy": "whole_sequence_shift",
         "display": "russian_names_only",
@@ -2603,6 +2604,110 @@
         "exactCount": 4,
         "oneSharedOctaveShift": true
       },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-R03",
+      "task": "009.07-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        60,
+        64,
+        60
+      ],
+      "payload": {
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null,
+        "ppq": 480
+      },
+      "criteria": {
+        "allPitches": true,
+        "allAttacks": true,
+        "halfNoteHold": true,
+        "repeatedNoteSeparateAttack": true
+      },
+      "equivalenceNote": "Проверяет три атаки и одну половинную при том же диапазоне, но содержит повтор высоты вместо трёх различных высот; требует отдельной педагогической проверки равноценности.",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-R04",
+      "task": "009.07-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        62,
+        60,
+        60
+      ],
+      "payload": {
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null,
+        "ppq": 480
+      },
+      "criteria": {
+        "allPitches": true,
+        "allAttacks": true,
+        "halfNoteHold": true,
+        "repeatedNoteSeparateAttack": true
+      },
+      "equivalenceNote": "Проверяет три атаки и одну половинную при том же диапазоне, но содержит повтор высоты вместо трёх различных высот; требует отдельной педагогической проверки равноценности.",
       "assessmentEnabled": false
     }
   ],
@@ -4052,8 +4157,7 @@
       "priorSourceMatches": [],
       "peerMatches": [
         "008.06-R02",
-        "010.06-R02",
-        "001.11-G"
+        "010.06-R02"
       ],
       "decision": "candidate_no_match_in_checked_scope"
     },
@@ -4078,11 +4182,25 @@
       "id": "001.11-G",
       "comparison": "pitch",
       "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "009.07-R03",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
       "peerMatches": [
         "008.06-R02",
         "010.06-R02",
         "010.06-R09"
       ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "009.07-R04",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
       "decision": "candidate_no_match_in_checked_scope"
     }
   ],
@@ -4129,7 +4247,8 @@
     "Source inventory covers explicit monophonic note sequences, notes/secondSeries, score refs and bank attacks in World 1. No exhaustive extraction of all prose, nested fields, previous app versions, audio or historical user exposure.",
     "Contiguous comparisons ignore rhythm conservatively; echo compares interval contour across transposition. Prior matches are risk signals, not proof of viewing.",
     "New variants author-reviewed structurally, equivalence and physical/audio performance not established.",
-    "Five evidence gaps get candidate extensions, original evidence map unchanged, no credit."
+    "Five evidence gaps get candidate extensions, original evidence map unchanged, no credit.",
+    "009.07-R03/R04 are duration candidates with repeated pitches, not proven equivalent to a three-distinct-pitch task. 001.11-G changed to exactly one four-semitone jump before release."
   ],
   "assessmentEnabled": false
 }
