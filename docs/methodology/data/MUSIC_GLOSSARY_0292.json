@@ -1,0 +1,5583 @@
+{
+  "version": "0.29.2",
+  "status": "candidate_glossary_for_new_course_not_runtime",
+  "sources": {
+    "legacyPath": "overlays/v137/MusicTerms.kt",
+    "legacyBlob": "67acdc7995063e1db2f70b1e1f046182c2d89cf1",
+    "routeBlob": "5290e10d1a1383bb279501e00026e023b564e36c",
+    "curriculumBlob": "c0b09373721e92616565ab3964edf52a94355b38"
+  },
+  "summary": {
+    "legacy": 263,
+    "new": 40,
+    "total": 303,
+    "correctedDefinitions": 37,
+    "courseMapped": 246,
+    "referenceOnly": 57,
+    "autoAliases": 448,
+    "contextAliases": 305,
+    "literalCollisionsDemoted": 4
+  },
+  "terms": [
+    {
+      "id": "G001",
+      "title": "Звук",
+      "aliases": [
+        "звук*"
+      ],
+      "definition": "То, что мы слышим. Когда нажимаешь клавишу, инструмент издаёт звук.",
+      "introducedAt": "001.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "звук*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G002",
+      "title": "Высота звука",
+      "aliases": [
+        "высот* звук*",
+        "высот* нот*",
+        "высота",
+        "высоты",
+        "высоте",
+        "высоту",
+        "высотой",
+        "высот"
+      ],
+      "definition": "То, насколько низким или высоким кажется звук. Например, гул мотора обычно ниже писка птицы.",
+      "introducedAt": "001.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "высот* звук*",
+        "высот* нот*"
+      ],
+      "explicitAliases": [
+        "высота",
+        "высоты",
+        "высоте",
+        "высоту",
+        "высотой",
+        "высот"
+      ]
+    },
+    {
+      "id": "G003",
+      "title": "Громкость",
+      "aliases": [
+        "громкост*"
+      ],
+      "definition": "То, насколько тихо или громко мы слышим звук. Это не то же самое, что его высота.",
+      "introducedAt": "001.05",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "громкост*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G004",
+      "title": "Тембр",
+      "aliases": [
+        "тембр*"
+      ],
+      "definition": "Окраска звука. Одна и та же нота на рояле и скрипке звучит по-разному.",
+      "introducedAt": "021.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тембр*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G005",
+      "title": "Длительность",
+      "aliases": [
+        "длительност*"
+      ],
+      "definition": "Время, отведённое звуку или тишине в музыке. На клавишном инструменте его удобно учиться отсчитывать по нажатию и отпусканию клавиши.",
+      "introducedAt": "009.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "длительност*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G006",
+      "title": "Нота",
+      "aliases": [
+        "нота",
+        "ноты",
+        "ноте",
+        "ноту",
+        "нотой",
+        "нот",
+        "нотам",
+        "нотами",
+        "нотах"
+      ],
+      "definition": "Имя музыкального звука или знак, которым его записывают. В нотной записи место знака помогает узнать высоту, а его вид — сколько времени отведено звуку.",
+      "introducedAt": "001.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "нота",
+        "ноты",
+        "ноте",
+        "ноту",
+        "нотой",
+        "нот",
+        "нотам",
+        "нотами",
+        "нотах"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G007",
+      "title": "Клавиша",
+      "aliases": [
+        "клавиш*"
+      ],
+      "definition": "Белая или чёрная кнопка музыкального инструмента, на которую нажимают пальцем.",
+      "introducedAt": "001.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "клавиш*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G008",
+      "title": "Клавиатура",
+      "aliases": [
+        "клавиатур*"
+      ],
+      "definition": "Все клавиши инструмента, расположенные в определённом порядке.",
+      "introducedAt": "001.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "клавиатур*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G009",
+      "title": "Синтезатор",
+      "aliases": [
+        "синтезатор*"
+      ],
+      "definition": "Электронный инструмент с клавишами, который может звучать как разные инструменты.",
+      "introducedAt": "001.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "синтезатор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G010",
+      "title": "Фортепиано",
+      "aliases": [
+        "фортепиано",
+        "пианино",
+        "роял*"
+      ],
+      "definition": "Клавишный инструмент. У обычного пианино и рояля звук создают струны, по которым ударяют молоточки.",
+      "introducedAt": "001.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "фортепиано",
+        "пианино",
+        "роял*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G011",
+      "title": "Регистр",
+      "aliases": [
+        "регистр*"
+      ],
+      "definition": "Область низких, средних или высоких звуков.",
+      "introducedAt": "004.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "регистр*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G012",
+      "title": "Диапазон",
+      "aliases": [
+        "диапазон*"
+      ],
+      "definition": "Расстояние от самого низкого до самого высокого звука, который можно сыграть.",
+      "introducedAt": "004.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "диапазон*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G013",
+      "title": "Октава",
+      "aliases": [
+        "октав*"
+      ],
+      "definition": "Расстояние от одной ноты до ближайшей следующей с тем же именем. На клавиатуре между двумя соседними До 12 шагов от клавиши к клавише.",
+      "introducedAt": "004.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "октав*"
+      ],
+      "explicitAliases": [],
+      "example": "Найди До, затем ближайшую До справа."
+    },
+    {
+      "id": "G014",
+      "title": "Первая октава",
+      "aliases": [
+        "перв* октав*"
+      ],
+      "definition": "Участок клавиатуры от До первой октавы до Си первой октавы. До этого участка обычно находится недалеко от середины инструмента.",
+      "introducedAt": "004.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "перв* октав*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G015",
+      "title": "Малая октава",
+      "aliases": [
+        "мал* октав*"
+      ],
+      "definition": "Участок из семи белых клавиш с чёрными между ними, прямо слева от первой октавы.",
+      "introducedAt": "004.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мал* октав*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G016",
+      "title": "Буквенные обозначения",
+      "aliases": [
+        "буквенн* обозначен*",
+        "латинск* обозначен*"
+      ],
+      "definition": "Другой способ писать имена нот: вместо русского имени используют латинскую букву. Например, До пишут C. Остальные буквы изучаем постепенно.",
+      "introducedAt": "003.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "буквенн* обозначен*",
+        "латинск* обозначен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G017",
+      "title": "До",
+      "aliases": [
+        "нота до",
+        "ноту до",
+        "ноты до"
+      ],
+      "definition": "Белая клавиша сразу слева от группы из двух чёрных клавиш.",
+      "introducedAt": "001.07",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота до",
+        "ноту до",
+        "ноты до"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G018",
+      "title": "Ре",
+      "aliases": [
+        "нота ре",
+        "ноту ре",
+        "ноты ре",
+        "ре"
+      ],
+      "definition": "Белая клавиша между двумя чёрными клавишами одной группы.",
+      "introducedAt": "001.08",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота ре",
+        "ноту ре",
+        "ноты ре"
+      ],
+      "explicitAliases": [
+        "ре"
+      ]
+    },
+    {
+      "id": "G019",
+      "title": "Ми",
+      "aliases": [
+        "нота ми",
+        "ноту ми",
+        "ноты ми",
+        "ми"
+      ],
+      "definition": "Белая клавиша сразу справа от группы из двух чёрных клавиш.",
+      "introducedAt": "001.08",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота ми",
+        "ноту ми",
+        "ноты ми"
+      ],
+      "explicitAliases": [
+        "ми"
+      ]
+    },
+    {
+      "id": "G020",
+      "title": "Фа",
+      "aliases": [
+        "нота фа",
+        "ноту фа",
+        "ноты фа",
+        "фа"
+      ],
+      "definition": "Белая клавиша сразу слева от группы из трёх чёрных клавиш.",
+      "introducedAt": "002.02",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота фа",
+        "ноту фа",
+        "ноты фа"
+      ],
+      "explicitAliases": [
+        "фа"
+      ]
+    },
+    {
+      "id": "G021",
+      "title": "Соль",
+      "aliases": [
+        "нота соль",
+        "ноту соль",
+        "ноты соль",
+        "соль"
+      ],
+      "definition": "Белая клавиша между первой и второй чёрными клавишами группы из трёх.",
+      "introducedAt": "002.02",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота соль",
+        "ноту соль",
+        "ноты соль"
+      ],
+      "explicitAliases": [
+        "соль"
+      ]
+    },
+    {
+      "id": "G022",
+      "title": "Ля",
+      "aliases": [
+        "нота ля",
+        "ноту ля",
+        "ноты ля",
+        "ля"
+      ],
+      "definition": "Белая клавиша между второй и третьей чёрными клавишами группы из трёх.",
+      "introducedAt": "002.02",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота ля",
+        "ноту ля",
+        "ноты ля"
+      ],
+      "explicitAliases": [
+        "ля"
+      ]
+    },
+    {
+      "id": "G023",
+      "title": "Си",
+      "aliases": [
+        "нота си",
+        "ноту си",
+        "ноты си",
+        "си"
+      ],
+      "definition": "Белая клавиша сразу справа от группы из трёх чёрных клавиш.",
+      "introducedAt": "002.02",
+      "scope": "course_candidate",
+      "matchPolicy": "capitalized_note_or_explicit",
+      "autoAliases": [
+        "нота си",
+        "ноту си",
+        "ноты си"
+      ],
+      "explicitAliases": [
+        "си"
+      ]
+    },
+    {
+      "id": "G024",
+      "title": "Нотный стан",
+      "aliases": [
+        "нотн* стан*",
+        "нотоносец",
+        "нотоносц*"
+      ],
+      "definition": "Пять горизонтальных линий, на которых записывают ноты. Линии считают снизу вверх.",
+      "introducedAt": "007.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "нотн* стан*",
+        "нотоносец",
+        "нотоносц*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G025",
+      "title": "Добавочная линейка",
+      "aliases": [
+        "добавочн* линейк*",
+        "добавочн* лини*"
+      ],
+      "definition": "Короткая линия над или под нотным станом, на которой можно записать ноту за его пределами.",
+      "introducedAt": "007.04",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "добавочн* линейк*",
+        "добавочн* лини*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G026",
+      "title": "Междулинейное пространство",
+      "aliases": [
+        "междулинейн* пространств*",
+        "междулини*"
+      ],
+      "definition": "Промежуток между двумя соседними линиями нотного стана. Там тоже записывают ноты.",
+      "introducedAt": "007.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "междулинейн* пространств*",
+        "междулини*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G027",
+      "title": "Нотный ключ",
+      "aliases": [
+        "нотн* ключ*",
+        "музыкальн* ключ*",
+        "ключ",
+        "ключа",
+        "ключе",
+        "ключом",
+        "ключи",
+        "ключей",
+        "ключами"
+      ],
+      "definition": "Знак в начале пяти линий, который показывает, какая высота соответствует каждому месту на этих линиях и между ними.",
+      "introducedAt": "008.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "нотн* ключ*",
+        "музыкальн* ключ*"
+      ],
+      "explicitAliases": [
+        "ключ",
+        "ключа",
+        "ключе",
+        "ключом",
+        "ключи",
+        "ключей",
+        "ключами"
+      ]
+    },
+    {
+      "id": "G028",
+      "title": "Скрипичный ключ",
+      "aliases": [
+        "скрипичн* ключ*",
+        "ключ соль"
+      ],
+      "definition": "Знак, показывающий, что на второй линии снизу находится Соль первой октавы.",
+      "introducedAt": "008.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "скрипичн* ключ*",
+        "ключ соль"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G029",
+      "title": "Басовый ключ",
+      "aliases": [
+        "басов* ключ*",
+        "ключ фа"
+      ],
+      "definition": "Знак, показывающий, что на четвёртой линии снизу находится Фа малой октавы.",
+      "introducedAt": "032A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "басов* ключ*",
+        "ключ фа"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G030",
+      "title": "Партитура",
+      "aliases": [
+        "партитур*"
+      ],
+      "definition": "Запись музыки, в которой видны звуки и время всех записанных партий. Например, две строки для правой и левой рук.",
+      "introducedAt": "033.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "партитур*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G031",
+      "title": "Нотная запись",
+      "aliases": [
+        "нотн* запис*",
+        "нотаци*"
+      ],
+      "definition": "Способ записывать музыку с помощью нот и других знаков.",
+      "introducedAt": "007.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "нотн* запис*",
+        "нотаци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G032",
+      "title": "Нотная головка",
+      "aliases": [
+        "нотн* головк*",
+        "головк* нот*"
+      ],
+      "definition": "Круглая или овальная часть ноты. По её месту на стане узнают высоту звука.",
+      "introducedAt": "007.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "нотн* головк*",
+        "головк* нот*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G033",
+      "title": "Штиль",
+      "aliases": [
+        "штил*"
+      ],
+      "definition": "Вертикальная палочка у ноты. Она помогает различать длительности.",
+      "introducedAt": "009.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "штил*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G034",
+      "title": "Флажок",
+      "aliases": [
+        "флажок",
+        "флажк*"
+      ],
+      "definition": "Короткий хвостик на штиле восьмой или более короткой ноты.",
+      "introducedAt": "016.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "флажок",
+        "флажк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G035",
+      "title": "Ребро",
+      "aliases": [
+        "ребро",
+        "рёбра",
+        "ребер",
+        "ребрами",
+        "ребр*"
+      ],
+      "definition": "Линия, соединяющая палочки коротких нот вместо отдельных хвостиков. Каждая нота всё равно играется отдельно.",
+      "introducedAt": "016.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "ребро",
+        "рёбра",
+        "ребер",
+        "ребрами",
+        "ребр*"
+      ]
+    },
+    {
+      "id": "G036",
+      "title": "Целая нота",
+      "aliases": [
+        "цел* нот*"
+      ],
+      "definition": "Нота, равная четырём четвертям. В размере 4/4 она занимает четыре доли.",
+      "introducedAt": "009.04",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "цел* нот*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G037",
+      "title": "Половинная нота",
+      "aliases": [
+        "половинн* нот*",
+        "половинн* длительност*",
+        "половинная",
+        "половинной",
+        "половинную",
+        "половинные",
+        "половинных"
+      ],
+      "definition": "Нота, которая длится вдвое дольше четвертной. В размере 4/4 занимает две доли.",
+      "introducedAt": "009.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "половинн* нот*",
+        "половинн* длительност*",
+        "половинная",
+        "половинной",
+        "половинную",
+        "половинные",
+        "половинных"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G038",
+      "title": "Четвертная нота",
+      "aliases": [
+        "четвертн* нот*",
+        "четвертн* длительност*",
+        "четвертн* дол*",
+        "четвертная",
+        "четвертной",
+        "четвертную",
+        "четвертные",
+        "четвертных"
+      ],
+      "definition": "Нота, равная одной четвёртой целой ноты. В размере 4/4 занимает одну долю.",
+      "introducedAt": "009.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "четвертн* нот*",
+        "четвертн* длительност*",
+        "четвертн* дол*",
+        "четвертная",
+        "четвертной",
+        "четвертную",
+        "четвертные",
+        "четвертных"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G039",
+      "title": "Восьмая нота",
+      "aliases": [
+        "восьм* нот*",
+        "восьм* длительност*",
+        "восьмая",
+        "восьмой",
+        "восьмую",
+        "восьмые",
+        "восьмых"
+      ],
+      "definition": "Нота в два раза короче четвертной. Две восьмые равны одной четверти.",
+      "introducedAt": "016.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "восьм* нот*",
+        "восьм* длительност*",
+        "восьмая",
+        "восьмой",
+        "восьмую",
+        "восьмые",
+        "восьмых"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G040",
+      "title": "Шестнадцатая нота",
+      "aliases": [
+        "шестнадцат* нот*",
+        "шестнадцат* длительност*",
+        "шестнадцатая",
+        "шестнадцатой",
+        "шестнадцатую",
+        "шестнадцатые",
+        "шестнадцатых"
+      ],
+      "definition": "Нота в четыре раза короче четвертной. Четыре шестнадцатые равны одной четверти.",
+      "introducedAt": "077A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "шестнадцат* нот*",
+        "шестнадцат* длительност*",
+        "шестнадцатая",
+        "шестнадцатой",
+        "шестнадцатую",
+        "шестнадцатые",
+        "шестнадцатых"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G041",
+      "title": "Тридцать вторая нота",
+      "aliases": [
+        "тридцать втор* нот*",
+        "тридцать вторые"
+      ],
+      "definition": "Нота в восемь раз короче четвертной. Две такие ноты равны одной шестнадцатой.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "тридцать втор* нот*",
+        "тридцать вторые"
+      ]
+    },
+    {
+      "id": "G042",
+      "title": "Четверть",
+      "aliases": [
+        "четверть",
+        "четверти",
+        "четвертей",
+        "четвертями",
+        "четвертях"
+      ],
+      "definition": "Сокращённое название четвертной ноты. В размере 4/4 это одна доля.",
+      "introducedAt": "009.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "четверть",
+        "четверти",
+        "четвертей",
+        "четвертями",
+        "четвертях"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G043",
+      "title": "Пауза",
+      "aliases": [
+        "пауз*"
+      ],
+      "definition": "Знак, который отводит время тишине в записанной музыкальной партии. В упражнении не держи прежнюю клавишу и не нажимай новую до конца паузы; звук инструмента иногда затихает не сразу.",
+      "introducedAt": "013.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пауз*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G044",
+      "title": "Целая пауза",
+      "aliases": [
+        "цел* пауз*"
+      ],
+      "definition": "Знак, который может обозначать время целой ноты или молчание всей партии в полном такте, даже если его размер отличается от 4/4.",
+      "introducedAt": "013.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "цел* пауз*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G045",
+      "title": "Половинная пауза",
+      "aliases": [
+        "половинн* пауз*"
+      ],
+      "definition": "Молчание длительностью в половинную ноту.",
+      "introducedAt": "013.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "половинн* пауз*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G046",
+      "title": "Четвертная пауза",
+      "aliases": [
+        "четвертн* пауз*"
+      ],
+      "definition": "Молчание длительностью в четвертную ноту.",
+      "introducedAt": "013.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "четвертн* пауз*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G047",
+      "title": "Восьмая пауза",
+      "aliases": [
+        "восьм* пауз*"
+      ],
+      "definition": "Молчание длительностью в восьмую ноту.",
+      "introducedAt": "017.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "восьм* пауз*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G048",
+      "title": "Точка у ноты",
+      "aliases": [
+        "точк* у нот*",
+        "длительност* с точк*",
+        "нот* с точк*"
+      ],
+      "definition": "Точка справа от нотной головки добавляет половину её длительности. Например, половинная с точкой занимает три четверти. Точка над или под нотой может иметь другой смысл.",
+      "introducedAt": "018A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "точк* у нот*",
+        "длительност* с точк*"
+      ],
+      "explicitAliases": [
+        "нот* с точк*"
+      ]
+    },
+    {
+      "id": "G049",
+      "title": "Соединительная лига",
+      "aliases": [
+        "соединительн* лиг*",
+        "лиг* продлен*",
+        "лиг* удержан*",
+        "связанн* нот*",
+        "tie"
+      ],
+      "definition": "Дуга между нотами одинаковой высоты. Нажми клавишу один раз и держи столько, сколько длятся обе ноты вместе.",
+      "introducedAt": "019A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "соединительн* лиг*",
+        "лиг* продлен*",
+        "лиг* удержан*",
+        "связанн* нот*"
+      ],
+      "explicitAliases": [
+        "tie"
+      ],
+      "example": "Две связанные четверти одной высоты: одно нажатие на две доли."
+    },
+    {
+      "id": "G050",
+      "title": "Фразировочная лига",
+      "aliases": [
+        "фразировочн* лиг*",
+        "лиг* фразировк*",
+        "slur"
+      ],
+      "definition": "Дуга над или под группой нот, помогающая показать связное исполнение или границы музыкальной мысли. Это не соединительная лига длительностей.",
+      "introducedAt": "066.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "фразировочн* лиг*",
+        "лиг* фразировк*"
+      ],
+      "explicitAliases": [
+        "slur"
+      ]
+    },
+    {
+      "id": "G051",
+      "title": "Лига",
+      "aliases": [
+        "лига",
+        "лиги",
+        "лигу",
+        "лиге",
+        "лиг",
+        "лигой",
+        "лигами"
+      ],
+      "definition": "Дуга у нескольких записанных нот. Между соседними нотами одинаковой высоты она может означать одно длинное удержание; дуга над группой нот может показывать связность. Смысл зависит от записи.",
+      "introducedAt": "019A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "лига",
+        "лиги",
+        "лигу",
+        "лиге",
+        "лиг",
+        "лигой",
+        "лигами"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G052",
+      "title": "Пульс",
+      "aliases": [
+        "пульс*"
+      ],
+      "definition": "Ровные удары времени в музыке, словно шаги при ходьбе.",
+      "introducedAt": "006.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пульс*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G053",
+      "title": "Доля",
+      "aliases": [
+        "доля",
+        "доли",
+        "доле",
+        "долю",
+        "долей",
+        "долям",
+        "долями",
+        "долях"
+      ],
+      "definition": "Один равномерный шаг музыкального счёта. В разных размерах этому шагу могут соответствовать разные записанные длительности.",
+      "introducedAt": "006.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "доля",
+        "доли",
+        "доле",
+        "долю",
+        "долей",
+        "долям",
+        "долями",
+        "долях"
+      ],
+      "example": "Под метроном считай раз, два, три, четыре."
+    },
+    {
+      "id": "G054",
+      "title": "Сильная доля",
+      "aliases": [
+        "сильн* дол*"
+      ],
+      "definition": "Доля, которая ощущается более важной. Обычно первая доля такта сильная.",
+      "introducedAt": "012.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "сильн* дол*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G055",
+      "title": "Слабая доля",
+      "aliases": [
+        "слаб* дол*"
+      ],
+      "definition": "Доля, которая ощущается менее выделенной, чем сильная.",
+      "introducedAt": "012.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "слаб* дол*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G056",
+      "title": "Акцент",
+      "aliases": [
+        "акцент*"
+      ],
+      "definition": "Особое выделение звука или доли. Оно может достигаться громкостью, характером начала или другими средствами; не обязательно сильным ударом по клавише.",
+      "introducedAt": "065.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "акцент*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G057",
+      "title": "Ритм",
+      "aliases": [
+        "ритм*"
+      ],
+      "definition": "Чередование длинных и коротких звуков и пауз.",
+      "introducedAt": "006.04",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "ритм*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G058",
+      "title": "Темп",
+      "aliases": [
+        "темп",
+        "темпа",
+        "темпу",
+        "темпе",
+        "темпом",
+        "темпы",
+        "темпов",
+        "темпами"
+      ],
+      "definition": "Скорость музыкального пульса: насколько быстро или медленно мы считаем доли.",
+      "introducedAt": "006.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "темп",
+        "темпа",
+        "темпу",
+        "темпе",
+        "темпом",
+        "темпы",
+        "темпов",
+        "темпами"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G059",
+      "title": "BPM",
+      "aliases": [
+        "удар* в минут*",
+        "дол* в минут*",
+        "BPM"
+      ],
+      "definition": "Сколько выбранных ударов метронома приходится на минуту. 60 ударов в минуту — один в секунду. Всегда важно знать, какая длительность соответствует удару.",
+      "introducedAt": "006.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "удар* в минут*",
+        "дол* в минут*"
+      ],
+      "explicitAliases": [
+        "BPM"
+      ]
+    },
+    {
+      "id": "G060",
+      "title": "Метроном",
+      "aliases": [
+        "метроном*"
+      ],
+      "definition": "Устройство или программа, которая отбивает равномерные удары, помогая играть в одном темпе.",
+      "introducedAt": "006.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "метроном*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G061",
+      "title": "Метр",
+      "aliases": [
+        "музыкальн* метр*",
+        "метр",
+        "метра",
+        "метром",
+        "метре"
+      ],
+      "definition": "Порядок чередования сильных и слабых долей.",
+      "introducedAt": "012.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* метр*"
+      ],
+      "explicitAliases": [
+        "метр",
+        "метра",
+        "метром",
+        "метре"
+      ]
+    },
+    {
+      "id": "G062",
+      "title": "Размер",
+      "aliases": [
+        "музыкальн* размер*",
+        "размер такт*",
+        "размер 2/4",
+        "размер 3/4",
+        "размер 4/4",
+        "размер 6/8",
+        "размер",
+        "размера",
+        "размером",
+        "размере",
+        "2/4",
+        "3/4",
+        "4/4",
+        "6/8"
+      ],
+      "definition": "Две цифры в начале нотной записи. Верхняя говорит, сколько записанных единиц длительности в полном такте, нижняя показывает их вид. Например, 4/4 — четыре четверти; 6/8 — шесть восьмых, обычно собранных в две большие доли.",
+      "introducedAt": "010.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* размер*",
+        "размер такт*",
+        "размер 2/4",
+        "размер 3/4",
+        "размер 4/4"
+      ],
+      "explicitAliases": [
+        "размер",
+        "размера",
+        "размером",
+        "размере",
+        "2/4",
+        "3/4",
+        "4/4",
+        "6/8",
+        "размер 6/8"
+      ]
+    },
+    {
+      "id": "G063",
+      "title": "Такт",
+      "aliases": [
+        "такт",
+        "такта",
+        "такту",
+        "такте",
+        "тактом",
+        "такты",
+        "тактов",
+        "тактам",
+        "тактами",
+        "тактах"
+      ],
+      "definition": "Участок музыки между двумя тактовыми чертами, внутри которого доли считают заново.",
+      "introducedAt": "010.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "такт",
+        "такта",
+        "такту",
+        "такте",
+        "тактом",
+        "такты",
+        "тактов",
+        "тактам",
+        "тактами",
+        "тактах"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G064",
+      "title": "Тактовая черта",
+      "aliases": [
+        "тактов* черт*",
+        "тактов* лини*"
+      ],
+      "definition": "Вертикальная линия на нотном стане, разделяющая соседние такты.",
+      "introducedAt": "010.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тактов* черт*",
+        "тактов* лини*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G065",
+      "title": "Затакт",
+      "aliases": [
+        "затакт*"
+      ],
+      "definition": "Неполный такт в начале музыки, когда мелодия начинается до первой сильной доли.",
+      "introducedAt": "019C.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "затакт*"
+      ],
+      "explicitAliases": [],
+      "example": "В 3/4 одна четверть затакта начинается на три после двух подготовительных щелчков."
+    },
+    {
+      "id": "G066",
+      "title": "Подразделение доли",
+      "aliases": [
+        "подразделен* дол*",
+        "делен* дол*"
+      ],
+      "definition": "Разделение одной доли на несколько равных коротких частей.",
+      "introducedAt": "016.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "подразделен* дол*",
+        "делен* дол*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G067",
+      "title": "Синкопа",
+      "aliases": [
+        "синкоп*"
+      ],
+      "definition": "Ритмическое смещение обычной опоры: звук подчёркивает слабое место счёта или тянется через более сильное. Не каждое начало между ударами является синкопой.",
+      "introducedAt": "078A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "синкоп*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G068",
+      "title": "Пунктирный ритм",
+      "aliases": [
+        "пунктирн* ритм*",
+        "пунктирн*"
+      ],
+      "definition": "Чередование более длинных и коротких нот, часто с точкой у длинной ноты.",
+      "introducedAt": "018B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пунктирн* ритм*"
+      ],
+      "explicitAliases": [
+        "пунктирн*"
+      ]
+    },
+    {
+      "id": "G069",
+      "title": "Триоль",
+      "aliases": [
+        "триол*"
+      ],
+      "definition": "Три равные ноты, которые нужно уместить во время, обычно отведённое двум таким нотам.",
+      "introducedAt": "079A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "триол*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G070",
+      "title": "Свинг",
+      "aliases": [
+        "свинг*",
+        "swing"
+      ],
+      "definition": "Манера играть пары коротких нот не строго поровну: первая звучит немного дольше второй.",
+      "introducedAt": "105B.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "свинг*"
+      ],
+      "explicitAliases": [
+        "swing"
+      ]
+    },
+    {
+      "id": "G071",
+      "title": "Счёт",
+      "aliases": [
+        "счёт дол*",
+        "счет дол*",
+        "счёт в слух",
+        "счет вслух",
+        "счет",
+        "счета",
+        "счетом",
+        "счете"
+      ],
+      "definition": "Равномерное произнесение или мысленное отсчитывание долей, чтобы не потерять место в музыке.",
+      "introducedAt": "006.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "счёт в слух",
+        "счет вслух"
+      ],
+      "explicitAliases": [
+        "счет",
+        "счета",
+        "счетом",
+        "счете",
+        "счёт дол*",
+        "счет дол*"
+      ]
+    },
+    {
+      "id": "G072",
+      "title": "Мелодия",
+      "aliases": [
+        "мелоди*"
+      ],
+      "definition": "Последовательность звуков, которую можно напеть.",
+      "introducedAt": "001.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мелоди*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G073",
+      "title": "Мотив",
+      "aliases": [
+        "мотив*"
+      ],
+      "definition": "Короткий узнаваемый кусочек музыки, который можно повторить или изменить.",
+      "introducedAt": "082.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мотив*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G074",
+      "title": "Фраза",
+      "aliases": [
+        "музыкальн* фраз*",
+        "фраза",
+        "фразы",
+        "фразу",
+        "фраз",
+        "фразой",
+        "фразами"
+      ],
+      "definition": "Небольшая законченная музыкальная мысль, похожая на предложение в разговоре.",
+      "introducedAt": "066.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* фраз*"
+      ],
+      "explicitAliases": [
+        "фраза",
+        "фразы",
+        "фразу",
+        "фраз",
+        "фразой",
+        "фразами"
+      ]
+    },
+    {
+      "id": "G075",
+      "title": "Фразировка",
+      "aliases": [
+        "фразировк*"
+      ],
+      "definition": "То, как музыкант объединяет звуки в музыкальные мысли, делает акценты и естественные остановки.",
+      "introducedAt": "066.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "фразировк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G076",
+      "title": "Контур мелодии",
+      "aliases": [
+        "контур* мелоди*",
+        "мелодическ* контур*",
+        "восходящ* контур*",
+        "нисходящ* контур*"
+      ],
+      "definition": "Общее направление мелодии: звуки идут вверх, вниз или остаются на одной высоте.",
+      "introducedAt": "081.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "контур* мелоди*",
+        "мелодическ* контур*",
+        "восходящ* контур*",
+        "нисходящ* контур*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G077",
+      "title": "Восходящее движение",
+      "aliases": [
+        "восходящ* движен*",
+        "восходящ* мелоди*"
+      ],
+      "definition": "Последовательность звуков от более низкого к более высокому.",
+      "introducedAt": "081.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "восходящ* движен*",
+        "восходящ* мелоди*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G078",
+      "title": "Нисходящее движение",
+      "aliases": [
+        "нисходящ* движен*",
+        "нисходящ* мелоди*"
+      ],
+      "definition": "Последовательность звуков от более высокого к более низкому.",
+      "introducedAt": "081.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "нисходящ* движен*",
+        "нисходящ* мелоди*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G079",
+      "title": "Партия",
+      "aliases": [
+        "партия",
+        "партии",
+        "партию",
+        "партий",
+        "партией",
+        "партиями",
+        "партиях"
+      ],
+      "definition": "Часть музыки для одного исполнителя, голоса или руки.",
+      "introducedAt": "023.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "партия",
+        "партии",
+        "партию",
+        "партий",
+        "партией",
+        "партиями",
+        "партиях"
+      ]
+    },
+    {
+      "id": "G080",
+      "title": "Голос",
+      "aliases": [
+        "голос",
+        "голоса",
+        "голосу",
+        "голосом",
+        "голосов",
+        "голосами"
+      ],
+      "definition": "Самостоятельная линия звуков внутри произведения. Несколько голосов могут звучать вместе.",
+      "introducedAt": "061B.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "голос",
+        "голоса",
+        "голосу",
+        "голосом",
+        "голосов",
+        "голосами"
+      ]
+    },
+    {
+      "id": "G081",
+      "title": "Полифония",
+      "aliases": [
+        "полифони*"
+      ],
+      "definition": "Музыка, в которой одновременно звучат несколько самостоятельных мелодий.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "полифони*"
+      ]
+    },
+    {
+      "id": "G082",
+      "title": "Аккомпанемент",
+      "aliases": [
+        "аккомпанемент*",
+        "сопровожден*"
+      ],
+      "definition": "Музыкальное сопровождение основной мелодии.",
+      "introducedAt": "023.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аккомпанемент*",
+        "сопровожден*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G083",
+      "title": "Бас",
+      "aliases": [
+        "бас",
+        "баса",
+        "басу",
+        "басом",
+        "басе",
+        "басы",
+        "басов",
+        "басами"
+      ],
+      "definition": "Низкий звук или низкая партия, которая часто поддерживает мелодию и аккорды.",
+      "introducedAt": "023.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "бас",
+        "баса",
+        "басу",
+        "басом",
+        "басе",
+        "басы",
+        "басов",
+        "басами"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G084",
+      "title": "Остинато",
+      "aliases": [
+        "остинато"
+      ],
+      "definition": "Короткий ритм или рисунок из нот, который повторяется много раз.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "остинато"
+      ]
+    },
+    {
+      "id": "G085",
+      "title": "Фактура",
+      "aliases": [
+        "фактур*"
+      ],
+      "definition": "Как устроено звучание музыки: например, одна мелодия или мелодия с аккордами и басом.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "фактур*"
+      ]
+    },
+    {
+      "id": "G086",
+      "title": "Аппликатура",
+      "aliases": [
+        "аппликатур*"
+      ],
+      "definition": "Подсказка, каким пальцем нажимать каждую клавишу. Пальцы обычно обозначают цифрами от 1 до 5.",
+      "introducedAt": "001.09",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аппликатур*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G087",
+      "title": "Позиция руки",
+      "aliases": [
+        "позици* рук*",
+        "пятипальцев* позици*"
+      ],
+      "definition": "Положение кисти и пальцев над определённой группой клавиш.",
+      "introducedAt": "001.09",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "позици* рук*",
+        "пятипальцев* позици*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G088",
+      "title": "Подкладывание пальца",
+      "aliases": [
+        "подкладыван* пальц*",
+        "подклад* больш* пальц*"
+      ],
+      "definition": "Движение, когда большой палец мягко проходит под другими пальцами, чтобы рука могла продолжить играть дальше.",
+      "introducedAt": "072A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "подкладыван* пальц*",
+        "подклад* больш* пальц*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G089",
+      "title": "Перекладывание пальца",
+      "aliases": [
+        "перекладыван* пальц*"
+      ],
+      "definition": "Движение, когда другой палец проходит над большим пальцем при переходе к следующим клавишам.",
+      "introducedAt": "072B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "перекладыван* пальц*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G090",
+      "title": "Легато",
+      "aliases": [
+        "легато",
+        "legato"
+      ],
+      "definition": "Играть плавно и связно, чтобы между соседними звуками не было заметного разрыва.",
+      "introducedAt": "063.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "легато"
+      ],
+      "explicitAliases": [
+        "legato"
+      ]
+    },
+    {
+      "id": "G091",
+      "title": "Стаккато",
+      "aliases": [
+        "стаккато",
+        "staccato"
+      ],
+      "definition": "Играть коротко и отделять звуки друг от друга.",
+      "introducedAt": "064.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "стаккато"
+      ],
+      "explicitAliases": [
+        "staccato"
+      ]
+    },
+    {
+      "id": "G092",
+      "title": "Нон легато",
+      "aliases": [
+        "нон легато",
+        "non legato",
+        "non-legato"
+      ],
+      "definition": "Играть звуки немного раздельно, но не так коротко, как при стаккато.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "нон легато",
+        "non legato",
+        "non-legato"
+      ]
+    },
+    {
+      "id": "G093",
+      "title": "Артикуляция",
+      "aliases": [
+        "артикуляци*",
+        "штрих*"
+      ],
+      "definition": "Способ начать, закончить и соединить звуки: например, плавно или отрывисто.",
+      "introducedAt": "064.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "артикуляци*",
+        "штрих*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G094",
+      "title": "Полутон",
+      "aliases": [
+        "полутон*"
+      ],
+      "definition": "Один шаг от клавиши к ближайшей соседней клавише, белой или чёрной. Между Ми и Фа тоже один полутон.",
+      "introducedAt": "041A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "полутон*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G095",
+      "title": "Тон",
+      "aliases": [
+        "цел* тон*",
+        "тон",
+        "тона",
+        "тону",
+        "тоном",
+        "тоне",
+        "тонов"
+      ],
+      "definition": "В теории интервалов целый тон равен двум полутонам, то есть двум шагам между соседними клавишами.",
+      "introducedAt": "041B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "цел* тон*"
+      ],
+      "explicitAliases": [
+        "тон",
+        "тона",
+        "тону",
+        "тоном",
+        "тоне",
+        "тонов"
+      ],
+      "example": "От До до Ре: промежуточная клавиша До-диез."
+    },
+    {
+      "id": "G096",
+      "title": "Диез",
+      "aliases": [
+        "диез*",
+        "♯",
+        "sharp"
+      ],
+      "definition": "Знак, который повышает ноту на один полутон.",
+      "introducedAt": "042.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "диез*"
+      ],
+      "explicitAliases": [
+        "♯",
+        "sharp"
+      ]
+    },
+    {
+      "id": "G097",
+      "title": "Бемоль",
+      "aliases": [
+        "бемол*",
+        "♭",
+        "flat"
+      ],
+      "definition": "Знак, который понижает ноту на один полутон.",
+      "introducedAt": "043.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "бемол*"
+      ],
+      "explicitAliases": [
+        "♭",
+        "flat"
+      ]
+    },
+    {
+      "id": "G098",
+      "title": "Бекар",
+      "aliases": [
+        "бекар*",
+        "♮",
+        "natural"
+      ],
+      "definition": "Знак, отменяющий диез или бемоль для соответствующей ноты.",
+      "introducedAt": "044.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "бекар*"
+      ],
+      "explicitAliases": [
+        "♮",
+        "natural"
+      ]
+    },
+    {
+      "id": "G099",
+      "title": "Дубль-диез",
+      "aliases": [
+        "дубль-диез*",
+        "двойн* диез*"
+      ],
+      "definition": "Знак, повышающий ноту на два полутона.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "дубль-диез*",
+        "двойн* диез*"
+      ]
+    },
+    {
+      "id": "G100",
+      "title": "Дубль-бемоль",
+      "aliases": [
+        "дубль-бемол*",
+        "двойн* бемол*"
+      ],
+      "definition": "Знак, понижающий ноту на два полутона.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "дубль-бемол*",
+        "двойн* бемол*"
+      ]
+    },
+    {
+      "id": "G101",
+      "title": "Альтерация",
+      "aliases": [
+        "альтераци*",
+        "знак* альтераци*"
+      ],
+      "definition": "Изменение высоты ноты с помощью диеза, бемоля или бекара.",
+      "introducedAt": "044.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "альтераци*",
+        "знак* альтераци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G102",
+      "title": "Ключевые знаки",
+      "aliases": [
+        "ключев* знак*",
+        "знак* при ключ*"
+      ],
+      "definition": "Диезы или бемоли рядом с ключом, действующие на соответствующие ноты до изменения ключевых знаков.",
+      "introducedAt": "046.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "ключев* знак*",
+        "знак* при ключ*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G103",
+      "title": "Случайные знаки",
+      "aliases": [
+        "случайн* знак*",
+        "встречн* знак*"
+      ],
+      "definition": "Диезы, бемоли и бекары перед отдельными нотами, изменяющие их высоту по правилам нотной записи.",
+      "introducedAt": "044.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "случайн* знак*",
+        "встречн* знак*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G104",
+      "title": "Энгармонизм",
+      "aliases": [
+        "энгармони*"
+      ],
+      "definition": "Когда один и тот же звук на клавиатуре можно назвать по-разному, например До-диез и Ре-бемоль.",
+      "introducedAt": "043.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "энгармони*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G105",
+      "title": "Гамма",
+      "aliases": [
+        "гамма",
+        "гаммы",
+        "гамме",
+        "гамму",
+        "гамм",
+        "гаммой",
+        "гаммами",
+        "гаммах"
+      ],
+      "definition": "Ноты определённого лада, сыгранные по порядку вверх или вниз.",
+      "introducedAt": "045B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "гамма",
+        "гаммы",
+        "гамме",
+        "гамму",
+        "гамм",
+        "гаммой",
+        "гаммами",
+        "гаммах"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G106",
+      "title": "Лад",
+      "aliases": [
+        "лад",
+        "лада",
+        "ладу",
+        "ладе",
+        "ладом",
+        "лады",
+        "ладов",
+        "ладов*"
+      ],
+      "definition": "Порядок связей между звуками, благодаря которому одни звуки ощущаются устойчивыми, а другие стремятся к ним.",
+      "introducedAt": "045A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "лад",
+        "лада",
+        "ладу",
+        "ладе",
+        "ладом",
+        "лады",
+        "ладов",
+        "ладов*"
+      ]
+    },
+    {
+      "id": "G107",
+      "title": "Тональность",
+      "aliases": [
+        "тональност*"
+      ],
+      "definition": "Лад с определённой главной нотой. Например, До мажор и Ля минор.",
+      "introducedAt": "045A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тональност*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G108",
+      "title": "Тоника",
+      "aliases": [
+        "тоник*",
+        "I ступен*"
+      ],
+      "definition": "Главная и самая устойчивая нота лада, к которой музыка часто возвращается.",
+      "introducedAt": "045A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тоник*",
+        "I ступен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G109",
+      "title": "Ступень",
+      "aliases": [
+        "ступень",
+        "ступени",
+        "ступеней",
+        "ступеням",
+        "ступенями",
+        "ступенях"
+      ],
+      "definition": "Номер ноты в гамме, если считать от тоники.",
+      "introducedAt": "045B.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "ступень",
+        "ступени",
+        "ступеней",
+        "ступеням",
+        "ступенями",
+        "ступенях"
+      ]
+    },
+    {
+      "id": "G110",
+      "title": "Мажор",
+      "aliases": [
+        "мажор*",
+        "major"
+      ],
+      "definition": "Лад, в котором расстояние от первой до третьей ступени — четыре полутона. Часто звучит светло, но настроение зависит от всей музыки.",
+      "introducedAt": "045A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мажор*"
+      ],
+      "explicitAliases": [
+        "major"
+      ]
+    },
+    {
+      "id": "G111",
+      "title": "Минор",
+      "aliases": [
+        "минор*",
+        "minor"
+      ],
+      "definition": "Лад, в котором расстояние от первой до третьей ступени — три полутона. Часто звучит мягко или задумчиво, но не обязательно грустно.",
+      "introducedAt": "045A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "минор*"
+      ],
+      "explicitAliases": [
+        "minor"
+      ]
+    },
+    {
+      "id": "G112",
+      "title": "Натуральный минор",
+      "aliases": [
+        "натуральн* минор*"
+      ],
+      "definition": "Минорная гамма с обычным порядком тонов и полутонов, без дополнительных повышений ступеней.",
+      "introducedAt": "048.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "натуральн* минор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G113",
+      "title": "Гармонический минор",
+      "aliases": [
+        "гармоническ* минор*"
+      ],
+      "definition": "Минорная гамма, в которой седьмую ступень повышают на полутон.",
+      "introducedAt": "099A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "гармоническ* минор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G114",
+      "title": "Мелодический минор",
+      "aliases": [
+        "мелодическ* минор*"
+      ],
+      "definition": "В классическом обучении минорная гамма с повышенными шестой и седьмой ступенями вверх и обычными ступенями вниз.",
+      "introducedAt": "099B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мелодическ* минор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G115",
+      "title": "Параллельные тональности",
+      "aliases": [
+        "параллельн* тональност*",
+        "параллельн* мажор*",
+        "параллельн* минор*"
+      ],
+      "definition": "Мажор и минор с одинаковыми ключевыми знаками, но разными тониками, например До мажор и Ля минор.",
+      "introducedAt": "048.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "параллельн* тональност*",
+        "параллельн* мажор*",
+        "параллельн* минор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G116",
+      "title": "Одноимённые тональности",
+      "aliases": [
+        "одноименн* тональност*",
+        "одноименн* мажор*",
+        "одноименн* минор*"
+      ],
+      "definition": "Мажор и минор с одной главной нотой, например До мажор и До минор.",
+      "introducedAt": "048.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "одноименн* тональност*",
+        "одноименн* мажор*",
+        "одноименн* минор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G117",
+      "title": "Устойчивые ступени",
+      "aliases": [
+        "устойчив* ступен*",
+        "устойчив* звук*"
+      ],
+      "definition": "Звуки, на которых мелодия ощущается спокойно и законченно. В обычном мажоре и миноре это первая, третья и пятая ступени.",
+      "introducedAt": "056A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "устойчив* ступен*",
+        "устойчив* звук*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G118",
+      "title": "Неустойчивые ступени",
+      "aliases": [
+        "неустойчив* ступен*",
+        "неустойчив* звук*"
+      ],
+      "definition": "Звуки, после которых часто хочется услышать переход к устойчивому звуку.",
+      "introducedAt": "056A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "неустойчив* ступен*",
+        "неустойчив* звук*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G119",
+      "title": "Тяготение",
+      "aliases": [
+        "тяготен*"
+      ],
+      "definition": "Ощущение, что один звук хочет перейти в другой, более устойчивый.",
+      "introducedAt": "056A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тяготен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G120",
+      "title": "Разрешение",
+      "aliases": [
+        "разрешен* интервал*",
+        "разрешен* аккорд*",
+        "разрешен* неустойчив*",
+        "разрешение"
+      ],
+      "definition": "Переход напряжённого музыкального звука или аккорда к более устойчивому.",
+      "introducedAt": "056A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "разрешен* интервал*",
+        "разрешен* аккорд*",
+        "разрешен* неустойчив*"
+      ],
+      "explicitAliases": [
+        "разрешение"
+      ]
+    },
+    {
+      "id": "G121",
+      "title": "Интервал",
+      "aliases": [
+        "интервал*"
+      ],
+      "definition": "Расстояние по высоте между двумя звуками.",
+      "introducedAt": "038.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "интервал*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G122",
+      "title": "Унисон",
+      "aliases": [
+        "унисон*",
+        "прима",
+        "примы"
+      ],
+      "definition": "Одинаковая высота двух звуков. На обычной клавиатуре им соответствует одна физическая клавиша, даже если два голоса записаны отдельно.",
+      "introducedAt": "053.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "унисон*",
+        "прима",
+        "примы"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G123",
+      "title": "Секунда",
+      "aliases": [
+        "больш* секунд*",
+        "мал* секунд*",
+        "секунда",
+        "секунды",
+        "секунду",
+        "секундой"
+      ],
+      "definition": "Интервал между соседними названиями нот, например До и Ре. Малая секунда равна одному полутону, большая — двум.",
+      "introducedAt": "052A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "секунда",
+        "секунды",
+        "секунду",
+        "секундой",
+        "больш* секунд*",
+        "мал* секунд*"
+      ]
+    },
+    {
+      "id": "G124",
+      "title": "Терция",
+      "aliases": [
+        "терци*"
+      ],
+      "definition": "Интервал, охватывающий три названия нот, например До–Ми. Малая терция — три полутона, большая — четыре.",
+      "introducedAt": "052B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "терци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G125",
+      "title": "Кварта",
+      "aliases": [
+        "кварта",
+        "кварты",
+        "кварту",
+        "квартой",
+        "чист* кварт*"
+      ],
+      "definition": "Интервал, охватывающий четыре названия нот, например До–Фа. Чистая кварта равна пяти полутонам.",
+      "introducedAt": "053.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "кварта",
+        "кварты",
+        "кварту",
+        "квартой"
+      ],
+      "explicitAliases": [
+        "чист* кварт*"
+      ]
+    },
+    {
+      "id": "G126",
+      "title": "Квинта",
+      "aliases": [
+        "квинт*"
+      ],
+      "definition": "Интервал, охватывающий пять названий нот, например До–Соль. Чистая квинта равна семи полутонам.",
+      "introducedAt": "038.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "квинт*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G127",
+      "title": "Секста",
+      "aliases": [
+        "секст*"
+      ],
+      "definition": "Интервал, охватывающий шесть названий нот, например До–Ля.",
+      "introducedAt": "054A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "секст*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G128",
+      "title": "Септима",
+      "aliases": [
+        "септим*"
+      ],
+      "definition": "Интервал, охватывающий семь названий нот, например До–Си.",
+      "introducedAt": "054A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "септим*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G129",
+      "title": "Тритон",
+      "aliases": [
+        "тритон*"
+      ],
+      "definition": "Интервал из шести полутонов, например До–Фа-диез.",
+      "introducedAt": "054B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тритон*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G130",
+      "title": "Обращение интервала",
+      "aliases": [
+        "обращен* интервал*"
+      ],
+      "definition": "Перенос нижнего звука интервала на октаву вверх или верхнего вниз, чтобы звуки поменялись местами.",
+      "introducedAt": "054B.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "обращен* интервал*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G131",
+      "title": "Мелодический интервал",
+      "aliases": [
+        "мелодическ* интервал*"
+      ],
+      "definition": "Два звука интервала, сыгранные друг за другом.",
+      "introducedAt": "038.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мелодическ* интервал*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G132",
+      "title": "Гармонический интервал",
+      "aliases": [
+        "гармоническ* интервал*"
+      ],
+      "definition": "Два звука интервала, сыгранные одновременно.",
+      "introducedAt": "038.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "гармоническ* интервал*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G133",
+      "title": "Аккорд",
+      "aliases": [
+        "аккорд*",
+        "chord",
+        "chords"
+      ],
+      "definition": "Несколько звуков, которые образуют одну гармоническую группу. Их можно сыграть вместе или по очереди.",
+      "introducedAt": "055A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аккорд*"
+      ],
+      "explicitAliases": [
+        "chord",
+        "chords"
+      ]
+    },
+    {
+      "id": "G134",
+      "title": "Трезвучие",
+      "aliases": [
+        "трезвучи*"
+      ],
+      "definition": "Аккорд из трёх разных по названию звуков, которые можно расположить по терциям.",
+      "introducedAt": "055A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "трезвучи*"
+      ],
+      "explicitAliases": [],
+      "example": "До, Ми, Соль вместе."
+    },
+    {
+      "id": "G135",
+      "title": "Мажорное трезвучие",
+      "aliases": [
+        "мажорн* трезвучи*",
+        "мажорн* аккорд*"
+      ],
+      "definition": "Три звука, которые в основном тесном расположении образуют сначала четыре, затем три полутона. Пример: До, Ми, Соль. При другом расположении сохраняется состав.",
+      "introducedAt": "055A.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мажорн* трезвучи*",
+        "мажорн* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G136",
+      "title": "Минорное трезвучие",
+      "aliases": [
+        "минорн* трезвучи*",
+        "минорн* аккорд*"
+      ],
+      "definition": "Три звука, которые в основном тесном расположении образуют сначала три, затем четыре полутона. Пример: До, Ми-бемоль, Соль. При другом расположении сохраняется состав.",
+      "introducedAt": "055B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "минорн* трезвучи*",
+        "минорн* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G137",
+      "title": "Уменьшённое трезвучие",
+      "aliases": [
+        "уменьшенн* трезвучи*",
+        "уменьшенн* аккорд*"
+      ],
+      "definition": "Трезвучие из двух малых терций, то есть по три полутона между соседними звуками.",
+      "introducedAt": "055B.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "уменьшенн* трезвучи*",
+        "уменьшенн* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G138",
+      "title": "Увеличенное трезвучие",
+      "aliases": [
+        "увеличенн* трезвучи*",
+        "увеличенн* аккорд*"
+      ],
+      "definition": "Трезвучие из двух больших терций, то есть по четыре полутона между соседними звуками.",
+      "introducedAt": "055B.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "увеличенн* трезвучи*",
+        "увеличенн* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G139",
+      "title": "Септаккорд",
+      "aliases": [
+        "септаккорд*"
+      ],
+      "definition": "Аккорд из четырёх разных по названию звуков, которые можно расположить по терциям.",
+      "introducedAt": "058.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "септаккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G140",
+      "title": "Доминантсептаккорд",
+      "aliases": [
+        "доминантсептаккорд*",
+        "доминантов* септаккорд*",
+        "V7"
+      ],
+      "definition": "Аккорд из четырёх звуков, построенный на пятой ступени тональности. Например, в До мажоре это Соль, Си, Ре, Фа. В KeyQuest его функцию обозначаем V7; D7 как название аккорда означает другой набор звуков.",
+      "introducedAt": "058.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "доминантсептаккорд*",
+        "доминантов* септаккорд*"
+      ],
+      "explicitAliases": [
+        "V7"
+      ]
+    },
+    {
+      "id": "G141",
+      "title": "Обращение аккорда",
+      "aliases": [
+        "обращен* аккорд*",
+        "обращен* трезвучи*",
+        "обращен* септаккорд*"
+      ],
+      "definition": "Те же звуки аккорда, расположенные так, что внизу оказывается другой его звук.",
+      "introducedAt": "057A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "обращен* аккорд*",
+        "обращен* трезвучи*",
+        "обращен* септаккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G142",
+      "title": "Секстаккорд",
+      "aliases": [
+        "секстаккорд*"
+      ],
+      "definition": "Первое обращение трезвучия: его терцовый звук находится внизу.",
+      "introducedAt": "057A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "секстаккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G143",
+      "title": "Квартсекстаккорд",
+      "aliases": [
+        "квартсекстаккорд*"
+      ],
+      "definition": "Второе обращение трезвучия: его квинтовый звук находится внизу.",
+      "introducedAt": "057A.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "квартсекстаккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G144",
+      "title": "Основной тон аккорда",
+      "aliases": [
+        "основн* тон* аккорд*",
+        "корен* аккорд*",
+        "корень",
+        "корня",
+        "корнем",
+        "корни",
+        "root"
+      ],
+      "definition": "Звук, от которого построен аккорд. Он не обязательно самый низкий в каждом обращении.",
+      "introducedAt": "055A.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "основн* тон* аккорд*",
+        "корен* аккорд*"
+      ],
+      "explicitAliases": [
+        "корень",
+        "корня",
+        "корнем",
+        "корни",
+        "root"
+      ]
+    },
+    {
+      "id": "G145",
+      "title": "Гармония",
+      "aliases": [
+        "гармония",
+        "гармонии",
+        "гармонию",
+        "гармонией",
+        "гармоническ*"
+      ],
+      "definition": "То, как звуки и аккорды сочетаются между собой и поддерживают мелодию.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "гармония",
+        "гармонии",
+        "гармонию",
+        "гармонией"
+      ],
+      "explicitAliases": [
+        "гармоническ*"
+      ]
+    },
+    {
+      "id": "G146",
+      "title": "Субдоминанта",
+      "aliases": [
+        "субдоминант*",
+        "IV ступен*"
+      ],
+      "definition": "Музыкальная роль, часто связанная с аккордом четвёртой ступени. Например, в До мажоре аккорд Фа часто отводит музыку от главной опоры.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "субдоминант*",
+        "IV ступен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G147",
+      "title": "Доминанта",
+      "aliases": [
+        "доминант*",
+        "V ступен*"
+      ],
+      "definition": "Музыкальная роль, часто связанная с аккордом пятой ступени. Например, в До мажоре аккорд Соль часто подготавливает возвращение к До.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "доминант*",
+        "V ступен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G148",
+      "title": "Каденция",
+      "aliases": [
+        "каденц*",
+        "каданс*"
+      ],
+      "definition": "Музыкальный оборот, который создаёт ощущение остановки или завершения фразы.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "каденц*",
+        "каданс*"
+      ]
+    },
+    {
+      "id": "G149",
+      "title": "Аккордовая последовательность",
+      "aliases": [
+        "аккордов* последовательност*",
+        "последовательност* аккорд*",
+        "прогресси* аккорд*"
+      ],
+      "definition": "Несколько аккордов, сыгранных друг за другом в определённом порядке.",
+      "introducedAt": "056B.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аккордов* последовательност*",
+        "последовательност* аккорд*",
+        "прогресси* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G150",
+      "title": "Арпеджио",
+      "aliases": [
+        "арпеджи*",
+        "arpeggio"
+      ],
+      "definition": "Аккорд, звуки которого играют по очереди, а не все одновременно.",
+      "introducedAt": "059A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "арпеджи*"
+      ],
+      "explicitAliases": [
+        "arpeggio"
+      ]
+    },
+    {
+      "id": "G151",
+      "title": "Разложенный аккорд",
+      "aliases": [
+        "разложенн* аккорд*",
+        "разбит* аккорд*"
+      ],
+      "definition": "Аккорд, звуки которого играют отдельно по определённому рисунку.",
+      "introducedAt": "059A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "разложенн* аккорд*",
+        "разбит* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G152",
+      "title": "Альбертиев бас",
+      "aliases": [
+        "альбертиев* бас*",
+        "бас* альберти"
+      ],
+      "definition": "Рисунок сопровождения из трёх звуков аккорда: низкий, высокий, средний, высокий.",
+      "introducedAt": "059B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "альбертиев* бас*",
+        "бас* альберти"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G153",
+      "title": "Транспонирование",
+      "aliases": [
+        "транспонир*",
+        "transpose"
+      ],
+      "definition": "Перенос всех звуков музыки вверх или вниз на одинаковое расстояние, чтобы сохранить мелодию, но изменить её высоту.",
+      "introducedAt": "049.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "транспонир*"
+      ],
+      "explicitAliases": [
+        "transpose"
+      ]
+    },
+    {
+      "id": "G154",
+      "title": "Модуляция",
+      "aliases": [
+        "модуляци*"
+      ],
+      "definition": "Переход музыки из одной тональности в другую.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "модуляци*"
+      ]
+    },
+    {
+      "id": "G155",
+      "title": "Квинтовый круг",
+      "aliases": [
+        "квинтов* круг*",
+        "круг* квинт*"
+      ],
+      "definition": "Круговая схема тональностей, помогающая находить их ключевые знаки и родственные тональности.",
+      "introducedAt": "097.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "квинтов* круг*",
+        "круг* квинт*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G156",
+      "title": "Консонанс",
+      "aliases": [
+        "консонанс*"
+      ],
+      "definition": "Сочетание звуков, которое в данном музыкальном контексте обычно ощущается устойчивым.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "консонанс*"
+      ]
+    },
+    {
+      "id": "G157",
+      "title": "Диссонанс",
+      "aliases": [
+        "диссонанс*"
+      ],
+      "definition": "Сочетание звуков, создающее напряжение. Оно часто переходит в более устойчивое сочетание.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "диссонанс*"
+      ]
+    },
+    {
+      "id": "G158",
+      "title": "Музыкальный слух",
+      "aliases": [
+        "музыкальн* слух*",
+        "слухов* навык*",
+        "слухов* тренировк*"
+      ],
+      "definition": "Умение внимательно слушать и различать музыкальные звуки, их высоту, ритм и сочетания.",
+      "introducedAt": "081.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* слух*",
+        "слухов* навык*",
+        "слухов* тренировк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G159",
+      "title": "Абсолютный слух",
+      "aliases": [
+        "абсолютн* слух*"
+      ],
+      "definition": "Умение назвать высоту звука без сравнения с заранее известной нотой.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "абсолютн* слух*"
+      ]
+    },
+    {
+      "id": "G160",
+      "title": "Относительный слух",
+      "aliases": [
+        "относительн* слух*"
+      ],
+      "definition": "Умение узнавать звуки по их расстоянию и отношению к знакомому звуку.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "относительн* слух*"
+      ]
+    },
+    {
+      "id": "G161",
+      "title": "Сольфеджио",
+      "aliases": [
+        "сольфеджио"
+      ],
+      "definition": "Упражнения, которые помогают читать, петь, слышать и понимать музыку.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "сольфеджио"
+      ]
+    },
+    {
+      "id": "G162",
+      "title": "Музыкальный диктант",
+      "aliases": [
+        "музыкальн* диктант*",
+        "диктант*"
+      ],
+      "definition": "Упражнение, в котором слушают музыку и стараются записать услышанные звуки и ритм.",
+      "introducedAt": "088A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* диктант*",
+        "диктант*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G163",
+      "title": "Динамика",
+      "aliases": [
+        "динамик*",
+        "динамическ* обозначен*"
+      ],
+      "definition": "Громкость музыки и её изменения во время исполнения.",
+      "introducedAt": "061A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "динамик*",
+        "динамическ* обозначен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G164",
+      "title": "Piano",
+      "aliases": [
+        "пиано",
+        "piano"
+      ],
+      "definition": "Музыкальное указание играть тихо. В нотах обычно обозначается буквой p.",
+      "introducedAt": "061A.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пиано"
+      ],
+      "explicitAliases": [
+        "piano"
+      ]
+    },
+    {
+      "id": "G165",
+      "title": "Pianissimo",
+      "aliases": [
+        "пианиссимо",
+        "pianissimo",
+        "pp"
+      ],
+      "definition": "Указание играть очень тихо.",
+      "introducedAt": "061B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пианиссимо"
+      ],
+      "explicitAliases": [
+        "pianissimo",
+        "pp"
+      ]
+    },
+    {
+      "id": "G166",
+      "title": "Forte",
+      "aliases": [
+        "форте",
+        "forte"
+      ],
+      "definition": "Музыкальное указание играть громко. В нотах обычно обозначается буквой f.",
+      "introducedAt": "061A.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "форте"
+      ],
+      "explicitAliases": [
+        "forte"
+      ]
+    },
+    {
+      "id": "G167",
+      "title": "Fortissimo",
+      "aliases": [
+        "фортиссимо",
+        "fortissimo",
+        "ff"
+      ],
+      "definition": "Указание играть очень громко.",
+      "introducedAt": "061B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "фортиссимо"
+      ],
+      "explicitAliases": [
+        "fortissimo",
+        "ff"
+      ]
+    },
+    {
+      "id": "G168",
+      "title": "Mezzo piano",
+      "aliases": [
+        "меццо пиано",
+        "mezzo piano",
+        "mezzo-piano",
+        "mp"
+      ],
+      "definition": "Указание играть умеренно тихо.",
+      "introducedAt": "061B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "меццо пиано"
+      ],
+      "explicitAliases": [
+        "mezzo piano",
+        "mezzo-piano",
+        "mp"
+      ]
+    },
+    {
+      "id": "G169",
+      "title": "Mezzo forte",
+      "aliases": [
+        "меццо форте",
+        "mezzo forte",
+        "mezzo-forte",
+        "mf"
+      ],
+      "definition": "Указание играть умеренно громко.",
+      "introducedAt": "061B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "меццо форте"
+      ],
+      "explicitAliases": [
+        "mezzo forte",
+        "mezzo-forte",
+        "mf"
+      ]
+    },
+    {
+      "id": "G170",
+      "title": "Крещендо",
+      "aliases": [
+        "крещендо",
+        "crescendo",
+        "cresc."
+      ],
+      "definition": "Постепенно играть громче, не обязательно быстрее.",
+      "introducedAt": "062.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "крещендо"
+      ],
+      "explicitAliases": [
+        "crescendo",
+        "cresc."
+      ]
+    },
+    {
+      "id": "G171",
+      "title": "Диминуэндо",
+      "aliases": [
+        "диминуэндо",
+        "декрещендо",
+        "decrescendo",
+        "diminuendo",
+        "dim."
+      ],
+      "definition": "Постепенно играть тише, не обязательно медленнее.",
+      "introducedAt": "062.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "диминуэндо",
+        "декрещендо"
+      ],
+      "explicitAliases": [
+        "decrescendo",
+        "diminuendo",
+        "dim."
+      ]
+    },
+    {
+      "id": "G172",
+      "title": "Сфорцандо",
+      "aliases": [
+        "сфорцандо",
+        "sforzando",
+        "sfz"
+      ],
+      "definition": "Внезапно выделить один звук или аккорд.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "сфорцандо",
+        "sforzando",
+        "sfz"
+      ]
+    },
+    {
+      "id": "G173",
+      "title": "Ритардандо",
+      "aliases": [
+        "ritardando",
+        "rit.",
+        "ритардандо",
+        "раллентандо",
+        "rallentando"
+      ],
+      "definition": "Постепенно замедлять темп.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "ritardando",
+        "rit.",
+        "ритардандо",
+        "раллентандо",
+        "rallentando"
+      ]
+    },
+    {
+      "id": "G174",
+      "title": "Аччелерандо",
+      "aliases": [
+        "accelerando",
+        "accel.",
+        "аччелерандо"
+      ],
+      "definition": "Постепенно ускорять темп.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "accelerando",
+        "accel.",
+        "аччелерандо"
+      ]
+    },
+    {
+      "id": "G175",
+      "title": "Рубато",
+      "aliases": [
+        "rubato",
+        "рубато"
+      ],
+      "definition": "Выразительная небольшая свобода музыкального времени, чтобы фраза звучала естественно.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "rubato",
+        "рубато"
+      ]
+    },
+    {
+      "id": "G176",
+      "title": "Фермата",
+      "aliases": [
+        "фермат*",
+        "fermata"
+      ],
+      "definition": "Знак, разрешающий задержать звук или паузу дольше написанной длительности.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "фермат*",
+        "fermata"
+      ]
+    },
+    {
+      "id": "G177",
+      "title": "Педаль сустейна",
+      "aliases": [
+        "педал* сустейн*",
+        "педал* sustain",
+        "сустейн*",
+        "sustain",
+        "damper",
+        "педал*"
+      ],
+      "definition": "Ножная педаль, которая позволяет некоторым звукам продолжать звучать после отпускания клавиш. После её отпускания звуки могут ещё некоторое время затихать.",
+      "introducedAt": "067.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "педал* сустейн*",
+        "педал* sustain",
+        "сустейн*"
+      ],
+      "explicitAliases": [
+        "sustain",
+        "damper",
+        "педал*"
+      ]
+    },
+    {
+      "id": "G178",
+      "title": "Смена педали",
+      "aliases": [
+        "смен* педал*",
+        "перепедализаци*"
+      ],
+      "definition": "Отпускание и новое нажатие педали, чтобы прежние звуки не смешивались с новой гармонией.",
+      "introducedAt": "068A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "смен* педал*",
+        "перепедализаци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G179",
+      "title": "Форшлаг",
+      "aliases": [
+        "форшлаг*",
+        "grace note"
+      ],
+      "definition": "Короткая дополнительная нота перед основной, украшающая её.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "форшлаг*",
+        "grace note"
+      ]
+    },
+    {
+      "id": "G180",
+      "title": "Трель",
+      "aliases": [
+        "трель",
+        "трели",
+        "трел*",
+        "trill"
+      ],
+      "definition": "Быстрое чередование основной ноты и соседней сверху.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "трель",
+        "трели",
+        "трел*",
+        "trill"
+      ]
+    },
+    {
+      "id": "G181",
+      "title": "Мордент",
+      "aliases": [
+        "мордент*",
+        "mordent"
+      ],
+      "definition": "Короткое украшение: основная нота, соседняя нота и снова основная.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "мордент*",
+        "mordent"
+      ]
+    },
+    {
+      "id": "G182",
+      "title": "Группетто",
+      "aliases": [
+        "группетто",
+        "turn"
+      ],
+      "definition": "Украшение, в котором звуки обходят основную ноту сверху и снизу.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "группетто",
+        "turn"
+      ]
+    },
+    {
+      "id": "G183",
+      "title": "Тремоло",
+      "aliases": [
+        "тремоло",
+        "tremolo"
+      ],
+      "definition": "Быстрое повторение одного звука или чередование двух звуков либо групп.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "тремоло",
+        "tremolo"
+      ]
+    },
+    {
+      "id": "G184",
+      "title": "Орнаментика",
+      "aliases": [
+        "орнаментик*",
+        "музыкальн* украшен*"
+      ],
+      "definition": "Небольшие добавочные звуки, которыми украшают основную мелодию.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "орнаментик*",
+        "музыкальн* украшен*"
+      ]
+    },
+    {
+      "id": "G185",
+      "title": "Реприза",
+      "aliases": [
+        "реприз*",
+        "знак* повтор*"
+      ],
+      "definition": "Знак возврата к началу указанного участка. В простых примерах курса участок звучит всего два раза, если нет другой команды.",
+      "introducedAt": "019B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "реприз*",
+        "знак* повтор*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G186",
+      "title": "Вольта",
+      "aliases": [
+        "вольта",
+        "вольты",
+        "вольту",
+        "вольт",
+        "вольтой",
+        "вольтами"
+      ],
+      "definition": "Разные окончания повторяемого участка: например, первое при первом исполнении и второе при повторе.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "вольта",
+        "вольты",
+        "вольту",
+        "вольт",
+        "вольтой",
+        "вольтами"
+      ]
+    },
+    {
+      "id": "G187",
+      "title": "Мотивное развитие",
+      "aliases": [
+        "мотивн* развити*",
+        "развити* мотив*"
+      ],
+      "definition": "Изменение короткого музыкального рисунка, из которого получается более длинная музыка.",
+      "introducedAt": "101.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мотивн* развити*",
+        "развити* мотив*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G188",
+      "title": "Секвенция",
+      "aliases": [
+        "секвенци*"
+      ],
+      "definition": "Повтор музыкального рисунка на другой высоте.",
+      "introducedAt": "103B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "секвенци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G189",
+      "title": "Вариация",
+      "aliases": [
+        "вариаци*"
+      ],
+      "definition": "Изменённый вариант знакомой мелодии, ритма или сопровождения.",
+      "introducedAt": "103A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "вариаци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G190",
+      "title": "Импровизация",
+      "aliases": [
+        "импровизаци*",
+        "импровизир*"
+      ],
+      "definition": "Создание музыки прямо во время игры, без заранее записанной каждой ноты.",
+      "introducedAt": "106.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "импровизаци*",
+        "импровизир*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G191",
+      "title": "Композиция",
+      "aliases": [
+        "композици*"
+      ],
+      "definition": "Создание и устройство музыкального произведения.",
+      "introducedAt": "110.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "композици*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G192",
+      "title": "Композитор",
+      "aliases": [
+        "композитор*"
+      ],
+      "definition": "Человек, который сочиняет музыку.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "композитор*"
+      ]
+    },
+    {
+      "id": "G193",
+      "title": "Музыкальная форма",
+      "aliases": [
+        "музыкальн* форм*",
+        "форм* ABA",
+        "форм* AB",
+        "форма A B A"
+      ],
+      "definition": "Устройство произведения из отдельных частей: что повторяется, что меняется и в каком порядке.",
+      "introducedAt": "107.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* форм*",
+        "форм* ABA",
+        "форм* AB",
+        "форма A B A"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G194",
+      "title": "Период",
+      "aliases": [
+        "музыкальн* период*",
+        "период* мелоди*"
+      ],
+      "definition": "Законченная музыкальная мысль, часто состоящая из двух связанных фраз.",
+      "introducedAt": "102.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* период*",
+        "период* мелоди*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G195",
+      "title": "Куплет",
+      "aliases": [
+        "куплет*"
+      ],
+      "definition": "Часть песни, в которой мелодия может повторяться, а слова меняются.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "куплет*"
+      ]
+    },
+    {
+      "id": "G196",
+      "title": "Припев",
+      "aliases": [
+        "припев*"
+      ],
+      "definition": "Повторяющаяся узнаваемая часть песни.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "припев*"
+      ]
+    },
+    {
+      "id": "G197",
+      "title": "Этюд",
+      "aliases": [
+        "этюд*"
+      ],
+      "definition": "Небольшая пьеса для тренировки определённого музыкального умения.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "этюд*"
+      ]
+    },
+    {
+      "id": "G198",
+      "title": "Пьеса",
+      "aliases": [
+        "пьеса",
+        "пьесы",
+        "пьесу",
+        "пьес",
+        "пьесе",
+        "пьесами"
+      ],
+      "definition": "Отдельное музыкальное произведение, часто небольшое.",
+      "introducedAt": "010.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пьеса",
+        "пьесы",
+        "пьесу",
+        "пьес",
+        "пьесе",
+        "пьесами"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G199",
+      "title": "Репертуар",
+      "aliases": [
+        "репертуар*"
+      ],
+      "definition": "Произведения, которые музыкант знает, учит или готовит для исполнения.",
+      "introducedAt": "111.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "репертуар*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G200",
+      "title": "Чтение с листа",
+      "aliases": [
+        "чтени* с листа",
+        "игр* с листа",
+        "sight reading"
+      ],
+      "definition": "Исполнение незнакомой нотной записи без предварительного заучивания всей пьесы.",
+      "introducedAt": "091.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "чтени* с листа",
+        "игр* с листа"
+      ],
+      "explicitAliases": [
+        "sight reading"
+      ]
+    },
+    {
+      "id": "G201",
+      "title": "Ансамбль",
+      "aliases": [
+        "ансамбл*"
+      ],
+      "definition": "Совместная игра нескольких музыкантов.",
+      "introducedAt": "024.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "ансамбл*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G202",
+      "title": "Дуэт",
+      "aliases": [
+        "дуэт*"
+      ],
+      "definition": "Произведение или исполнение для двух участников.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "дуэт*"
+      ]
+    },
+    {
+      "id": "G203",
+      "title": "Концерт",
+      "aliases": [
+        "концерт*"
+      ],
+      "definition": "Выступление перед слушателями. Также так называют музыкальное произведение для солиста с оркестром.",
+      "introducedAt": "111.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "концерт*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G204",
+      "title": "Интерпретация",
+      "aliases": [
+        "интерпретаци*"
+      ],
+      "definition": "То, как музыкант передаёт характер произведения с помощью темпа, громкости и других выразительных средств.",
+      "introducedAt": "069.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "интерпретаци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G205",
+      "title": "Музыкальный образ",
+      "aliases": [
+        "музыкальн* образ*"
+      ],
+      "definition": "Настроение, характер или представление, которое создаёт музыка.",
+      "introducedAt": "069.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* образ*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G206",
+      "title": "Репетиция",
+      "aliases": [
+        "репетици*"
+      ],
+      "definition": "Подготовительная игра перед выступлением.",
+      "introducedAt": "010.05",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "репетици*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G207",
+      "title": "MIDI",
+      "aliases": [
+        "MIDI",
+        "USB-MIDI"
+      ],
+      "definition": "Способ передавать музыкальные команды между инструментом и устройством: например, какую клавишу нажали и когда отпустили. Это не запись самого звука.",
+      "introducedAt": "001.04",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "MIDI",
+        "USB-MIDI"
+      ]
+    },
+    {
+      "id": "G208",
+      "title": "Канал MIDI",
+      "aliases": [
+        "канал* MIDI",
+        "MIDI-канал*"
+      ],
+      "definition": "Номер группы музыкальных команд. Каналы помогают разделять партии инструментов.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "канал* MIDI",
+        "MIDI-канал*"
+      ]
+    },
+    {
+      "id": "G209",
+      "title": "Note On",
+      "aliases": [
+        "note on",
+        "note-on"
+      ],
+      "definition": "Сообщение MIDI о начале ноты. В MIDI 1.0 сообщение Note On с нулевой скоростью означает окончание ноты, а не новую атаку.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "note on",
+        "note-on"
+      ]
+    },
+    {
+      "id": "G210",
+      "title": "Note Off",
+      "aliases": [
+        "note off",
+        "note-off"
+      ],
+      "definition": "Сообщение MIDI об окончании ноты. Физическое отпускание клавиши не обязательно мгновенно прекращает слышимый звук, например при нажатой педали.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "note off",
+        "note-off"
+      ]
+    },
+    {
+      "id": "G211",
+      "title": "Velocity",
+      "aliases": [
+        "скорост* нажат*",
+        "velocity"
+      ],
+      "definition": "Число в сообщении MIDI, связанное со скоростью начала нажатия клавиши. Оно может влиять на громкость и характер звука, но не измеряет силу пальца или громкость в децибелах.",
+      "introducedAt": "061A.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "скорост* нажат*"
+      ],
+      "explicitAliases": [
+        "velocity"
+      ],
+      "example": "Две отдельные атаки одной клавиши с разной скоростью; сравни услышанное."
+    },
+    {
+      "id": "G212",
+      "title": "Полифония синтезатора",
+      "aliases": [
+        "полифони* синтезатор*",
+        "полифони* инструмент*"
+      ],
+      "definition": "Сколько звуков инструмент способен воспроизводить одновременно.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "полифони* синтезатор*",
+        "полифони* инструмент*"
+      ]
+    },
+    {
+      "id": "G213",
+      "title": "Автоаккомпанемент",
+      "aliases": [
+        "автоаккомпанемент*",
+        "auto accompaniment",
+        "ACCOMP"
+      ],
+      "definition": "Автоматическое сопровождение синтезатора, которое следует за выбранным ритмом и аккордами.",
+      "introducedAt": "024.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "автоаккомпанемент*"
+      ],
+      "explicitAliases": [
+        "auto accompaniment",
+        "ACCOMP"
+      ]
+    },
+    {
+      "id": "G214",
+      "title": "TONE",
+      "aliases": [
+        "TONE"
+      ],
+      "definition": "Режим выбора звучания инструмента на синтезаторе: например, рояля, органа или скрипки.",
+      "introducedAt": "021.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "TONE"
+      ]
+    },
+    {
+      "id": "G215",
+      "title": "RHYTHM",
+      "aliases": [
+        "RHYTHM"
+      ],
+      "definition": "Режим выбора готового ритма сопровождения синтезатора.",
+      "introducedAt": "022.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "RHYTHM"
+      ]
+    },
+    {
+      "id": "G216",
+      "title": "SONG BANK",
+      "aliases": [
+        "SONG BANK"
+      ],
+      "definition": "Режим выбора встроенных в инструмент музыкальных произведений.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "SONG BANK"
+      ]
+    },
+    {
+      "id": "G217",
+      "title": "LAYER",
+      "aliases": [
+        "LAYER",
+        "наложен* тембр*"
+      ],
+      "definition": "Режим, в котором при нажатии одной клавиши одновременно звучат два выбранных тембра.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "LAYER",
+        "наложен* тембр*"
+      ]
+    },
+    {
+      "id": "G218",
+      "title": "SPLIT",
+      "aliases": [
+        "SPLIT",
+        "разделен* клавиатур*"
+      ],
+      "definition": "Режим, разделяющий клавиатуру на области с разными тембрами.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "SPLIT",
+        "разделен* клавиатур*"
+      ]
+    },
+    {
+      "id": "G219",
+      "title": "Touch Response",
+      "aliases": [
+        "чувствительност* клавиш*",
+        "чувствительност* к нажати*",
+        "touch response",
+        "touch"
+      ],
+      "definition": "Настройка реакции электронного инструмента на скорость нажатия клавиши. Результат зависит от датчиков, выбранной настройки и звучания.",
+      "introducedAt": "061A.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "чувствительност* клавиш*",
+        "чувствительност* к нажати*"
+      ],
+      "explicitAliases": [
+        "touch response",
+        "touch"
+      ]
+    },
+    {
+      "id": "G220",
+      "title": "Реверберация",
+      "aliases": [
+        "ревербераци*",
+        "reverb"
+      ],
+      "definition": "Эффект, создающий ощущение, что звук отражается от стен, как в большом зале.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "ревербераци*",
+        "reverb"
+      ]
+    },
+    {
+      "id": "G221",
+      "title": "Хорус",
+      "aliases": [
+        "хорус*",
+        "chorus"
+      ],
+      "definition": "Эффект, при котором звук кажется немного более объёмным, словно звучит несколько похожих инструментов.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "хорус*",
+        "chorus"
+      ]
+    },
+    {
+      "id": "G222",
+      "title": "Автогармонизация",
+      "aliases": [
+        "автогармонизаци*",
+        "auto harmonize"
+      ],
+      "definition": "Функция, автоматически добавляющая подходящие звуки к мелодии.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "автогармонизаци*",
+        "auto harmonize"
+      ]
+    },
+    {
+      "id": "G223",
+      "title": "Настройка строя",
+      "aliases": [
+        "стро* инструмент*",
+        "tuning",
+        "настройк* стро*"
+      ],
+      "definition": "Изменение общей точной высоты звуков инструмента.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "стро* инструмент*",
+        "tuning",
+        "настройк* стро*"
+      ]
+    },
+    {
+      "id": "G224",
+      "title": "Pitch Bend",
+      "aliases": [
+        "pitch bend",
+        "pitch-bend"
+      ],
+      "definition": "Колесо или команда, плавно изменяющая высоту звучащей ноты.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "pitch bend",
+        "pitch-bend"
+      ]
+    },
+    {
+      "id": "G225",
+      "title": "INTRO",
+      "aliases": [
+        "INTRO"
+      ],
+      "definition": "Вступление автоматического сопровождения, которое звучит перед основным ритмом.",
+      "introducedAt": "029A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "INTRO"
+      ]
+    },
+    {
+      "id": "G226",
+      "title": "FILL-IN",
+      "aliases": [
+        "FILL-IN",
+        "fill in"
+      ],
+      "definition": "Короткая вставка в автоматическом сопровождении, например перед переходом к следующей части.",
+      "introducedAt": "029A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "FILL-IN",
+        "fill in"
+      ]
+    },
+    {
+      "id": "G227",
+      "title": "ENDING",
+      "aliases": [
+        "ENDING"
+      ],
+      "definition": "Завершающий рисунок автоматического сопровождения.",
+      "introducedAt": "029A.04",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "ENDING"
+      ]
+    },
+    {
+      "id": "G228",
+      "title": "SYNC START",
+      "aliases": [
+        "SYNC START",
+        "synchro start"
+      ],
+      "definition": "Режим, в котором сопровождение запускается после нажатия подходящей клавиши или аккорда.",
+      "introducedAt": "029B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "SYNC START",
+        "synchro start"
+      ]
+    },
+    {
+      "id": "G229",
+      "title": "Music Preset",
+      "aliases": [
+        "music preset"
+      ],
+      "definition": "Готовый набор настроек синтезатора для определённого музыкального стиля.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "music preset"
+      ]
+    },
+    {
+      "id": "G230",
+      "title": "Регистрация",
+      "aliases": [
+        "registration",
+        "регистрационн* памят*"
+      ],
+      "definition": "Сохранённый набор настроек инструмента, который можно быстро вызвать снова.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "registration",
+        "регистрационн* памят*"
+      ]
+    },
+    {
+      "id": "G231",
+      "title": "MusicXML",
+      "aliases": [
+        "MusicXML",
+        "MXL"
+      ],
+      "definition": "Формат файла, который хранит музыкальные ноты, такты и другие знаки, чтобы программы могли читать партитуру.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "MusicXML",
+        "MXL"
+      ]
+    },
+    {
+      "id": "G232",
+      "title": "Квантизация",
+      "aliases": [
+        "квантизаци*",
+        "quantiz*"
+      ],
+      "definition": "Приближение записанных моментов начала нот к выбранной ритмической сетке.",
+      "introducedAt": "109.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "квантизаци*"
+      ],
+      "explicitAliases": [
+        "quantiz*"
+      ]
+    },
+    {
+      "id": "G233",
+      "title": "Калибровка",
+      "aliases": [
+        "калибровк*"
+      ],
+      "definition": "Проверка и настройка измерений, например учёт постоянной задержки между нажатием клавиши и реакцией приложения.",
+      "introducedAt": "061A.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "калибровк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G234",
+      "title": "Вступление",
+      "aliases": [
+        "вступлени*"
+      ],
+      "definition": "Начальный участок музыки, который подготавливает основную часть.",
+      "introducedAt": "029A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "вступлени*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G235",
+      "title": "Периодичность",
+      "aliases": [
+        "равномерн* пульс*"
+      ],
+      "definition": "Повторение ударов через одинаковые промежутки времени.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "равномерн* пульс*"
+      ]
+    },
+    {
+      "id": "G236",
+      "title": "Атака звука",
+      "aliases": [
+        "атак* звук*",
+        "атака",
+        "атаки",
+        "атак",
+        "атаку",
+        "атакой"
+      ],
+      "definition": "Самое начало звучания ноты, например момент нажатия клавиши. Атаки помогают проверить, вовремя ли ты начал звук.",
+      "introducedAt": "061A.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "атак* звук*"
+      ],
+      "explicitAliases": [
+        "атака",
+        "атаки",
+        "атак",
+        "атаку",
+        "атакой"
+      ]
+    },
+    {
+      "id": "G237",
+      "title": "Голосоведение",
+      "aliases": [
+        "голосовед*"
+      ],
+      "definition": "То, как отдельные звуки аккордов переходят из одного аккорда в другой. Хорошее голосоведение часто помогает избежать неудобных скачков.",
+      "introducedAt": "057B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "голосовед*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G238",
+      "title": "Общий звук",
+      "aliases": [
+        "общ* звук*",
+        "общ* нот*"
+      ],
+      "definition": "Звук, входящий в два аккорда. Чтобы удерживать одну физическую клавишу, должна совпадать и высота, а не только имя: C4 и C5 — разные клавиши.",
+      "introducedAt": "057B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "общ* звук*",
+        "общ* нот*"
+      ],
+      "explicitAliases": [],
+      "example": "C4 и C5 имеют одно имя, но не одну физическую клавишу."
+    },
+    {
+      "id": "G239",
+      "title": "Опорная нота",
+      "aliases": [
+        "опорн* нот*",
+        "опорн* звук*"
+      ],
+      "definition": "Знакомая нота, от которой удобно находить соседние ноты или строить мелодию.",
+      "introducedAt": "082.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "опорн* нот*",
+        "опорн* звук*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G240",
+      "title": "Dur и moll",
+      "aliases": [
+        "dur",
+        "moll",
+        "C-dur",
+        "a-moll",
+        "G-dur",
+        "e-moll",
+        "F-dur",
+        "d-moll",
+        "D-dur",
+        "h-moll",
+        "B-dur",
+        "g-moll"
+      ],
+      "definition": "В немецких названиях тональностей dur означает мажор, moll означает минор. Например, C-dur — До мажор, a-moll — Ля минор.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "dur",
+        "moll",
+        "C-dur",
+        "a-moll",
+        "G-dur",
+        "e-moll",
+        "F-dur",
+        "d-moll",
+        "D-dur",
+        "h-moll",
+        "B-dur",
+        "g-moll"
+      ]
+    },
+    {
+      "id": "G241",
+      "title": "Буква H в немецкой системе",
+      "aliases": [
+        "букв* H",
+        "немецк* H"
+      ],
+      "definition": "В немецкой буквенной системе H обозначает Си, а B — Си-бемоль. В англоязычной системе Си обозначают B.",
+      "introducedAt": "003.04",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "букв* H",
+        "немецк* H"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G242",
+      "title": "Музыкальная память",
+      "aliases": [
+        "музыкальн* памят*",
+        "слухов* памят*",
+        "двигательн* памят*"
+      ],
+      "definition": "Умение запоминать музыку: её звучание, нотную запись и движения пальцев.",
+      "introducedAt": "083.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* памят*",
+        "слухов* памят*",
+        "двигательн* памят*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G243",
+      "title": "Контрапункт",
+      "aliases": [
+        "контрапункт*"
+      ],
+      "definition": "Сочетание самостоятельных мелодий, которые звучат одновременно.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "контрапункт*"
+      ]
+    },
+    {
+      "id": "G244",
+      "title": "Кантилена",
+      "aliases": [
+        "кантилен*"
+      ],
+      "definition": "Певучая, плавная мелодия, похожая на пение.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "кантилен*"
+      ]
+    },
+    {
+      "id": "G245",
+      "title": "Гомофония",
+      "aliases": [
+        "гомофони*"
+      ],
+      "definition": "Музыка, в которой выделяется главная мелодия, а другие звуки её сопровождают.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "гомофони*"
+      ]
+    },
+    {
+      "id": "G246",
+      "title": "Кульминация",
+      "aliases": [
+        "кульминаци*"
+      ],
+      "definition": "Самый выразительный или напряжённый момент музыкальной мысли или произведения.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "кульминаци*"
+      ]
+    },
+    {
+      "id": "G247",
+      "title": "Мелодическое движение",
+      "aliases": [
+        "мелодическ* движен*"
+      ],
+      "definition": "То, как мелодия идёт вверх, вниз, повторяет ноту или перескакивает на другую высоту.",
+      "introducedAt": "081.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мелодическ* движен*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G248",
+      "title": "Скачок",
+      "aliases": [
+        "мелодическ* скач*",
+        "скачок",
+        "скачка",
+        "скачки",
+        "скачков"
+      ],
+      "definition": "Переход между нотами не по соседним ступеням, а через одну или несколько.",
+      "introducedAt": "082.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мелодическ* скач*",
+        "скачок",
+        "скачка",
+        "скачки",
+        "скачков"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G249",
+      "title": "Цезура",
+      "aliases": [
+        "цезур*"
+      ],
+      "definition": "Небольшое разделение между музыкальными мыслями, похожее на запятую в речи.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "цезур*"
+      ]
+    },
+    {
+      "id": "G250",
+      "title": "Триада",
+      "aliases": [
+        "триад*"
+      ],
+      "definition": "Другое название трезвучия — аккорда из трёх разных по названию звуков.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "триад*"
+      ]
+    },
+    {
+      "id": "G251",
+      "title": "Септима аккорда",
+      "aliases": [
+        "септим* аккорд*",
+        "септимов* звук*"
+      ],
+      "definition": "Четвёртый звук септаккорда, расположенный на расстоянии септимы от его основной ноты.",
+      "introducedAt": "058.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "септим* аккорд*",
+        "септимов* звук*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G252",
+      "title": "Терцовый звук",
+      "aliases": [
+        "терцов* звук*",
+        "терци* аккорд*"
+      ],
+      "definition": "Звук трезвучия, который находится на расстоянии терции от его основной ноты.",
+      "introducedAt": "055A.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "терцов* звук*",
+        "терци* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G253",
+      "title": "Квинтовый звук",
+      "aliases": [
+        "квинтов* звук*",
+        "квинт* аккорд*"
+      ],
+      "definition": "Звук трезвучия, который находится на расстоянии квинты от его основной ноты.",
+      "introducedAt": "055A.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "квинтов* звук*",
+        "квинт* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G254",
+      "title": "Тоническое трезвучие",
+      "aliases": [
+        "тоническ* трезвучи*",
+        "тоническ* аккорд*"
+      ],
+      "definition": "Аккорд, построенный на главной ноте тональности. Обычно даёт ощущение дома или завершения.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "тоническ* трезвучи*",
+        "тоническ* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G255",
+      "title": "Доминантовое трезвучие",
+      "aliases": [
+        "доминантов* трезвучи*",
+        "доминантов* аккорд*"
+      ],
+      "definition": "Аккорд на пятой ступени, который часто хочется разрешить в тонику.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "доминантов* трезвучи*",
+        "доминантов* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G256",
+      "title": "Субдоминантовое трезвучие",
+      "aliases": [
+        "субдоминантов* трезвучи*",
+        "субдоминантов* аккорд*"
+      ],
+      "definition": "Аккорд на четвёртой ступени, который часто подготавливает дальнейшее движение гармонии.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "субдоминантов* трезвучи*",
+        "субдоминантов* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G257",
+      "title": "Аппликатурная формула",
+      "aliases": [
+        "аппликатурн* формул*"
+      ],
+      "definition": "Порядок номеров пальцев, которым удобно играть гамму или музыкальный рисунок.",
+      "introducedAt": "072A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аппликатурн* формул*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G258",
+      "title": "Фальцет",
+      "aliases": [
+        "фальцет*"
+      ],
+      "definition": "Особый способ пения высоким лёгким голосом.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "фальцет*"
+      ]
+    },
+    {
+      "id": "G259",
+      "title": "Транспозиция",
+      "aliases": [
+        "транспозици*",
+        "TRANS"
+      ],
+      "definition": "Перенос звуков выше или ниже на одинаковое расстояние. На синтезаторе TRANS обозначает настройку такого переноса.",
+      "introducedAt": "049.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "транспозици*"
+      ],
+      "explicitAliases": [
+        "TRANS"
+      ]
+    },
+    {
+      "id": "G260",
+      "title": "GM",
+      "aliases": [
+        "General MIDI",
+        "GM"
+      ],
+      "definition": "Общий набор правил MIDI, при котором номера тембров и некоторые команды имеют одинаковый смысл на разных инструментах.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "General MIDI",
+        "GM"
+      ]
+    },
+    {
+      "id": "G261",
+      "title": "Chord mode",
+      "aliases": [
+        "chord mode",
+        "CASIO CHORD",
+        "fingered",
+        "full range chord"
+      ],
+      "definition": "Режим, определяющий, как синтезатор узнаёт аккорды для автоматического сопровождения.",
+      "introducedAt": "026A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "chord mode",
+        "CASIO CHORD",
+        "fingered",
+        "full range chord"
+      ]
+    },
+    {
+      "id": "G262",
+      "title": "SYNCHRO",
+      "aliases": [
+        "synchro",
+        "sync start"
+      ],
+      "definition": "Запуск автоматического сопровождения после подходящего нажатия на клавиатуре.",
+      "introducedAt": "029B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "synchro",
+        "sync start"
+      ]
+    },
+    {
+      "id": "G263",
+      "title": "Двухручная игра",
+      "aliases": [
+        "двухручн* игр*",
+        "игр* двум* рукам*"
+      ],
+      "definition": "Исполнение произведения одновременно правой и левой рукой, у каждой может быть свой рисунок.",
+      "introducedAt": null,
+      "scope": "reference_only",
+      "matchPolicy": "explicit_only",
+      "autoAliases": [],
+      "explicitAliases": [
+        "двухручн* игр*",
+        "игр* двум* рукам*"
+      ]
+    },
+    {
+      "id": "G264",
+      "title": "Отсчёт",
+      "aliases": [
+        "подготовительн* отсчет*",
+        "отсчет* перед игр*",
+        "отсчет",
+        "отсчета",
+        "отсчетом"
+      ],
+      "definition": "Равномерные сигналы перед началом игры. Они помогают приготовить руки и начать вовремя; это ещё не часть пьесы.",
+      "introducedAt": "006.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "подготовительн* отсчет*",
+        "отсчет* перед игр*",
+        "отсчет",
+        "отсчета",
+        "отсчетом"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G265",
+      "title": "Метрическая группа",
+      "aliases": [
+        "метрическ* групп*",
+        "групп* дол*"
+      ],
+      "definition": "Повторяющийся набор шагов счёта, например по два или по три. Первый шаг обычно ощущается опорой.",
+      "introducedAt": "012.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "метрическ* групп*",
+        "групп* дол*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G266",
+      "title": "Размер 6/8",
+      "aliases": [
+        "размер 6/8",
+        "6/8"
+      ],
+      "definition": "В одном полном такте шесть восьмых. Обычно их объединяют в две группы по три, поэтому крупных шагов счёта два.",
+      "introducedAt": "079B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "6/8",
+        "размер 6/8"
+      ],
+      "example": "Считай РАЗ-и-а, ДВА-и-а."
+    },
+    {
+      "id": "G267",
+      "title": "Четверть с точкой",
+      "aliases": [
+        "четверт* с точк*",
+        "четвертн* нот* с точк*"
+      ],
+      "definition": "Четвертная нота и ещё половина её времени. Это три восьмые, то есть полторы четверти.",
+      "introducedAt": "018B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "четверт* с точк*",
+        "четвертн* нот* с точк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G268",
+      "title": "Половинная с точкой",
+      "aliases": [
+        "половинн* с точк*",
+        "половинн* нот* с точк*"
+      ],
+      "definition": "Половинная нота и ещё половина её времени. Вместе это три четверти.",
+      "introducedAt": "018A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "половинн* с точк*",
+        "половинн* нот* с точк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G269",
+      "title": "Восьмая с точкой",
+      "aliases": [
+        "восьм* с точк*",
+        "восьм* нот* с точк*"
+      ],
+      "definition": "Восьмая нота и ещё половина её времени. Вместе это три шестнадцатые.",
+      "introducedAt": "077B.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "восьм* с точк*",
+        "восьм* нот* с точк*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G270",
+      "title": "Шестнадцатая пауза",
+      "aliases": [
+        "шестнадцат* пауз*"
+      ],
+      "definition": "Время тишины, равное одной шестнадцатой ноте.",
+      "introducedAt": "077A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "шестнадцат* пауз*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G271",
+      "title": "Класс высоты",
+      "aliases": [
+        "класс* высот*",
+        "класс* нот*"
+      ],
+      "definition": "Все звуки одного имени на клавиатуре независимо от октавы, с учётом одинаково звучащих написаний. Например, разные До входят в один класс.",
+      "introducedAt": "041A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "класс* высот*",
+        "класс* нот*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G272",
+      "title": "Басовая партия",
+      "aliases": [
+        "басов* парти*",
+        "нижн* парти*"
+      ],
+      "definition": "Нижняя музыкальная линия. Её звуки могут меняться или долго удерживаться, пока сверху звучит мелодия.",
+      "introducedAt": "023.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "басов* парти*",
+        "нижн* парти*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G273",
+      "title": "Верхняя партия",
+      "aliases": [
+        "верхн* парти*"
+      ],
+      "definition": "Музыкальная линия с более высокими звуками в данном упражнении. Она не обязательно всегда принадлежит правой руке.",
+      "introducedAt": "033.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "верхн* парти*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G274",
+      "title": "Совместное начало",
+      "aliases": [
+        "совместн* начал*",
+        "общ* начал*"
+      ],
+      "definition": "Два или несколько звуков начинаются вместе. На разных клавишах это несколько отдельных нажатий в один момент.",
+      "introducedAt": "034.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "совместн* начал*",
+        "общ* начал*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G275",
+      "title": "Транспонирование по ступеням",
+      "aliases": [
+        "перенос* по ступен*",
+        "диатоническ* перенос*"
+      ],
+      "definition": "Перемещение рисунка по нотам выбранной гаммы. Число шагов между именами сохраняется, а точное число полутонов может измениться.",
+      "introducedAt": "103B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "перенос* по ступен*",
+        "диатоническ* перенос*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G276",
+      "title": "Точная транспозиция",
+      "aliases": [
+        "точн* транспозици*",
+        "точн* перенос*"
+      ],
+      "definition": "Перенос каждого звука на одинаковое число полутонов. Все расстояния и рисунок времени остаются прежними.",
+      "introducedAt": "049.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "точн* транспозици*",
+        "точн* перенос*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G277",
+      "title": "Малая терция",
+      "aliases": [
+        "мал* терци*"
+      ],
+      "definition": "Три названия нот включительно и расстояние три полутона. Например, До — Ми-бемоль.",
+      "introducedAt": "052B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "мал* терци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G278",
+      "title": "Большая терция",
+      "aliases": [
+        "больш* терци*"
+      ],
+      "definition": "Три названия нот включительно и расстояние четыре полутона. Например, До — Ми.",
+      "introducedAt": "052B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "больш* терци*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G279",
+      "title": "Малая секунда",
+      "aliases": [
+        "мал* секунд*"
+      ],
+      "definition": "Два соседних имени нот и расстояние один полутон, например Ми — Фа.",
+      "introducedAt": "052A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "мал* секунд*"
+      ]
+    },
+    {
+      "id": "G280",
+      "title": "Большая секунда",
+      "aliases": [
+        "больш* секунд*"
+      ],
+      "definition": "Два соседних имени нот и расстояние два полутона, например До — Ре.",
+      "introducedAt": "052A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "больш* секунд*"
+      ]
+    },
+    {
+      "id": "G281",
+      "title": "Увеличенная кварта",
+      "aliases": [
+        "увеличенн* кварт*"
+      ],
+      "definition": "Интервал из четырёх имён и шести полутонов. Например, До — Фа-диез.",
+      "introducedAt": "054B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "увеличенн* кварт*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G282",
+      "title": "Уменьшённая квинта",
+      "aliases": [
+        "уменьшенн* квинт*"
+      ],
+      "definition": "Интервал из пяти имён и шести полутонов. Например, До — Соль-бемоль.",
+      "introducedAt": "054B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "уменьшенн* квинт*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G283",
+      "title": "Гармоническая функция",
+      "aliases": [
+        "гармоническ* функци*",
+        "функци* аккорд*"
+      ],
+      "definition": "Роль аккорда в тональности: дать опору, отвести от неё или подготовить возвращение.",
+      "introducedAt": "056B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "гармоническ* функци*",
+        "функци* аккорд*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G284",
+      "title": "Основной вид аккорда",
+      "aliases": [
+        "основн* вид* аккорд*",
+        "основн* вид* трезвучи*"
+      ],
+      "definition": "Расположение аккорда, в котором его основной звук находится ниже остальных. Например, у До мажора внизу До.",
+      "introducedAt": "057A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "основн* вид* аккорд*",
+        "основн* вид* трезвучи*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G285",
+      "title": "Слэш-аккорд",
+      "aliases": [
+        "слэш-аккорд*",
+        "аккорд* через кос* черт*"
+      ],
+      "definition": "Запись аккорда с нижним звуком после косой черты. C/E означает аккорд До мажор, но ниже остальных звуков должна звучать Ми.",
+      "introducedAt": "057A.03",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "слэш-аккорд*",
+        "аккорд* через кос* черт*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G286",
+      "title": "Зона аккордов",
+      "aliases": [
+        "зон* аккорд*",
+        "аккордов* зон*"
+      ],
+      "definition": "Участок клавиатуры, в котором в выбранном режиме синтезатор распознаёт команды сопровождения. Его граница зависит от настроек.",
+      "introducedAt": "026A.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "зон* аккорд*",
+        "аккордов* зон*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G287",
+      "title": "Команда сопровождению",
+      "aliases": [
+        "команд* сопровожд*",
+        "команд* автоаккомпанемент*"
+      ],
+      "definition": "Нажатие или сочетание нажатий, которым музыкант сообщает синтезатору, какой фон играть. Это не обязательно полный набор звуков аккорда.",
+      "introducedAt": "026B.01",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "команд* сопровожд*",
+        "команд* автоаккомпанемент*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G288",
+      "title": "NORMAL",
+      "aliases": [
+        "NORMAL"
+      ],
+      "definition": "Основной повторяющийся рисунок автоматического сопровождения.",
+      "introducedAt": "029B.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "NORMAL"
+      ]
+    },
+    {
+      "id": "G289",
+      "title": "VARIATION",
+      "aliases": [
+        "VARIATION",
+        "VAR."
+      ],
+      "definition": "Другой рисунок того же стиля сопровождения. Может звучать плотнее или иначе, не меняя музыкальный счёт.",
+      "introducedAt": "029B.02",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "VARIATION",
+        "VAR."
+      ]
+    },
+    {
+      "id": "G290",
+      "title": "CC64",
+      "aliases": [
+        "CC64",
+        "CC 64"
+      ],
+      "definition": "Сообщение MIDI о состоянии педали сустейна. В обычной двоичной трактовке значения 0–63 означают отпущено, 64–127 — нажато; некоторые инструменты поддерживают промежуточные положения.",
+      "introducedAt": "067.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "CC64",
+        "CC 64"
+      ]
+    },
+    {
+      "id": "G291",
+      "title": "Запаздывающая педаль",
+      "aliases": [
+        "запаздывающ* педал*",
+        "синкопированн* педал*"
+      ],
+      "definition": "Способ смены педали: сначала сыграть новый аккорд, затем поднять педаль и снова нажать её, пока новые клавиши удерживаются.",
+      "introducedAt": "068B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "запаздывающ* педал*",
+        "синкопированн* педал*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G292",
+      "title": "Вилки динамики",
+      "aliases": [
+        "вилк* динамик*",
+        "динамическ* вилк*",
+        "вилк* крещендо"
+      ],
+      "definition": "Два расходящихся или сходящихся штриха под нотами: первый просит постепенно играть громче, второй — тише.",
+      "introducedAt": "062.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "вилк* динамик*",
+        "динамическ* вилк*",
+        "вилк* крещендо"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G293",
+      "title": "Пентатоника",
+      "aliases": [
+        "пентатоник*",
+        "пентатоническ* гамм*"
+      ],
+      "definition": "Набор из пяти разных высот в пределах октавы. Например, До, Ре, Ми, Соль, Ля.",
+      "introducedAt": "104.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "пентатоник*",
+        "пентатоническ* гамм*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G294",
+      "title": "Блюз",
+      "aliases": [
+        "блюз",
+        "блюза",
+        "блюзе",
+        "блюзом"
+      ],
+      "definition": "Музыкальный стиль с характерными мелодическими оборотами и гармонией. В учебном примере используем распространённую форму из двенадцати тактов.",
+      "introducedAt": "105A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "блюз",
+        "блюза",
+        "блюзе",
+        "блюзом"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G295",
+      "title": "Блюзовая гамма",
+      "aliases": [
+        "блюзов* гамм*"
+      ],
+      "definition": "В учебном примере от До: До, Ми-бемоль, Фа, Соль-бемоль, Соль, Си-бемоль. Это клавишная модель характерного блюзового звучания.",
+      "introducedAt": "105B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "блюзов* гамм*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G296",
+      "title": "Blue note",
+      "aliases": [
+        "блюзов* нот*",
+        "blue note",
+        "blue notes"
+      ],
+      "definition": "Звук с характерной блюзовой окраской. На клавишах его приближённо передают, например, Ми-бемолем или Соль-бемолем в До; живое исполнение может использовать и промежуточную высоту.",
+      "introducedAt": "105B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "блюзов* нот*"
+      ],
+      "explicitAliases": [
+        "blue note",
+        "blue notes"
+      ]
+    },
+    {
+      "id": "G297",
+      "title": "Аранжировка",
+      "aliases": [
+        "аранжировк*",
+        "аранжирован*"
+      ],
+      "definition": "Новый способ организовать уже существующую музыку: выбрать звучания, распределить мелодию и фон, изменить рисунок сопровождения.",
+      "introducedAt": "108B.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аранжировк*",
+        "аранжирован*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G298",
+      "title": "Гармонизация",
+      "aliases": [
+        "гармонизаци*",
+        "гармонизир*"
+      ],
+      "definition": "Подбор аккордов, которые поддерживают мелодию. Одной мелодии могут подходить разные варианты.",
+      "introducedAt": "108A.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "гармонизаци*",
+        "гармонизир*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G299",
+      "title": "Дубль",
+      "aliases": [
+        "дубль",
+        "дубля",
+        "дублей",
+        "дублем",
+        "дубли"
+      ],
+      "definition": "Одна полная записанная попытка исполнения. Можно сделать несколько дублей и сравнить их, сохранив исходные записи.",
+      "introducedAt": "109.2",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [],
+      "explicitAliases": [
+        "дубль",
+        "дубля",
+        "дублей",
+        "дублем",
+        "дубли"
+      ]
+    },
+    {
+      "id": "G300",
+      "title": "Аудиозапись",
+      "aliases": [
+        "аудиозапис*",
+        "запис* звук*"
+      ],
+      "definition": "Запись самого слышимого звука. В отличие от MIDI она сохраняет звучание, включая тембр и шумы.",
+      "introducedAt": "109.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "аудиозапис*",
+        "запис* звук*"
+      ],
+      "explicitAliases": []
+    },
+    {
+      "id": "G301",
+      "title": "Предварительный просмотр",
+      "aliases": [
+        "предварительн* просмотр*",
+        "preview"
+      ],
+      "definition": "Осмотр незнакомых нот перед первым исполнением: можно заметить размер, ключ, сложные места, но не разучивать заранее всю пьесу.",
+      "introducedAt": "091.3",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "предварительн* просмотр*"
+      ],
+      "explicitAliases": [
+        "preview"
+      ]
+    },
+    {
+      "id": "G302",
+      "title": "Музыкальное эхо",
+      "aliases": [
+        "музыкальн* эхо",
+        "слухов* эхо",
+        "эхо"
+      ],
+      "definition": "Упражнение: послушай короткую последовательность звуков и попробуй повторить её.",
+      "introducedAt": "082.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "музыкальн* эхо",
+        "слухов* эхо"
+      ],
+      "explicitAliases": [
+        "эхо"
+      ]
+    },
+    {
+      "id": "G303",
+      "title": "Независимое чтение",
+      "aliases": [
+        "независим* чтен*",
+        "перв* чтени*"
+      ],
+      "definition": "Исполнение незнакомой записи без заранее проигранного ответа и подсказок. Оно отличается от игры уже разученной пьесы.",
+      "introducedAt": "091.1",
+      "scope": "course_candidate",
+      "matchPolicy": "automatic_after_introduction",
+      "autoAliases": [
+        "независим* чтен*",
+        "перв* чтени*"
+      ],
+      "explicitAliases": []
+    }
+  ],
+  "notation": [
+    {
+      "kind": "note_letter",
+      "example": "C",
+      "introducedAt": "003.01"
+    },
+    {
+      "kind": "absolute_note",
+      "example": "C4",
+      "introducedAt": "004.04"
+    },
+    {
+      "kind": "altered_note",
+      "example": "C#4",
+      "introducedAt": "042.01"
+    },
+    {
+      "kind": "chord_symbol",
+      "example": "C",
+      "introducedAt": "055A.03"
+    },
+    {
+      "kind": "chord_symbol",
+      "example": "D7",
+      "introducedAt": "058.01",
+      "note": "Конкретный аккорд Ре–Фа-диез–Ля–До; не функция. Доступность упражнения отдельно."
+    },
+    {
+      "kind": "function_symbol",
+      "example": "V7",
+      "introducedAt": "058.02"
+    },
+    {
+      "kind": "dynamic_symbol",
+      "example": "p",
+      "introducedAt": "061A.2"
+    }
+  ],
+  "policy": {
+    "gold": "#E5C27B",
+    "assessment": "no glossary or answer-revealing term links during active independent tasks",
+    "stage": "automatic links only after actual explanation of mapped term; explicit teaching annotation allowed in introduction text",
+    "reference": "unmapped vocabulary remains searchable reference; not automatically inserted into course text",
+    "aliases": "longest phrase first, word boundaries, ё/е, explicit context for ambiguous aliases and notation",
+    "definitions": "plain text, no nested automatic links; search reference may contain future terms, no mastery granted"
+  },
+  "limits": [
+    "263 legacy entries retained; only selected definitions rewritten, not all independently reviewed.",
+    "IntroducedAt are conservative author candidates, not proven first occurrence in every screen; future terms may appear in previews or source text.",
+    "Capitalized note names and ASCII notation need explicit context; case alone is insufficient for До at sentence start.",
+    "Android overlay unchanged; candidate data and matcher not wired into actual UI."
+  ],
+  "assessmentEnabled": false
+}
