@@ -91,7 +91,7 @@
                 add(c,method001Plain("Дополнительная практика; не полная проверка исходного задания.",13f),3)
             }else if(t.optString("adapter") in setOf("timed_drill","chord_drill")){
                 val timed=t.getString("adapter")=="timed_drill"
-                val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)==if(timed)"timed_drill_ok" else "chord_drill_ok"
+                val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)==(if(timed)"timed_drill_ok" else "chord_drill_ok")
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
                 add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
@@ -316,6 +316,7 @@
             var tempo=p.getInt("bpm")
             var current:ru.keyquest.core.MethodTiming.Capture?=null
             var pending=false
+            var request=0L
             fun render(){
                 body.removeAllViews()
                 if(position==frames.size){finish("timed_drill_ok","Все фрагменты сыграны по тренировочной сетке. Это не независимое чтение или подтверждённое освоение.");return}
@@ -379,8 +380,9 @@
                     if(!live()||current!=null||pending)return@button
                     if(!midi.ready){info.text="Подключи синтезатор по MIDI.";return@button}
                     pending=true
+                    val requestId=++request
                     ensureAudio(c){
-                        if(!live()||!pending)return@ensureAudio
+                        if(!live()||!pending||requestId!=request)return@ensureAudio
                         pending=false
                         if(!midi.ready||!hasWindowFocus()){info.text="MIDI не готов. Начни заново.";return@ensureAudio}
                         stopLab()
@@ -448,7 +450,7 @@
                     }
                 }
                 button(body,"Отменить попытку"){
-                    pending=false;current?.abort();current=null;stopLab();cursorTick=-1f;grid.invalidate();keys.marked=emptySet();info.text="Попытка отменена."
+                    pending=false;request++;current?.abort();current=null;stopLab();cursorTick=-1f;grid.invalidate();keys.marked=emptySet();info.text="Попытка отменена."
                 }
             }
             render()

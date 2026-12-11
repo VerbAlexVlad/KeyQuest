@@ -30,7 +30,7 @@ def make_adapters(data, load):
         for a in attacks:
             midi=a.get("midi")
             if midi is None: midi=[a.get("note")]
-            if not isinstance(midi,list) or not midi or len(set(midi))!=len(midi): return None
+            if not isinstance(midi,list) or not midi or not all(type(n) is int for n in midi) or len(set(midi))!=len(midi): return None
             start=a.get("at");duration=a.get("duration")
             if type(start) is not int or type(duration) is not int or start<0 or duration<=0 or start+duration>total: return None
             for n in midi:
@@ -62,14 +62,14 @@ def make_adapters(data, load):
         p=t.get("payload") or {}
         if t["mode"] not in ("physical_practice","midi_practice","timed_practice","timed_chord","timed_chord_practice","part_practice","two_part","pair_practice","rhythm_practice","scale_practice","free_read"):return None
         if p.get("backgroundParts") or p.get("internalBackground") or p.get("background") or p.get("dynamicPatternFrom") or p.get("fragmentRefsOnly") or p.get("pedal") not in (None,"off") or p.get("holdCommon"):return None
-        if p.get("studentParts") and set(p["studentParts"])!={"RH","LH"}:return None
+        if p.get("studentParts") and (not isinstance(p["studentParts"],list) or not all(isinstance(n,str) for n in p["studentParts"]) or set(p["studentParts"])!={"RH","LH"}):return None
         refs=p.get("scoreRefs",[])
-        if not isinstance(refs,list) or not refs:return None
+        if not isinstance(refs,list) or not refs or not all(isinstance(r,str) for r in refs):return None
         group=p.get("partGroupRefs") or ([p["group"]] if isinstance(p.get("group"),str) else [])
         if not group and t["id"] in parts:group=[t["id"]]
         frames=[]
         if group:
-            if not all(g in parts for g in group):return None
+            if not isinstance(group,list) or not all(isinstance(g,str) and g in parts for g in group):return None
             for g in group:
                 q=group_frame(g,parts[g])
                 if not q:return None
@@ -85,6 +85,7 @@ def make_adapters(data, load):
         bpm=p.get("bpm",p.get("bpmRange",50))
         if isinstance(bpm,list):bpm=bpm[0] if bpm else None
         if type(bpm) is not int or not 30<=bpm<=100:bpm=50
+        if any(f["totalTicks"]*60000/f["pulseTicks"]/30>180000 for f in frames):return None
         if any(f["totalTicks"]*60000/f["pulseTicks"]/bpm>120000 for f in frames):return None
         return {"frames":frames,"bpm":bpm}
     return chords,timed
