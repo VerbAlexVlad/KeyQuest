@@ -2,8 +2,8 @@
   "version": "0.29.2",
   "status": "source_text_lexical_audit_not_ui_validation",
   "sources": {
-    "glossaryBlob": "9d8d7a7330c3817987fec8dc03c0f37f63527ee3",
-    "matcherBlob": "8cbc54779aa9ab49adace10977f2c9506fd6bbf3",
+    "glossaryBlob": "ca891620d3109fdb46ab237760e68ff9df3d4302",
+    "matcherBlob": "b33147670f431a3cab418d13b4b426b9282250f2",
     "routeBlob": "5290e10d1a1383bb279501e00026e023b564e36c",
     "curriculumBlob": "c0b09373721e92616565ab3964edf52a94355b38"
   },
@@ -15,7 +15,9 @@
     "futureOccurrences": 57,
     "screensWithFutureOccurrences": 43,
     "contextualSymbolCandidates": 243,
-    "definitionsWithLaterTermCandidates": 19
+    "definitionsWithLaterTermCandidates": 19,
+    "introDefinitionsAdded": 19,
+    "introDefinitionsWithRemainingLaterTermCandidates": 0
   },
   "corpus": [
     {
@@ -7952,7 +7954,92 @@
     "Future occurrence = automatic match before candidate introduction; may be intentional preview, ordinary context or candidate introduction needing correction. No automatic reclassification or mutation.",
     "Contextual symbol candidates require manual annotation; isolated ASCII characters may be ordinary labels.",
     "Definition later-term warnings are lexical signals, not proof of an unintelligible explanation. Unmapped and explicit-only aliases excluded from automatic scan.",
-    "At runtime stage must come from actual explanation, not simply route order."
+    "At runtime stage must come from actual explanation, not simply route order.",
+    "Text matching unchanged after adding introDefinition; baseline full-definition warnings retained. Intro variants rechecked separately, no independent reader testing."
   ],
-  "assessmentEnabled": false
+  "assessmentEnabled": false,
+  "baselineSources": {
+    "glossaryBlob": "9d8d7a7330c3817987fec8dc03c0f37f63527ee3",
+    "matcherBlob": "8cbc54779aa9ab49adace10977f2c9506fd6bbf3",
+    "routeBlob": "5290e10d1a1383bb279501e00026e023b564e36c",
+    "curriculumBlob": "c0b09373721e92616565ab3964edf52a94355b38"
+  },
+  "introDefinitionReview": [
+    {
+      "term": "Звук",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Нота",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Синтезатор",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Фортепиано",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Четвертная нота",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Доля",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Ритм",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "BPM",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Размер",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Бас",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Альтерация",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Случайные знаки",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Квинта",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "RHYTHM",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Голосоведение",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Буква H в немецкой системе",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Отсчёт",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Зона аккордов",
+      "remainingLaterTermCandidates": []
+    },
+    {
+      "term": "Вилки динамики",
+      "remainingLaterTermCandidates": []
+    }
+  ]
 }
