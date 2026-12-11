@@ -27,7 +27,7 @@ object Method001Logic {
                 notes.subList(2,4).map(::pc).sorted()==listOf(1,3)&&
                 notes[0]/12==notes[1]/12&&notes[2]/12==notes[3]/12&&notes[0]/12!=notes[2]/12&&
                 notes.takeLast(3).map(::pc)==listOf(6,8,10)&&notes.takeLast(3).map{it/12}.distinct().size==1
-            "001.07-T01"->notes.size==(if(phase==1)2 else 3)&&notes.all{pc(it)==0}&&notes.zipWithNext().all{it.first<it.second}
+            "001.07-T01"->phase in 0..2&&notes.size==when(phase){1->2;2->1;else->3}&&notes.all{pc(it)==0}&&notes.zipWithNext().all{it.first<it.second}
             "001.07-T03"->notes.size==1&&pc(notes[0])==0
             "001.08-T01"->notes.size==8&&pc(notes[0])==2&&pc(notes[1])==4&&
                 samePhrase(notes.subList(2,8),listOf(60,62,64,64,62,60))
@@ -37,6 +37,13 @@ object Method001Logic {
             else->false
         }
         return Result(pass,if(pass)"Последовательность выполнена. Это результат пробной практики, не зачёт курса." else "Проверь порядок и полностью отпускай каждую клавишу.")
+    }
+    data class Tally(val completed:Int,val review:Int,val limited:Int,val unchecked:Int)
+    fun tally(states:List<String>,success:Set<String>):Tally{
+        val completed=states.count{it in success}
+        val review=states.count{it=="needs_review"}
+        val limited=states.count{it=="range_limited"}
+        return Tally(completed,review,limited,states.size-completed-review-limited)
     }
     /** One active note, paired by channel and pitch. Abort rather than infer missing releases. */
     class Capture(private val expected:Int) {
