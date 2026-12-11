@@ -28,6 +28,7 @@ for s in content["screens"]:
 (out/"content.json").write_text(json.dumps(content,ensure_ascii=False),encoding="utf-8")
 shutil.copyfile(src/"Method001Logic.kt",core/"Method001Logic.kt")
 shutil.copyfile(src/"Method001Keys.kt",app/"Method001Keys.kt")
+shutil.copyfile(src/"Method001PreviewTest.kt",root/"app/src/androidTest/java/ru/keyquest/app/Method001PreviewTest.kt")
 p=app/"MainActivity.kt"
 s=p.read_text(encoding="utf-8")
 def patch(old,new):

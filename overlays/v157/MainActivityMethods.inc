@@ -10,7 +10,7 @@
         val data=method001Data()
         val tasks=method001Objects(data.getJSONArray("tasks"))
         val prefs=method001Prefs()
-        val done=tasks.count{prefs.contains("state_"+it.getString("id"))}
+        val done=tasks.count{prefs.getString("state_"+it.getString("id"),null)?.let{v->v!="not_checked"}==true}
         bar(c,done,tasks.size)
         val cursor=prefs.getInt("cursor",0).coerceIn(0,tasks.lastIndex)
         button(c,"Начать / продолжить",true){method001Task(cursor)}
@@ -100,7 +100,9 @@
         add(c,method001Plain("Задание "+(index+1)+" из "+tasks.size,13f),0)
         if(screen!=11){
             add(c,method001Explanation(s.getString("proposedCopy"),screen,data),6)
-            val web=android.webkit.WebView(this)
+            val web=object:android.webkit.WebView(this){
+                override fun onDetachedFromWindow(){super.onDetachedFromWindow();post{destroy()}}
+            }
             web.settings.javaScriptEnabled=false
             web.settings.allowFileAccess=false
             web.settings.allowContentAccess=false
@@ -322,5 +324,4 @@
             }else feedback.text="Не удалось сохранить позицию."
         }
         button(c,"К списку экранов"){active=false;capture?.abort();method001Intro()}
-        add(body,c,0)
     }
