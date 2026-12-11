@@ -1,0 +1,2966 @@
+{
+  "version": "0.15.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 10,
+    "screens": 43,
+    "tasks": 80,
+    "byLesson": {
+      "014": 9,
+      "015": 10,
+      "016": 11,
+      "017": 6,
+      "018A": 7,
+      "018B": 8,
+      "019A": 7,
+      "019B": 6,
+      "019C": 5,
+      "020": 11
+    },
+    "noteRefs": 51,
+    "skillRefs": 26
+  },
+  "tasks": [
+    {
+      "id": "014.01-T01",
+      "screen": "014.01",
+      "lesson": "014",
+      "sourceLines": [
+        703,
+        707
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-014-01"
+      ],
+      "criterion": "Сравнить акцентированные группы по две и по четыре доли, темп 60.",
+      "feedback": "Слушай начало каждой группы.",
+      "payload": {
+        "meters": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "bpm": 60
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.01-T02",
+      "screen": "014.01",
+      "lesson": "014",
+      "sourceLines": [
+        703,
+        707
+      ],
+      "mode": "self_check",
+      "skillRefs": [],
+      "criterion": "Ладони по коленям на раз, хлопок на два.",
+      "feedback": "Повторить спокойно; не оценивать движение через MIDI.",
+      "payload": {
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.01-T03",
+      "screen": "014.01",
+      "lesson": "014",
+      "sourceLines": [
+        703,
+        707
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-014-01"
+      ],
+      "criterion": "В 2/4 две четвертные доли.",
+      "feedback": "Покажи две клетки.",
+      "payload": {
+        "answer": 2
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.02-T01",
+      "screen": "014.02",
+      "lesson": "014",
+      "sourceLines": [
+        708,
+        712
+      ],
+      "mode": "notation_entry",
+      "skillRefs": [
+        "S-014-01"
+      ],
+      "criterion": "Заполнить q+q, h, Rq+q, q+Rq; целая не помещается в полном такте.",
+      "feedback": "Сравнить длины карточек.",
+      "payload": {
+        "patterns": [
+          [
+            "q",
+            "q"
+          ],
+          [
+            "h"
+          ],
+          [
+            "Rq",
+            "q"
+          ],
+          [
+            "q",
+            "Rq"
+          ]
+        ],
+        "reject": [
+          "w"
+        ],
+        "meter": [
+          2,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.02-T02",
+      "screen": "014.02",
+      "lesson": "014",
+      "sourceLines": [
+        708,
+        712
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-014-02"
+      ],
+      "criterion": "Четыре такта 2/4, атаки и пауза.",
+      "feedback": "Считай два шага в каждом такте.",
+      "payload": {
+        "scoreRefs": [
+          "014.02-N001"
+        ],
+        "meter": [
+          2,
+          4
+        ],
+        "bpmRange": [
+          50,
+          60
+        ],
+        "restCheckPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.03-T01",
+      "screen": "014.03",
+      "lesson": "014",
+      "sourceLines": [
+        713,
+        717
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-014-02"
+      ],
+      "criterion": "Мини-марш по парам тактов, затем целиком, 50–65.",
+      "feedback": "Не останавливай счёт на черте.",
+      "payload": {
+        "scoreRefs": [
+          "014.03-N001"
+        ],
+        "meter": [
+          2,
+          4
+        ],
+        "bpmRange": [
+          50,
+          65
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.03-T02",
+      "screen": "014.03",
+      "lesson": "014",
+      "sourceLines": [
+        713,
+        717
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-014-01"
+      ],
+      "criterion": "Выбрать услышанное «раз-два» из двух примеров; термин 3/4 пока не нужен.",
+      "feedback": "Сравнить акценты после ответа.",
+      "payload": {
+        "contrastGroups": [
+          2,
+          3
+        ],
+        "displayLabels": [
+          "раз-два",
+          "раз-два-три"
+        ],
+        "audioBankPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.04-T01",
+      "screen": "014.04",
+      "lesson": "014",
+      "sourceLines": [
+        718,
+        720
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-014-01"
+      ],
+      "criterion": "3/3 вопросов после обучения.",
+      "feedback": "Разобрать ошибочное правило.",
+      "payload": {
+        "minCorrect": 3,
+        "total": 3,
+        "itemsPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.04-T02",
+      "screen": "014.04",
+      "lesson": "014",
+      "sourceLines": [
+        718,
+        720
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-014-02"
+      ],
+      "criterion": "Все 5 высот, минимум 4/5 атак, пауза и обе половинные.",
+      "feedback": "Разобрать паузу и удержание отдельно.",
+      "payload": {
+        "scoreRefs": [
+          "014.04-N001"
+        ],
+        "meter": [
+          2,
+          4
+        ],
+        "minTimed": 4,
+        "totalAttacks": 5,
+        "requiredHoldBeats": 2,
+        "restCheckPending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.01-T01",
+      "screen": "015.01",
+      "lesson": "015",
+      "sourceLines": [
+        725,
+        729
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-015-02"
+      ],
+      "criterion": "Сравнить 2/4 и 3/4 при одинаковом темпе 60.",
+      "feedback": "Слушай повтор акцента.",
+      "payload": {
+        "meters": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "bpm": 60
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.01-T02",
+      "screen": "015.01",
+      "lesson": "015",
+      "sourceLines": [
+        725,
+        729
+      ],
+      "mode": "self_check",
+      "skillRefs": [],
+      "criterion": "Касание коленей на раз, хлопки на два и три.",
+      "feedback": "Повторить спокойно; не оценивать движение через MIDI.",
+      "payload": {
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.01-T03",
+      "screen": "015.01",
+      "lesson": "015",
+      "sourceLines": [
+        725,
+        729
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-015-03"
+      ],
+      "criterion": "6 отдельных C4 после трёх сигналов отсчёта.",
+      "feedback": "Не играй на подготовительных щелчках.",
+      "payload": {
+        "notes": [
+          60,
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "attackBeats": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "countIn": 3,
+        "meter": [
+          3,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.02-T01",
+      "screen": "015.02",
+      "lesson": "015",
+      "sourceLines": [
+        730,
+        734
+      ],
+      "mode": "notation_entry",
+      "skillRefs": [
+        "S-015-01"
+      ],
+      "criterion": "Собрать пять комбинаций длительностью три доли.",
+      "feedback": "Не добавляй четвёртую клетку.",
+      "payload": {
+        "patterns": [
+          [
+            "q",
+            "q",
+            "q"
+          ],
+          [
+            "h",
+            "q"
+          ],
+          [
+            "q",
+            "h"
+          ],
+          [
+            "h",
+            "Rq"
+          ],
+          [
+            "Rh",
+            "q"
+          ]
+        ],
+        "meter": [
+          3,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.02-T02",
+      "screen": "015.02",
+      "lesson": "015",
+      "sourceLines": [
+        730,
+        734
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-015-03"
+      ],
+      "criterion": "Три такта; начало каждого такта, пауза, непрерывный счёт.",
+      "feedback": "После трёх шагов снова раз.",
+      "payload": {
+        "scoreRefs": [
+          "015.02-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "bpmRange": [
+          50,
+          60
+        ],
+        "restCheckPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.03-T01",
+      "screen": "015.03",
+      "lesson": "015",
+      "sourceLines": [
+        735,
+        739
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-015-03"
+      ],
+      "criterion": "Вальс «Кружение», сначала без фона, затем по желанию с ним.",
+      "feedback": "Фон не должен закрывать метроном.",
+      "payload": {
+        "scoreRefs": [
+          "015.03-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "bpmRange": [
+          45,
+          60
+        ],
+        "backgroundOptional": true,
+        "restCheckPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.04-T01",
+      "screen": "015.04",
+      "lesson": "015",
+      "sourceLines": [
+        740,
+        744
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-015-02"
+      ],
+      "criterion": "3/4 правильных ответов о числе долей в ясных авторских примерах.",
+      "feedback": "Показать акцентированную сетку после ответа.",
+      "payload": {
+        "scoreRefs": [
+          "015.04-N001",
+          "015.04-N002"
+        ],
+        "correctGroups": [
+          2,
+          3
+        ],
+        "total": 4,
+        "minCorrect": 3,
+        "additionalAudioPending": 2
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.05-T01",
+      "screen": "015.05",
+      "lesson": "015",
+      "sourceLines": [
+        745,
+        747
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-015-01"
+      ],
+      "criterion": "Два разных заполнения 3/4 и объяснение обеих цифр.",
+      "feedback": "Сумма три четверти; цифры имеют разные функции.",
+      "payload": {
+        "meter": [
+          3,
+          4
+        ],
+        "distinctPatterns": 2,
+        "answers": [
+          3,
+          "четверть"
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.05-T02",
+      "screen": "015.05",
+      "lesson": "015",
+      "sourceLines": [
+        745,
+        747
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-015-03"
+      ],
+      "criterion": "Новая строка; все 6 высот, атаки, обе половинные и пауза.",
+      "feedback": "Разобрать отдельный такт.",
+      "payload": {
+        "scoreRefs": [
+          "015.05-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "proposedMinTimed": 5,
+        "requiredHoldBeats": 2,
+        "restCheckPending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.05-T03",
+      "screen": "015.05",
+      "lesson": "015",
+      "sourceLines": [
+        745,
+        747
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-015-02"
+      ],
+      "criterion": "3 из 4 слуховых ответов; отдельный набор от тренировки.",
+      "feedback": "Сравнить акценты после серии.",
+      "payload": {
+        "total": 4,
+        "minCorrect": 3,
+        "newAudioBankPending": true,
+        "freshAudioRequired": true,
+        "knownMaterialMode": "practice_only"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.01-T01",
+      "screen": "016.01",
+      "lesson": "016",
+      "sourceLines": [
+        752,
+        756
+      ],
+      "mode": "self_check",
+      "skillRefs": [],
+      "criterion": "Проговорить раз-и, два-и под 50 BPM.",
+      "feedback": "Повторить спокойно; не оценивать движение через MIDI.",
+      "payload": {
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.01-T02",
+      "screen": "016.01",
+      "lesson": "016",
+      "sourceLines": [
+        752,
+        756
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-016-03"
+      ],
+      "criterion": "Восемь отдельных C4 через половину четверти, 50 затем 60.",
+      "feedback": "Отпусти перед повтором, не ускоряй пульс.",
+      "payload": {
+        "notes": [
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "attackBeats": [
+          0,
+          0.5,
+          1,
+          1.5,
+          2,
+          2.5,
+          3,
+          3.5
+        ],
+        "holdBeats": 0.5,
+        "bpm": [
+          50,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.02-T01",
+      "screen": "016.02",
+      "lesson": "016",
+      "sourceLines": [
+        757,
+        761
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-016-01"
+      ],
+      "criterion": "Две восьмые равны четверти; собрать три варианта 2/4.",
+      "feedback": "Две половинки клетки дают целую долю.",
+      "payload": {
+        "patterns": [
+          [
+            "e",
+            "e",
+            "e",
+            "e"
+          ],
+          [
+            "q",
+            "e",
+            "e"
+          ],
+          [
+            "e",
+            "e",
+            "q"
+          ]
+        ],
+        "answer": 2,
+        "meter": [
+          2,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.02-T02",
+      "screen": "016.02",
+      "lesson": "016",
+      "sourceLines": [
+        757,
+        761
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-016-02"
+      ],
+      "criterion": "Сравнить q q и e e e e; пульс одинаков, число атак разное.",
+      "feedback": "Не путай темп и длительность.",
+      "payload": {
+        "patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "note": 60
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.03-T01",
+      "screen": "016.03",
+      "lesson": "016",
+      "sourceLines": [
+        762,
+        766
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-016-03"
+      ],
+      "criterion": "Три рисунка на C4, 40–60; половинная сетка.",
+      "feedback": "Показать ближайшую ожидаемую половину доли.",
+      "payload": {
+        "scoreRefs": [
+          "016.03-N001",
+          "016.03-N002"
+        ],
+        "meters": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "nearestIntervalFraction": 0.4
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.04-T01",
+      "screen": "016.04",
+      "lesson": "016",
+      "sourceLines": [
+        767,
+        771
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-016-03"
+      ],
+      "criterion": "Два такта мелодии отдельно и вместе; высоты, атаки, удержания раздельно.",
+      "feedback": "Сначала сыграй один такт.",
+      "payload": {
+        "scoreRefs": [
+          "016.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          40,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.05-T01",
+      "screen": "016.05",
+      "lesson": "016",
+      "sourceLines": [
+        772,
+        776
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-016-02"
+      ],
+      "criterion": "Выбрать услышанный рисунок из трёх.",
+      "feedback": "Проиграть выбранный после ответа.",
+      "payload": {
+        "patterns": [
+          [
+            0.5,
+            0.5,
+            1
+          ],
+          [
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "meter": [
+          2,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.05-T02",
+      "screen": "016.05",
+      "lesson": "016",
+      "sourceLines": [
+        772,
+        776
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-016-03"
+      ],
+      "criterion": "Сыграть новый рисунок на C4 по записи.",
+      "feedback": "Повторить после разбора.",
+      "payload": {
+        "note": 60,
+        "newPatternPending": true,
+        "meter": [
+          2,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.06-T01",
+      "screen": "016.06",
+      "lesson": "016",
+      "sourceLines": [
+        777,
+        779
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-016-01"
+      ],
+      "criterion": "4/5: отношения, счёт, хвостик/ребро, пульс.",
+      "feedback": "Разобрать только ошибочное понятие.",
+      "payload": {
+        "total": 5,
+        "minCorrect": 4,
+        "itemsPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.06-T02",
+      "screen": "016.06",
+      "lesson": "016",
+      "sourceLines": [
+        777,
+        779
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-016-03"
+      ],
+      "criterion": "Все 6 высот, 5/6 атак, отдельные восьмые не сливаются.",
+      "feedback": "Показать ошибку отпускания и временной сетки.",
+      "payload": {
+        "scoreRefs": [
+          "016.06-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "minTimed": 5,
+        "totalAttacks": 6,
+        "shortHoldCriteriaPending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.06-T03",
+      "screen": "016.06",
+      "lesson": "016",
+      "sourceLines": [
+        777,
+        779
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-016-02"
+      ],
+      "criterion": "2/3 слуховых ответов.",
+      "feedback": "Новый набор после повторения.",
+      "payload": {
+        "minCorrect": 2,
+        "total": 3,
+        "newAudioBankPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.01-T01",
+      "screen": "017.01",
+      "lesson": "017",
+      "sourceLines": [
+        784,
+        788
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-017-01"
+      ],
+      "criterion": "Четыре повтора e+Re и Re+e, определить звук на «и».",
+      "feedback": "Показать пустую первую половину.",
+      "payload": {
+        "patterns": [
+          [
+            "e",
+            "Re"
+          ],
+          [
+            "Re",
+            "e"
+          ]
+        ],
+        "repeatCount": 4,
+        "answer": "second"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.02-T01",
+      "screen": "017.02",
+      "lesson": "017",
+      "sourceLines": [
+        789,
+        793
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-017-02"
+      ],
+      "criterion": "Четыре повтора C4 e Re; атаки на целых долях, отпускание около половины.",
+      "feedback": "Не держи звук через паузу.",
+      "payload": {
+        "scoreRefs": [
+          "017.02-N001"
+        ],
+        "repeatCell": 4,
+        "expectedAttacks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "restCheckPending": true,
+        "meter": null,
+        "bpmRange": [
+          40,
+          50
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.03-T01",
+      "screen": "017.03",
+      "lesson": "017",
+      "sourceLines": [
+        794,
+        798
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-017-02"
+      ],
+      "criterion": "Четыре повтора Re C4 e; атаки на половинах, без вспомогательных щелчков после репетиции.",
+      "feedback": "Дождись «и».",
+      "payload": {
+        "scoreRefs": [
+          "017.03-N001"
+        ],
+        "repeatCell": 4,
+        "expectedAttacks": [
+          0.5,
+          1.5,
+          2.5,
+          3.5
+        ],
+        "restCheckPending": true,
+        "meter": null,
+        "bpmRange": [
+          40,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.04-T01",
+      "screen": "017.04",
+      "lesson": "017",
+      "sourceLines": [
+        799,
+        803
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-017-02"
+      ],
+      "criterion": "Два такта с восьмыми паузами; тишина, высоты и атаки.",
+      "feedback": "Разобрать один такт.",
+      "payload": {
+        "scoreRefs": [
+          "017.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "restCheckPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.05-T01",
+      "screen": "017.05",
+      "lesson": "017",
+      "sourceLines": [
+        804,
+        806
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-017-01"
+      ],
+      "criterion": "Распознать знак, выбрать звук на «и», заполнить 2/4.",
+      "feedback": "Показать половины доли после ответа.",
+      "payload": {
+        "itemsPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.05-T02",
+      "screen": "017.05",
+      "lesson": "017",
+      "sourceLines": [
+        804,
+        806
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-017-02"
+      ],
+      "criterion": "Новый такт 4/4 и два повтора Re C4 e в 2/4; все высоты и короткие входы, без лишних.",
+      "feedback": "Проверять отдельно начальную и внутреннюю тишину.",
+      "payload": {
+        "scoreRefs": [
+          "017.05-N001",
+          "017.05-N002"
+        ],
+        "meters": [
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "repeatCellByRef": {
+          "017.05-N002": 2
+        },
+        "restCheckPending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.01-T01",
+      "screen": "018A.01",
+      "lesson": "018A",
+      "sourceLines": [
+        811,
+        815
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-018A-01"
+      ],
+      "criterion": "Половинная с точкой: три доли и одно нажатие.",
+      "feedback": "Точка добавляет половину исходной длительности.",
+      "payload": {
+        "answers": [
+          3,
+          1
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.01-T02",
+      "screen": "018A.01",
+      "lesson": "018A",
+      "sourceLines": [
+        811,
+        815
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-018A-02"
+      ],
+      "criterion": "Две ноты по три доли, одна атака на такт.",
+      "feedback": "Не нажимай снова на второй или третий щелчок.",
+      "payload": {
+        "scoreRefs": [
+          "018A.01-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "bpmRange": [
+          50,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.02-T01",
+      "screen": "018A.02",
+      "lesson": "018A",
+      "sourceLines": [
+        816,
+        820
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-018A-01"
+      ],
+      "criterion": "В 4/4 после dh остаётся одна доля, в 3/4 ничего.",
+      "feedback": "Сравни три и четыре клетки.",
+      "payload": {
+        "answers": [
+          1,
+          0
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.02-T02",
+      "screen": "018A.02",
+      "lesson": "018A",
+      "sourceLines": [
+        816,
+        820
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-018A-02"
+      ],
+      "criterion": "Два примера в 3/4 и 4/4, точные удержания.",
+      "feedback": "Не меняй длительность точки из-за размера.",
+      "payload": {
+        "scoreRefs": [
+          "018A.02-N001",
+          "018A.02-N002"
+        ],
+        "meters": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.03-T01",
+      "screen": "018A.03",
+      "lesson": "018A",
+      "sourceLines": [
+        821,
+        825
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-018A-02"
+      ],
+      "criterion": "«Длинное эхо» по два такта, затем целиком.",
+      "feedback": "Разобрать длинные ноты отдельно.",
+      "payload": {
+        "scoreRefs": [
+          "018A.03-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "bpmRange": [
+          45,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.04-T01",
+      "screen": "018A.04",
+      "lesson": "018A",
+      "sourceLines": [
+        826,
+        828
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-018A-01"
+      ],
+      "criterion": "Три вопроса: правило точки, три доли, одна атака.",
+      "feedback": "Показать добавленную половину.",
+      "payload": {
+        "total": 3,
+        "thresholdPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.04-T02",
+      "screen": "018A.04",
+      "lesson": "018A",
+      "sourceLines": [
+        826,
+        828
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-018A-02"
+      ],
+      "criterion": "Новая строка, обе длинные ноты, отдельные C4 на границе.",
+      "feedback": "Отпусти До перед повтором.",
+      "payload": {
+        "scoreRefs": [
+          "018A.04-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "requiredHoldBeats": 3,
+        "repeatReleaseRequired": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.01-T01",
+      "screen": "018B.01",
+      "lesson": "018B",
+      "sourceLines": [
+        833,
+        837
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-018B-02"
+      ],
+      "criterion": "Сравнить dq+e и q+q при 50.",
+      "feedback": "Слушай длинный и короткий звук.",
+      "payload": {
+        "scoreRefs": [
+          "018B.01-N001",
+          "018B.01-N002"
+        ],
+        "bpm": 50,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.01-T02",
+      "screen": "018B.01",
+      "lesson": "018B",
+      "sourceLines": [
+        833,
+        837
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-018B-01"
+      ],
+      "criterion": "Четверть с точкой занимает три половинки доли.",
+      "feedback": "Показать ширину карточки.",
+      "payload": {
+        "answer": 3
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.01-T03",
+      "screen": "018B.01",
+      "lesson": "018B",
+      "sourceLines": [
+        833,
+        837
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-018B-03"
+      ],
+      "criterion": "Сначала одна высота C4,C4, затем C4,D4.",
+      "feedback": "Отпусти первую до второй атаки.",
+      "payload": {
+        "scoreRefs": [
+          "018B.01-N003"
+        ],
+        "samePitchVariant": [
+          60,
+          60
+        ],
+        "attackBeats": [
+          0,
+          1.5
+        ],
+        "holdBeats": [
+          1.5,
+          0.5
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.02-T01",
+      "screen": "018B.02",
+      "lesson": "018B",
+      "sourceLines": [
+        838,
+        842
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-018B-03"
+      ],
+      "criterion": "Два такта 2/4, вторая атака на 2-и; 40–50.",
+      "feedback": "Не нажимай раньше времени.",
+      "payload": {
+        "scoreRefs": [
+          "018B.02-N001"
+        ],
+        "meter": [
+          2,
+          4
+        ],
+        "bpmRange": [
+          40,
+          50
+        ],
+        "attackBeats": [
+          0,
+          1.5,
+          2,
+          3.5
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.03-T01",
+      "screen": "018B.03",
+      "lesson": "018B",
+      "sourceLines": [
+        843,
+        847
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-018B-03"
+      ],
+      "criterion": "Два такта 4/4, сначала по одному.",
+      "feedback": "Разобрать длинный-короткий рисунок.",
+      "payload": {
+        "scoreRefs": [
+          "018B.03-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          40,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.04-T01",
+      "screen": "018B.04",
+      "lesson": "018B",
+      "sourceLines": [
+        848,
+        850
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-018B-01"
+      ],
+      "criterion": "1½ четверти, три восьмые, точка не фиксированная секунда.",
+      "feedback": "Связать с исходной длительностью и темпом.",
+      "payload": {
+        "answers": [
+          1.5,
+          3,
+          "relative_duration"
+        ],
+        "thresholdPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.04-T02",
+      "screen": "018B.04",
+      "lesson": "018B",
+      "sourceLines": [
+        848,
+        850
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-018B-03"
+      ],
+      "criterion": "Все четыре высоты, вход E4 на 2-и, удержание первой.",
+      "feedback": "Отдельно показать начало и удержание.",
+      "payload": {
+        "scoreRefs": [
+          "018B.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "requiredHoldBeats": 1.5,
+        "requiredAttackIndex": 1,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.04-T03",
+      "screen": "018B.04",
+      "lesson": "018B",
+      "sourceLines": [
+        848,
+        850
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-018B-02"
+      ],
+      "criterion": "3/4 слуховых сравнений q+q и dq+e.",
+      "feedback": "Новый порядок после разбора.",
+      "payload": {
+        "patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ],
+        "minCorrect": 3,
+        "total": 4,
+        "newAudioBankPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.01-T01",
+      "screen": "019A.01",
+      "lesson": "019A",
+      "sourceLines": [
+        855,
+        859
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-019A-01"
+      ],
+      "criterion": "Сравнить связанную и две отдельные четверти при 60.",
+      "feedback": "Один звук или две атаки.",
+      "payload": {
+        "scoreRefs": [
+          "019A.01-N001",
+          "019A.01-N002"
+        ],
+        "bpm": 60,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.01-T02",
+      "screen": "019A.01",
+      "lesson": "019A",
+      "sourceLines": [
+        855,
+        859
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-019A-02"
+      ],
+      "criterion": "Сыграть одну связанную атаку, затем две отдельные.",
+      "feedback": "Между отдельными звуками отпусти клавишу.",
+      "payload": {
+        "scoreRefs": [
+          "019A.01-N001",
+          "019A.01-N002"
+        ],
+        "expectedAttackCounts": [
+          1,
+          2
+        ],
+        "tieAware": true,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.02-T01",
+      "screen": "019A.02",
+      "lesson": "019A",
+      "sourceLines": [
+        860,
+        864
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-019A-02"
+      ],
+      "criterion": "Два такта, G4 с четвёртой доли длится две доли; не повторять на раз.",
+      "feedback": "Черта не прерывает связанный звук.",
+      "payload": {
+        "scoreRefs": [
+          "019A.02-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          40,
+          50
+        ],
+        "tieAware": true,
+        "requiredTiedHold": {
+          "note": 67,
+          "beat": 3,
+          "duration": 2
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.03-T01",
+      "screen": "019A.03",
+      "lesson": "019A",
+      "sourceLines": [
+        865,
+        869
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-019A-01"
+      ],
+      "criterion": "C4~C4 — одна атака; D4 под дугой между разными звуками нужно сыграть.",
+      "feedback": "Различай одинаковую и разную высоту.",
+      "payload": {
+        "answers": [
+          1,
+          true
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.03-T02",
+      "screen": "019A.03",
+      "lesson": "019A",
+      "sourceLines": [
+        865,
+        869
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-019A-02"
+      ],
+      "criterion": "Связанный E4 держать две доли одной атакой.",
+      "feedback": "Не превращай лигу в два нажатия.",
+      "payload": {
+        "scoreRefs": [
+          "019A.03-N001"
+        ],
+        "tieAware": true,
+        "meter": null
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.04-T01",
+      "screen": "019A.04",
+      "lesson": "019A",
+      "sourceLines": [
+        870,
+        872
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-019A-01"
+      ],
+      "criterion": "4/4 карточек с числом атак.",
+      "feedback": "Показать связанные головки после ответа.",
+      "payload": {
+        "total": 4,
+        "minCorrect": 4,
+        "itemsPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.04-T02",
+      "screen": "019A.04",
+      "lesson": "019A",
+      "sourceLines": [
+        870,
+        872
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-019A-02"
+      ],
+      "criterion": "Две C4: отдельная на третьей доле, связанная с четвёртой на три доли; не три атаки C4.",
+      "feedback": "Проверить отпускание между двумя отдельными атаками.",
+      "payload": {
+        "scoreRefs": [
+          "019A.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "tieAware": true,
+        "requiredTiedHold": {
+          "note": 60,
+          "beat": 3,
+          "duration": 3
+        },
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.01-T01",
+      "screen": "019B.01",
+      "lesson": "019B",
+      "sourceLines": [
+        877,
+        881
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-019B-01"
+      ],
+      "criterion": "Выбрать маршрут 1,2,1,2.",
+      "feedback": "Стрелка возвращает к началу.",
+      "payload": {
+        "playOrder": [
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.01-T02",
+      "screen": "019B.01",
+      "lesson": "019B",
+      "sourceLines": [
+        877,
+        881
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Прослушать 2/4 дважды без лишней паузы.",
+      "feedback": "Повторить по запросу.",
+      "payload": {
+        "scoreRefs": [
+          "019B.01-N001"
+        ],
+        "playOrder": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "structureRequired": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-T01",
+      "screen": "019B.02",
+      "lesson": "019B",
+      "sourceLines": [
+        882,
+        886
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-019B-01"
+      ],
+      "criterion": "Собрать 1,2,3,2,3,4.",
+      "feedback": "Первый такт не повторяется.",
+      "payload": {
+        "playOrder": [
+          1,
+          2,
+          3,
+          2,
+          3,
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-T02",
+      "screen": "019B.02",
+      "lesson": "019B",
+      "sourceLines": [
+        882,
+        886
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-019B-02"
+      ],
+      "criterion": "Развернуть шесть тактов, 40–60; фрагменты не являются полной пьесой.",
+      "feedback": "Показать вход и выход.",
+      "payload": {
+        "scoreRefs": [
+          "019B.02-N001",
+          "019B.02-N002",
+          "019B.02-N003",
+          "019B.02-N004",
+          "019B.02-N005"
+        ],
+        "playOrder": [
+          1,
+          2,
+          3,
+          2,
+          3,
+          4
+        ],
+        "notatedBars": [
+          "C4 h",
+          "D4 q E4 q",
+          "F4 q G4 q",
+          "C4 h"
+        ],
+        "fragmentRefsOnly": true,
+        "structureRequired": true,
+        "bpmRange": [
+          40,
+          60
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.03-T01",
+      "screen": "019B.03",
+      "lesson": "019B",
+      "sourceLines": [
+        887,
+        889
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-019B-01"
+      ],
+      "criterion": "Два маршрута: целиком и часть, без анимации.",
+      "feedback": "После ответа показать выход из репризы.",
+      "payload": {
+        "routeItemBankPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.03-T02",
+      "screen": "019B.03",
+      "lesson": "019B",
+      "sourceLines": [
+        887,
+        889
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-019B-02"
+      ],
+      "criterion": "Полный порядок 1,2,1,2,3; 7 атак, без лишнего повторения.",
+      "feedback": "Показать место выхода.",
+      "payload": {
+        "scoreRefs": [
+          "019B.03-N001"
+        ],
+        "fragmentRefsOnly": true,
+        "notatedBars": [
+          "E4 q D4 q",
+          "C4 h",
+          "G4 h"
+        ],
+        "playOrder": [
+          1,
+          2,
+          1,
+          2,
+          3
+        ],
+        "expectedMidiAttacks": [
+          64,
+          62,
+          60,
+          64,
+          62,
+          60,
+          67
+        ],
+        "meter": [
+          2,
+          4
+        ],
+        "totalTicks": 4800,
+        "structureRequired": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.01-T01",
+      "screen": "019C.01",
+      "lesson": "019C",
+      "sourceLines": [
+        894,
+        898
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Затакт на третью долю 3/4, две подготовительные доли, затем полный такт.",
+      "feedback": "Показать начало на 3.",
+      "payload": {
+        "scoreRefs": [
+          "019C.01-N001"
+        ],
+        "fragmentRefsOnly": true,
+        "scoreRef": "019C.01-N002",
+        "countInBeats": 2,
+        "entryBeat": 3
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.01-T02",
+      "screen": "019C.01",
+      "lesson": "019C",
+      "sourceLines": [
+        894,
+        898
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-019C-02"
+      ],
+      "criterion": "Вступить на 3, полный такт, финал две доли.",
+      "feedback": "Не добавляй третью долю в финале.",
+      "payload": {
+        "scoreRefs": [
+          "019C.01-N002"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "countInBeats": 2,
+        "measureBeats": [
+          1,
+          3,
+          2
+        ],
+        "structureRequired": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.02-T01",
+      "screen": "019C.02",
+      "lesson": "019C",
+      "sourceLines": [
+        899,
+        903
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-019C-02"
+      ],
+      "criterion": "Два затакта 4/4: на 4 и на 3–4; финалы 3 и 2 доли.",
+      "feedback": "Подготовка не входит в партитуру.",
+      "payload": {
+        "scoreRefs": [
+          "019C.02-N001",
+          "019C.02-N002"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "countInBeatsByRef": [
+          3,
+          2
+        ],
+        "measureBeatsByRef": [
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "optionalExtraFullCountIn": true,
+        "structureRequired": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.03-T01",
+      "screen": "019C.03",
+      "lesson": "019C",
+      "sourceLines": [
+        904,
+        906
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-019C-01"
+      ],
+      "criterion": "Вступление одной четверти на 3 в 3/4, на 4 в 4/4; не дополнять нотами.",
+      "feedback": "Считай отсутствующие доли как подготовку.",
+      "payload": {
+        "answers": [
+          3,
+          4,
+          false
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.03-T02",
+      "screen": "019C.03",
+      "lesson": "019C",
+      "sourceLines": [
+        904,
+        906
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-019C-02"
+      ],
+      "criterion": "Начало на 3, полный такт на следующий раз, удержание финала.",
+      "feedback": "Разобрать границу затакта.",
+      "payload": {
+        "scoreRefs": [
+          "019C.03-N001"
+        ],
+        "meter": [
+          3,
+          4
+        ],
+        "countInBeats": 2,
+        "measureBeats": [
+          1,
+          3,
+          2
+        ],
+        "structureRequired": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.01-T01",
+      "screen": "020.01",
+      "lesson": "020",
+      "sourceLines": [
+        911,
+        915
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-020-05"
+      ],
+      "criterion": "Назвать размер, первую ноту и две восьмые на демонстрации.",
+      "feedback": "Показать знак размера, затем разрешить репетицию.",
+      "payload": {
+        "scoreRefs": [
+          "020.01-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "visibleSignatureRequired": true,
+        "editorialMeterApprovalPending": true,
+        "answers": [
+          "4/4",
+          "Соль",
+          [
+            "Фа",
+            "Ми"
+          ]
+        ],
+        "noIndependentCredit": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.02-T01",
+      "screen": "020.02",
+      "lesson": "020",
+      "sourceLines": [
+        916,
+        920
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-020-01"
+      ],
+      "criterion": "12 случайных головок, все 8 высот, 10/12.",
+      "feedback": "После серии перечислить трудные позиции.",
+      "payload": {
+        "total": 12,
+        "minCorrect": 10,
+        "coverage": [
+          60,
+          62,
+          64,
+          65,
+          67,
+          69,
+          71,
+          72
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.02-T02",
+      "screen": "020.02",
+      "lesson": "020",
+      "sourceLines": [
+        916,
+        920
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-020-01"
+      ],
+      "criterion": "Две строки без оценки времени, все высоты по порядку.",
+      "feedback": "Разрешить перенос кисти между строками.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            65,
+            64,
+            67,
+            65,
+            60
+          ],
+          [
+            71,
+            69,
+            72,
+            67
+          ]
+        ],
+        "tempo": null,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.03-T01",
+      "screen": "020.03",
+      "lesson": "020",
+      "sourceLines": [
+        921,
+        925
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-020-02"
+      ],
+      "criterion": "Два независимых ритмических примера, 80% атак в каждом, обязательны паузы и длинные длительности.",
+      "feedback": "Не усреднять провал одного примера другим.",
+      "payload": {
+        "scoreRefs": [
+          "020.03-N001",
+          "020.03-N002"
+        ],
+        "meters": [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "minTimedFraction": 0.8,
+        "restCheckPending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.03-T02",
+      "screen": "020.03",
+      "lesson": "020",
+      "sourceLines": [
+        921,
+        925
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-020-02",
+        "S-020-05"
+      ],
+      "criterion": "Отдельная связанная C4: одна атака на две доли.",
+      "feedback": "Не нажимать повторно под лигой.",
+      "payload": {
+        "scoreRefs": [
+          "020.03-N003"
+        ],
+        "tieAware": true,
+        "meter": null,
+        "requiredTiedHold": {
+          "note": 60,
+          "beat": 0,
+          "duration": 2
+        }
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.04-T01",
+      "screen": "020.04",
+      "lesson": "020",
+      "sourceLines": [
+        926,
+        930
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-020-03"
+      ],
+      "criterion": "Обе незнакомые пьесы, все высоты, ≥80% атак в каждой, паузы и длительности отдельно; без предварительного звука.",
+      "feedback": "После попытки разобрать трудный такт и дать новый равноценный материал.",
+      "payload": {
+        "scoreRefs": [
+          "020.04-N001",
+          "020.04-N002"
+        ],
+        "meters": [
+          [
+            4,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "bpmRange": [
+          40,
+          60
+        ],
+        "minTimedFraction": 0.8,
+        "independentBothRequired": true,
+        "restCheckPending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.05-T01",
+      "screen": "020.05",
+      "lesson": "020",
+      "sourceLines": [
+        931,
+        937
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-020-04"
+      ],
+      "criterion": "Два слуховых мотива с первой данной нотой; повтор аудио разрешён, без темпа.",
+      "feedback": "Разобрать направление и высоты отдельно.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            67,
+            65,
+            62
+          ],
+          [
+            64,
+            65,
+            67,
+            62
+          ]
+        ],
+        "firstNoteGiven": true,
+        "response": "midi_echo",
+        "exactOrderProposed": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.05-T02",
+      "screen": "020.05",
+      "lesson": "020",
+      "sourceLines": [
+        931,
+        937
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-020-04"
+      ],
+      "criterion": "2/3 знакомых рисунков на слух — закрепление; для независимого зачёта нужен непредъявленный равноценный набор.",
+      "feedback": "Показать карточки после ответа.",
+      "payload": {
+        "patterns": [
+          [
+            "e",
+            "e",
+            "q"
+          ],
+          [
+            "q",
+            "e",
+            "e"
+          ],
+          [
+            "Rq",
+            "q"
+          ]
+        ],
+        "meter": [
+          2,
+          4
+        ],
+        "total": 3,
+        "minCorrect": 2,
+        "knownMaterialMode": "practice_only",
+        "independentReserveRequired": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.05-T03",
+      "screen": "020.05",
+      "lesson": "020",
+      "sourceLines": [
+        931,
+        937
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-020-05"
+      ],
+      "criterion": "7/8 вопросов: ключ, нижняя цифра, пауза, восьмые, точка, лига, реприза, затакт.",
+      "feedback": "Разобрать конкретный знак.",
+      "payload": {
+        "total": 8,
+        "minCorrect": 7,
+        "itemsPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.05-T04",
+      "screen": "020.05",
+      "lesson": "020",
+      "sourceLines": [
+        931,
+        937
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-020-05"
+      ],
+      "criterion": "Отдельный маршрут 1,2,3,2,3,4 и указание начала затакта.",
+      "feedback": "Не усреднять с другими навыками.",
+      "payload": {
+        "playOrder": [
+          1,
+          2,
+          3,
+          2,
+          3,
+          4
+        ],
+        "pickupItemPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.05-T05",
+      "screen": "020.05",
+      "lesson": "020",
+      "sourceLines": [
+        931,
+        937
+      ],
+      "mode": "summary",
+      "skillRefs": [],
+      "criterion": "Четыре независимых результата: чтение, ритм, слух, знаки. Целевое повторение при пробеле.",
+      "feedback": "Не скрывать непройденный навык звёздами.",
+      "payload": {
+        "reviewDays": [
+          1,
+          3,
+          7
+        ],
+        "noAveraging": true,
+        "routeGatePending": true
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "roleAudit": [
+    {
+      "id": "014.02-N001",
+      "uses": [
+        {
+          "task": "014.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.03-N001",
+      "uses": [
+        {
+          "task": "014.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "014.04-N001",
+      "uses": [
+        {
+          "task": "014.04-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.02-N001",
+      "uses": [
+        {
+          "task": "015.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.03-N001",
+      "uses": [
+        {
+          "task": "015.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.04-N001",
+      "uses": [
+        {
+          "task": "015.04-T01",
+          "mode": "listening_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.04-N002",
+      "uses": [
+        {
+          "task": "015.04-T01",
+          "mode": "listening_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "015.05-N001",
+      "uses": [
+        {
+          "task": "015.05-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.03-N001",
+      "uses": [
+        {
+          "task": "016.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.03-N002",
+      "uses": [
+        {
+          "task": "016.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.04-N001",
+      "uses": [
+        {
+          "task": "016.04-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "016.06-N001",
+      "uses": [
+        {
+          "task": "016.06-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.02-N001",
+      "uses": [
+        {
+          "task": "017.02-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.03-N001",
+      "uses": [
+        {
+          "task": "017.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.04-N001",
+      "uses": [
+        {
+          "task": "017.04-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.05-N001",
+      "uses": [
+        {
+          "task": "017.05-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "017.05-N002",
+      "uses": [
+        {
+          "task": "017.05-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.01-N001",
+      "uses": [
+        {
+          "task": "018A.01-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.02-N001",
+      "uses": [
+        {
+          "task": "018A.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.02-N002",
+      "uses": [
+        {
+          "task": "018A.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.03-N001",
+      "uses": [
+        {
+          "task": "018A.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018A.04-N001",
+      "uses": [
+        {
+          "task": "018A.04-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.01-N001",
+      "uses": [
+        {
+          "task": "018B.01-T01",
+          "mode": "guided_listening",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.01-N002",
+      "uses": [
+        {
+          "task": "018B.01-T01",
+          "mode": "guided_listening",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.01-N003",
+      "uses": [
+        {
+          "task": "018B.01-T03",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.02-N001",
+      "uses": [
+        {
+          "task": "018B.02-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.03-N001",
+      "uses": [
+        {
+          "task": "018B.03-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "018B.04-N001",
+      "uses": [
+        {
+          "task": "018B.04-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.01-N001",
+      "uses": [
+        {
+          "task": "019A.01-T01",
+          "mode": "guided_listening",
+          "fragmentOnly": false
+        },
+        {
+          "task": "019A.01-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.01-N002",
+      "uses": [
+        {
+          "task": "019A.01-T01",
+          "mode": "guided_listening",
+          "fragmentOnly": false
+        },
+        {
+          "task": "019A.01-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.02-N001",
+      "uses": [
+        {
+          "task": "019A.02-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.03-N001",
+      "uses": [
+        {
+          "task": "019A.03-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019A.04-N001",
+      "uses": [
+        {
+          "task": "019A.04-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.01-N001",
+      "uses": [
+        {
+          "task": "019B.01-T02",
+          "mode": "demonstration",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N001",
+      "uses": [
+        {
+          "task": "019B.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N002",
+      "uses": [
+        {
+          "task": "019B.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N003",
+      "uses": [
+        {
+          "task": "019B.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N004",
+      "uses": [
+        {
+          "task": "019B.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.02-N005",
+      "uses": [
+        {
+          "task": "019B.02-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019B.03-N001",
+      "uses": [
+        {
+          "task": "019B.03-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.01-N001",
+      "uses": [
+        {
+          "task": "019C.01-T01",
+          "mode": "demonstration",
+          "fragmentOnly": true
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.01-N002",
+      "uses": [
+        {
+          "task": "019C.01-T02",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.02-N001",
+      "uses": [
+        {
+          "task": "019C.02-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.02-N002",
+      "uses": [
+        {
+          "task": "019C.02-T01",
+          "mode": "physical_practice",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "019C.03-N001",
+      "uses": [
+        {
+          "task": "019C.03-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.01-N001",
+      "uses": [
+        {
+          "task": "020.01-T01",
+          "mode": "guided_quiz",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.03-N001",
+      "uses": [
+        {
+          "task": "020.03-T01",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.03-N002",
+      "uses": [
+        {
+          "task": "020.03-T01",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.03-N003",
+      "uses": [
+        {
+          "task": "020.03-T02",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.04-N001",
+      "uses": [
+        {
+          "task": "020.04-T01",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "020.04-N002",
+      "uses": [
+        {
+          "task": "020.04-T01",
+          "mode": "physical_control_candidate",
+          "fragmentOnly": false
+        }
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Rest, repeated-cell, repeat and pickup tasks require explicit timeline compiler and evaluator; raw note refs are not executable targets.",
+    "Tie-aware rendering and merged attacks require validation; no automatic score.",
+    "World 1 timing evaluator supports 40–60 only; 014.03 requires 65 BPM practice support before deployment.",
+    "Short hold and rest boundaries require calibrated policy; no universal thresholds invented.",
+    "Independent reserve and concrete question/audio banks remain to be authored or approved.",
+    "020.01 editorial meter must be approved and visibly rendered; 020.05 gate aggregation pending.",
+    "Proposed thresholds and extra criteria require review; no physical finger/velocity credit."
+  ],
+  "editorialOverlay": {
+    "version": "0.29.0",
+    "sourceMapBlob": "3a6d408403283a32687dc1ef80eccba300053c5b",
+    "metadataPatchBlob": null,
+    "criteriaPatchBlob": "4b6cd71684bad442e73d37b11bfb636b5db39be5",
+    "assessmentEnabled": false,
+    "status": "generated_candidate_not_runtime"
+  }
+}
