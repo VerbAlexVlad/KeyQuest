@@ -37,7 +37,7 @@ def patch(old,new):
 patch('    private fun pilotIntro(){','    private fun pilotIntro(){')
 anchor='        routedPage({pilotIntro()},true,"pilotIntro","Твоя первая музыка","KEY QUEST 4.0 · урок 1")\n        val c=card()'
 patch(anchor,anchor+'\n        button(c,"Новый курс · урок 001 (тест)",true){method001Intro()}')
-patch('        if(screen=="pilotStage"){','        if(screen=="pilotStage"||screen=="method001Task"){')
+patch('        if(screen=="pilotStage"||screen=="pilotCompose"){','        if(screen=="pilotStage"||screen=="pilotCompose"||screen=="method001Task"){')
 patch('    private fun pilotIntro(){',(src/"MainActivityMethods.inc").read_text(encoding="utf-8")+'\n    private fun pilotIntro(){')
 p.write_text(s,encoding="utf-8")
 g=root/"app/build.gradle.kts"

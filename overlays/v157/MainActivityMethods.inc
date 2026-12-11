@@ -70,8 +70,8 @@
         if(index !in tasks.indices){method001Intro();return}
         val task=tasks[index];val id=task.getString("id");val sid=task.getString("screen")
         val screens=method001Objects(data.getJSONArray("screens"))
-        val s=screens.first{it.getString("id")==sid}
-        val screen=screens.indexOf(s)+1
+        val screen=screens.indexOfFirst{it.getString("id")==sid}+1
+        val s=screens[screen-1]
         routedPage({method001Task(index)},false,"method001Task",s.getString("title"),"Первый урок · "+screen+"/12")
         val generation=pageGeneration
         val prefs=method001Prefs()
@@ -84,14 +84,16 @@
         fun live()=generation==pageGeneration&&!isFinishing
         fun save(status:String,message:String){
             if(!live()||finished)return
-            active=false;finished=true
+            active=false
             capture=null
-            val edit=prefs.edit().putString("state_"+id,status)
+            val edit=prefs.edit()
+            if(status!="not_checked"||!prefs.contains("state_"+id))edit.putString("state_"+id,status)
             if(!prefs.contains("first_"+id))edit.putString("first_"+id,status)
             if(!edit.commit()){
                 feedback.text="Не удалось сохранить результат. Повтори после проверки памяти телефона."
                 return
             }
+            finished=true
             feedback.text=message
             activeContent.visibility=View.GONE
         }
@@ -142,7 +144,7 @@
             val practiceKeys=if(hint)Method001Keys(this,60,71,setOf(0,2,4)) else null
             if(practiceKeys!=null)add(activeContent,practiceKeys,4,116)
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
-            val start=button(activeContent,"Начать игру",true){
+            button(activeContent,"Начать игру",true){
                 if(!live()||finished)return@button
                 if(!midi.ready){feedback.text="MIDI не подключён. Можно продолжить теорию без проверки игры.";return@button}
                 stopLab();active=true
@@ -222,8 +224,8 @@
                 ear()
             }
             "001.05-T02"->{
-                add(activeContent,method001Plain("Сыграй две разные клавиши слева направо, затем две справа налево."),4)
                 midiPractice(4)
+                add(activeContent,method001Plain("Сыграй две разные клавиши слева направо, затем две справа налево."),4)
             }
             "001.06-T01"->{
                 val items=method001Objects(data.getJSONArray("keyboardQuestions"));var i=0;var correct=0
@@ -261,7 +263,10 @@
                 search()
             }
             "001.07-T03"->midiPractice(1)
-            "001.08-T01"->midiPractice(8)
+            "001.08-T01"->{
+                midiPractice(8)
+                add(activeContent,method001Plain("Сначала отдельно Ре и Ми. Затем До–Ре–Ми и Ми–Ре–До."),4)
+            }
             "001.09-T01"->midiPractice(5,hint=true)
             "001.09-T02"->{
                 button(activeContent,"Кисть свободна, боли нет"){save("self_report","Самооценка сохранена. MIDI не определяет пальцы.")}
