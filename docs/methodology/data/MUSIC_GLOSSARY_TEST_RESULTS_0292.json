@@ -1,10 +1,11 @@
 {
   "version": "0.29.2",
-  "sourceGlossaryBlob": "9d8d7a7330c3817987fec8dc03c0f37f63527ee3",
-  "sourceModuleBlob": "8cbc54779aa9ab49adace10977f2c9506fd6bbf3",
+  "sourceGlossaryBlob": "ca891620d3109fdb46ab237760e68ff9df3d4302",
+  "sourceModuleBlob": "b33147670f431a3cab418d13b4b426b9282250f2",
+  "sourceTestBlob": "e8ef0ea23be3bb60a8f49490b83650a0b0e62ce3",
   "routeBlob": "5290e10d1a1383bb279501e00026e023b564e36c",
   "runner": "Exact exported code in JS isolate with equivalent assertions; Node and Android runner not executed",
-  "passed": 38,
+  "passed": 43,
   "failed": 0,
   "checks": [
     "PASS all IDs unique",
@@ -44,7 +45,12 @@
     "PASS dynamic after taught",
     "PASS unknown symbol fails closed",
     "PASS no assessment symbol hint",
-    "PASS all automatic aliases compile and return intact offsets"
+    "PASS all automatic aliases compile and return intact offsets",
+    "PASS beginner variant",
+    "PASS full reference",
+    "PASS no future definition",
+    "PASS definition during introduction",
+    "PASS no definition during assessment"
   ],
   "assessmentEnabled": false
 }
