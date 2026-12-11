@@ -1,0 +1,2029 @@
+{
+  "version": "0.21.0",
+  "type": "executed static JS checks",
+  "passed": 496,
+  "total": 496,
+  "checks": [
+    {
+      "name": "12 lessons",
+      "pass": true
+    },
+    {
+      "name": "49 screens",
+      "pass": true
+    },
+    {
+      "name": "31 skills",
+      "pass": true
+    },
+    {
+      "name": "all note records covered",
+      "pass": true
+    },
+    {
+      "name": "source starts",
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "assessment disabled",
+      "pass": true
+    },
+    {
+      "name": "061A.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061A.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061A.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061A.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "061A.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "061A.4-N003 total",
+      "pass": true
+    },
+    {
+      "name": "061B.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061B.2-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061B.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061B.2-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "061B.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061B.3-N002 total",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "061B.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "062.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "062.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "062.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "062.1-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "062.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "062.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "062.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "062.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "062.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "062.4-N003 total",
+      "pass": true
+    },
+    {
+      "name": "063.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "063.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "063.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "063.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "063.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "063.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "063.2-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "063.2-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "063.2-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "063.2-N002 total",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "063.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "063.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "063.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "064.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "064.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "064.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "064.1-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "064.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 coverage 720",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "064.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "064.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "064.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "064.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "065.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "065.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "065.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "065.1-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "065.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "065.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "065.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "065.3-N002 total",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "065.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "065.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "066.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "067.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "067.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "067.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "067.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "067.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "067.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "068A.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068A.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068A.1-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068A.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "068A.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068A.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068A.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068A.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "068B.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068B.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068B.1-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068B.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "068B.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068B.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068B.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "069.1-N001 total",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "069.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "069.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "069.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "070.2-N001 total",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 total",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 480",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 1440",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 2400",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 3360",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 3840",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 4320",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 4800",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 5280",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 coverage 5760",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 total",
+      "pass": true
+    },
+    {
+      "name": "070.4-N001 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "070.4-N001 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "070.4-N001 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "070.4-N001 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "070.4-N001 total",
+      "pass": true
+    },
+    {
+      "name": "070.4-N002 coverage 0",
+      "pass": true
+    },
+    {
+      "name": "070.4-N002 coverage 960",
+      "pass": true
+    },
+    {
+      "name": "070.4-N002 coverage 1920",
+      "pass": true
+    },
+    {
+      "name": "070.4-N002 coverage 2880",
+      "pass": true
+    },
+    {
+      "name": "070.4-N002 total",
+      "pass": true
+    },
+    {
+      "name": "061A.2-T01 061A.2-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "061A.2-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "061A.4-T01 061A.4-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "061A.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "061A.4-T02 061A.4-N002 markings",
+      "pass": true
+    },
+    {
+      "name": "061A.4-T02 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "061A.4-T02 061A.4-N003 markings",
+      "pass": true
+    },
+    {
+      "name": "061A.4-T02 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "062.2-T01 062.2-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "062.2-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "063.3-T02 063.3-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "063.3-T02 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "063.4-T01 063.4-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "063.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "063.4-T01 063.4-N002 markings",
+      "pass": true
+    },
+    {
+      "name": "063.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "064.2-T01 064.2-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "064.2-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "064.3-T02 064.3-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "064.3-T02 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "064.4-T01 064.4-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "064.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "064.4-T01 064.4-N002 markings",
+      "pass": true
+    },
+    {
+      "name": "064.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "065.2-T01 065.2-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "065.2-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "065.3-T01 065.3-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "065.3-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "065.3-T01 065.3-N002 markings",
+      "pass": true
+    },
+    {
+      "name": "065.3-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "065.4-T01 065.4-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "065.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "065.4-T01 065.4-N002 markings",
+      "pass": true
+    },
+    {
+      "name": "065.4-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "070.2-T01 070.2-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "070.2-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "070.3-T01 070.3-N001 markings",
+      "pass": true
+    },
+    {
+      "name": "070.3-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "070.3-T01 070.3-N002 markings",
+      "pass": true
+    },
+    {
+      "name": "070.3-T01 no conflicting staccato",
+      "pass": true
+    },
+    {
+      "name": "061B.3 balance parts",
+      "pass": true
+    },
+    {
+      "name": "061B.4 balance parts",
+      "pass": true
+    },
+    {
+      "name": "068A.3-N001 before down/up",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N001 before down/up",
+      "pass": true
+    },
+    {
+      "name": "068A.4-N002 before down/up",
+      "pass": true
+    },
+    {
+      "name": "068B.3-N001 after changes",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N001 after changes",
+      "pass": true
+    },
+    {
+      "name": "068B.4-N002 after changes",
+      "pass": true
+    },
+    {
+      "name": "070.4-N001 before down/up",
+      "pass": true
+    },
+    {
+      "name": "070.4-N002 after changes",
+      "pass": true
+    },
+    {
+      "name": "tie one attack four beats",
+      "pass": true
+    },
+    {
+      "name": "dotted quarter eighth",
+      "pass": true
+    },
+    {
+      "name": "066.1-N001 real rest",
+      "pass": true
+    },
+    {
+      "name": "066.3-N001 real rest",
+      "pass": true
+    },
+    {
+      "name": "066.4-N001 real rest",
+      "pass": true
+    },
+    {
+      "name": "066.4-N002 real rest",
+      "pass": true
+    },
+    {
+      "name": "070.3-N001 13 attacks final whole",
+      "pass": true
+    },
+    {
+      "name": "070.3-N002 13 attacks final whole",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 12,
+    "screens": 49,
+    "tasks": 89,
+    "noteRefs": 57,
+    "skillCandidates": 31,
+    "scoreProfiles": 57,
+    "markingProfiles": 20,
+    "partProfiles": 2,
+    "pedalProfiles": 10,
+    "byLesson": {
+      "061A": 9,
+      "061B": 10,
+      "062": 8,
+      "063": 7,
+      "064": 8,
+      "065": 7,
+      "066": 8,
+      "067": 7,
+      "068A": 6,
+      "068B": 6,
+      "069": 6,
+      "070": 7
+    }
+  },
+  "limitations": [
+    "Связи навыков на уровне урока, не подтверждение каждого задания; формы контрольных резервов не проверены на независимость.",
+    "Velocity — число атаки, не децибелы, не сила пальца; слуховые демонстрации должны быть прослушаны на выбранном тембре; звук не сгенерирован.",
+    "Калибровка требует точного правила перекрытия и срока действия; пороги предварительные, настройки и физическая полярность подтверждаются пользователем.",
+    "061B.3 исходная группа demo; отдельная практика и контроль 061B.4 не должны автоматически давать результат за демонстрацию.",
+    "062.4 обратное направление второго варианта трактуется как diminuendo/crescendo; проверить перед утверждением.",
+    "067.4 служебная пауза — отсутствие новых атак, а не тишина при педали. Для первого Down и физического Release окна окончательно не заданы.",
+    "068B: окна первоначального Down и финального Up требуют уточнения, центральные смены оцениваются относительно фактической последней атаки. 068A.4 в тексте 'четыре сброса' — четыре выключения, включая финальное; смен между аккордами три.",
+    "069.3 запись MIDI локальная — пока требование, не реализованная возможность. Художественный результат не оценивается.",
+    "Оценщик мира 4/6 отклоняет педаль и применяет общий порог удержания, поэтому нужен отдельный evaluator для штрихов/CC64; динамика требует сохранения velocity в сопоставленных атаках.",
+    "Android, реальный MIDI, рендер нот, звук и APK не изменялись. Все профили отключены от автоматического зачёта."
+  ]
+}

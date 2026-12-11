@@ -1,0 +1,2981 @@
+{
+  "version": "0.21.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 12,
+    "screens": 49,
+    "tasks": 89,
+    "noteRefs": 57,
+    "skillCandidates": 31,
+    "scoreProfiles": 57,
+    "markingProfiles": 20,
+    "partProfiles": 2,
+    "pedalProfiles": 10,
+    "byLesson": {
+      "061A": 9,
+      "061B": 10,
+      "062": 8,
+      "063": 7,
+      "064": 8,
+      "065": 7,
+      "066": 8,
+      "067": 7,
+      "068A": 6,
+      "068B": 6,
+      "069": 6,
+      "070": 7
+    }
+  },
+  "tasks": [
+    {
+      "id": "061A.1-T01",
+      "lesson": "061A",
+      "screen": "061A.1",
+      "sourceLines": [
+        2238,
+        2244
+      ],
+      "mode": "audio_demo",
+      "criterion": "Одинаковые ноты, темп и тембр, разная velocity.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "velocity": [
+          42,
+          83
+        ],
+        "audioValidationPending": true,
+        "scoreRefs": [
+          "061A.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.1-T02",
+      "lesson": "061A",
+      "screen": "061A.1",
+      "sourceLines": [
+        2238,
+        2244
+      ],
+      "mode": "listen_control",
+      "criterion": "Четыре переставленные пары, 3/4; сравнить громкость, не высоту.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "count": 4,
+        "minCorrect": 3,
+        "answers": [
+          "louder",
+          "same_pitch_and_tempo"
+        ],
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.2-T01",
+      "lesson": "061A",
+      "screen": "061A.2",
+      "sourceLines": [
+        2245,
+        2251
+      ],
+      "mode": "audio_demo",
+      "criterion": "p и f под двумя тактами.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "dynamics": [
+          "p",
+          "f"
+        ],
+        "scoreRefs": [
+          "061A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.2-T02",
+      "lesson": "061A",
+      "screen": "061A.2",
+      "sourceLines": [
+        2245,
+        2251
+      ],
+      "mode": "quiz",
+      "criterion": "Назначить p/f, не ускоряться при f.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "p",
+          "f",
+          false
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.3-T01",
+      "lesson": "061A",
+      "screen": "061A.3",
+      "sourceLines": [
+        2252,
+        2258
+      ],
+      "mode": "setup",
+      "criterion": "Touch 1/2, обычный тембр; не менять автоматически.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "device": "WK-240",
+        "manualRef": "CAS EN-12",
+        "physicalSelfCheck": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.3-T02",
+      "lesson": "061A",
+      "screen": "061A.3",
+      "sourceLines": [
+        2252,
+        2258
+      ],
+      "mode": "velocity_calibration",
+      "criterion": "Две серии: 4 мягких и 4 уверенных атаки C4 в каждой.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "note": 60,
+        "series": 2,
+        "softCount": 4,
+        "firmCount": 4,
+        "minMedianSpan": 8,
+        "overlapRulePending": true,
+        "deviceKey": [
+          "device",
+          "channel",
+          "touch",
+          "tone"
+        ],
+        "noAbsoluteLoudness": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.4-T01",
+      "lesson": "061A",
+      "screen": "061A.4",
+      "sourceLines": [
+        2259,
+        2263
+      ],
+      "mode": "expressive_practice",
+      "criterion": "p→f в двух тактах.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          50,
+          60
+        ],
+        "dynamicOrders": [
+          [
+            "p",
+            "f"
+          ]
+        ],
+        "scoreRefs": [
+          "061A.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.4-T02",
+      "lesson": "061A",
+      "screen": "061A.4",
+      "sourceLines": [
+        2259,
+        2263
+      ],
+      "mode": "expressive_control",
+      "criterion": "Два самостоятельных примера f/p и p/f; ноты и ритм отдельно.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          50,
+          60
+        ],
+        "dynamicOrders": [
+          [
+            "f",
+            "p"
+          ],
+          [
+            "p",
+            "f"
+          ]
+        ],
+        "contrast": {
+          "min": 5,
+          "factor": 0.3
+        },
+        "requiresCalibration": true,
+        "scoreRefs": [
+          "061A.4-N002",
+          "061A.4-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061A.4-T03",
+      "lesson": "061A",
+      "screen": "061A.4",
+      "sourceLines": [
+        2259,
+        2263
+      ],
+      "mode": "listen_fallback",
+      "criterion": "Четыре слуховые пары, MIDI-динамика не проверена.",
+      "skillCandidates": [
+        "S-061A-01",
+        "S-061A-02",
+        "S-061A-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "count": 4,
+        "criteriaPending": true,
+        "bankPending": true,
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.1-T01",
+      "lesson": "061B",
+      "screen": "061B.1",
+      "sourceLines": [
+        2268,
+        2272
+      ],
+      "mode": "audio_demo",
+      "criterion": "Шесть относительных оттенков, не эталоны velocity игрока.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "note": 60,
+        "signs": [
+          "pp",
+          "p",
+          "mp",
+          "mf",
+          "f",
+          "ff"
+        ],
+        "velocity": [
+          27,
+          40,
+          54,
+          68,
+          84,
+          99
+        ],
+        "audioValidationPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.1-T02",
+      "lesson": "061B",
+      "screen": "061B.1",
+      "sourceLines": [
+        2268,
+        2272
+      ],
+      "mode": "quiz",
+      "criterion": "Упорядочить оттенки.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answer": [
+          "pp",
+          "p",
+          "mp",
+          "mf",
+          "f",
+          "ff"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.2-T01",
+      "lesson": "061B",
+      "screen": "061B.2",
+      "sourceLines": [
+        2273,
+        2277
+      ],
+      "mode": "expressive_practice",
+      "criterion": "Три исполнения вверх и три вниз по громкости.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpm": 60,
+        "orders": [
+          [
+            "p",
+            "mf",
+            "f"
+          ],
+          [
+            "f",
+            "mf",
+            "p"
+          ]
+        ],
+        "contrast": {
+          "min": 3,
+          "factor": 0.15
+        },
+        "requiresCalibration": true,
+        "scoreRefs": [
+          "061B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.2-T02",
+      "lesson": "061B",
+      "screen": "061B.2",
+      "sourceLines": [
+        2273,
+        2277
+      ],
+      "mode": "quiz",
+      "criterion": "Значение mp и ff.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "moderately_soft",
+          "very_loud"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.3-T01",
+      "lesson": "061B",
+      "screen": "061B.3",
+      "sourceLines": [
+        2278,
+        2282
+      ],
+      "mode": "audio_demo",
+      "criterion": "Мелодия и бас с двумя вариантами баланса.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "velocityPairs": [
+          [
+            72,
+            43
+          ],
+          [
+            45,
+            90
+          ]
+        ],
+        "audioValidationPending": true,
+        "scoreRefs": [
+          "061B.3-N001",
+          "061B.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.3-T02",
+      "lesson": "061B",
+      "screen": "061B.3",
+      "sourceLines": [
+        2278,
+        2282
+      ],
+      "mode": "listen_practice",
+      "criterion": "Какой фон специально тише относительно мелодии?",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "answer": "A",
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.3-T03",
+      "lesson": "061B",
+      "screen": "061B.3",
+      "sourceLines": [
+        2278,
+        2282
+      ],
+      "mode": "part_practice",
+      "criterion": "Отдельно партии, затем вместе.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 50,
+        "phases": [
+          "RH_only",
+          "LH_only",
+          "both"
+        ],
+        "scoreRefs": [
+          "061B.3-N001",
+          "061B.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.4-T01",
+      "lesson": "061B",
+      "screen": "061B.4",
+      "sourceLines": [
+        2283,
+        2285
+      ],
+      "mode": "expressive_control",
+      "criterion": "Сравнить медианы верхней и нижней партии; обе совместные атаки.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "contrast": {
+          "min": 5,
+          "factor": 0.25
+        },
+        "bpmPending": true,
+        "requiresCalibration": true,
+        "acousticBalanceNotMeasured": true,
+        "scoreRefs": [
+          "061B.4-N001",
+          "061B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.4-T02",
+      "lesson": "061B",
+      "screen": "061B.4",
+      "sourceLines": [
+        2283,
+        2285
+      ],
+      "mode": "quiz_control",
+      "criterion": "5 знаков, 4/5.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "pool": [
+          "pp",
+          "p",
+          "mp",
+          "mf",
+          "f",
+          "ff"
+        ],
+        "count": 5,
+        "minCorrect": 4,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "061B.4-T03",
+      "lesson": "061B",
+      "screen": "061B.4",
+      "sourceLines": [
+        2283,
+        2285
+      ],
+      "mode": "listen_fallback",
+      "criterion": "Слуховой выбор и личное сравнение.",
+      "skillCandidates": [
+        "S-061B-01",
+        "S-061B-02",
+        "S-061B-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "noPhysicalCredit": true,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.1-T01",
+      "lesson": "062",
+      "screen": "062.1",
+      "sourceLines": [
+        2290,
+        2294
+      ],
+      "mode": "audio_demo",
+      "criterion": "Постепенное усиление, скачок и ослабление.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "velocityCurves": [
+          [
+            38,
+            50,
+            62,
+            74
+          ],
+          [
+            38,
+            38,
+            74,
+            74
+          ],
+          [
+            74,
+            62,
+            50,
+            38
+          ]
+        ],
+        "scoreRefs": [
+          "062.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.1-T02",
+      "lesson": "062",
+      "screen": "062.1",
+      "sourceLines": [
+        2290,
+        2294
+      ],
+      "mode": "listen_practice",
+      "criterion": "Выбрать crescendo и diminuendo.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "answers": [
+          "A",
+          "C"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.2-T01",
+      "lesson": "062",
+      "screen": "062.2",
+      "sourceLines": [
+        2295,
+        2299
+      ],
+      "mode": "notation_practice",
+      "criterion": "Вилки привязаны к первой и четвёртой атаке каждого такта.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "hairpins": [
+          {
+            "start": 0,
+            "end": 3,
+            "direction": 1
+          },
+          {
+            "start": 4,
+            "end": 7,
+            "direction": -1
+          }
+        ],
+        "dynamics": [
+          [
+            "p",
+            "mf"
+          ],
+          [
+            "mf",
+            "p"
+          ]
+        ],
+        "scoreRefs": [
+          "062.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.2-T02",
+      "lesson": "062",
+      "screen": "062.2",
+      "sourceLines": [
+        2295,
+        2299
+      ],
+      "mode": "quiz",
+      "criterion": "Направление вилок и число нот.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "open_right",
+          "close_right",
+          4
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.3-T01",
+      "lesson": "062",
+      "screen": "062.3",
+      "sourceLines": [
+        2300,
+        2302
+      ],
+      "mode": "expressive_practice",
+      "criterion": "Четыре атаки вверх, четыре вниз; темп неизменен.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          55,
+          60
+        ],
+        "trend": {
+          "directions": [
+            1,
+            -1
+          ],
+          "minGoodTransitions": 2,
+          "maxReverse": {
+            "min": 4,
+            "factor": 0.2
+          },
+          "minNet": {
+            "min": 6,
+            "factor": 0.35
+          }
+        },
+        "requiresCalibration": true,
+        "scoreRefs": [
+          "062.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.4-T01",
+      "lesson": "062",
+      "screen": "062.4",
+      "sourceLines": [
+        2303,
+        2305
+      ],
+      "mode": "expressive_practice",
+      "criterion": "Мелодия-образец.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpm": 60,
+        "trend": [
+          1,
+          -1
+        ],
+        "scoreRefs": [
+          "062.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.4-T02",
+      "lesson": "062",
+      "screen": "062.4",
+      "sourceLines": [
+        2303,
+        2305
+      ],
+      "mode": "expressive_control",
+      "criterion": "Новые варианты; направление во втором обратное.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpm": 60,
+        "trendByRef": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "requiresCalibration": true,
+        "ruleRef": "062.3",
+        "scoreRefs": [
+          "062.4-N002",
+          "062.4-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "062.4-T03",
+      "lesson": "062",
+      "screen": "062.4",
+      "sourceLines": [
+        2303,
+        2305
+      ],
+      "mode": "listen_fallback",
+      "criterion": "5 слуховых примеров, 4/5.",
+      "skillCandidates": [
+        "S-062-01",
+        "S-062-02",
+        "S-062-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "count": 5,
+        "minCorrect": 4,
+        "bankPending": true,
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.1-T01",
+      "lesson": "063",
+      "screen": "063.1",
+      "sourceLines": [
+        2310,
+        2314
+      ],
+      "mode": "audio_demo",
+      "criterion": "Сравнить связную, разделённую игру и долгие перекрытия.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "holdBeats": [
+          [
+            0.98,
+            0.98,
+            1.9
+          ],
+          [
+            0.45,
+            0.45,
+            0.9
+          ]
+        ],
+        "overlapDemoBeats": 0.7,
+        "scoreRefs": [
+          "063.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.1-T02",
+      "lesson": "063",
+      "screen": "063.1",
+      "sourceLines": [
+        2310,
+        2314
+      ],
+      "mode": "listen_practice",
+      "criterion": "Выбрать связность, промежутки, одновременное звучание.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "answers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.2-T01",
+      "lesson": "063",
+      "screen": "063.2",
+      "sourceLines": [
+        2315,
+        2319
+      ],
+      "mode": "notation_practice",
+      "criterion": "Соединительная лига и дуга штриха.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "expectedAttacks": [
+          1,
+          3
+        ],
+        "tieFirst": true,
+        "slurSecond": true,
+        "scoreRefs": [
+          "063.2-N001",
+          "063.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.2-T02",
+      "lesson": "063",
+      "screen": "063.2",
+      "sourceLines": [
+        2315,
+        2319
+      ],
+      "mode": "quiz",
+      "criterion": "Число атак: одна и три.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          1,
+          3
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.3-T01",
+      "lesson": "063",
+      "screen": "063.3",
+      "sourceLines": [
+        2320,
+        2324
+      ],
+      "mode": "free_practice",
+      "criterion": "Связно C D E D C без педали.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "notes": [
+          60,
+          62,
+          64,
+          62,
+          60
+        ],
+        "fingeringSelfCheck": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.3-T02",
+      "lesson": "063",
+      "screen": "063.3",
+      "sourceLines": [
+        2320,
+        2324
+      ],
+      "mode": "articulation_practice",
+      "criterion": "Две дуги; 4 из 5 внутренних переходов.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpm": 50,
+        "slurs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "minGood": 4,
+        "totalTransitions": 5,
+        "gapBeats": [
+          -0.12,
+          0.12
+        ],
+        "maxGapMs": 150,
+        "maxOverlapBeats": 0.25,
+        "pedalOff": true,
+        "scoreRefs": [
+          "063.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "063.4-T01",
+      "lesson": "063",
+      "screen": "063.4",
+      "sourceLines": [
+        2325,
+        2327
+      ],
+      "mode": "articulation_control",
+      "criterion": "Новые примеры, 4/5 внутренних переходов, финальные удержания отдельно.",
+      "skillCandidates": [
+        "S-063-01",
+        "S-063-02"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          50,
+          60
+        ],
+        "slurs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "minGood": 4,
+        "totalTransitions": 5,
+        "ruleRef": "063.3",
+        "pedalOff": true,
+        "scoreRefs": [
+          "063.4-N001",
+          "063.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.1-T01",
+      "lesson": "064",
+      "screen": "064.1",
+      "sourceLines": [
+        2332,
+        2336
+      ],
+      "mode": "audio_demo",
+      "criterion": "Одинаковые атаки, разные удержания.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "holdRatios": [
+          0.95,
+          0.4
+        ],
+        "scoreRefs": [
+          "064.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.1-T02",
+      "lesson": "064",
+      "screen": "064.1",
+      "sourceLines": [
+        2332,
+        2336
+      ],
+      "mode": "quiz",
+      "criterion": "Меняются удержания и промежутки, не темп.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answer": "hold_and_gap",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.2-T01",
+      "lesson": "064",
+      "screen": "064.2",
+      "sourceLines": [
+        2337,
+        2341
+      ],
+      "mode": "notation_practice",
+      "criterion": "Точка длительности и точка штриха.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "staccatoIndices": [
+          3,
+          4
+        ],
+        "dottedIndex": 0,
+        "scoreRefs": [
+          "064.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.2-T02",
+      "lesson": "064",
+      "screen": "064.2",
+      "sourceLines": [
+        2337,
+        2341
+      ],
+      "mode": "quiz",
+      "criterion": "Где добавлено время и когда D второго такта?",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "first_bar",
+          2
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.3-T01",
+      "lesson": "064",
+      "screen": "064.3",
+      "sourceLines": [
+        2342,
+        2344
+      ],
+      "mode": "free_practice",
+      "criterion": "Четыре коротких C4 без ударов.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "notes": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.3-T02",
+      "lesson": "064",
+      "screen": "064.3",
+      "sourceLines": [
+        2342,
+        2344
+      ],
+      "mode": "articulation_practice",
+      "criterion": "Все восемь нот staccato.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpm": 55,
+        "staccatoIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "holdRatio": [
+          0.25,
+          0.65
+        ],
+        "requireGap": true,
+        "pedalOff": true,
+        "scoreRefs": [
+          "064.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.4-T01",
+      "lesson": "064",
+      "screen": "064.4",
+      "sourceLines": [
+        2345,
+        2347
+      ],
+      "mode": "articulation_control",
+      "criterion": "Чередование legato и staccato, обратный порядок B.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          55,
+          60
+        ],
+        "slursByRef": [
+          [
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              7
+            ]
+          ]
+        ],
+        "staccatoByRef": [
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minStaccato": 3,
+        "minLegato": 2,
+        "legatoRule": "063.3",
+        "staccatoRule": "064.3",
+        "pedalOff": true,
+        "scoreRefs": [
+          "064.4-N001",
+          "064.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "064.4-T02",
+      "lesson": "064",
+      "screen": "064.4",
+      "sourceLines": [
+        2345,
+        2347
+      ],
+      "mode": "quiz_control",
+      "criterion": "Три вопроса о знаках и сетке.",
+      "skillCandidates": [
+        "S-064-01",
+        "S-064-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "count": 3,
+        "minCorrect": 3,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.1-T01",
+      "lesson": "065",
+      "screen": "065.1",
+      "sourceLines": [
+        2352,
+        2356
+      ],
+      "mode": "audio_demo",
+      "criterion": "Акцент на разных долях.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "velocityCurves": [
+          [
+            78,
+            48,
+            48,
+            48
+          ],
+          [
+            48,
+            48,
+            78,
+            48
+          ],
+          [
+            48,
+            78,
+            48,
+            48
+          ]
+        ],
+        "scoreRefs": [
+          "065.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.1-T02",
+      "lesson": "065",
+      "screen": "065.1",
+      "sourceLines": [
+        2352,
+        2356
+      ],
+      "mode": "listen_practice",
+      "criterion": "Третья нота выделена в B.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "answer": "B",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.2-T01",
+      "lesson": "065",
+      "screen": "065.2",
+      "sourceLines": [
+        2357,
+        2361
+      ],
+      "mode": "notation_practice",
+      "criterion": "Акцент E4 и вилка во втором такте.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "accentIndices": [
+          2
+        ],
+        "hairpins": [
+          {
+            "start": 4,
+            "end": 7,
+            "direction": -1
+          }
+        ],
+        "scoreRefs": [
+          "065.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.2-T02",
+      "lesson": "065",
+      "screen": "065.2",
+      "sourceLines": [
+        2357,
+        2361
+      ],
+      "mode": "quiz",
+      "criterion": "Поставить знак на вторую ноту; один акцент выделяет одну атаку.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          1,
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.3-T01",
+      "lesson": "065",
+      "screen": "065.3",
+      "sourceLines": [
+        2362,
+        2364
+      ],
+      "mode": "expressive_practice",
+      "criterion": "Акценты 2/3, затем 3/2.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          55,
+          60
+        ],
+        "accentsByRef": [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "contrast": {
+          "min": 5,
+          "factor": 0.25
+        },
+        "requiresCalibration": true,
+        "scoreRefs": [
+          "065.3-N001",
+          "065.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.4-T01",
+      "lesson": "065",
+      "screen": "065.4",
+      "sourceLines": [
+        2365,
+        2367
+      ],
+      "mode": "expressive_control",
+      "criterion": "Акценты 4/2 и 2/3 в новых мелодиях.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmPending": true,
+        "accentsByRef": [
+          [
+            3,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        "ruleRef": "065.3",
+        "requiresCalibration": true,
+        "scoreRefs": [
+          "065.4-N001",
+          "065.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "065.4-T02",
+      "lesson": "065",
+      "screen": "065.4",
+      "sourceLines": [
+        2365,
+        2367
+      ],
+      "mode": "listen_fallback",
+      "criterion": "4 слуховых задания, 3/4.",
+      "skillCandidates": [
+        "S-065-01",
+        "S-065-02",
+        "S-065-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "count": 4,
+        "minCorrect": 3,
+        "bankPending": true,
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.1-T01",
+      "lesson": "066",
+      "screen": "066.1",
+      "sourceLines": [
+        2372,
+        2376
+      ],
+      "mode": "audio_demo",
+      "criterion": "Две фразы, пауза во втором такте, конец C4.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "phraseBars": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "hideBoundariesUntilAnswer": true,
+        "scoreRefs": [
+          "066.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.1-T02",
+      "lesson": "066",
+      "screen": "066.1",
+      "sourceLines": [
+        2372,
+        2376
+      ],
+      "mode": "quiz",
+      "criterion": "Конец первой мысли — второй такт; финал C4.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          2,
+          "C4"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.2-T01",
+      "lesson": "066",
+      "screen": "066.2",
+      "sourceLines": [
+        2377,
+        2381
+      ],
+      "mode": "notation_practice",
+      "criterion": "Повтор ритма первых тактов и разные высоты.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "phraseBars": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "scoreRefs": [
+          "066.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.2-T02",
+      "lesson": "066",
+      "screen": "066.2",
+      "sourceLines": [
+        2377,
+        2381
+      ],
+      "mode": "quiz",
+      "criterion": "Что повторилось, что изменилось, где граница дуги?",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "rhythm",
+          "pitch",
+          2
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.3-T01",
+      "lesson": "066",
+      "screen": "066.3",
+      "sourceLines": [
+        2382,
+        2384
+      ],
+      "mode": "phrase_practice",
+      "criterion": "Вопрос и ответ, пауза без растягивания, финальное удержание.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpmRange": [
+          55,
+          60
+        ],
+        "restWindow": [
+          2880,
+          3840
+        ],
+        "tasteScored": false,
+        "velocityObservationOnly": true,
+        "scoreRefs": [
+          "066.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.4-T01",
+      "lesson": "066",
+      "screen": "066.4",
+      "sourceLines": [
+        2385,
+        2387
+      ],
+      "mode": "quiz",
+      "criterion": "Чтение границ по учебным дугам; не все фразы по два такта.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          2,
+          false
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.4-T02",
+      "lesson": "066",
+      "screen": "066.4",
+      "sourceLines": [
+        2385,
+        2387
+      ],
+      "mode": "phrase_control",
+      "criterion": "Два примера: ноты, атаки, пауза и финал.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 60,
+        "phraseBars": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "restWindow": [
+          2880,
+          3840
+        ],
+        "tasteScored": false,
+        "scoreRefs": [
+          "066.4-N001",
+          "066.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "066.4-T03",
+      "lesson": "066",
+      "screen": "066.4",
+      "sourceLines": [
+        2385,
+        2387
+      ],
+      "mode": "listen_control",
+      "criterion": "Отдельный слуховой пример без дуг.",
+      "skillCandidates": [
+        "S-066-01",
+        "S-066-02",
+        "S-066-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "bankPending": true,
+        "criteriaPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.1-T01",
+      "lesson": "067",
+      "screen": "067.1",
+      "sourceLines": [
+        2392,
+        2396
+      ],
+      "mode": "audio_demo",
+      "criterion": "Одна атака, одинаковое отпускание, сустейн только в B.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "note": 60,
+        "holdBeats": 1,
+        "pedalB": [
+          0.8,
+          3
+        ],
+        "soundDecayIllustrative": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.1-T02",
+      "lesson": "067",
+      "screen": "067.1",
+      "sourceLines": [
+        2392,
+        2396
+      ],
+      "mode": "quiz",
+      "criterion": "Дольше звучит B; палец не дольше.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "B",
+          false
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.2-T01",
+      "lesson": "067",
+      "screen": "067.2",
+      "sourceLines": [
+        2397,
+        2401
+      ],
+      "mode": "setup",
+      "criterion": "WK-240 Jack=SUS, ручная проверка эффекта и полярности.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "manualRef": "CAS EN-17",
+        "noAutoSetting": true,
+        "unplugOnlyPowerOff": true,
+        "compatibilityNotGuaranteed": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.3-T01",
+      "lesson": "067",
+      "screen": "067.3",
+      "sourceLines": [
+        2402,
+        2406
+      ],
+      "mode": "pedal_calibration",
+      "criterion": "Три пары CC64 on/off, затем Note On→CC64 on→Note Off→CC64 off.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "pairs": 3,
+        "note": 60,
+        "threshold": 64,
+        "requirePhysicalConfirmation": true,
+        "requireIndependentNoteOff": true,
+        "noSimulatedCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.4-T01",
+      "lesson": "067",
+      "screen": "067.4",
+      "sourceLines": [
+        2407,
+        2409
+      ],
+      "mode": "pedal_practice",
+      "criterion": "До без педали; затем с педалью, отпускание около доли 1.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpm": 50,
+        "variants": [
+          {
+            "pedal": false
+          },
+          {
+            "down": 0.5,
+            "up": 3.5
+          }
+        ],
+        "physicalReleaseBeat": 1,
+        "serviceGridNotSilence": true,
+        "scoreRefs": [
+          "067.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.4-T02",
+      "lesson": "067",
+      "screen": "067.4",
+      "sourceLines": [
+        2407,
+        2409
+      ],
+      "mode": "pedal_control",
+      "criterion": "Ми, педаль выключить в 2.5 доли.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpm": 50,
+        "down": 0.5,
+        "up": 2.5,
+        "upToleranceBeats": 0.2,
+        "physicalReleaseBeat": 1,
+        "requireOnAtRelease": true,
+        "serviceGridNotSilence": true,
+        "scoreRefs": [
+          "067.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "067.4-T03",
+      "lesson": "067",
+      "screen": "067.4",
+      "sourceLines": [
+        2407,
+        2409
+      ],
+      "mode": "manual_fallback",
+      "criterion": "Слуховое сравнение и ручное подтверждение.",
+      "skillCandidates": [
+        "S-067-01",
+        "S-067-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068A.1-T01",
+      "lesson": "068A",
+      "screen": "068A.1",
+      "sourceLines": [
+        2414,
+        2418
+      ],
+      "mode": "audio_demo",
+      "criterion": "Сравнение чистой смены и смешения.",
+      "skillCandidates": [
+        "S-068A-01",
+        "S-068A-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 50,
+        "modeA": "before",
+        "modeB": "held",
+        "audioValidationPending": true,
+        "scoreRefs": [
+          "068A.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068A.1-T02",
+      "lesson": "068A",
+      "screen": "068A.1",
+      "sourceLines": [
+        2414,
+        2418
+      ],
+      "mode": "quiz",
+      "criterion": "В подготовленном B старые звуки смешаны.",
+      "skillCandidates": [
+        "S-068A-01",
+        "S-068A-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answer": "B",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068A.2-T01",
+      "lesson": "068A",
+      "screen": "068A.2",
+      "sourceLines": [
+        2419,
+        2423
+      ],
+      "mode": "pedal_order_practice",
+      "criterion": "Маркеры педали при двух половинных.",
+      "skillCandidates": [
+        "S-068A-01",
+        "S-068A-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "attackBeats": [
+          0,
+          2
+        ],
+        "down": [
+          0.25,
+          2.25
+        ],
+        "up": [
+          1.75,
+          3.75
+        ],
+        "pedalOffAtAllAttacks": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068A.3-T01",
+      "lesson": "068A",
+      "screen": "068A.3",
+      "sourceLines": [
+        2424,
+        2426
+      ],
+      "mode": "pedal_practice",
+      "criterion": "Сначала аккорды без педали, потом простой способ.",
+      "skillCandidates": [
+        "S-068A-01",
+        "S-068A-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpmRange": [
+          45,
+          50
+        ],
+        "down": [
+          0.25,
+          2.25,
+          4.25
+        ],
+        "up": [
+          1.75,
+          3.75,
+          7.75
+        ],
+        "toleranceBeats": 0.2,
+        "releaseAll": true,
+        "allNewAttacks": true,
+        "pedalOffAtAllAttacks": true,
+        "scoreRefs": [
+          "068A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068A.4-T01",
+      "lesson": "068A",
+      "screen": "068A.4",
+      "sourceLines": [
+        2427,
+        2429
+      ],
+      "mode": "pedal_control",
+      "criterion": "Четыре смены, 12 новых атак, конечный off.",
+      "skillCandidates": [
+        "S-068A-01",
+        "S-068A-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpm": 50,
+        "down": [
+          0.25,
+          2.25,
+          4.25,
+          6.25
+        ],
+        "up": [
+          1.75,
+          3.75,
+          5.75,
+          7.75
+        ],
+        "toleranceBeats": 0.2,
+        "releaseAll": true,
+        "allNewAttacks": true,
+        "pedalOffAtAllAttacks": true,
+        "scoreRefs": [
+          "068A.4-N001",
+          "068A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068A.4-T02",
+      "lesson": "068A",
+      "screen": "068A.4",
+      "sourceLines": [
+        2427,
+        2429
+      ],
+      "mode": "listen_fallback",
+      "criterion": "3 пары, 2/3 и причина смешения.",
+      "skillCandidates": [
+        "S-068A-01",
+        "S-068A-02"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "count": 3,
+        "minCorrect": 2,
+        "reasonRequired": true,
+        "bankPending": true,
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068B.1-T01",
+      "lesson": "068B",
+      "screen": "068B.1",
+      "sourceLines": [
+        2434,
+        2438
+      ],
+      "mode": "audio_demo",
+      "criterion": "Простой и запаздывающий способы.",
+      "skillCandidates": [
+        "S-068B-01",
+        "S-068B-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpm": 45,
+        "down": [
+          0.3,
+          2.35,
+          4.35
+        ],
+        "up": [
+          2.1,
+          4.1,
+          7.75
+        ],
+        "audioValidationPending": true,
+        "scoreRefs": [
+          "068B.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068B.1-T02",
+      "lesson": "068B",
+      "screen": "068B.1",
+      "sourceLines": [
+        2434,
+        2438
+      ],
+      "mode": "quiz",
+      "criterion": "В B нога поднимается после новой атаки.",
+      "skillCandidates": [
+        "S-068B-01",
+        "S-068B-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answer": "B",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068B.2-T01",
+      "lesson": "068B",
+      "screen": "068B.2",
+      "sourceLines": [
+        2439,
+        2443
+      ],
+      "mode": "pedal_order_practice",
+      "criterion": "Сыграть новый аккорд, поднять, снова нажать педаль, потом отпустить клавиши.",
+      "skillCandidates": [
+        "S-068B-01",
+        "S-068B-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "answer": [
+          "new_chord",
+          "pedal_up",
+          "pedal_down",
+          "keys_up"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068B.3-T01",
+      "lesson": "068B",
+      "screen": "068B.3",
+      "sourceLines": [
+        2444,
+        2446
+      ],
+      "mode": "pedal_practice",
+      "criterion": "Одна запаздывающая смена.",
+      "skillCandidates": [
+        "S-068B-01",
+        "S-068B-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpmRange": [
+          40,
+          45
+        ],
+        "initialDown": 0.3,
+        "finalUp": 3.75,
+        "offAfterLastAttack": [
+          0.02,
+          0.25
+        ],
+        "onAfterOff": [
+          0.05,
+          0.3
+        ],
+        "newChordHeldDuringReset": true,
+        "releaseOldKeys": true,
+        "reattackCommon": true,
+        "scoreRefs": [
+          "068B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068B.4-T01",
+      "lesson": "068B",
+      "screen": "068B.4",
+      "sourceLines": [
+        2447,
+        2449
+      ],
+      "mode": "pedal_control",
+      "criterion": "Три и две запаздывающие смены; конечный off.",
+      "skillCandidates": [
+        "S-068B-01",
+        "S-068B-02"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpmRange": [
+          45,
+          50
+        ],
+        "changes": [
+          3,
+          2
+        ],
+        "ruleRef": "068B.3",
+        "releaseBeforeEnd": true,
+        "scoreRefs": [
+          "068B.4-N001",
+          "068B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "068B.4-T02",
+      "lesson": "068B",
+      "screen": "068B.4",
+      "sourceLines": [
+        2447,
+        2449
+      ],
+      "mode": "manual_fallback",
+      "criterion": "Расставить события и сравнить аудио.",
+      "skillCandidates": [
+        "S-068B-01",
+        "S-068B-02"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "069.1-T01",
+      "lesson": "069",
+      "screen": "069.1",
+      "sourceLines": [
+        2454,
+        2458
+      ],
+      "mode": "audio_demo",
+      "criterion": "Одна мелодия в двух характерах.",
+      "skillCandidates": [
+        "S-069-01",
+        "S-069-02",
+        "S-069-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "versions": [
+          {
+            "bpm": 55,
+            "initial": "p",
+            "legato": true,
+            "peakBar": 3
+          },
+          {
+            "bpm": 72,
+            "initial": "mf",
+            "staccatoIndices": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "accentIndex": 3
+          }
+        ],
+        "tasteScored": false,
+        "scoreRefs": [
+          "069.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "069.1-T02",
+      "lesson": "069",
+      "screen": "069.1",
+      "sourceLines": [
+        2454,
+        2458
+      ],
+      "mode": "quiz",
+      "criterion": "Что изменилось: темп, штрих, динамика.",
+      "skillCandidates": [
+        "S-069-01",
+        "S-069-02",
+        "S-069-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "tempo",
+          "articulation",
+          "dynamics"
+        ],
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "069.2-T01",
+      "lesson": "069",
+      "screen": "069.2",
+      "sourceLines": [
+        2459,
+        2463
+      ],
+      "mode": "creative_plan",
+      "criterion": "Выбрать темп, начальную динамику, штрих и вершину.",
+      "skillCandidates": [
+        "S-069-01",
+        "S-069-02",
+        "S-069-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "bpmRanges": [
+          [
+            50,
+            60
+          ],
+          [
+            65,
+            75
+          ]
+        ],
+        "dynamics": [
+          "p",
+          "mf"
+        ],
+        "articulation": [
+          "legato",
+          "staccato"
+        ],
+        "peakFlexible": true,
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "069.3-T01",
+      "lesson": "069",
+      "screen": "069.3",
+      "sourceLines": [
+        2464,
+        2466
+      ],
+      "mode": "expressive_practice",
+      "criterion": "Сначала ноты, затем две версии по своим планам.",
+      "skillCandidates": [
+        "S-069-01",
+        "S-069-02",
+        "S-069-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "versions": 2,
+        "localMidiOnly": true,
+        "recordingFeaturePending": true,
+        "checkChosenPlan": true,
+        "tasteScored": false,
+        "scoreRefs": [
+          "069.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "069.4-T01",
+      "lesson": "069",
+      "screen": "069.4",
+      "sourceLines": [
+        2467,
+        2469
+      ],
+      "mode": "expressive_control",
+      "criterion": "Две новые мелодии по собственному плану.",
+      "skillCandidates": [
+        "S-069-01",
+        "S-069-02",
+        "S-069-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "checkChosenPlan": true,
+        "allPitches": true,
+        "rhythmSeparate": true,
+        "tasteScored": false,
+        "scoreRefs": [
+          "069.4-N001",
+          "069.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "069.4-T02",
+      "lesson": "069",
+      "screen": "069.4",
+      "sourceLines": [
+        2467,
+        2469
+      ],
+      "mode": "self_check",
+      "criterion": "Объяснить два средства выразительности.",
+      "skillCandidates": [
+        "S-069-01",
+        "S-069-02",
+        "S-069-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "count": 2,
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.1-T01",
+      "lesson": "070",
+      "screen": "070.1",
+      "sourceLines": [
+        2474,
+        2478
+      ],
+      "mode": "quiz_control",
+      "criterion": "Шесть вопросов о знаках, 5/6.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "answers": [
+          "soft",
+          "moderately_loud",
+          "crescendo",
+          "staccato",
+          "slur_separate_attacks",
+          "accent"
+        ],
+        "minCorrect": 5,
+        "remediation": [
+          "tie_vs_slur",
+          "duration_dot_vs_staccato"
+        ],
+        "reservePending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.2-T01",
+      "lesson": "070",
+      "screen": "070.2",
+      "sourceLines": [
+        2479,
+        2483
+      ],
+      "mode": "expressive_practice",
+      "criterion": "Репетиция по тактам, затем целиком.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          50,
+          60
+        ],
+        "slurs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "staccatoIndices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "accents": [
+          4
+        ],
+        "dynamics": [
+          "p",
+          "mf",
+          "p_to_mf",
+          "p"
+        ],
+        "hairpins": [
+          {
+            "start": 8,
+            "end": 11,
+            "direction": 1
+          }
+        ],
+        "pedalOff": true,
+        "scoreRefs": [
+          "070.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.3-T01",
+      "lesson": "070",
+      "screen": "070.3",
+      "sourceLines": [
+        2484,
+        2488
+      ],
+      "mode": "expressive_control",
+      "criterion": "Новые A/B, 11/13 атак, финал, штрихи, динамика и акцент отдельно.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Отдельно показать ноты, ритм и выразительный параметр; не требовать усилия или оценивать вкус.",
+      "payload": {
+        "bpmRange": [
+          50,
+          60
+        ],
+        "minTimed": 11,
+        "totalAttacks": 13,
+        "minStaccato": 3,
+        "minLegato": 2,
+        "slursByRef": [
+          [
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              7
+            ]
+          ]
+        ],
+        "staccatoByRef": [
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "accentsByRef": [
+          [
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "dynamicsByRef": [
+          [
+            "p",
+            "mf",
+            "p_to_mf",
+            "p"
+          ],
+          [
+            "f",
+            "p",
+            "mf_to_p",
+            "p"
+          ]
+        ],
+        "hairpinsByRef": [
+          [
+            {
+              "start": 8,
+              "end": 11,
+              "direction": 1
+            }
+          ],
+          [
+            {
+              "start": 8,
+              "end": 11,
+              "direction": -1
+            }
+          ]
+        ],
+        "excludeAccentFromContrast": true,
+        "finalHold": true,
+        "noPreview": true,
+        "pedalOff": true,
+        "scoreRefs": [
+          "070.3-N001",
+          "070.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.3-T02",
+      "lesson": "070",
+      "screen": "070.3",
+      "sourceLines": [
+        2484,
+        2488
+      ],
+      "mode": "listen_fallback",
+      "criterion": "5 различений, 4/5; MIDI-динамика не проверена.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Раскрыть ответ после прослушивания; не засчитывать физическую игру по слуху.",
+      "payload": {
+        "count": 5,
+        "minCorrect": 4,
+        "bankPending": true,
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.4-T01",
+      "lesson": "070",
+      "screen": "070.4",
+      "sourceLines": [
+        2489,
+        2493
+      ],
+      "mode": "pedal_control",
+      "criterion": "Простой и запаздывающий способы отдельно.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Раздельно показать события клавиш и педали; не выдавать модель затухания за акустический замер.",
+      "payload": {
+        "bpmRange": [
+          45,
+          50
+        ],
+        "rules": [
+          "068A.4",
+          "068B.4"
+        ],
+        "requireThreeCalibrationPairs": true,
+        "optionalForProgress": true,
+        "scoreRefs": [
+          "070.4-N001",
+          "070.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.4-T02",
+      "lesson": "070",
+      "screen": "070.4",
+      "sourceLines": [
+        2489,
+        2493
+      ],
+      "mode": "manual_fallback",
+      "criterion": "3 задания на порядок и слух, все верны после объяснения.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "count": 3,
+        "minCorrect": 3,
+        "bankPending": true,
+        "status": "deferred",
+        "noPhysicalCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "070.5-T01",
+      "lesson": "070",
+      "screen": "070.5",
+      "sourceLines": [
+        2494,
+        2499
+      ],
+      "mode": "self_check",
+      "criterion": "Отдельные результаты навыков, без компенсации и оценки вкуса.",
+      "skillCandidates": [
+        "S-070-01",
+        "S-070-02",
+        "S-070-03"
+      ],
+      "feedback": "Объяснить на коротком примере и дать повторение.",
+      "payload": {
+        "statuses": [
+          "candidate",
+          "repeat",
+          "equipment_unverified",
+          "deferred"
+        ],
+        "required": [
+          "signs",
+          "pitch",
+          "rhythm",
+          "articulation",
+          "dynamic_accent_accessible_branch"
+        ],
+        "optional": [
+          "pedal"
+        ],
+        "repeatDays": [
+          1,
+          3,
+          7
+        ],
+        "noAutoAward": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Связи навыков на уровне урока, не подтверждение каждого задания; формы контрольных резервов не проверены на независимость.",
+    "Velocity — число атаки, не децибелы, не сила пальца; слуховые демонстрации должны быть прослушаны на выбранном тембре; звук не сгенерирован.",
+    "Калибровка требует точного правила перекрытия и срока действия; пороги предварительные, настройки и физическая полярность подтверждаются пользователем.",
+    "061B.3 исходная группа demo; отдельная практика и контроль 061B.4 не должны автоматически давать результат за демонстрацию.",
+    "062.4 обратное направление второго варианта трактуется как diminuendo/crescendo; проверить перед утверждением.",
+    "067.4 служебная пауза — отсутствие новых атак, а не тишина при педали. Для первого Down и физического Release окна окончательно не заданы.",
+    "068B: окна первоначального Down и финального Up требуют уточнения, центральные смены оцениваются относительно фактической последней атаки. 068A.4 в тексте 'четыре сброса' — четыре выключения, включая финальное; смен между аккордами три.",
+    "069.3 запись MIDI локальная — пока требование, не реализованная возможность. Художественный результат не оценивается.",
+    "Оценщик мира 4/6 отклоняет педаль и применяет общий порог удержания, поэтому нужен отдельный evaluator для штрихов/CC64; динамика требует сохранения velocity в сопоставленных атаках.",
+    "Android, реальный MIDI, рендер нот, звук и APK не изменялись. Все профили отключены от автоматического зачёта."
+  ]
+}
