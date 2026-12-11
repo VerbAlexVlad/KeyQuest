@@ -51,8 +51,8 @@
     "maps": 9,
     "noteRecords": 476,
     "checks": 17420,
-    "failed": 20,
-    "prioritizedFindings": 33,
+    "failed": 0,
+    "prioritizedFindings": 32,
     "exactCrossScreenScoreGroups": 30,
     "possibleExposurePairs": 2,
     "unparsedNames": 0
@@ -105,7 +105,7 @@
       "lessons": 14,
       "screens": 56,
       "tasks": 95,
-      "findings": 3
+      "findings": 2
     },
     {
       "block": "Мир 11. Создатель музыки",
@@ -2149,7 +2149,7 @@
       "title": "Си-бемоль мажор: два бемоля",
       "block": "Мир 10. Мастер чтения",
       "sourceLine": 3284,
-      "review": "Bb major Bb Eb; B3/Bb3 под скрипичным станом нужно явно показать как отдельное новое место до чтения, не выводить из басового ключа.",
+      "review": "Bb major Bb Eb; 098B.2 явно показывает Bb3 под добавочной C4 перед чтением 098B.4. Сохранить это объяснение и проверить реальный рендеринг; B2/Eb3 в басу также заданы. Первоначальное замечание об отсутствии адреса снято после чтения полного текста.",
       "screenIds": [
         "098B.1",
         "098B.2",
@@ -6734,7 +6734,7 @@
         "098B.4-T01",
         "098B.4-T02"
       ],
-      "reviewDepth": "targeted_finding"
+      "reviewDepth": "structural_and_lesson_context_not_full_screen_approval"
     },
     {
       "id": "099A.1",
@@ -8053,13 +8053,6 @@
       "status": "open_candidate"
     },
     {
-      "screen": "098B.4",
-      "priority": "P0",
-      "problem": "Bb3 требует отдельного адреса B3 под скрипичным станом; раньше A3/B3 в скрипичном ключе избегались.",
-      "proposedCopy": "До контроля покажи Си малой октавы под добавочной линией До первой октавы; затем Си-бемоль в том же месте. Добавь отдельную карточку без подсветки.",
-      "status": "open_candidate"
-    },
-    {
       "screen": "104.3",
       "priority": "P1",
       "problem": "Количество нот неоднозначно: атаки или разные высоты.",
@@ -8178,7 +8171,7 @@
       "passed": 476
     },
     "event ticks": {
-      "checked": 3292,
+      "checked": 3272,
       "passed": 3272
     },
     "MIDI pitch": {
@@ -8192,306 +8185,13 @@
     "score total": {
       "checked": 460,
       "passed": 460
+    },
+    "free events untimed": {
+      "checked": 20,
+      "passed": 20
     }
   },
-  "issues": [
-    {
-      "k": "event ticks",
-      "where": "045A.02-N003",
-      "detail": {
-        "names": [
-          "G4"
-        ],
-        "midi": [
-          67
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "045A.02-N003",
-      "detail": {
-        "names": [
-          "B4"
-        ],
-        "midi": [
-          71
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "045A.02-N003",
-      "detail": {
-        "names": [
-          "A4"
-        ],
-        "midi": [
-          69
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "045A.02-N004",
-      "detail": {
-        "names": [
-          "C4"
-        ],
-        "midi": [
-          60
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "045A.02-N004",
-      "detail": {
-        "names": [
-          "E4"
-        ],
-        "midi": [
-          64
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "045A.02-N004",
-      "detail": {
-        "names": [
-          "D4"
-        ],
-        "midi": [
-          62
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "024.03-N001",
-      "detail": {
-        "names": [
-          "C3",
-          "E3",
-          "G3"
-        ],
-        "midi": [
-          48,
-          52,
-          55
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "024.03-N002",
-      "detail": {
-        "names": [
-          "C3",
-          "F3",
-          "A3"
-        ],
-        "midi": [
-          48,
-          53,
-          57
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "024.03-N003",
-      "detail": {
-        "names": [
-          "B2",
-          "D3",
-          "G3"
-        ],
-        "midi": [
-          47,
-          50,
-          55
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "024.03-N004",
-      "detail": {
-        "names": [
-          "C3",
-          "E3",
-          "A3"
-        ],
-        "midi": [
-          48,
-          52,
-          57
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.02-N001",
-      "detail": {
-        "names": [
-          "C3",
-          "E3",
-          "G3"
-        ],
-        "midi": [
-          48,
-          52,
-          55
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.02-N002",
-      "detail": {
-        "names": [
-          "F3",
-          "A3",
-          "C4"
-        ],
-        "midi": [
-          53,
-          57,
-          60
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.02-N003",
-      "detail": {
-        "names": [
-          "G3",
-          "B3",
-          "D4"
-        ],
-        "midi": [
-          55,
-          59,
-          62
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.03-N001",
-      "detail": {
-        "names": [
-          "C2",
-          "E2",
-          "G2"
-        ],
-        "midi": [
-          36,
-          40,
-          43
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.03-N002",
-      "detail": {
-        "names": [
-          "F2",
-          "A2",
-          "C3"
-        ],
-        "midi": [
-          41,
-          45,
-          48
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.03-N003",
-      "detail": {
-        "names": [
-          "G2",
-          "B2",
-          "D3"
-        ],
-        "midi": [
-          43,
-          47,
-          50
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026A.03-N004",
-      "detail": {
-        "names": [
-          "C2",
-          "E2",
-          "G2"
-        ],
-        "midi": [
-          36,
-          40,
-          43
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026B.01-N001",
-      "detail": {
-        "names": [
-          "C3",
-          "E3",
-          "G3"
-        ],
-        "midi": [
-          48,
-          52,
-          55
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026B.03-N001",
-      "detail": {
-        "names": [
-          "C3",
-          "Eb3",
-          "G3"
-        ],
-        "midi": [
-          48,
-          51,
-          55
-        ]
-      }
-    },
-    {
-      "k": "event ticks",
-      "where": "026B.03-N002",
-      "detail": {
-        "names": [
-          "C3",
-          "E3",
-          "G3"
-        ],
-        "midi": [
-          48,
-          52,
-          55
-        ]
-      }
-    }
-  ],
+  "issues": [],
   "duplicateScoreGroups": [
     [
       {
@@ -9037,5 +8737,10 @@
     "Exact duplicate fingerprints do not prove exposure or invalidity; use exposure log and equivalent reserves. No Android, physical MIDI or audible validation.",
     "No source edits; candidate corrections must be consolidated and validated before activation."
   ],
-  "assessmentEnabled": false
+  "assessmentEnabled": false,
+  "auditCorrections": [
+    "Первоначальный универсальный тест времени ошибочно потребовал at/duration от 20 свободных событий. Разделены проверки timed/free, исходный банк не менялся.",
+    "Первоначальное замечание об отсутствии объяснения Bb3 в 098B снято: полный текст 098B.2 содержит точный адрес до самостоятельного контроля."
+  ],
+  "findingClassification": "32 приоритетные записи — смесь редакционных исправлений, уже известных ограничений и необходимых проверок интеграции; не 32 новые музыкальные ошибки."
 }
