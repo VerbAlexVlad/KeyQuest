@@ -1,0 +1,598 @@
+{
+  "version": "0.25.1",
+  "sourceBlobs": {
+    "data/WORLD11_CREATIVE_PROFILES.json": "85d0b26176cf6dbca1de7ce7b1bb1c8b8ad6403a",
+    "data/LESSON_101_110_TASK_MAP.json": "60d5fc0710e2eb3dd59d009dfac1aecd172bf694",
+    "data/world7-expression.mjs": "9ae0c381d29b34851bd2572361ba01c69500b3a1"
+  },
+  "execution": "JS runtime, same source functions as committed module",
+  "summary": {
+    "synthetic": 68,
+    "bank": 61,
+    "examples": 12,
+    "total": 141,
+    "passed": 141,
+    "ruleBranches": 30
+  },
+  "checks": {
+    "results": [
+      {
+        "name": "different_own_motifs",
+        "pass": true
+      },
+      {
+        "name": "motif_wrong_note",
+        "pass": true
+      },
+      {
+        "name": "motif_bad_duration",
+        "pass": true
+      },
+      {
+        "name": "motif_two_attacks",
+        "pass": true
+      },
+      {
+        "name": "motif_overfull",
+        "pass": true
+      },
+      {
+        "name": "motif_with_rest",
+        "pass": true
+      },
+      {
+        "name": "empty_score_invalid",
+        "pass": true
+      },
+      {
+        "name": "duplicate_pitch_invalid",
+        "pass": true
+      },
+      {
+        "name": "exact_repeat",
+        "pass": true
+      },
+      {
+        "name": "repeat_not_equal",
+        "pass": true
+      },
+      {
+        "name": "variation_rhythm",
+        "pass": true
+      },
+      {
+        "name": "variation_no_change",
+        "pass": true
+      },
+      {
+        "name": "variation_pitch",
+        "pass": true
+      },
+      {
+        "name": "variation_changes_ends",
+        "pass": true
+      },
+      {
+        "name": "variation_both_parameters",
+        "pass": true
+      },
+      {
+        "name": "diatonic_not_chromatic",
+        "pass": true
+      },
+      {
+        "name": "own_range_required",
+        "pass": true
+      },
+      {
+        "name": "own_range_boundary",
+        "pass": true
+      },
+      {
+        "name": "diatonic_down",
+        "pass": true
+      },
+      {
+        "name": "period_change_last_only",
+        "pass": true
+      },
+      {
+        "name": "black_only",
+        "pass": true
+      },
+      {
+        "name": "pentatonic_range_required",
+        "pass": true
+      },
+      {
+        "name": "pentatonic_wrong_tonic",
+        "pass": true
+      },
+      {
+        "name": "aba_correct",
+        "pass": true
+      },
+      {
+        "name": "aba_no_contrast",
+        "pass": true
+      },
+      {
+        "name": "aba_changed_return",
+        "pass": true
+      },
+      {
+        "name": "aba_wrong_section_count",
+        "pass": true
+      },
+      {
+        "name": "aba_middle",
+        "pass": true
+      },
+      {
+        "name": "project_B_key",
+        "pass": true
+      },
+      {
+        "name": "anchor_harmony",
+        "pass": true
+      },
+      {
+        "name": "anchor_final_constraint",
+        "pass": true
+      },
+      {
+        "name": "two_maps_multiple_solutions",
+        "pass": true
+      },
+      {
+        "name": "same_maps_rejected",
+        "pass": true
+      },
+      {
+        "name": "arrangement_same_melody",
+        "pass": true
+      },
+      {
+        "name": "arrangement_tempo_change",
+        "pass": true
+      },
+      {
+        "name": "arrangement_no_difference",
+        "pass": true
+      },
+      {
+        "name": "arrangement_range_required",
+        "pass": true
+      },
+      {
+        "name": "cycle_chords",
+        "pass": true
+      },
+      {
+        "name": "cycle_no_voicing",
+        "pass": true
+      },
+      {
+        "name": "cycle_wrong_bar",
+        "pass": true
+      },
+      {
+        "name": "improv_correct",
+        "pass": true
+      },
+      {
+        "name": "improv_wrong_note",
+        "pass": true
+      },
+      {
+        "name": "improv_minimum_attacks",
+        "pass": true
+      },
+      {
+        "name": "improv_no_silence",
+        "pass": true
+      },
+      {
+        "name": "improv_overlap_union",
+        "pass": true
+      },
+      {
+        "name": "improv_release_after_end",
+        "pass": true
+      },
+      {
+        "name": "improv_internal_excluded",
+        "pass": true
+      },
+      {
+        "name": "improv_wrong_background",
+        "pass": true
+      },
+      {
+        "name": "improv_pedal_unknown",
+        "pass": true
+      },
+      {
+        "name": "improv_pedal_on",
+        "pass": true
+      },
+      {
+        "name": "improv_disconnect",
+        "pass": true
+      },
+      {
+        "name": "improv_uncalibrated",
+        "pass": true
+      },
+      {
+        "name": "improv_capture_truncated",
+        "pass": true
+      },
+      {
+        "name": "project_A_final",
+        "pass": true
+      },
+      {
+        "name": "project_C_valid",
+        "pass": true
+      },
+      {
+        "name": "archive_original_immutable",
+        "pass": true
+      },
+      {
+        "name": "quantize_expected_grid",
+        "pass": true
+      },
+      {
+        "name": "edit_requires_confirmation",
+        "pass": true
+      },
+      {
+        "name": "tampered_preview_rejected",
+        "pass": true
+      },
+      {
+        "name": "duplicate_id_rejected",
+        "pass": true
+      },
+      {
+        "name": "empty_take_not_complete",
+        "pass": true
+      },
+      {
+        "name": "single_note_not_complete",
+        "pass": true
+      },
+      {
+        "name": "incomplete_release_preserved",
+        "pass": true
+      },
+      {
+        "name": "record_workflow",
+        "pass": true
+      },
+      {
+        "name": "portfolio_save_without_midi",
+        "pass": true
+      },
+      {
+        "name": "portfolio_fake_take_rejected",
+        "pass": true
+      },
+      {
+        "name": "expression_metadata",
+        "pass": true
+      },
+      {
+        "name": "no_taste_or_award",
+        "pass": true
+      }
+    ],
+    "bank": [
+      {
+        "name": "101.1-N001",
+        "pass": true
+      },
+      {
+        "name": "101.2-N001",
+        "pass": true
+      },
+      {
+        "name": "101.3-N001",
+        "pass": true
+      },
+      {
+        "name": "101.3-N002",
+        "pass": true
+      },
+      {
+        "name": "101.4-N001",
+        "pass": true
+      },
+      {
+        "name": "102.1-N001",
+        "pass": true
+      },
+      {
+        "name": "102.2-N001",
+        "pass": true
+      },
+      {
+        "name": "102.2-N002",
+        "pass": true
+      },
+      {
+        "name": "102.3-N001",
+        "pass": true
+      },
+      {
+        "name": "102.4-N001",
+        "pass": true
+      },
+      {
+        "name": "102.4-N002",
+        "pass": true
+      },
+      {
+        "name": "103A.1-N001",
+        "pass": true
+      },
+      {
+        "name": "103A.1-N002",
+        "pass": true
+      },
+      {
+        "name": "103A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "103A.2-N002",
+        "pass": true
+      },
+      {
+        "name": "103A.2-N003",
+        "pass": true
+      },
+      {
+        "name": "103A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "103A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "103A.4-N003",
+        "pass": true
+      },
+      {
+        "name": "103B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "103B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "103B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "103B.3-N002",
+        "pass": true
+      },
+      {
+        "name": "103B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "103B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "103B.4-N003",
+        "pass": true
+      },
+      {
+        "name": "104.2-N001",
+        "pass": true
+      },
+      {
+        "name": "104.2-N002",
+        "pass": true
+      },
+      {
+        "name": "104.3-N001",
+        "pass": true
+      },
+      {
+        "name": "104.4-N001",
+        "pass": true
+      },
+      {
+        "name": "104.4-N002",
+        "pass": true
+      },
+      {
+        "name": "105A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "105A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "105B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "105B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "105B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "105B.3-N002",
+        "pass": true
+      },
+      {
+        "name": "105B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "106.1-N001",
+        "pass": true
+      },
+      {
+        "name": "106.1-N002",
+        "pass": true
+      },
+      {
+        "name": "106.2-N001",
+        "pass": true
+      },
+      {
+        "name": "106.2-N002",
+        "pass": true
+      },
+      {
+        "name": "106.3-N001",
+        "pass": true
+      },
+      {
+        "name": "107.1-N001",
+        "pass": true
+      },
+      {
+        "name": "107.1-N002",
+        "pass": true
+      },
+      {
+        "name": "107.2-N001",
+        "pass": true
+      },
+      {
+        "name": "107.2-N002",
+        "pass": true
+      },
+      {
+        "name": "107.4-N001",
+        "pass": true
+      },
+      {
+        "name": "107.4-N002",
+        "pass": true
+      },
+      {
+        "name": "108A.1-N001",
+        "pass": true
+      },
+      {
+        "name": "108A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "108A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "108B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "108B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "108B.1-N003",
+        "pass": true
+      },
+      {
+        "name": "108B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "108B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "109.1-N001",
+        "pass": true
+      },
+      {
+        "name": "109.2-N001",
+        "pass": true
+      },
+      {
+        "name": "109.3-N001",
+        "pass": true
+      },
+      {
+        "name": "110.2-N001",
+        "pass": true
+      }
+    ],
+    "examples": [
+      {
+        "name": "motif/101.3-N001",
+        "pass": true
+      },
+      {
+        "name": "motif/101.3-N002",
+        "pass": true
+      },
+      {
+        "name": "motif_repeat/101.2-N001",
+        "pass": true
+      },
+      {
+        "name": "answer/102.4-N002",
+        "pass": true
+      },
+      {
+        "name": "rhythm_variation/103A.4-N001/103A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "pitch_variation/103A.4-N001/103A.4-N003",
+        "pass": true
+      },
+      {
+        "name": "diatonic_up/103B.4-N001/103B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "chromatic_transpose/103B.4-N001/103B.4-N003",
+        "pass": true
+      },
+      {
+        "name": "pentatonic_C/104.4-N001",
+        "pass": true
+      },
+      {
+        "name": "pentatonic_Am/104.4-N002",
+        "pass": true
+      },
+      {
+        "name": "blues_bass/105A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "blues_phrase/105B.4-N001",
+        "pass": true
+      }
+    ]
+  },
+  "limitations": [
+    "Исследовательский эталон, не Android. Все результаты candidate; никакого зачёта или оценки художественности. 30 из 31 правил имеют отдельные функции или ветви; project_record требует привязки дубля к выбранной сохранённой форме и остаётся открытым. Нет единого диспетчера всех задач.",
+    "Нормализованный формат проверяет целочисленную временную сетку 40 ticks, сплошное покрытие, высоты, лиги через границу такта; не является полноценным нотным редактором, не проверяет гравировку и все возможные сочетания длительностей. Точные сравнения формы используют звучащую структуру, а не внешний вид записи. Повтор проверяется по отдельно представленным секциям; фактическое исполнение по сохранённой партитуре не подключено.",
+    "104.3 3–5 атак — кандидат. Для мотива словарь q/e/h относится также к паузам. Для 108B.4 одинаковые половинные либо четвертные в каждом такте, не смешение. 110.A финальная тоника проверяется по классу высоты; октава не утверждена. 110.B только выбор тональности, не автоматическая оценка ладовой принадлежности.",
+    "105A цикл проверяет нотную карту и объявленные точные расположения, без удвоений; реальные атаки в критических тактах отдельно ещё не проверяются. Не обещать исполнение цикла по MIDI. Для живой импровизации доверенные флаги фона, непрерывности и калибровка обязательны; реальные часы, аппаратное состояние, звук и исключение эха не испытаны. Конец окна строгий, минимальная тишина по объединению физических удержаний; начальная/конечная тишина допустима как кандидат. Для 105B.4 монодия, для свободной импровизации полифония допускается, не проверяется художественное сходство.",
+    "Архив в памяти с копированием raw; не защищённое хранилище и не реальная запись на диск. Для 109.4 минимум две завершённые пары и 4 такта захвата как кандидат, не доказательство содержательного исполнения всех тактов. PlaybackConfirmed — доверенный вызов адаптера, не реальный плеер. Квантование ограничено предложением, неоднозначности не сохраняются без отдельной ручной обработки. Экспорт MIDI не реализован. Портфолио сохраняет независимый статус исполнения; привязка дубля к конкретному проекту pending.",
+    "Тесты выполнены в JS runtime теми же функциями, Node CLI отдельно не запускался. APK и CURRICULUM.md не изменены."
+  ],
+  "assessmentEnabled": false
+}
