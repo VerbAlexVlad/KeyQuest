@@ -1,0 +1,3518 @@
+{
+  "schemaVersion": "0.4.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "bankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "priorStructureBlob": "e2e958cbea65204ab2eff5198eba0bcd3b4a7568",
+  "status": "proposed_metadata_not_runtime",
+  "summary": {
+    "proposed_meter": 205,
+    "source_context_confirmed": 2,
+    "non_score_timeline": 6,
+    "intentional_error_demo": 3
+  },
+  "items": [
+    {
+      "id": "011A.05-N001",
+      "screen": "011A.05",
+      "sourceLine": 616,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "011B.04-N001",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "011B.04-N002",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "011B.04-N003",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "011B.05-N001",
+      "screen": "011B.05",
+      "sourceLine": 643,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "012.03-N001",
+      "screen": "012.03",
+      "sourceLine": 662,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "013.01-N001",
+      "screen": "013.01",
+      "sourceLine": 679,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "013.02-N001",
+      "screen": "013.02",
+      "sourceLine": 684,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "013.02-N002",
+      "screen": "013.02",
+      "sourceLine": 684,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "013.05-N001",
+      "screen": "013.05",
+      "sourceLine": 697,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "source_context_confirmed",
+      "meter": [
+        4,
+        4
+      ],
+      "scope": "control_fragment"
+    },
+    {
+      "id": "018B.04-N001",
+      "screen": "018B.04",
+      "sourceLine": 849,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "019A.03-N001",
+      "screen": "019A.03",
+      "sourceLine": 868,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "non_score_timeline",
+      "meter": null,
+      "reason": "Comparison of tie and slur; no full score required."
+    },
+    {
+      "id": "019A.04-N001",
+      "screen": "019A.04",
+      "sourceLine": 871,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "019C.01-N001",
+      "screen": "019C.01",
+      "sourceLine": 897,
+      "barTicks": [
+        1440
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "source_context_confirmed",
+      "meter": [
+        3,
+        4
+      ],
+      "scope": "full_bar_inside_pickup_demonstration",
+      "parent": "019C.01-N002"
+    },
+    {
+      "id": "020.01-N001",
+      "screen": "020.01",
+      "sourceLine": 914,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Developer choice for demonstration asking learner to identify meter; display meter in score, not answer before question."
+    },
+    {
+      "id": "020.03-N003",
+      "screen": "020.03",
+      "sourceLine": 924,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "non_score_timeline",
+      "meter": null,
+      "reason": "Separate tie-sign exercise, not control A/B."
+    },
+    {
+      "id": "022.04-N001",
+      "screen": "022.04",
+      "sourceLine": 988,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "023.02-N001",
+      "screen": "023.02",
+      "sourceLine": 1007,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "023.02-N002",
+      "screen": "023.02",
+      "sourceLine": 1007,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "023.04-N001",
+      "screen": "023.04",
+      "sourceLine": 1017,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "031.04-N001",
+      "screen": "031.04",
+      "sourceLine": 1050,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "031.04-N003",
+      "screen": "031.04",
+      "sourceLine": 1050,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "032A.04-N001",
+      "screen": "032A.04",
+      "sourceLine": 1074,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "032A.04-N002",
+      "screen": "032A.04",
+      "sourceLine": 1074,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "032B.03-N002",
+      "screen": "032B.03",
+      "sourceLine": 1093,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "032B.04-N002",
+      "screen": "032B.04",
+      "sourceLine": 1098,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "034.03-N001",
+      "screen": "034.03",
+      "sourceLine": 1141,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "034.03-N002",
+      "screen": "034.03",
+      "sourceLine": 1141,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "034.04-N001",
+      "screen": "034.04",
+      "sourceLine": 1146,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "034.04-N002",
+      "screen": "034.04",
+      "sourceLine": 1146,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "036.03-N001",
+      "screen": "036.03",
+      "sourceLine": 1165,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "036.03-N002",
+      "screen": "036.03",
+      "sourceLine": 1165,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "036.04-N001",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "036.04-N002",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "036.04-N003",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "035.04-N001",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "035.04-N002",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "035.04-N003",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "035.04-N004",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "035.04-N005",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "035.04-N006",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.01-N001",
+      "screen": "037.01",
+      "sourceLine": 1203,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.01-N002",
+      "screen": "037.01",
+      "sourceLine": 1203,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.02-N001",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.02-N002",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.02-N003",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.02-N004",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.03-N001",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.03-N002",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.03-N003",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.03-N004",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.04-N001",
+      "screen": "037.04",
+      "sourceLine": 1218,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "037.04-N002",
+      "screen": "037.04",
+      "sourceLine": 1218,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "039.02-N001",
+      "screen": "039.02",
+      "sourceLine": 1232,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "039.03-N001",
+      "screen": "039.03",
+      "sourceLine": 1237,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "039.04-N001",
+      "screen": "039.04",
+      "sourceLine": 1242,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "039.04-N002",
+      "screen": "039.04",
+      "sourceLine": 1242,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "038.04-N001",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "038.04-N002",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "038.04-N003",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "038.04-N004",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "038.04-N005",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "040.04-N001",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "040.04-N002",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "040.04-N003",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "040.04-N004",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "042.04-N001",
+      "screen": "042.04",
+      "sourceLine": 1374,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "043.04-N001",
+      "screen": "043.04",
+      "sourceLine": 1398,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.01-N001",
+      "screen": "044.01",
+      "sourceLine": 1407,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.02-N001",
+      "screen": "044.02",
+      "sourceLine": 1412,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.03-N001",
+      "screen": "044.03",
+      "sourceLine": 1417,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.03-N002",
+      "screen": "044.03",
+      "sourceLine": 1417,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.03-N003",
+      "screen": "044.03",
+      "sourceLine": 1417,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.04-N001",
+      "screen": "044.04",
+      "sourceLine": 1422,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "044.04-N002",
+      "screen": "044.04",
+      "sourceLine": 1422,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "045A.01-N001",
+      "screen": "045A.01",
+      "sourceLine": 1431,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "non_score_timeline",
+      "meter": null,
+      "reason": "Listening comparison of tonal endings; retain original phrase length without asserting meter."
+    },
+    {
+      "id": "045A.01-N002",
+      "screen": "045A.01",
+      "sourceLine": 1431,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "non_score_timeline",
+      "meter": null,
+      "reason": "Listening comparison of tonal endings; retain original phrase length without asserting meter."
+    },
+    {
+      "id": "045A.02-N001",
+      "screen": "045A.02",
+      "sourceLine": 1436,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "non_score_timeline",
+      "meter": null,
+      "reason": "Listening comparison of tonal endings; retain original phrase length without asserting meter."
+    },
+    {
+      "id": "045A.02-N002",
+      "screen": "045A.02",
+      "sourceLine": 1436,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "non_score_timeline",
+      "meter": null,
+      "reason": "Listening comparison of tonal endings; retain original phrase length without asserting meter."
+    },
+    {
+      "id": "045B.04-N001",
+      "screen": "045B.04",
+      "sourceLine": 1470,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "045B.04-N002",
+      "screen": "045B.04",
+      "sourceLine": 1470,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "046.03-N001",
+      "screen": "046.03",
+      "sourceLine": 1489,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "046.03-N002",
+      "screen": "046.03",
+      "sourceLine": 1489,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "046.04-N001",
+      "screen": "046.04",
+      "sourceLine": 1494,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "046.04-N002",
+      "screen": "046.04",
+      "sourceLine": 1494,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "047.02-N001",
+      "screen": "047.02",
+      "sourceLine": 1508,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "047.03-N001",
+      "screen": "047.03",
+      "sourceLine": 1513,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "047.04-N001",
+      "screen": "047.04",
+      "sourceLine": 1518,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "047.04-N002",
+      "screen": "047.04",
+      "sourceLine": 1518,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "048.04-N001",
+      "screen": "048.04",
+      "sourceLine": 1542,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "048.04-N002",
+      "screen": "048.04",
+      "sourceLine": 1542,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "049.04-N001",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "049.04-N002",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "049.04-N003",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "049.04-N004",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "050.03-N001",
+      "screen": "050.03",
+      "sourceLine": 1585,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "050.03-N002",
+      "screen": "050.03",
+      "sourceLine": 1585,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "050.04-N001",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "050.04-N002",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "050.04-N003",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "050.04-N004",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "052A.04-N001",
+      "screen": "052A.04",
+      "sourceLine": 1648,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "052A.04-N002",
+      "screen": "052A.04",
+      "sourceLine": 1648,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "052B.04-N001",
+      "screen": "052B.04",
+      "sourceLine": 1672,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "052B.04-N002",
+      "screen": "052B.04",
+      "sourceLine": 1672,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "055A.04-N001",
+      "screen": "055A.04",
+      "sourceLine": 1763,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "056B.02-N001",
+      "screen": "056B.02",
+      "sourceLine": 1825,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "056B.03-N001",
+      "screen": "056B.03",
+      "sourceLine": 1830,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "057B.03-N001",
+      "screen": "057B.03",
+      "sourceLine": 1878,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "057B.03-N002",
+      "screen": "057B.03",
+      "sourceLine": 1878,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "057B.04-N001",
+      "screen": "057B.04",
+      "sourceLine": 1883,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "058.03-N001",
+      "screen": "058.03",
+      "sourceLine": 1902,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "058.03-N002",
+      "screen": "058.03",
+      "sourceLine": 1902,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "058.04-N001",
+      "screen": "058.04",
+      "sourceLine": 1907,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "058.04-N002",
+      "screen": "058.04",
+      "sourceLine": 1907,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059A.02-N001",
+      "screen": "059A.02",
+      "sourceLine": 1921,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059A.03-N001",
+      "screen": "059A.03",
+      "sourceLine": 1926,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059A.04-N001",
+      "screen": "059A.04",
+      "sourceLine": 1931,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.01-N001",
+      "screen": "059B.01",
+      "sourceLine": 1940,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.02-N001",
+      "screen": "059B.02",
+      "sourceLine": 1945,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.02-N002",
+      "screen": "059B.02",
+      "sourceLine": 1945,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.03-N001",
+      "screen": "059B.03",
+      "sourceLine": 1950,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.03-N002",
+      "screen": "059B.03",
+      "sourceLine": 1950,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.04-N001",
+      "screen": "059B.04",
+      "sourceLine": 1955,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "059B.04-N002",
+      "screen": "059B.04",
+      "sourceLine": 1955,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "060.01-N001",
+      "screen": "060.01",
+      "sourceLine": 1964,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "060.01-N002",
+      "screen": "060.01",
+      "sourceLine": 1964,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "060.02-N001",
+      "screen": "060.02",
+      "sourceLine": 1969,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "060.03-N001",
+      "screen": "060.03",
+      "sourceLine": 1974,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "060.04-N001",
+      "screen": "060.04",
+      "sourceLine": 1979,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "060.04-N002",
+      "screen": "060.04",
+      "sourceLine": 1979,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "024.01-N001",
+      "screen": "024.01",
+      "sourceLine": 2010,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "027.01-N001",
+      "screen": "027.01",
+      "sourceLine": 2077,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "027.02-N001",
+      "screen": "027.02",
+      "sourceLine": 2082,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "027.03-N001",
+      "screen": "027.03",
+      "sourceLine": 2087,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "027.03-N002",
+      "screen": "027.03",
+      "sourceLine": 2087,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "027.04-N001",
+      "screen": "027.04",
+      "sourceLine": 2092,
+      "barTicks": [
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028A.01-N001",
+      "screen": "028A.01",
+      "sourceLine": 2101,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028A.03-N001",
+      "screen": "028A.03",
+      "sourceLine": 2111,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028A.04-N001",
+      "screen": "028A.04",
+      "sourceLine": 2116,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028A.04-N002",
+      "screen": "028A.04",
+      "sourceLine": 2116,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.01-N001",
+      "screen": "028B.01",
+      "sourceLine": 2125,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.01-N002",
+      "screen": "028B.01",
+      "sourceLine": 2125,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.03-N001",
+      "screen": "028B.03",
+      "sourceLine": 2135,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.03-N002",
+      "screen": "028B.03",
+      "sourceLine": 2135,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.03-N003",
+      "screen": "028B.03",
+      "sourceLine": 2135,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.04-N001",
+      "screen": "028B.04",
+      "sourceLine": 2140,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "028B.04-N002",
+      "screen": "028B.04",
+      "sourceLine": 2140,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "029A.03-N001",
+      "screen": "029A.03",
+      "sourceLine": 2159,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.02-N001",
+      "screen": "030.02",
+      "sourceLine": 2202,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.02-N002",
+      "screen": "030.02",
+      "sourceLine": 2202,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.03-N001",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.03-N002",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.03-N003",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.03-N004",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.04-N001",
+      "screen": "030.04",
+      "sourceLine": 2212,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.04-N002",
+      "screen": "030.04",
+      "sourceLine": 2212,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "030.04-N003",
+      "screen": "030.04",
+      "sourceLine": 2212,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061A.1-N001",
+      "screen": "061A.1",
+      "sourceLine": 2241,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061A.2-N001",
+      "screen": "061A.2",
+      "sourceLine": 2248,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061A.4-N001",
+      "screen": "061A.4",
+      "sourceLine": 2262,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061A.4-N002",
+      "screen": "061A.4",
+      "sourceLine": 2262,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061A.4-N003",
+      "screen": "061A.4",
+      "sourceLine": 2262,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061B.2-N001",
+      "screen": "061B.2",
+      "sourceLine": 2276,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061B.3-N001",
+      "screen": "061B.3",
+      "sourceLine": 2281,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061B.3-N002",
+      "screen": "061B.3",
+      "sourceLine": 2281,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061B.4-N001",
+      "screen": "061B.4",
+      "sourceLine": 2284,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "061B.4-N002",
+      "screen": "061B.4",
+      "sourceLine": 2284,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "062.1-N001",
+      "screen": "062.1",
+      "sourceLine": 2293,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "062.2-N001",
+      "screen": "062.2",
+      "sourceLine": 2298,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "062.3-N001",
+      "screen": "062.3",
+      "sourceLine": 2301,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "062.4-N001",
+      "screen": "062.4",
+      "sourceLine": 2304,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "062.4-N002",
+      "screen": "062.4",
+      "sourceLine": 2304,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "062.4-N003",
+      "screen": "062.4",
+      "sourceLine": 2304,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "063.1-N001",
+      "screen": "063.1",
+      "sourceLine": 2313,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "063.2-N001",
+      "screen": "063.2",
+      "sourceLine": 2318,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "063.2-N002",
+      "screen": "063.2",
+      "sourceLine": 2318,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "063.3-N001",
+      "screen": "063.3",
+      "sourceLine": 2323,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "063.4-N001",
+      "screen": "063.4",
+      "sourceLine": 2326,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "063.4-N002",
+      "screen": "063.4",
+      "sourceLine": 2326,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "064.1-N001",
+      "screen": "064.1",
+      "sourceLine": 2335,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "064.2-N001",
+      "screen": "064.2",
+      "sourceLine": 2340,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "064.3-N001",
+      "screen": "064.3",
+      "sourceLine": 2343,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "064.4-N001",
+      "screen": "064.4",
+      "sourceLine": 2346,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "064.4-N002",
+      "screen": "064.4",
+      "sourceLine": 2346,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "065.1-N001",
+      "screen": "065.1",
+      "sourceLine": 2355,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "065.2-N001",
+      "screen": "065.2",
+      "sourceLine": 2360,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "065.3-N001",
+      "screen": "065.3",
+      "sourceLine": 2363,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "065.3-N002",
+      "screen": "065.3",
+      "sourceLine": 2363,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "065.4-N001",
+      "screen": "065.4",
+      "sourceLine": 2366,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "065.4-N002",
+      "screen": "065.4",
+      "sourceLine": 2366,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "066.1-N001",
+      "screen": "066.1",
+      "sourceLine": 2375,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "066.2-N001",
+      "screen": "066.2",
+      "sourceLine": 2380,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "066.3-N001",
+      "screen": "066.3",
+      "sourceLine": 2383,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "066.4-N001",
+      "screen": "066.4",
+      "sourceLine": 2386,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "066.4-N002",
+      "screen": "066.4",
+      "sourceLine": 2386,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068A.1-N001",
+      "screen": "068A.1",
+      "sourceLine": 2417,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068A.3-N001",
+      "screen": "068A.3",
+      "sourceLine": 2425,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068A.4-N001",
+      "screen": "068A.4",
+      "sourceLine": 2428,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068A.4-N002",
+      "screen": "068A.4",
+      "sourceLine": 2428,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068B.1-N001",
+      "screen": "068B.1",
+      "sourceLine": 2437,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068B.3-N001",
+      "screen": "068B.3",
+      "sourceLine": 2445,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068B.4-N001",
+      "screen": "068B.4",
+      "sourceLine": 2448,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "068B.4-N002",
+      "screen": "068B.4",
+      "sourceLine": 2448,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "069.1-N001",
+      "screen": "069.1",
+      "sourceLine": 2457,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "069.3-N001",
+      "screen": "069.3",
+      "sourceLine": 2465,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "069.4-N001",
+      "screen": "069.4",
+      "sourceLine": 2468,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "069.4-N002",
+      "screen": "069.4",
+      "sourceLine": 2468,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "070.2-N001",
+      "screen": "070.2",
+      "sourceLine": 2482,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "070.3-N001",
+      "screen": "070.3",
+      "sourceLine": 2487,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "070.3-N002",
+      "screen": "070.3",
+      "sourceLine": 2487,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "070.4-N001",
+      "screen": "070.4",
+      "sourceLine": 2492,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "070.4-N002",
+      "screen": "070.4",
+      "sourceLine": 2492,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter."
+    },
+    {
+      "id": "114.1-N002",
+      "screen": "114.1",
+      "sourceLine": 3696,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "intentional_error_demo",
+      "meter": [
+        4,
+        4
+      ],
+      "scoreAllowed": false,
+      "reason": "Comparison B/C/D contains deliberately wrong rhythm, pitch or tie; not a correct performance target."
+    },
+    {
+      "id": "114.1-N003",
+      "screen": "114.1",
+      "sourceLine": 3696,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "intentional_error_demo",
+      "meter": [
+        4,
+        4
+      ],
+      "scoreAllowed": false,
+      "reason": "Comparison B/C/D contains deliberately wrong rhythm, pitch or tie; not a correct performance target."
+    },
+    {
+      "id": "114.1-N004",
+      "screen": "114.1",
+      "sourceLine": 3696,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "intentional_error_demo",
+      "meter": [
+        4,
+        4
+      ],
+      "scoreAllowed": false,
+      "reason": "Comparison B/C/D contains deliberately wrong rhythm, pitch or tie; not a correct performance target."
+    }
+  ]
+}
