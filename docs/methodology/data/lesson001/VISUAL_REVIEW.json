@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.9.0",
+  "status": "source_geometry_review_not_rendered",
+  "items": [
+    {
+      "id": "V01",
+      "review": "No early labels; animation pending"
+    },
+    {
+      "id": "V02",
+      "review": "Schematic posture; anatomy requires human review; add wrist close-up"
+    },
+    {
+      "id": "V03",
+      "review": "До only as example name, not keyboard label"
+    },
+    {
+      "id": "V04",
+      "review": "Hypothetical successful connection, not live status"
+    },
+    {
+      "id": "V05",
+      "review": "Low left/high right, no names"
+    },
+    {
+      "id": "V06",
+      "review": "Outline margins corrected, separate unoutlined quiz renderer required"
+    },
+    {
+      "id": "V07",
+      "review": "Larger labels, three repeated C groups"
+    },
+    {
+      "id": "V08",
+      "review": "Three white keys and two intervening black keys"
+    },
+    {
+      "id": "V09",
+      "review": "Increased finger number size; anatomy schematic"
+    },
+    {
+      "id": "V10",
+      "review": "Five names, long final note; animation pending"
+    },
+    {
+      "id": "V11",
+      "review": "No fixed correct answer highlight; accessibility tests pending"
+    },
+    {
+      "id": "V12",
+      "review": "No predetermined passing status"
+    }
+  ],
+  "checks": [
+    {
+      "id": "V06",
+      "rectangles": 33,
+      "allRectanglesWithinViewBox": true
+    },
+    {
+      "id": "V07",
+      "rectangles": 21,
+      "allRectanglesWithinViewBox": true
+    },
+    {
+      "id": "V08",
+      "rectangles": 6,
+      "allRectanglesWithinViewBox": true
+    },
+    {
+      "id": "V09",
+      "rectangles": 8,
+      "allRectanglesWithinViewBox": true
+    }
+  ]
+}

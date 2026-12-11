@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "0.9.0",
+  "status": "author_candidate_review_not_approved",
+  "scope": "Three explicit learning sequences of lesson 001; not all historic material or user exposure",
+  "learning": [
+    {
+      "id": "001.08-up",
+      "notes": [
+        60,
+        62,
+        64
+      ]
+    },
+    {
+      "id": "001.08-down",
+      "notes": [
+        64,
+        62,
+        60
+      ]
+    },
+    {
+      "id": "001.09/10-first-light",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        60
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "id": "001.11-A",
+      "family": "named-cde:0,4,2,0",
+      "notes": [
+        60,
+        64,
+        62,
+        60
+      ],
+      "noteClasses": [
+        0,
+        4,
+        2,
+        0
+      ],
+      "intervals": [
+        4,
+        -2,
+        -2
+      ],
+      "jumpCount": 1,
+      "exactLearningWindowMatches": [],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-B",
+      "family": "named-cde:2,0,4,2",
+      "notes": [
+        62,
+        60,
+        64,
+        62
+      ],
+      "noteClasses": [
+        2,
+        0,
+        4,
+        2
+      ],
+      "intervals": [
+        -2,
+        4,
+        -2
+      ],
+      "jumpCount": 1,
+      "exactLearningWindowMatches": [],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-C",
+      "family": "named-cde:4,0,2,4",
+      "notes": [
+        64,
+        60,
+        62,
+        64
+      ],
+      "noteClasses": [
+        4,
+        0,
+        2,
+        4
+      ],
+      "intervals": [
+        -4,
+        2,
+        2
+      ],
+      "jumpCount": 1,
+      "exactLearningWindowMatches": [],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-D",
+      "family": "named-cde:0,2,0,4",
+      "notes": [
+        60,
+        62,
+        60,
+        64
+      ],
+      "noteClasses": [
+        0,
+        2,
+        0,
+        4
+      ],
+      "intervals": [
+        2,
+        -2,
+        4
+      ],
+      "jumpCount": 1,
+      "exactLearningWindowMatches": [],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-E",
+      "family": "named-cde:2,4,0,2",
+      "notes": [
+        62,
+        64,
+        60,
+        62
+      ],
+      "noteClasses": [
+        2,
+        4,
+        0,
+        2
+      ],
+      "intervals": [
+        2,
+        -4,
+        2
+      ],
+      "jumpCount": 1,
+      "exactLearningWindowMatches": [],
+      "approved": false,
+      "role": "candidate_only"
+    }
+  ],
+  "distinctIntervalContours": 5,
+  "risks": [
+    "Different jump counts and starting notes mean pedagogical equivalence is not proven.",
+    "Repeated two-C search is retention/reassessment of the same task, not a new independent family merely by assigning a new ID.",
+    "Existing pilot and prior attempts may have exposed similar or identical motives; require exposure mapping and history before independent selection.",
+    "Ear pairs in 001.05 repeat examples from demonstration; guided practice, not independent test.",
+    "All candidates disabled until approval."
+  ],
+  "distinctC": {
+    "family": "find-two-distinct-c",
+    "policy": "Repeatable retention check, not independent new content; separate from unseen motive.",
+    "implementationStatus": "session contract decision required"
+  }
+}
