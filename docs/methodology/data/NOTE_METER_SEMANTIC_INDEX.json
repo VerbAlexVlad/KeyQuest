@@ -1,0 +1,2673 @@
+{
+  "schemaVersion": "0.10.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "complete_author_review_of_205_proposals_not_runtime",
+  "scope": "Only 205 proposed_meter records, not all 646 bank examples; other layers retain their own status.",
+  "counts": {
+    "context_supported": 175,
+    "timeline_or_editorial": 3,
+    "editorial_meter": 26,
+    "editorial_meter_needs_visible_signature": 1
+  },
+  "total": 205,
+  "remaining": 0,
+  "assessmentEnabled": false,
+  "items": [
+    {
+      "id": "011A.05-N001",
+      "screen": "011A.05",
+      "sourceLine": 616,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "011A.04 задаёт 4/4; контроль 011A.05 продолжает тот же тип записи, две группы по четыре четверти.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "011B.04-N001",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "011B.04: два самостоятельных такта по четыре четверти; контекст 011A.04, смена руки вне записи.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "011B.04-N002",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Второй отдельный такт 011B.04, четыре четверти; остановка между упражнениями не пауза внутри такта.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "011B.04-N003",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Соединённая строка 011B.04, два полных такта по четыре четверти; перенос руки отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "011B.05-N001",
+      "screen": "011B.05",
+      "sourceLine": 643,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Продолжение двух фрагментов 011B.04, контроль содержит два такта по четыре четверти.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "012.03-N001",
+      "screen": "012.03",
+      "sourceLine": 662,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Урок 012 явно посвящён размеру 4/4; 012.03 содержит два такта и вступление на пятый удар.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "013.01-N001",
+      "screen": "013.01",
+      "sourceLine": 679,
+      "reviewStatus": "timeline_or_editorial",
+      "meterDecision": null,
+      "ruleLine": null,
+      "semanticReason": "013.01 показывает четыре клетки времени и паузу, не требует определить размер; оставить временную сетку или явно назначить 4/4 в рендере.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "013.02-N001",
+      "screen": "013.02",
+      "sourceLine": 684,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "013.02 — упражнения четвертных пауз, каждый фрагмент четыре доли, размер не назван; 4/4 допустимый редакционный выбор, не факт источника.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "013.02-N002",
+      "screen": "013.02",
+      "sourceLine": 684,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Второй пример 013.02 с начальной паузой, четыре доли; тот же редакционный выбор.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "018B.04-N001",
+      "screen": "018B.04",
+      "sourceLine": 849,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "018B.03 прямо задаёт 4/4, тот же рисунок dq+e+q+q в контрольной строке.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "019A.04-N001",
+      "screen": "019A.04",
+      "sourceLine": 871,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "019A.02 прямо использует два такта 4/4 с межтактовой лигой; контроль проверяет тот же навык, суммы обеих групп 4 четверти.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "020.01-N001",
+      "screen": "020.01",
+      "sourceLine": 914,
+      "reviewStatus": "editorial_meter_needs_visible_signature",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "020.01 просит назвать размер: длительности сами по себе не доказывают 4/4. Назначить редакционно 4/4 и отобразить знак размера на учебной записи до вопроса.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "022.04-N001",
+      "screen": "022.04",
+      "sourceLine": 988,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "022.02 фоны A/B явно 4/4, 022.04 использует оба; одинаковый темп, фон отделён от входящего MIDI.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "023.02-N001",
+      "screen": "023.02",
+      "sourceLine": 1007,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "023.01 явно 4/4, 023.02 описывает четыре доли в каждом такте верхней партии.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "023.02-N002",
+      "screen": "023.02",
+      "sourceLine": 1007,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "023.02 нижняя партия синхронна верхней, 4/4 из 023.01 и четырёхдольного счёта; фон, не игра ученика.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "023.04-N001",
+      "screen": "023.04",
+      "sourceLine": 1017,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Верх из 023.03 явно задан 4/4; фон синхронен верхней партии, не вход ученика.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "031.04-N001",
+      "screen": "031.04",
+      "sourceLine": 1050,
+      "reviewStatus": "timeline_or_editorial",
+      "meterDecision": null,
+      "ruleLine": null,
+      "semanticReason": "Карточки длительностей, без басового стана; четыре четверти в группах, но конкретный размер не назван. Сохранить общую временную сетку; свободный вариант не оценивается по времени.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "031.04-N003",
+      "screen": "031.04",
+      "sourceLine": 1050,
+      "reviewStatus": "timeline_or_editorial",
+      "meterDecision": null,
+      "ruleLine": null,
+      "semanticReason": "Карточки длительностей, без басового стана; четыре четверти в группах, но конкретный размер не назван. Сохранить общую временную сетку; свободный вариант не оценивается по времени.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "032A.04-N001",
+      "screen": "032A.04",
+      "sourceLine": 1074,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Две нотные строки и новый такт по четыре четверти; в уроке размер не задан явно, 4/4 — редакционное решение, не исходное указание.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "032A.04-N002",
+      "screen": "032A.04",
+      "sourceLine": 1074,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Две нотные строки и новый такт по четыре четверти; в уроке размер не задан явно, 4/4 — редакционное решение, не исходное указание.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "032B.03-N002",
+      "screen": "032B.03",
+      "sourceLine": 1093,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Ритмизованный пример и 032B.04 с явным 4/4 продолжают одинаковую учебную сетку; свободная строка не относится к этой записи.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "032B.04-N002",
+      "screen": "032B.04",
+      "sourceLine": 1098,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Предшествующая партитура в том же экране явно 4/4; контроль продолжает этот формат.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "034.03-N001",
+      "screen": "034.03",
+      "sourceLine": 1141,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Две партии с совместными началами на 1 и 3, две половинные на такт. 4/4 разумный выбор, явно не указан.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "034.03-N002",
+      "screen": "034.03",
+      "sourceLine": 1141,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Две партии с совместными началами на 1 и 3, две половинные на такт. 4/4 разумный выбор, явно не указан.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "034.04-N001",
+      "screen": "034.04",
+      "sourceLine": 1146,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Контроль двух половинных и двух совместных начал, размер не назван; свободная пара отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "034.04-N002",
+      "screen": "034.04",
+      "sourceLine": 1146,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Контроль двух половинных и двух совместных начал, размер не назван; свободная пара отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "036.03-N001",
+      "screen": "036.03",
+      "sourceLine": 1165,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "036.02 явно задаёт 4/4 для чередующихся голосов; обе партии имеют два такта общей сетки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "036.03-N002",
+      "screen": "036.03",
+      "sourceLine": 1165,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "036.02 явно задаёт 4/4 для чередующихся голосов; обе партии имеют два такта общей сетки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "036.04-N001",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "036.02 явно 4/4; творческая верхняя партия повторяет её верх, контрольные партии используют ту же сетку. Вариативная нижняя партия задана отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "036.04-N002",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "036.02 явно 4/4; творческая верхняя партия повторяет её верх, контрольные партии используют ту же сетку. Вариативная нижняя партия задана отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "036.04-N003",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "036.02 явно 4/4; творческая верхняя партия повторяет её верх, контрольные партии используют ту же сетку. Вариативная нижняя партия задана отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "035.04-N001",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "035.04-N002",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "035.04-N003",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "035.04-N004",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "035.04-N005",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "035.04-N006",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.01-N001",
+      "screen": "037.01",
+      "sourceLine": 1203,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Четыре общие доли, начала 1 и 3; 4/4 редакционно, не выводить размер только из длительностей. Телесное упражнение без зачёта.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.01-N002",
+      "screen": "037.01",
+      "sourceLine": 1203,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Четыре общие доли, начала 1 и 3; 4/4 редакционно, не выводить размер только из длительностей. Телесное упражнение без зачёта.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.02-N001",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.02-N002",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.02-N003",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.02-N004",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.03-N001",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.03-N002",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.03-N003",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.03-N004",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.04-N001",
+      "screen": "037.04",
+      "sourceLine": 1218,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Два такта с обменом ролями продолжают 037.01–03; 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "037.04-N002",
+      "screen": "037.04",
+      "sourceLine": 1218,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Два такта с обменом ролями продолжают 037.01–03; 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "039.02-N001",
+      "screen": "039.02",
+      "sourceLine": 1232,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "039.03 прямо говорит о четырёх долях каждого такта, 039.02 исключает целую в 3/4; бас синхронен верхней партии.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "039.03-N001",
+      "screen": "039.03",
+      "sourceLine": 1237,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Текст экрана явно определяет четыре доли каждого такта и общий бас 039.02.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "039.04-N001",
+      "screen": "039.04",
+      "sourceLine": 1242,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Контроль продолжает «Четыре опоры» с четырьмя долями из 039.03; обе партии синхронны.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "039.04-N002",
+      "screen": "039.04",
+      "sourceLine": 1242,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Контроль продолжает «Четыре опоры» с четырьмя долями из 039.03; обе партии синхронны.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "038.04-N001",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "038.04-N002",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "038.04-N003",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "038.04-N004",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "038.04-N005",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "040.04-N001",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "040.04-N002",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "040.04-N003",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "040.04-N004",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "042.04-N001",
+      "screen": "042.04",
+      "sourceLine": 1374,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "042.03 явно 4/4; новый пример сохраняет рисунок q q h. Отдельные карточки не являются тактами.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "043.04-N001",
+      "screen": "043.04",
+      "sourceLine": 1398,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "043.03 и сам текст 043.04 явно содержат 4/4; новый двухтактовый пример.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.01-N001",
+      "screen": "044.01",
+      "sourceLine": 1407,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило мира 5 задаёт 4/4 при отсутствии иной оговорки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.02-N001",
+      "screen": "044.02",
+      "sourceLine": 1412,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Отмена случайного знака в пределах такта.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.03-N001",
+      "screen": "044.03",
+      "sourceLine": 1417,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Граница такта и исключение для соединительной лиги: удержание шести долей.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.03-N002",
+      "screen": "044.03",
+      "sourceLine": 1417,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Граница такта и исключение для соединительной лиги: удержание шести долей.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.03-N003",
+      "screen": "044.03",
+      "sourceLine": 1417,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Граница такта и исключение для соединительной лиги: удержание шести долей.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.04-N001",
+      "screen": "044.04",
+      "sourceLine": 1422,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Два контрольных варианта с отменой и возвратом знака.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "044.04-N002",
+      "screen": "044.04",
+      "sourceLine": 1422,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Два контрольных варианта с отменой и возвратом знака.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "045B.04-N001",
+      "screen": "045B.04",
+      "sourceLine": 1470,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Гаммовая пьеса и новый контроль; карточки ступеней вне метрической оценки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "045B.04-N002",
+      "screen": "045B.04",
+      "sourceLine": 1470,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Гаммовая пьеса и новый контроль; карточки ступеней вне метрической оценки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "046.03-N001",
+      "screen": "046.03",
+      "sourceLine": 1489,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Ключевой F# и временная отмена, разные октавы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "046.03-N002",
+      "screen": "046.03",
+      "sourceLine": 1489,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Ключевой F# и временная отмена, разные октавы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "046.04-N001",
+      "screen": "046.04",
+      "sourceLine": 1494,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Практика и контроль соль мажора.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "046.04-N002",
+      "screen": "046.04",
+      "sourceLine": 1494,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Практика и контроль соль мажора.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "047.02-N001",
+      "screen": "047.02",
+      "sourceLine": 1508,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Фа мажор с Bb при ключе, басовый знак только демонстрация.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "047.03-N001",
+      "screen": "047.03",
+      "sourceLine": 1513,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Бекар в первом такте, возврат Bb по ключу на новой черте.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "047.04-N001",
+      "screen": "047.04",
+      "sourceLine": 1518,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Практика и контроль фа мажора.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "047.04-N002",
+      "screen": "047.04",
+      "sourceLine": 1518,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Практика и контроль фа мажора.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "048.04-N001",
+      "screen": "048.04",
+      "sourceLine": 1542,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Ля минор, верхняя партия и новый контроль, бас фона отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "048.04-N002",
+      "screen": "048.04",
+      "sourceLine": 1542,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Ля минор, верхняя партия и новый контроль, бас фона отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "049.04-N001",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Два исходных мотива и их транспозиции, неизменные длительности.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "049.04-N002",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Два исходных мотива и их транспозиции, неизменные длительности.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "049.04-N003",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Два исходных мотива и их транспозиции, неизменные длительности.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "049.04-N004",
+      "screen": "049.04",
+      "sourceLine": 1566,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Два исходных мотива и их транспозиции, неизменные длительности.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "050.03-N001",
+      "screen": "050.03",
+      "sourceLine": 1585,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Две партитуры в разных тональностях; ключевые и случайные знаки отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "050.03-N002",
+      "screen": "050.03",
+      "sourceLine": 1585,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Две партитуры в разных тональностях; ключевые и случайные знаки отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "050.04-N001",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Две пары исходник/транспозиция.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "050.04-N002",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Две пары исходник/транспозиция.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "050.04-N003",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Две пары исходник/транспозиция.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "050.04-N004",
+      "screen": "050.04",
+      "sourceLine": 1590,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1302,
+      "semanticReason": "Общее правило раздела, строка 1302. Две пары исходник/транспозиция.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "052A.04-N001",
+      "screen": "052A.04",
+      "sourceLine": 1648,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Учебные и контрольные двухтактовые примеры секунд.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "052A.04-N002",
+      "screen": "052A.04",
+      "sourceLine": 1648,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Учебные и контрольные двухтактовые примеры секунд.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "052B.04-N001",
+      "screen": "052B.04",
+      "sourceLine": 1672,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Учебные и контрольные примеры терций; стрелки не лиги.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "052B.04-N002",
+      "screen": "052B.04",
+      "sourceLine": 1672,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Учебные и контрольные примеры терций; стрелки не лиги.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "055A.04-N001",
+      "screen": "055A.04",
+      "sourceLine": 1763,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Три вертикальных аккордовых набора на целую, три такта.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "056B.02-N001",
+      "screen": "056B.02",
+      "sourceLine": 1825,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. T–D–T, вариант T–S–T отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "056B.03-N001",
+      "screen": "056B.03",
+      "sourceLine": 1830,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре такта T–S–D–T, свободный вариант вне ритмической оценки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "057B.03-N001",
+      "screen": "057B.03",
+      "sourceLine": 1878,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре такта обеих партий, отдельный упрощённый режим.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "057B.03-N002",
+      "screen": "057B.03",
+      "sourceLine": 1878,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре такта обеих партий, отдельный упрощённый режим.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "057B.04-N001",
+      "screen": "057B.04",
+      "sourceLine": 1883,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре аккорда; общие звуки не связывать без явной лиги.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "058.03-N001",
+      "screen": "058.03",
+      "sourceLine": 1902,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два синхронных такта обеих партий, G7–C.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "058.03-N002",
+      "screen": "058.03",
+      "sourceLine": 1902,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два синхронных такта обеих партий, G7–C.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "058.04-N001",
+      "screen": "058.04",
+      "sourceLine": 1907,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Три синхронных такта C–G7–C.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "058.04-N002",
+      "screen": "058.04",
+      "sourceLine": 1907,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Три синхронных такта C–G7–C.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059A.02-N001",
+      "screen": "059A.02",
+      "sourceLine": 1921,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два арпеджированных рисунка; не одновременный аккорд.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059A.03-N001",
+      "screen": "059A.03",
+      "sourceLine": 1926,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Две последовательности Am/F; нижние высоты предъявлять картой.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059A.04-N001",
+      "screen": "059A.04",
+      "sourceLine": 1931,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два арпеджированных такта G/Dm, цифры ступеней не пальцы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.01-N001",
+      "screen": "059B.01",
+      "sourceLine": 1940,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два одинаковых четырёхдольных рисунка левой.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.02-N001",
+      "screen": "059B.02",
+      "sourceLine": 1945,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Один такт на две партии, начала совпадают на 1 и 3. Размер явно не назван.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.02-N002",
+      "screen": "059B.02",
+      "sourceLine": 1945,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Один такт на две партии, начала совпадают на 1 и 3. Размер явно не назван.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.03-N001",
+      "screen": "059B.03",
+      "sourceLine": 1950,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Один такт на две партии, четыре четверти; 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.03-N002",
+      "screen": "059B.03",
+      "sourceLine": 1950,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Один такт на две партии, четыре четверти; 4/4 редакционно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.04-N001",
+      "screen": "059B.04",
+      "sourceLine": 1955,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре общих такта; упрощённый бас отдельный режим.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "059B.04-N002",
+      "screen": "059B.04",
+      "sourceLine": 1955,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре общих такта; упрощённый бас отдельный режим.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "060.01-N001",
+      "screen": "060.01",
+      "sourceLine": 1964,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Два отдельных четырёхдольных сравнения мелодии и фона, размер не назван.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "060.01-N002",
+      "screen": "060.01",
+      "sourceLine": 1964,
+      "reviewStatus": "editorial_meter",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": null,
+      "semanticReason": "Два отдельных четырёхдольных сравнения мелодии и фона, размер не назван.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "060.02-N001",
+      "screen": "060.02",
+      "sourceLine": 1969,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре такта мелодии и функции C F G C.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "060.03-N001",
+      "screen": "060.03",
+      "sourceLine": 1974,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Четыре такта аккордов ученика; фон не входит в оценку.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "060.04-N001",
+      "screen": "060.04",
+      "sourceLine": 1979,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два трёхтактовых контрольных фрагмента.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "060.04-N002",
+      "screen": "060.04",
+      "sourceLine": 1979,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 1600,
+      "semanticReason": "Общее правило раздела, строка 1600. Два трёхтактовых контрольных фрагмента.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "024.01-N001",
+      "screen": "024.01",
+      "sourceLine": 2010,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общее правило раздела, строка 2001. Четырёхтактовая аудиодемонстрация дорожек; не требовать MIDI.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "027.01-N001",
+      "screen": "027.01",
+      "sourceLine": 2077,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общее правило раздела, строка 2001. Два такта по четыре ячейки, атаки на первых долях, паузы на остальных.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "027.02-N001",
+      "screen": "027.02",
+      "sourceLine": 2082,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Смена аккордов на первой доле; свободная репетиция вне метрической оценки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "027.03-N001",
+      "screen": "027.03",
+      "sourceLine": 2087,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Два аккордовых начала на такт, атаки на 0,2,4,6 долях.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "027.03-N002",
+      "screen": "027.03",
+      "sourceLine": 2087,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Два аккордовых начала на такт, атаки на 0,2,4,6 долях.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "027.04-N001",
+      "screen": "027.04",
+      "sourceLine": 2092,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Самостоятельная строка; намеренный пропуск в демонстрации не эталон.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028A.01-N001",
+      "screen": "028A.01",
+      "sourceLine": 2101,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Одна мелодия в трёх сведениях, одна и та же сетка.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028A.03-N001",
+      "screen": "028A.03",
+      "sourceLine": 2111,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Два фона, идентичный вход ученика.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028A.04-N001",
+      "screen": "028A.04",
+      "sourceLine": 2116,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Два разных контрольных примера, одинаковая гармоническая задача.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028A.04-N002",
+      "screen": "028A.04",
+      "sourceLine": 2116,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Два разных контрольных примера, одинаковая гармоническая задача.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.01-N001",
+      "screen": "028B.01",
+      "sourceLine": 2125,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Один такт на две партии; четыре совместные высоты на первой доле.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.01-N002",
+      "screen": "028B.01",
+      "sourceLine": 2125,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Один такт на две партии; четыре совместные высоты на первой доле.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.03-N001",
+      "screen": "028B.03",
+      "sourceLine": 2135,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Общие четыре такта; нижние незнакомые высоты по картам, не экзамен чтения.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.03-N002",
+      "screen": "028B.03",
+      "sourceLine": 2135,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Общие четыре такта; нижние незнакомые высоты по картам, не экзамен чтения.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.03-N003",
+      "screen": "028B.03",
+      "sourceLine": 2135,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Общие четыре такта; нижние незнакомые высоты по картам, не экзамен чтения.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.04-N001",
+      "screen": "028B.04",
+      "sourceLine": 2140,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Новый двухручный фрагмент, история предъявлений отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "028B.04-N002",
+      "screen": "028B.04",
+      "sourceLine": 2140,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Новый двухручный фрагмент, история предъявлений отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "029A.03-N001",
+      "screen": "029A.03",
+      "sourceLine": 2159,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Восемь тактов с неизменным временем, Fill отдельно от MIDI.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.02-N001",
+      "screen": "030.02",
+      "sourceLine": 2202,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Восемь тактов, два последовательных C в LH — отдельные атаки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.02-N002",
+      "screen": "030.02",
+      "sourceLine": 2202,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Восемь тактов, два последовательных C в LH — отдельные атаки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.03-N001",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Явный 4/4; Intro/Ending — тишина ученика, не отсчёт.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.03-N002",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Явный 4/4; Intro/Ending — тишина ученика, не отсчёт.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.03-N003",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Явный 4/4; Intro/Ending — тишина ученика, не отсчёт.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.03-N004",
+      "screen": "030.03",
+      "sourceLine": 2207,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Явный 4/4; Intro/Ending — тишина ученика, не отсчёт.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.04-N001",
+      "screen": "030.04",
+      "sourceLine": 2212,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Две партии и повторный вариант, аккорды и совместные атаки отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.04-N002",
+      "screen": "030.04",
+      "sourceLine": 2212,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Две партии и повторный вариант, аккорды и совместные атаки отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "030.04-N003",
+      "screen": "030.04",
+      "sourceLine": 2212,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2001,
+      "semanticReason": "Общий договор раздела, строка 2001. Две партии и повторный вариант, аккорды и совместные атаки отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061A.1-N001",
+      "screen": "061A.1",
+      "sourceLine": 2241,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Один мотив, контраст динамики; проверка слышимости до публикации.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061A.2-N001",
+      "screen": "061A.2",
+      "sourceLine": 2248,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два одинаковых такта с p/f.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061A.4-N001",
+      "screen": "061A.4",
+      "sourceLine": 2262,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Тренировка и два самостоятельных варианта; динамика только после калибровки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061A.4-N002",
+      "screen": "061A.4",
+      "sourceLine": 2262,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Тренировка и два самостоятельных варианта; динамика только после калибровки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061A.4-N003",
+      "screen": "061A.4",
+      "sourceLine": 2262,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Тренировка и два самостоятельных варианта; динамика только после калибровки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061B.2-N001",
+      "screen": "061B.2",
+      "sourceLine": 2276,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Четыре четверти в каждой группе, три уровня динамики.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061B.3-N001",
+      "screen": "061B.3",
+      "sourceLine": 2281,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Две синхронные партии, слышимый баланс не равен velocity.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061B.3-N002",
+      "screen": "061B.3",
+      "sourceLine": 2281,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Две синхронные партии, слышимый баланс не равен velocity.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061B.4-N001",
+      "screen": "061B.4",
+      "sourceLine": 2284,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Две партии, относительная динамика и совместные начала отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "061B.4-N002",
+      "screen": "061B.4",
+      "sourceLine": 2284,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Две партии, относительная динамика и совместные начала отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "062.1-N001",
+      "screen": "062.1",
+      "sourceLine": 2293,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Четыре атаки; контраст постепенного и ступенчатого изменения.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "062.2-N001",
+      "screen": "062.2",
+      "sourceLine": 2298,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Две вилки, целевые знаки у последней атаки каждого такта.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "062.3-N001",
+      "screen": "062.3",
+      "sourceLine": 2301,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Две группы по четыре атаки; не ускорять из-за динамики.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "062.4-N001",
+      "screen": "062.4",
+      "sourceLine": 2304,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Образец и два самостоятельных варианта, направление вилок отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "062.4-N002",
+      "screen": "062.4",
+      "sourceLine": 2304,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Образец и два самостоятельных варианта, направление вилок отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "062.4-N003",
+      "screen": "062.4",
+      "sourceLine": 2304,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Образец и два самостоятельных варианта, направление вилок отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "063.1-N001",
+      "screen": "063.1",
+      "sourceLine": 2313,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Одинаковые записанные длительности, разные физические удержания.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "063.2-N001",
+      "screen": "063.2",
+      "sourceLine": 2318,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Соединительная лига — одна атака; дуга над разными нотами — три.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "063.2-N002",
+      "screen": "063.2",
+      "sourceLine": 2318,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Соединительная лига — одна атака; дуга над разными нотами — три.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "063.3-N001",
+      "screen": "063.3",
+      "sourceLine": 2323,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два такта legato; свободная репетиция отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "063.4-N001",
+      "screen": "063.4",
+      "sourceLine": 2326,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных примера; не оценивать промежуток между фразами.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "063.4-N002",
+      "screen": "063.4",
+      "sourceLine": 2326,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных примера; не оценивать промежуток между фразами.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "064.1-N001",
+      "screen": "064.1",
+      "sourceLine": 2335,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Одна сетка атак, разные удержания.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "064.2-N001",
+      "screen": "064.2",
+      "sourceLine": 2340,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Точка длительности и точка штриха не взаимозаменяемы.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "064.3-N001",
+      "screen": "064.3",
+      "sourceLine": 2343,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два такта стаккато; свободные нажатия не входят в оценку времени.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "064.4-N001",
+      "screen": "064.4",
+      "sourceLine": 2346,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных примера с обменом штрихов.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "064.4-N002",
+      "screen": "064.4",
+      "sourceLine": 2346,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных примера с обменом штрихов.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "065.1-N001",
+      "screen": "065.1",
+      "sourceLine": 2355,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Четыре атаки с разными акцентами; слух до подсказки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "065.2-N001",
+      "screen": "065.2",
+      "sourceLine": 2360,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два такта; акцент и постепенное ослабление различаются.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "065.3-N001",
+      "screen": "065.3",
+      "sourceLine": 2363,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два двухтактовых упражнения; относительный акцент отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "065.3-N002",
+      "screen": "065.3",
+      "sourceLine": 2363,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два двухтактовых упражнения; относительный акцент отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "065.4-N001",
+      "screen": "065.4",
+      "sourceLine": 2366,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента, отдельная слуховая ветвь.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "065.4-N002",
+      "screen": "065.4",
+      "sourceLine": 2366,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента, отдельная слуховая ветвь.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "066.1-N001",
+      "screen": "066.1",
+      "sourceLine": 2375,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Четыре такта, пауза и конец фразы; дуги после ответа.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "066.2-N001",
+      "screen": "066.2",
+      "sourceLine": 2380,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Четыре такта; ритм первых двух одинаков, высоты разные.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "066.3-N001",
+      "screen": "066.3",
+      "sourceLine": 2383,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Тот же учебный фрагмент, записанная пауза не удлиняется.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "066.4-N001",
+      "screen": "066.4",
+      "sourceLine": 2386,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента; границы фраз по учебным дугам.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "066.4-N002",
+      "screen": "066.4",
+      "sourceLine": 2386,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента; границы фраз по учебным дугам.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068A.1-N001",
+      "screen": "068A.1",
+      "sourceLine": 2417,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два такта, сброс педали до смены, демонстрация смешения отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068A.3-N001",
+      "screen": "068A.3",
+      "sourceLine": 2425,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два такта, точные события отпускания и педали на общей шкале.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068A.4-N001",
+      "screen": "068A.4",
+      "sourceLine": 2428,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два варианта, четыре аккорда; педаль и ноты отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068A.4-N002",
+      "screen": "068A.4",
+      "sourceLine": 2428,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два варианта, четыре аккорда; педаль и ноты отдельно.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068B.1-N001",
+      "screen": "068B.1",
+      "sourceLine": 2437,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два такта, педаль после новой атаки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068B.3-N001",
+      "screen": "068B.3",
+      "sourceLine": 2445,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Один такт, два аккорда; окна педали относительно фактической атаки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068B.4-N001",
+      "screen": "068B.4",
+      "sourceLine": 2448,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных примера, различное число смен; конечный off.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "068B.4-N002",
+      "screen": "068B.4",
+      "sourceLine": 2448,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных примера, различное число смен; конечный off.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "069.1-N001",
+      "screen": "069.1",
+      "sourceLine": 2457,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Одна партитура в двух выразительных версиях.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "069.3-N001",
+      "screen": "069.3",
+      "sourceLine": 2465,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Повтор той же партитуры по выбранным планам, не новое чтение.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "069.4-N001",
+      "screen": "069.4",
+      "sourceLine": 2468,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента; настроение не оценивается.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "069.4-N002",
+      "screen": "069.4",
+      "sourceLine": 2468,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента; настроение не оценивается.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "070.2-N001",
+      "screen": "070.2",
+      "sourceLine": 2482,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Четыре такта, динамика и штрихи поверх записанных длительностей.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "070.3-N001",
+      "screen": "070.3",
+      "sourceLine": 2487,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента, явные динамические знаки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "070.3-N002",
+      "screen": "070.3",
+      "sourceLine": 2487,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два контрольных фрагмента, явные динамические знаки.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "070.4-N001",
+      "screen": "070.4",
+      "sourceLine": 2492,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два способа педализации, отдельный результат каждой ветви.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    },
+    {
+      "id": "070.4-N002",
+      "screen": "070.4",
+      "sourceLine": 2492,
+      "reviewStatus": "context_supported",
+      "meterDecision": [
+        4,
+        4
+      ],
+      "ruleLine": 2232,
+      "semanticReason": "Общий договор раздела, строка 2232. Два способа педализации, отдельный результат каждой ветви.",
+      "assessmentStatus": "not_scorable_until_task_mapping"
+    }
+  ]
+}

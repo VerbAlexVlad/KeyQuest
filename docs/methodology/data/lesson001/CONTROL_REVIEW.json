@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "0.9.0",
+  "schemaVersion": "0.10.0",
   "status": "author_candidate_review_not_approved",
   "scope": "Three explicit learning sequences of lesson 001; not all historic material or user exposure",
   "learning": [
@@ -159,7 +159,7 @@
   ],
   "distinctIntervalContours": 5,
   "risks": [
-    "Different jump counts and starting notes mean pedagogical equivalence is not proven.",
+    "All five candidates have one four-semitone jump; starting notes and jump direction/position differ, so pedagogical equivalence is not proven.",
     "Repeated two-C search is retention/reassessment of the same task, not a new independent family merely by assigning a new ID.",
     "Existing pilot and prior attempts may have exposed similar or identical motives; require exposure mapping and history before independent selection.",
     "Ear pairs in 001.05 repeat examples from demonstration; guided practice, not independent test.",
@@ -168,6 +168,6 @@
   "distinctC": {
     "family": "find-two-distinct-c",
     "policy": "Repeatable retention check, not independent new content; separate from unseen motive.",
-    "implementationStatus": "session contract decision required"
+    "implementationStatus": "Reference reducer retention mode implemented; trusted adapter and approval still required"
   }
 }

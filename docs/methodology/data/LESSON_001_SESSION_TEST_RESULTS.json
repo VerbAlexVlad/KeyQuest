@@ -1,18 +1,8 @@
 {
-  "version": "0.8.0",
-  "environment": "JS tool isolate; exact patched module executed using JS Function; not Node or Android",
-  "passed": 38,
-  "total": 38,
-  "regression": {
-    "old": {
-      "before": true,
-      "after": false
-    },
-    "new": {
-      "before": true,
-      "after": true
-    }
-  },
+  "version": "0.10.0",
+  "environment": "JS tool isolate; exact reference module; not Android",
+  "passed": 48,
+  "total": 48,
   "tests": [
     {
       "name": "legacy_is_not_mastery",
@@ -164,6 +154,46 @@
     },
     {
       "name": "cancel_does_not_revoke_prior_pass",
+      "passed": true
+    },
+    {
+      "name": "retention_retry_same_family",
+      "passed": true
+    },
+    {
+      "name": "retention_after_range_limit",
+      "passed": true
+    },
+    {
+      "name": "retention_after_disconnect",
+      "passed": true
+    },
+    {
+      "name": "retention_wrong_family_rejected",
+      "passed": true
+    },
+    {
+      "name": "motive_cannot_use_retention_family",
+      "passed": true
+    },
+    {
+      "name": "rehearsal_pass_no_mastery",
+      "passed": true
+    },
+    {
+      "name": "rehearsal_consumes_independence",
+      "passed": true
+    },
+    {
+      "name": "rehearsal_never_revokes_prior_pass",
+      "passed": true
+    },
+    {
+      "name": "rehearsal_requires_connection",
+      "passed": true
+    },
+    {
+      "name": "retention_and_independent_separate",
       "passed": true
     }
   ]

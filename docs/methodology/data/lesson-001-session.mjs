@@ -40,16 +40,23 @@ function transition(s,e){
    assert(["distinctC","motive"].includes(e.kind),"bad control");
    assert(typeof e.family==="string"&&e.family.length>0&&typeof e.variant==="string"&&e.variant.length>0,"missing content identity");
    assert(e.approved===true,"unapproved variant");
-   assert(!s.usedFamilies.includes(e.family),"already exposed");
-   // Persist reservation atomically before showing content; a crash consumes this family.
-   s.usedFamilies.push(e.family);s.attempt={id:s.nextAttempt++,kind:e.kind,family:e.family,variant:e.variant};break;
+   const mode=e.kind==="distinctC"?"retention":"independent";
+   if(mode==="retention")assert(e.family==="find-two-distinct-c","invalid retention family");
+   else {assert(e.family!=="find-two-distinct-c","wrong family for motive");assert(!s.usedFamilies.includes(e.family),"already exposed");s.usedFamilies.push(e.family);}
+   // Persist independent reservation atomically before showing content. Retention uses the same skill family on every attempt.
+   s.attempt={id:s.nextAttempt++,kind:e.kind,mode,family:e.family,variant:e.variant};break;
+ case "start_rehearsal":
+   assert(s.cursor>=11&&!s.attempt&&s.diagnostic==="connected","not ready");
+   assert(typeof e.family==="string"&&e.family.length>0&&e.family!=="find-two-distinct-c"&&typeof e.variant==="string"&&e.variant.length>0,"invalid motive");
+   if(!s.usedFamilies.includes(e.family))s.usedFamilies.push(e.family);
+   s.attempt={id:s.nextAttempt++,kind:"motive",mode:"rehearsal",family:e.family,variant:e.variant};break;
  case "exposure":
    assert(typeof e.family==="string"&&e.family.length>0,"missing family");if(!s.usedFamilies.includes(e.family))s.usedFamilies.push(e.family);
    if(s.attempt&&s.attempt.family===e.family)close("aborted","answer_exposed");break;
  case "finish_control":
    assert(s.attempt&&e.id===s.attempt.id&&s.diagnostic==="connected","stale or absent attempt");
    assert(["passed","failed","incomplete","aborted","range_limited","not_verified","invalid_input"].includes(e.result),"bad result");
-   if(e.result==="passed")s.practice[s.attempt.kind]=true;
+   if(e.result==="passed"&&s.attempt.mode!=="rehearsal")s.practice[s.attempt.kind]=true;
    close(e.result,"evaluator_result");break;
  case "cancel_control":
    assert(s.attempt&&e.id===s.attempt.id,"stale or absent attempt");
@@ -68,7 +75,7 @@ function summary(s){
 function runTests(){
  const ready=()=>{let s=initial({legacyCursor:8});for(let i=1;i<=10;i++)s=transition(s,{type:"screen_done",screen:i});return s};
  const connected=()=>transition(ready(),{type:"diagnostic",status:"connected"});
- const start=(s,kind="motive",family="f1")=>transition(s,{type:"start_control",kind,family,variant:"v1",approved:true});
+ const start=(s,kind="motive",family="f1")=>transition(s,{type:"start_control",kind,family:kind==="distinctC"?"find-two-distinct-c":family,variant:"v1",approved:true});
  const fin=(s,result="passed")=>transition(s,{type:"finish_control",id:s.attempt.id,result});
  const quiz=(s,correct=[true,true,true,true,true])=>transition(s,{type:"quiz_first",correct});
  const end=s=>[11,12].reduce((x,screen)=>transition(x,{type:"screen_done",screen}),s);
@@ -110,7 +117,17 @@ function runTests(){
  ["cancel_reasons_abort",()=>["page_exit","midi_reset","focus_lost","device_changed","user_cancel"].every(reason=>{let s=start(connected());s=transition(s,{type:"cancel_control",id:s.attempt.id,reason});return !s.attempt&&!s.practice.motive&&s.results[0].reason===reason&&s.usedFamilies.includes("f1")&&(!["device_changed","midi_reset"].includes(reason)||s.diagnostic==="unknown")})],
  ["cancel_stale_rejected",()=>{try{transition(start(connected()),{type:"cancel_control",id:999,reason:"page_exit"});return false}catch{return true}}],
  ["late_result_after_cancel_rejected",()=>{let s=start(connected());let id=s.attempt.id;s=transition(s,{type:"cancel_control",id,reason:"focus_lost"});try{transition(s,{type:"finish_control",id,result:"passed"});return false}catch{return true}}],
- ["cancel_does_not_revoke_prior_pass",()=>{let s=start(fin(start(connected())),"distinctC","f2");s=transition(s,{type:"cancel_control",id:s.attempt.id,reason:"page_exit"});return s.practice.motive&&!s.practice.distinctC}]
+ ["cancel_does_not_revoke_prior_pass",()=>{let s=start(fin(start(connected())),"distinctC","f2");s=transition(s,{type:"cancel_control",id:s.attempt.id,reason:"page_exit"});return s.practice.motive&&!s.practice.distinctC}],
+ ["retention_retry_same_family",()=>{let s=fin(start(connected(),"distinctC"),"failed");s=fin(start(s,"distinctC"));return s.practice.distinctC&&s.results.every(r=>r.mode==="retention")&&!s.usedFamilies.includes("find-two-distinct-c")}],
+ ["retention_after_range_limit",()=>fin(start(fin(start(connected(),"distinctC"),"range_limited"),"distinctC")).practice.distinctC],
+ ["retention_after_disconnect",()=>{let s=start(connected(),"distinctC");s=transition(s,{type:"diagnostic",status:"disconnected"});s=transition(s,{type:"diagnostic",status:"connected"});return fin(start(s,"distinctC")).practice.distinctC}],
+ ["retention_wrong_family_rejected",()=>{try{transition(connected(),{type:"start_control",kind:"distinctC",family:"fake",variant:"v",approved:true});return false}catch{return true}}],
+ ["motive_cannot_use_retention_family",()=>{try{start(connected(),"motive","find-two-distinct-c");return false}catch{return true}}],
+ ["rehearsal_pass_no_mastery",()=>{let s=transition(connected(),{type:"start_rehearsal",family:"f1",variant:"v1"});s=fin(s);return !s.practice.motive&&s.results[0].mode==="rehearsal"&&s.usedFamilies.includes("f1")}],
+ ["rehearsal_consumes_independence",()=>{let s=fin(transition(connected(),{type:"start_rehearsal",family:"f1",variant:"v1"}));try{start(s);return false}catch{return true}}],
+ ["rehearsal_never_revokes_prior_pass",()=>{let s=fin(start(connected()));s=transition(s,{type:"start_rehearsal",family:"f1",variant:"v1"});return fin(s,"failed").practice.motive}],
+ ["rehearsal_requires_connection",()=>{try{transition(ready(),{type:"start_rehearsal",family:"f1",variant:"v1"});return false}catch{return true}}],
+ ["retention_and_independent_separate",()=>{let s=fin(start(connected(),"distinctC"));s=fin(start(s));return s.results[0].mode==="retention"&&s.results[1].mode==="independent"&&summary(s).physical==="passed"}]
 
  ];
  return cases.map(([name,fn])=>{if(!fn())throw Error(name);return {name,passed:true}});
