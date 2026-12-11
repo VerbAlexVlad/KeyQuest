@@ -10,6 +10,13 @@ object Method001Logic {
         val shift=actual.first()-target.first()
         return shift%12==0&&actual.indices.all{actual[it]==target[it]+shift}
     }
+    /** A guided prefix must match one common octave shift, including the first released note. */
+    fun matchesPrefix(actual:List<Int>,target:List<Int>):Boolean =
+        target.isNotEmpty()&&actual.size<=target.size&&valid(actual)&&valid(target)&&
+            (actual.isEmpty()||samePhrase(actual,target.take(actual.size)))
+    /** Descriptive feedback only: never a condition for passing. */
+    fun finalHoldLonger(holds:List<Long>):Boolean? =
+        if(holds.size<2||holds.any{it<=0L})null else holds.last()>holds.dropLast(1).maxOrNull()!!
     fun evaluate(task:String,notes:List<Int>,phase:Int=0,target:List<Int> = emptyList()):Result{
         if(!valid(notes))return Result(false,"Некорректное сообщение инструмента.")
         val pass=when(task){
@@ -23,7 +30,7 @@ object Method001Logic {
             "001.07-T01"->notes.size==(if(phase==1)2 else 3)&&notes.all{pc(it)==0}&&notes.zipWithNext().all{it.first<it.second}
             "001.07-T03"->notes.size==1&&pc(notes[0])==0
             "001.08-T01"->notes.size==8&&pc(notes[0])==2&&pc(notes[1])==4&&
-                samePhrase(notes.subList(2,5),listOf(60,62,64))&&samePhrase(notes.subList(5,8),listOf(64,62,60))
+                samePhrase(notes.subList(2,8),listOf(60,62,64,64,62,60))
             "001.09-T01","001.10-T01"->samePhrase(notes,listOf(60,62,64,62,60))
             "001.11-T02"->notes.size==2&&notes.all{pc(it)==0}&&notes[0]!=notes[1]
             "001.11-T03"->samePhrase(notes,target)
@@ -36,21 +43,24 @@ object Method001Logic {
         init { require(expected>0) }
         private var held:Pair<Int,Int>?=null
         private val notes=mutableListOf<Int>()
+        private val holds=mutableListOf<Long>()
+        private var heldSince=0L
         var invalid=false; private set
         var interrupted=false; private set
         val count get()=notes.size
         val complete get()=notes.size==expected&&held==null&&!invalid&&!interrupted
-        fun on(note:Int,channel:Int,velocity:Int){
-            if(velocity==0){off(note,channel);return}
+        fun on(note:Int,channel:Int,velocity:Int,atMs:Long=System.nanoTime()/1_000_000L){
+            if(velocity==0){off(note,channel,atMs);return}
             if(note !in 0..127||held!=null||notes.size>=expected){invalid=true;return}
-            held=Pair(note,channel)
+            held=Pair(note,channel);heldSince=atMs
         }
-        fun off(note:Int,channel:Int){
-            if(held!=Pair(note,channel)){invalid=true;return}
-            notes.add(note);held=null
+        fun off(note:Int,channel:Int,atMs:Long=System.nanoTime()/1_000_000L){
+            if(held!=Pair(note,channel)||atMs<heldSince){invalid=true;return}
+            notes.add(note);holds.add(atMs-heldSince);held=null
         }
         fun abort(){interrupted=true;held=null}
         fun control(number:Int){if(number in listOf(64,120,123))invalid=true}
         fun snapshot():List<Int> = notes.toList()
+        fun holdSnapshot():List<Long> = holds.toList()
     }
 }
