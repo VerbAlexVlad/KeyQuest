@@ -1,0 +1,1970 @@
+{
+  "version": "0.20.1",
+  "sourceTaskBlob": "6819d2ca5a7d7ecb14cdf3596a698b30e448d208",
+  "profiles": [
+    {
+      "taskId": "051.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            65
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "051.01-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              65
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "051.02-T02",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            67
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "051.03-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            65
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "051.04-T01",
+      "mode": "sequence_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            69
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            67,
+            71
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            69,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            71,
+            72
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "052A.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            62
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            71,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            67
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "052A.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            63
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            69,
+            70
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            67,
+            69
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "052B.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            63
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            69
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "052B.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            68
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            66
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            69,
+            72
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "053.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            60
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            74
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            55,
+            67
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "053.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            69
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            55,
+            62
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "053.02-T03",
+      "mode": "chord_optional",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": true,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "053.03-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            70
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            71
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            59,
+            66
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "053.04-T01",
+      "mode": "sequence_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            67,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            76
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            69,
+            69
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054A.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            68
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            69
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            70
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            71
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054A.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            71
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            70
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            73
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            72
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054A.03-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            74
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            73
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            67,
+            77
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            67,
+            78
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054A.03-T02",
+      "mode": "sequence_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            55,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            74
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054B.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            71
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            59,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            66
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            66
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054B.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            74
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            67,
+            72
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054B.03-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            64,
+            65
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            76
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            71
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            71,
+            77
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "054B.04-T01",
+      "mode": "sequence_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            61
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            70
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055A.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64,
+            67
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055A.01-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055A.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            53,
+            57,
+            60
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            55,
+            59,
+            62
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055A.02-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              53,
+              57,
+              60
+            ]
+          ],
+          "bass": 53,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "bass": 55,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055A.03-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              53,
+              57,
+              60
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055A.04-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              53,
+              57,
+              60
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055B.01-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              63,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              58,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055B.02-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              57,
+              60,
+              64
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              65,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              66,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055B.03-T01",
+      "mode": "sequence_optional",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            63,
+            66
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64,
+            68
+          ]
+        }
+      ],
+      "optional": true,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055B.03-T02",
+      "mode": "chord_optional",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              63,
+              66
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              68
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": true,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "055B.04-T02",
+      "mode": "chord_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              65,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              57,
+              60,
+              64
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "056A.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            71,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            64
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            62,
+            60
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            69,
+            67
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "056A.03-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            71,
+            72
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            66,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            69,
+            67
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "056B.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            53,
+            57,
+            60
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            55,
+            59,
+            62
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "056B.01-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              53,
+              57,
+              60
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "056B.03-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              66,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "056B.04-T01",
+      "mode": "chord_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              53,
+              57,
+              60
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              66,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "057A.01-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "bass": 60,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              64,
+              67,
+              72
+            ]
+          ],
+          "bass": 64,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "057A.02-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              60,
+              64
+            ]
+          ],
+          "bass": 55,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              57,
+              60,
+              64
+            ]
+          ],
+          "bass": 57,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              69
+            ]
+          ],
+          "bass": 60,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "057A.03-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              52,
+              55,
+              60,
+              64
+            ],
+            [
+              52,
+              55,
+              60
+            ]
+          ],
+          "bass": 52,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              60,
+              64
+            ]
+          ],
+          "bass": 55,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "057A.04-T01",
+      "mode": "chord_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              64,
+              67,
+              72
+            ]
+          ],
+          "bass": 64,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              59,
+              62,
+              67
+            ]
+          ],
+          "bass": 59,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              52,
+              57,
+              60
+            ]
+          ],
+          "bass": 52,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              57,
+              60,
+              65
+            ]
+          ],
+          "bass": 57,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "057B.01-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              65,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "exact_released_rehearsal_only",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "058.01-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            55,
+            59,
+            62,
+            65
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "058.01-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62,
+              65
+            ]
+          ],
+          "bass": 55,
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "058.02-T01",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            59,
+            60
+          ]
+        },
+        {
+          "kind": "sequence",
+          "notes": [
+            65,
+            64
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "058.02-T02",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              59,
+              65
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62,
+              65
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "059A.01-T01",
+      "mode": "chord",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              60,
+              64,
+              67
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "059A.01-T02",
+      "mode": "sequence",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "sequence",
+          "notes": [
+            60,
+            64,
+            67,
+            64
+          ]
+        }
+      ],
+      "optional": false,
+      "policyPending": false,
+      "scope": "reference_candidate",
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "060.04-T02",
+      "mode": "chord_control",
+      "attemptPolicy": "one_card_one_closed_capture",
+      "cards": [
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              62,
+              65,
+              69
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              64,
+              67,
+              72
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        },
+        {
+          "kind": "exact",
+          "alternatives": [
+            [
+              55,
+              59,
+              62,
+              65
+            ]
+          ],
+          "syncMs": 180,
+          "minOverlapMs": 50
+        }
+      ],
+      "optional": false,
+      "policyPending": true,
+      "scope": "exact_released_rehearsal_only",
+      "assessmentEnabled": false
+    }
+  ],
+  "assessmentEnabled": false
+}
