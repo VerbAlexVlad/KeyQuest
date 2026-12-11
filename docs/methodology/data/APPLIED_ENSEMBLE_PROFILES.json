@@ -1,0 +1,1897 @@
+{
+  "version": "0.27.0",
+  "ppq": 480,
+  "sourceBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "scores": [
+    {
+      "id": "024.01-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "027.01-R",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 480,
+          "duration": 960
+        },
+        {
+          "at": 1440,
+          "duration": 480
+        },
+        {
+          "at": 2400,
+          "duration": 960
+        },
+        {
+          "at": 3360,
+          "duration": 480
+        }
+      ]
+    },
+    {
+      "id": "027.02-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "027.03-R",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "027.03-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "027.04-practice",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "027.04-control",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 5760,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028A.01-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028A.03-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028A.04-A",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028A.04-B",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.01-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.01-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.02-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.02-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.02-boundary-RH",
+      "meter": [
+        2,
+        4
+      ],
+      "barTicks": 960,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.02-boundary-LH",
+      "meter": [
+        2,
+        4
+      ],
+      "barTicks": 960,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.03-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.03-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.03-bass",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.04-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "028B.04-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "029A.01-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "029A.03-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 15360,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 8640,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 10560,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 12480,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.02-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 15360,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 8160,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 8640,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 10560,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 12480,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.02-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 15360,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.03-A",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.03-B",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.04-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.04-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            57
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48,
+            53,
+            57
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            47,
+            50,
+            55
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            52,
+            55
+          ]
+        }
+      ],
+      "rests": []
+    },
+    {
+      "id": "030.04-reserve-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            74
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "rests": []
+    }
+  ],
+  "form": [
+    {
+      "type": "Intro",
+      "bars": 2
+    },
+    {
+      "type": "A",
+      "bars": 4,
+      "fillBar": 4
+    },
+    {
+      "type": "B",
+      "bars": 4
+    },
+    {
+      "type": "Ending",
+      "bars": 2
+    }
+  ],
+  "studentInputPolicy": {
+    "internalBackgroundOnly": true,
+    "hardwareSelfCheckOnly": true,
+    "trustAdapterRequired": true
+  },
+  "pending": [
+    "Независимые резервы не для всех целей",
+    "Аудио и симулятор формы не реализованы",
+    "Допуски и удержания требуют согласования",
+    "029A.04 отдельная партитура не указана",
+    "Аппаратная проверка не выполнена",
+    "Наборы задач не содержат полных текстов карточек и ответов для всех викторин"
+  ],
+  "assessmentEnabled": false
+}
