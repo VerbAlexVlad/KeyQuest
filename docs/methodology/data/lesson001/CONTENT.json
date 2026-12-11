@@ -64,10 +64,11 @@
     {
       "id": "001.05",
       "title": "Высокие и низкие звуки",
-      "proposedCopy": "Низкие звуки находятся слева, высокие справа. Высота — не громкость: тихий звук может быть высоким, а громкий — низким. Сравни два звука, затем сыграй сначала левую клавишу, потом правее. После этого наоборот.",
+      "proposedCopy": "Низкие звуки находятся слева, высокие справа. Высота — не громкость. Два звука одной клавиши могут быть тихим и громким. А высокий звук может быть тише низкого. Послушай примеры и сравни высоту, не громкость. Затем сыграй две разные клавиши слева направо и две справа налево.",
       "primaryAction": "Сравнить звуки",
       "audioRefs": [
         "pitch_demo",
+        "same_pitch_loudness",
         "pitch_loudness",
         "ear_1",
         "ear_2",
@@ -244,6 +245,27 @@
           "atMs": 950,
           "durationMs": 700,
           "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "same_pitch_loudness",
+      "role": "demo",
+      "source": "original learning example, methodology 0.29.5 / pilot",
+      "events": [
+        {
+          "midi": 60,
+          "atMs": 0,
+          "durationMs": 700,
+          "velocity": 42
+        },
+        {
+          "midi": 60,
+          "atMs": 950,
+          "durationMs": 700,
+          "velocity": 78
         }
       ],
       "output": "internal_audio_only",
