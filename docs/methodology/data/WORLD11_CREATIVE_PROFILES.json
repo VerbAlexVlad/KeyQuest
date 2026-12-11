@@ -1,0 +1,4634 @@
+{
+  "version": "0.25.0",
+  "sourceBankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "sourceGroupBlobs": [
+    "1e2699b31eac5b1cc0c46d0af29a24104beda024",
+    "9e0fe249c377f19f986edbeb5c0fa235f7429721"
+  ],
+  "ppq": 480,
+  "scoreProfiles": [
+    {
+      "id": "101.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.3-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 5760,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.4-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 1440,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.1-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 1440,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.2-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.4-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 1440,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.4-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 5760,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4080,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 5760,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            66
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.3-N001",
+      "meter": [
+        3,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1440,
+      "pulseTicks": 480,
+      "totalTicks": 4320,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.3-N002",
+      "meter": [
+        3,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1440,
+      "pulseTicks": 480,
+      "totalTicks": 1440,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            68
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            57
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            57
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            68
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            73
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            66
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.4-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            57
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 23040,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 15360,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 17280,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 19200,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 21120,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            65,
+            69,
+            72
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            67,
+            71,
+            74
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.3-N001",
+      "meter": [
+        2,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 960,
+      "pulseTicks": 480,
+      "totalTicks": 960,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.3-N002",
+      "meter": [
+        2,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 960,
+      "pulseTicks": 480,
+      "totalTicks": 960,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 320,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 320,
+          "duration": 160,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 320,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 800,
+          "duration": 160,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [
+        {
+          "attackAt": 0,
+          "continuationAt": 160,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "attackAt": 480,
+          "continuationAt": 640,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            63
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 1440,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 1920,
+          "duration": 480
+        }
+      ],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.1-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 960,
+          "duration": 960
+        }
+      ],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 960,
+          "duration": 480
+        }
+      ],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 1440,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 3840,
+          "duration": 960
+        }
+      ],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.1-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.4-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            72
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.1-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.1-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            52
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            52
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            57
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            57
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            43
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            47
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            50
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            47
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            52
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 480,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 7200,
+          "duration": 480,
+          "midi": [
+            52
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            48,
+            55
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            48,
+            55
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            53,
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            53,
+            60
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "midi": [
+            43,
+            50
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            43,
+            50
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            55
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": true,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "meterFromCurriculum": false,
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 1440,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "assessmentEnabled": false
+    }
+  ],
+  "rules": {
+    "motif": {
+      "kind": "score",
+      "bars": 1,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedMidi": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "minAttacks": 3,
+      "maxAttacks": 4,
+      "durations": [
+        "q",
+        "e",
+        "h"
+      ],
+      "monophonic": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "motif_repeat": {
+      "kind": "repeat",
+      "base": "motif",
+      "bars": 2,
+      "exactSegments": true,
+      "noCrossBarTie": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "period_variant": {
+      "kind": "variation",
+      "sourceRef": "102.3-N001",
+      "editableBar": 4,
+      "allOtherBarsUnchanged": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "answer": {
+      "kind": "score",
+      "bars": 2,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedMidi": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "monophonic": true,
+      "finalMidi": 60,
+      "minFinalTicks": 480,
+      "finalAtEnd": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "rhythm_variation": {
+      "kind": "variation",
+      "equalPitchSequence": true,
+      "changedRhythmOrRest": true,
+      "sameMeterAndLength": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "pitch_variation": {
+      "kind": "variation",
+      "equalTimingAndRests": true,
+      "oneChangedInteriorPitch": true,
+      "allowedMidi": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "sameMeterAndLength": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "diatonic_down": {
+      "kind": "transpose",
+      "step": -1,
+      "scale": "white",
+      "sameRhythm": true,
+      "sourceBar": 3,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "diatonic_up": {
+      "kind": "transpose",
+      "step": 1,
+      "scale": "white",
+      "sameRhythm": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "chromatic_transpose": {
+      "kind": "transpose",
+      "semitones": -1,
+      "sameRhythm": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "own_diatonic_up": {
+      "kind": "transpose",
+      "step": 1,
+      "scale": "white",
+      "sourceAttacks": 3,
+      "sameRhythm": true,
+      "rangeRequired": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "black_pentatonic": {
+      "kind": "score",
+      "bars": 1,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedPitchClasses": [
+        1,
+        3,
+        6,
+        8,
+        10
+      ],
+      "range": [
+        66,
+        78
+      ],
+      "minAttacks": 3,
+      "maxAttacks": 5,
+      "countPolicyPending": true,
+      "monophonic": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "pentatonic_C": {
+      "kind": "score",
+      "bars": 2,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedPitchClasses": [
+        0,
+        2,
+        4,
+        7,
+        9
+      ],
+      "rangeRequired": true,
+      "minAttacksPerBar": 2,
+      "finalMidi": 60,
+      "monophonic": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "pentatonic_Am": {
+      "kind": "score",
+      "bars": 2,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedPitchClasses": [
+        9,
+        0,
+        2,
+        4,
+        7
+      ],
+      "rangeRequired": true,
+      "minAttacksPerBar": 2,
+      "finalMidi": 57,
+      "monophonic": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "blues_bass": {
+      "kind": "cycle",
+      "meter": [
+        4,
+        4
+      ],
+      "bars": 12,
+      "harmony": [
+        "C",
+        "C",
+        "C",
+        "C",
+        "F",
+        "F",
+        "C",
+        "C",
+        "G",
+        "F",
+        "C",
+        "C"
+      ],
+      "bassRef": "105A.2-N001",
+      "criticalBars": [
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "reattackEachBar": true,
+      "octaveDeclared": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "blues_chords": {
+      "kind": "cycle",
+      "meter": [
+        4,
+        4
+      ],
+      "bars": 12,
+      "harmony": [
+        "C",
+        "C",
+        "C",
+        "C",
+        "F",
+        "F",
+        "C",
+        "C",
+        "G",
+        "F",
+        "C",
+        "C"
+      ],
+      "criticalBars": [
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "reattackEachBar": true,
+      "voicingDeclared": true,
+      "doublingPolicyPending": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "blues_phrase": {
+      "kind": "score_or_live",
+      "bars": 4,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedMidi": [
+        60,
+        63,
+        65,
+        66,
+        67,
+        70,
+        72
+      ],
+      "minDistinct": 3,
+      "minSilenceTicks": 240,
+      "pedalOff": true,
+      "harmony": [
+        "C",
+        "C",
+        "F",
+        "F"
+      ],
+      "monophonic": true,
+      "livePolyphonyPolicyPending": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "silence_practice": {
+      "kind": "live",
+      "bars": 2,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedMidi": [
+        60,
+        62,
+        64
+      ],
+      "minSilenceTicks": 480,
+      "pedalOff": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "improv": {
+      "kind": "live",
+      "bars": 4,
+      "meter": [
+        4,
+        4
+      ],
+      "allowedMidi": [
+        60,
+        62,
+        64,
+        67,
+        69
+      ],
+      "minAttacks": 4,
+      "minDistinct": 2,
+      "minSilenceTicks": 480,
+      "pedalOff": true,
+      "bpmRange": [
+        45,
+        65
+      ],
+      "harmony": [
+        "C",
+        "C",
+        "F",
+        "C"
+      ],
+      "captureReleasesAfterEnd": true,
+      "requireEndWithinGrid": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "aba_middle": {
+      "kind": "form",
+      "sectionBars": 2,
+      "meter": [
+        4,
+        4
+      ],
+      "range": [
+        60,
+        69
+      ],
+      "middleDiffers": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "aba": {
+      "kind": "form",
+      "sections": [
+        "A",
+        "B",
+        "A"
+      ],
+      "sectionBars": 2,
+      "meter": [
+        4,
+        4
+      ],
+      "exactA": true,
+      "middleDiffers": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "anchor_harmony": {
+      "kind": "harmony",
+      "allowed": [
+        "C",
+        "F",
+        "G",
+        "Am"
+      ],
+      "anchorNotes": [
+        [
+          64,
+          67
+        ],
+        [
+          65,
+          69
+        ],
+        [
+          62,
+          71,
+          67
+        ],
+        [
+          60
+        ]
+      ],
+      "requiredFinal": "C",
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "two_harmony_maps": {
+      "kind": "harmony",
+      "bars": 4,
+      "allowed": [
+        "C",
+        "F",
+        "G",
+        "Am"
+      ],
+      "differentMaps": true,
+      "explanationRequired": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "arrangement_compare": {
+      "kind": "arrangement",
+      "equalMelody": true,
+      "equalTempo": true,
+      "equalHarmony": true,
+      "differentBackgroundOrTimbre": true,
+      "preserveOriginal": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "arrangement_control": {
+      "kind": "arrangement",
+      "bars": 4,
+      "harmony": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "first": "whole_root",
+      "secondDurations": [
+        960,
+        480
+      ],
+      "eachBarUniform": true,
+      "equalMelody": true,
+      "rangeRequired": true,
+      "noCrossingWhenTwoHands": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "record_workflow": {
+      "kind": "record",
+      "bars": 4,
+      "completedPairsMinimumPending": true,
+      "playbackConfirmed": true,
+      "savedOriginal": true,
+      "secondTakeOrDerivedVersion": true,
+      "keepRaw": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "project_A": {
+      "kind": "project",
+      "bars": 4,
+      "meter": [
+        4,
+        4
+      ],
+      "keyChoices": [
+        "C",
+        "Am"
+      ],
+      "sectionBars": 2,
+      "finalTonic": true,
+      "finalOctavePolicyPending": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "project_B": {
+      "kind": "form",
+      "sections": [
+        "A",
+        "B",
+        "A"
+      ],
+      "sectionBars": 2,
+      "meters": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "keyChoices": [
+        "C",
+        "G",
+        "F",
+        "Am"
+      ],
+      "exactA": true,
+      "middleDiffers": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "project_C": {
+      "kind": "live",
+      "bars": 12,
+      "meter": [
+        4,
+        4
+      ],
+      "key": "C",
+      "harmony": [
+        "C",
+        "C",
+        "C",
+        "C",
+        "F",
+        "F",
+        "C",
+        "C",
+        "G",
+        "F",
+        "C",
+        "C"
+      ],
+      "allowedPitchClasses": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "rangeRequired": true,
+      "minAttacks": 8,
+      "minDistinct": 3,
+      "minSilenceTicks": 480,
+      "pedalOff": true,
+      "requireEndWithinGrid": true,
+      "freeModeSeparate": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "project_expression": {
+      "kind": "metadata",
+      "minDecisions": 1,
+      "optionalPedal": true,
+      "optionalVelocity": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "project_record": {
+      "kind": "record",
+      "fullChosenForm": true,
+      "ownScoreOrFree": true,
+      "keepRaw": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    },
+    "portfolio": {
+      "kind": "metadata",
+      "titleRequired": true,
+      "savedProjectRequired": true,
+      "explanationRequired": true,
+      "performanceStatuses": [
+        "completed_take",
+        "not_verified"
+      ],
+      "saveWithoutMidi": true,
+      "assessmentEnabled": false,
+      "tasteScored": false
+    }
+  },
+  "examples": [
+    {
+      "ruleId": "motif",
+      "refs": [
+        "101.3-N001"
+      ],
+      "reason": "3–4 attacks, exact bar and set",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "motif",
+      "refs": [
+        "101.3-N002"
+      ],
+      "reason": "3–4 attacks, exact bar and set",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "motif_repeat",
+      "refs": [
+        "101.2-N001"
+      ],
+      "reason": "exact repetition and separate boundary attack",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "answer",
+      "refs": [
+        "102.4-N002"
+      ],
+      "reason": "final tonic",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "rhythm_variation",
+      "refs": [
+        "103A.4-N001",
+        "103A.4-N002"
+      ],
+      "reason": "pitch order preserved",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "pitch_variation",
+      "refs": [
+        "103A.4-N001",
+        "103A.4-N003"
+      ],
+      "reason": "only interior pitch changed",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "diatonic_up",
+      "refs": [
+        "103B.4-N001",
+        "103B.4-N002"
+      ],
+      "reason": "one white step",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "chromatic_transpose",
+      "refs": [
+        "103B.4-N001",
+        "103B.4-N003"
+      ],
+      "reason": "exact semitone shift",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "pentatonic_C",
+      "refs": [
+        "104.4-N001"
+      ],
+      "reason": "set and per-bar attacks",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "pentatonic_Am",
+      "refs": [
+        "104.4-N002"
+      ],
+      "reason": "set and per-bar attacks",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "blues_bass",
+      "refs": [
+        "105A.2-N001"
+      ],
+      "reason": "12 independent attacks",
+      "assessmentEnabled": false
+    },
+    {
+      "ruleId": "blues_phrase",
+      "refs": [
+        "105B.4-N001"
+      ],
+      "reason": "Gb optional and written rest",
+      "assessmentEnabled": false
+    }
+  ],
+  "mixProfiles": [
+    {
+      "id": "108B.1-T01",
+      "parts": {
+        "RH": "108B.1-N001",
+        "LH": "108B.1-N002"
+      },
+      "studentParts": [],
+      "playbackParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.1-T02",
+      "parts": {
+        "RH": "108B.1-N001",
+        "LH": "108B.1-N003"
+      },
+      "studentParts": [],
+      "playbackParts": [
+        "RH",
+        "LH"
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "backgroundProfiles": [
+    {
+      "id": "blues12",
+      "harmony": [
+        "C",
+        "C",
+        "C",
+        "C",
+        "F",
+        "F",
+        "C",
+        "C",
+        "G",
+        "F",
+        "C",
+        "C"
+      ],
+      "barTicks": 1920,
+      "rootBass": [
+        48,
+        48,
+        48,
+        48,
+        53,
+        53,
+        48,
+        48,
+        55,
+        53,
+        48,
+        48
+      ],
+      "candidateChordVoicings": {
+        "C": [
+          60,
+          64,
+          67
+        ],
+        "F": [
+          65,
+          69,
+          72
+        ],
+        "G": [
+          67,
+          71,
+          74
+        ]
+      },
+      "studentEventsExcluded": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "blues4",
+      "harmony": [
+        "C",
+        "C",
+        "F",
+        "F"
+      ],
+      "barTicks": 1920,
+      "studentEventsExcluded": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "improv4",
+      "harmony": [
+        "C",
+        "C",
+        "F",
+        "C"
+      ],
+      "barTicks": 1920,
+      "studentEventsExcluded": true,
+      "assessmentEnabled": false
+    }
+  ],
+  "recordingContract": {
+    "rawImmutable": true,
+    "derivedVersionsSeparate": true,
+    "diagnoseUnmatchedNotes": true,
+    "playbackSafetyReleaseSeparateFromRaw": true,
+    "exportPending": true,
+    "assessmentEnabled": false
+  },
+  "pending": [
+    "Все правила кандидатные; связи навыков на уровне урока. Никакой оценки художественного вкуса. Нотные примеры после ответа не единственные решения.",
+    "109.1-N001 в банке meter=null; восстановлен 4/4 из текста строки 3583, источник не изменен.",
+    "104.3 3–5 нот трактованы как атаки, а не разные высоты; уточнить. 104.4 согласованный диапазон, точная октавная опора.",
+    "105A.4 расположения/удвоения и численный допуск смен не утверждены. Бас и аккорды раздельно; фон исключать по доверенному источнику, не по высоте. Swing только выбранный вариант, триольное приближение не универсальное определение.",
+    "105B.4/106/110.C непрерывный интервал без атак и удерживаемых клавиш, педаль выключена; не считать акустический хвост фона нарушением. Свободный режим отдельно; тайм-аут отпусканий и допуск конечной границы требуют решения.",
+    "108B.4 второй фон трактован как единообразные половинные или четвертные в каждом такте; смешивание требует согласования. Никаких обязательных растяжек.",
+    "109.4 число завершенных пар не задано точно; пустая дорожка или одна нота недостаточны. Исходные события неизменяемы, квантование только предложение, версии отдельны. Реальное сохранение/экспорт/редактор/плеер не реализованы.",
+    "110.A октава финальной тоники согласуется отдельно. 110.C диапазон согласуется; свободная версия не подтверждает ограничения. Без MIDI сохранить композицию, исполнение не подтверждено.",
+    "Неуказанные темпы и критерии собственного исполнения pending; модель правил пока данные, не валидатор. Независимые резервы, реальное аудио/MIDI, Android и APK не проверены. CURRICULUM.md не менялся."
+  ],
+  "assessmentEnabled": false
+}

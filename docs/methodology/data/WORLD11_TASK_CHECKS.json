@@ -1,0 +1,6778 @@
+{
+  "version": "0.25.0",
+  "type": "executed static JS checks",
+  "passed": 1683,
+  "total": 1683,
+  "checks": [
+    {
+      "name": "13 lessons",
+      "pass": true
+    },
+    {
+      "name": "53 screens",
+      "pass": true
+    },
+    {
+      "name": "24 skills",
+      "pass": true
+    },
+    {
+      "name": "all references",
+      "pass": true
+    },
+    {
+      "name": "source starts",
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "disabled",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "101.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 240",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 2160",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 2160",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "101.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "101.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 attack 240",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "101.3-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 pitch 5280",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack 5280",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "101.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 pitch 6720",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack 6720",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "102.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "102.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 240",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "102.2-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 pitch 6720",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack 6720",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "102.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "102.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "102.4-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 attack 240",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.1-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.2-N003 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 attack 240",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 meter",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 closed",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103A.4-N003 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 240",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 2160",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 2160",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 4080",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 4080",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 4080",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.3-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 meter",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 attack 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 attack 480",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 attack 960",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 closed",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "103B.4-N003 duration",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "104.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "104.2-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "104.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "104.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "104.4-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 7680",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 7680",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 7680",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 4",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 9600",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 9600",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 9600",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 5",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 11520",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 11520",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 11520",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 6",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 13440",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 13440",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 13440",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 7",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 15360",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 15360",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 15360",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 8",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 17280",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 17280",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 17280",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 9",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 19200",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 19200",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 19200",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 10",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 segment 21120",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 pitch 21120",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack 21120",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 bar 11",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105A.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105A.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 1200",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 1200",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 1200",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 1200",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105B.2-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 attack 240",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 pitch 720",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 attack 720",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 segment 160",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 pitch 160",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 tie 160",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 segment 320",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 pitch 320",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 attack 320",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 segment 640",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 pitch 640",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 tie 640",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 segment 800",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 pitch 800",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 attack 800",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105B.3-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 rest 1920",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 2640",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 2640",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "105B.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "106.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "106.1-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack 240",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 rest 960",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "106.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack 480",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 rest 960",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "106.2-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 2160",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 2160",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 rest 3840",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 5280",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 5280",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 pitch 6720",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack 6720",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "106.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "107.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "107.1-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 240",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "107.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "107.2-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "107.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 attack 960",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "107.4-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 240",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 240",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108A.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108A.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108A.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 meter",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 closed",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N002 duration",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 meter",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 480",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 1440",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 1440",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 5280",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 5280",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 6720",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 6720",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 segment 7200",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 pitch 7200",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack 7200",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 closed",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108B.1-N003 duration",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108B.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 pitch 6720",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack 6720",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "108B.4-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "109.1-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 5280",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 5280",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "109.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "109.3-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 meter",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 0",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 0",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 480",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 480",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 960",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 960",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 1920",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 1920",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 2400",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 2400",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 2880",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 2880",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 3360",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 3360",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 3840",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 3840",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 4320",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 4320",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 4800",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 4800",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 5760",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 5760",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 pitch 6240",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack 6240",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 closed",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 attack reconstruction",
+      "pass": true
+    },
+    {
+      "name": "110.2-N001 duration",
+      "pass": true
+    },
+    {
+      "name": "101.3-T01 rule motif",
+      "pass": true
+    },
+    {
+      "name": "101.4-T02 rule motif_repeat",
+      "pass": true
+    },
+    {
+      "name": "102.3-T03 rule period_variant",
+      "pass": true
+    },
+    {
+      "name": "102.4-T01 rule answer",
+      "pass": true
+    },
+    {
+      "name": "102.4-T01 reveal 102.4-N002",
+      "pass": true
+    },
+    {
+      "name": "103A.2-T01 reveal 103A.2-N003",
+      "pass": true
+    },
+    {
+      "name": "103A.3-T01 rule rhythm_variation",
+      "pass": true
+    },
+    {
+      "name": "103A.3-T01 rule pitch_variation",
+      "pass": true
+    },
+    {
+      "name": "103A.4-T01 rule rhythm_variation",
+      "pass": true
+    },
+    {
+      "name": "103A.4-T01 rule pitch_variation",
+      "pass": true
+    },
+    {
+      "name": "103A.4-T01 reveal 103A.4-N002",
+      "pass": true
+    },
+    {
+      "name": "103A.4-T01 reveal 103A.4-N003",
+      "pass": true
+    },
+    {
+      "name": "103B.3-T02 rule diatonic_down",
+      "pass": true
+    },
+    {
+      "name": "103B.3-T02 reveal 103B.3-N002",
+      "pass": true
+    },
+    {
+      "name": "103B.4-T01 rule diatonic_up",
+      "pass": true
+    },
+    {
+      "name": "103B.4-T01 rule chromatic_transpose",
+      "pass": true
+    },
+    {
+      "name": "103B.4-T01 reveal 103B.4-N002",
+      "pass": true
+    },
+    {
+      "name": "103B.4-T01 reveal 103B.4-N003",
+      "pass": true
+    },
+    {
+      "name": "103B.4-T04 rule own_diatonic_up",
+      "pass": true
+    },
+    {
+      "name": "104.3-T02 rule black_pentatonic",
+      "pass": true
+    },
+    {
+      "name": "104.4-T01 rule pentatonic_C",
+      "pass": true
+    },
+    {
+      "name": "104.4-T01 rule pentatonic_Am",
+      "pass": true
+    },
+    {
+      "name": "104.4-T01 reveal 104.4-N001",
+      "pass": true
+    },
+    {
+      "name": "104.4-T01 reveal 104.4-N002",
+      "pass": true
+    },
+    {
+      "name": "105A.3-T01 rule blues_chords",
+      "pass": true
+    },
+    {
+      "name": "105A.4-T02 rule blues_bass",
+      "pass": true
+    },
+    {
+      "name": "105A.4-T02 rule blues_chords",
+      "pass": true
+    },
+    {
+      "name": "105B.4-T02 rule blues_phrase",
+      "pass": true
+    },
+    {
+      "name": "105B.4-T02 reveal 105B.4-N001",
+      "pass": true
+    },
+    {
+      "name": "106.2-T02 rule silence_practice",
+      "pass": true
+    },
+    {
+      "name": "106.3-T02 rule improv",
+      "pass": true
+    },
+    {
+      "name": "106.4-T01 rule improv",
+      "pass": true
+    },
+    {
+      "name": "107.3-T01 rule aba_middle",
+      "pass": true
+    },
+    {
+      "name": "107.4-T02 rule aba",
+      "pass": true
+    },
+    {
+      "name": "108A.3-T01 rule two_harmony_maps",
+      "pass": true
+    },
+    {
+      "name": "108A.4-T01 rule anchor_harmony",
+      "pass": true
+    },
+    {
+      "name": "108A.4-T02 rule two_harmony_maps",
+      "pass": true
+    },
+    {
+      "name": "108B.3-T01 rule arrangement_compare",
+      "pass": true
+    },
+    {
+      "name": "108B.4-T01 rule arrangement_control",
+      "pass": true
+    },
+    {
+      "name": "109.4-T01 rule record_workflow",
+      "pass": true
+    },
+    {
+      "name": "110.1-T01 rule project_A",
+      "pass": true
+    },
+    {
+      "name": "110.1-T01 rule project_B",
+      "pass": true
+    },
+    {
+      "name": "110.1-T01 rule project_C",
+      "pass": true
+    },
+    {
+      "name": "110.2-T01 rule project_A",
+      "pass": true
+    },
+    {
+      "name": "110.2-T01 rule project_B",
+      "pass": true
+    },
+    {
+      "name": "110.2-T01 rule project_C",
+      "pass": true
+    },
+    {
+      "name": "110.3-T01 rule project_expression",
+      "pass": true
+    },
+    {
+      "name": "110.4-T01 rule project_record",
+      "pass": true
+    },
+    {
+      "name": "110.5-T01 rule project_A",
+      "pass": true
+    },
+    {
+      "name": "110.5-T01 rule project_B",
+      "pass": true
+    },
+    {
+      "name": "110.5-T01 rule project_C",
+      "pass": true
+    },
+    {
+      "name": "110.5-T02 rule portfolio",
+      "pass": true
+    },
+    {
+      "name": "example motif 101.3-N001",
+      "pass": true
+    },
+    {
+      "name": "example motif 101.3-N002",
+      "pass": true
+    },
+    {
+      "name": "example motif_repeat 101.2-N001",
+      "pass": true
+    },
+    {
+      "name": "example answer 102.4-N002",
+      "pass": true
+    },
+    {
+      "name": "example rhythm_variation 103A.4-N001/103A.4-N002",
+      "pass": true
+    },
+    {
+      "name": "example pitch_variation 103A.4-N001/103A.4-N003",
+      "pass": true
+    },
+    {
+      "name": "example diatonic_up 103B.4-N001/103B.4-N002",
+      "pass": true
+    },
+    {
+      "name": "example chromatic_transpose 103B.4-N001/103B.4-N003",
+      "pass": true
+    },
+    {
+      "name": "example pentatonic_C 104.4-N001",
+      "pass": true
+    },
+    {
+      "name": "example pentatonic_Am 104.4-N002",
+      "pass": true
+    },
+    {
+      "name": "example blues_bass 105A.2-N001",
+      "pass": true
+    },
+    {
+      "name": "swing four attacks",
+      "pass": true
+    },
+    {
+      "name": "example blues_phrase 105B.4-N001",
+      "pass": true
+    },
+    {
+      "name": "harmony anchors match score",
+      "pass": true
+    },
+    {
+      "name": "anchor unique with final condition",
+      "pass": true
+    },
+    {
+      "name": "108B.1-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "108B.1-T01 coincident",
+      "pass": true
+    },
+    {
+      "name": "108B.1-T02 aligned",
+      "pass": true
+    },
+    {
+      "name": "108B.1-T02 coincident",
+      "pass": true
+    },
+    {
+      "name": "quantize source untouched",
+      "pass": true
+    },
+    {
+      "name": "109.1 source meter restored",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 13,
+    "screens": 53,
+    "tasks": 107,
+    "noteRefs": 61,
+    "skillCandidates": 24,
+    "scoreProfiles": 61,
+    "creativeRules": 31,
+    "exampleChecks": 12,
+    "mixProfiles": 2,
+    "backgroundProfiles": 3,
+    "byLesson": {
+      "101": 8,
+      "102": 10,
+      "104": 9,
+      "106": 9,
+      "107": 8,
+      "109": 8,
+      "110": 8,
+      "103A": 8,
+      "103B": 10,
+      "105A": 7,
+      "105B": 8,
+      "108A": 9,
+      "108B": 5
+    }
+  },
+  "limitations": [
+    "Все правила кандидатные; связи навыков на уровне урока. Никакой оценки художественного вкуса. Нотные примеры после ответа не единственные решения.",
+    "109.1-N001 в банке meter=null; восстановлен 4/4 из текста строки 3583, источник не изменен.",
+    "104.3 3–5 нот трактованы как атаки, а не разные высоты; уточнить. 104.4 согласованный диапазон, точная октавная опора.",
+    "105A.4 расположения/удвоения и численный допуск смен не утверждены. Бас и аккорды раздельно; фон исключать по доверенному источнику, не по высоте. Swing только выбранный вариант, триольное приближение не универсальное определение.",
+    "105B.4/106/110.C непрерывный интервал без атак и удерживаемых клавиш, педаль выключена; не считать акустический хвост фона нарушением. Свободный режим отдельно; тайм-аут отпусканий и допуск конечной границы требуют решения.",
+    "108B.4 второй фон трактован как единообразные половинные или четвертные в каждом такте; смешивание требует согласования. Никаких обязательных растяжек.",
+    "109.4 число завершенных пар не задано точно; пустая дорожка или одна нота недостаточны. Исходные события неизменяемы, квантование только предложение, версии отдельны. Реальное сохранение/экспорт/редактор/плеер не реализованы.",
+    "110.A октава финальной тоники согласуется отдельно. 110.C диапазон согласуется; свободная версия не подтверждает ограничения. Без MIDI сохранить композицию, исполнение не подтверждено.",
+    "Неуказанные темпы и критерии собственного исполнения pending; модель правил пока данные, не валидатор. Независимые резервы, реальное аудио/MIDI, Android и APK не проверены. CURRICULUM.md не менялся."
+  ]
+}

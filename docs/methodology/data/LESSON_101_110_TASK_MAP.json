@@ -1,0 +1,3090 @@
+{
+  "version": "0.25.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 13,
+    "screens": 53,
+    "tasks": 107,
+    "noteRefs": 61,
+    "skillCandidates": 24,
+    "scoreProfiles": 61,
+    "creativeRules": 31,
+    "exampleChecks": 12,
+    "mixProfiles": 2,
+    "backgroundProfiles": 3,
+    "byLesson": {
+      "101": 8,
+      "102": 10,
+      "104": 9,
+      "106": 9,
+      "107": 8,
+      "109": 8,
+      "110": 8,
+      "103A": 8,
+      "103B": 10,
+      "105A": 7,
+      "105B": 8,
+      "108A": 9,
+      "108B": 5
+    }
+  },
+  "tasks": [
+    {
+      "id": "101.1-T01",
+      "lesson": "101",
+      "screen": "101.1",
+      "sourceLines": [
+        3372,
+        3375
+      ],
+      "mode": "audio_compare",
+      "criterion": "Высоты одинаковы, ритм различен.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpm": 60,
+        "answer": "rhythm",
+        "scoreRefs": [
+          "101.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.1-T02",
+      "lesson": "101",
+      "screen": "101.1",
+      "sourceLines": [
+        3372,
+        3375
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть обе версии.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpm": 60,
+        "scoreRefs": [
+          "101.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.2-T01",
+      "lesson": "101",
+      "screen": "101.2",
+      "sourceLines": [
+        3376,
+        3379
+      ],
+      "mode": "timed_practice",
+      "criterion": "8 атак, отдельный G4 на границе тактов.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpmRange": [
+          50,
+          65
+        ],
+        "allAttacks": 8,
+        "scoreRefs": [
+          "101.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.3-T01",
+      "lesson": "101",
+      "screen": "101.3",
+      "sourceLines": [
+        3380,
+        3383
+      ],
+      "mode": "creative_editor",
+      "criterion": "Создать свой мотив, примеры не эталон.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "motif"
+        ],
+        "examplesOnly": true,
+        "titleRequired": true,
+        "scoreRefs": [
+          "101.3-N001",
+          "101.3-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.3-T02",
+      "lesson": "101",
+      "screen": "101.3",
+      "sourceLines": [
+        3380,
+        3383
+      ],
+      "mode": "self_check",
+      "criterion": "Прослушать и повторить собственный мотив.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.4-T01",
+      "lesson": "101",
+      "screen": "101.4",
+      "sourceLines": [
+        3384,
+        3386
+      ],
+      "mode": "quiz",
+      "criterion": "Одинаковый ритм в тактах 1 и 2.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          1,
+          2
+        ],
+        "scoreRefs": [
+          "101.4-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.4-T02",
+      "lesson": "101",
+      "screen": "101.4",
+      "sourceLines": [
+        3384,
+        3386
+      ],
+      "mode": "creative_control",
+      "criterion": "Создать и точно повторить мотив.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "motif_repeat"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "101.4-T03",
+      "lesson": "101",
+      "screen": "101.4",
+      "sourceLines": [
+        3384,
+        3386
+      ],
+      "mode": "own_score_play",
+      "criterion": "Сыграть собственную запись.",
+      "skillCandidates": [
+        "S-101-01",
+        "S-101-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "tempoChoice": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.1-T01",
+      "lesson": "102",
+      "screen": "102.1",
+      "sourceLines": [
+        3391,
+        3394
+      ],
+      "mode": "audio_demo",
+      "criterion": "Вопрос и ответ.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "G",
+          "C",
+          "C"
+        ],
+        "answer": [
+          60,
+          "C"
+        ],
+        "scoreRefs": [
+          "102.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.1-T02",
+      "lesson": "102",
+      "screen": "102.1",
+      "sourceLines": [
+        3391,
+        3394
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть мелодию под фон.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "G",
+          "C",
+          "C"
+        ],
+        "scoreRefs": [
+          "102.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.2-T01",
+      "lesson": "102",
+      "screen": "102.2",
+      "sourceLines": [
+        3395,
+        3398
+      ],
+      "mode": "audio_compare",
+      "criterion": "Два ответа с общим финалом.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "C"
+        ],
+        "scoreRefs": [
+          "102.2-N001",
+          "102.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.2-T02",
+      "lesson": "102",
+      "screen": "102.2",
+      "sourceLines": [
+        3395,
+        3398
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть A и B, выбрать один.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "102.2-N001",
+          "102.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.3-T01",
+      "lesson": "102",
+      "screen": "102.3",
+      "sourceLines": [
+        3399,
+        3402
+      ],
+      "mode": "quiz",
+      "criterion": "Общее начало тактов 1 и 3.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          1,
+          3
+        ],
+        "harmony": [
+          "C",
+          "G",
+          "C",
+          "C"
+        ],
+        "scoreRefs": [
+          "102.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.3-T02",
+      "lesson": "102",
+      "screen": "102.3",
+      "sourceLines": [
+        3399,
+        3402
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть модель.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "102.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.3-T03",
+      "lesson": "102",
+      "screen": "102.3",
+      "sourceLines": [
+        3399,
+        3402
+      ],
+      "mode": "creative_editor",
+      "criterion": "Изменить четвертый такт.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "period_variant"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.4-T01",
+      "lesson": "102",
+      "screen": "102.4",
+      "sourceLines": [
+        3403,
+        3405
+      ],
+      "mode": "creative_control",
+      "criterion": "Создать ответ из двух тактов.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "answer"
+        ],
+        "revealOnly": [
+          "102.4-N002"
+        ],
+        "harmony": [
+          "C",
+          "C"
+        ],
+        "scoreRefs": [
+          "102.4-N001",
+          "102.4-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.4-T02",
+      "lesson": "102",
+      "screen": "102.4",
+      "sourceLines": [
+        3403,
+        3405
+      ],
+      "mode": "own_score_play",
+      "criterion": "Сыграть свой ответ.",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "102.4-T03",
+      "lesson": "102",
+      "screen": "102.4",
+      "sourceLines": [
+        3403,
+        3405
+      ],
+      "mode": "self_check",
+      "criterion": "Где хочется продолжения?",
+      "skillCandidates": [
+        "S-102-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.1-T01",
+      "lesson": "103A",
+      "screen": "103A.1",
+      "sourceLines": [
+        3410,
+        3413
+      ],
+      "mode": "audio_compare",
+      "criterion": "B: финальная нота три доли.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": "B",
+        "bpm": 55,
+        "scoreRefs": [
+          "103A.1-N001",
+          "103A.1-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.1-T02",
+      "lesson": "103A",
+      "screen": "103A.1",
+      "sourceLines": [
+        3410,
+        3413
+      ],
+      "mode": "timed_practice",
+      "criterion": "Обе версии, без педали.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpm": 55,
+        "pedalOff": true,
+        "scoreRefs": [
+          "103A.1-N001",
+          "103A.1-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.2-T01",
+      "lesson": "103A",
+      "screen": "103A.2",
+      "sourceLines": [
+        3414,
+        3417
+      ],
+      "mode": "quiz",
+      "criterion": "Заменена D4 на G4.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          62,
+          67
+        ],
+        "revealOnly": [
+          "103A.2-N003"
+        ],
+        "scoreRefs": [
+          "103A.2-N001",
+          "103A.2-N002",
+          "103A.2-N003"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.2-T02",
+      "lesson": "103A",
+      "screen": "103A.2",
+      "sourceLines": [
+        3414,
+        3417
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть версии.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "103A.2-N001",
+          "103A.2-N002",
+          "103A.2-N003"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.3-T01",
+      "lesson": "103A",
+      "screen": "103A.3",
+      "sourceLines": [
+        3418,
+        3421
+      ],
+      "mode": "creative_editor",
+      "criterion": "Копия мотива, изменить ритм либо одну внутреннюю высоту.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "rhythm_variation",
+          "pitch_variation"
+        ],
+        "chooseOne": true,
+        "preserveOriginal": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.3-T02",
+      "lesson": "103A",
+      "screen": "103A.3",
+      "sourceLines": [
+        3418,
+        3421
+      ],
+      "mode": "own_score_play",
+      "criterion": "Сыграть итог.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.4-T01",
+      "lesson": "103A",
+      "screen": "103A.4",
+      "sourceLines": [
+        3422,
+        3424
+      ],
+      "mode": "creative_control",
+      "criterion": "Две вариации G E C.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "rhythm_variation",
+          "pitch_variation"
+        ],
+        "revealOnly": [
+          "103A.4-N002",
+          "103A.4-N003"
+        ],
+        "scoreRefs": [
+          "103A.4-N001",
+          "103A.4-N002",
+          "103A.4-N003"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103A.4-T02",
+      "lesson": "103A",
+      "screen": "103A.4",
+      "sourceLines": [
+        3422,
+        3424
+      ],
+      "mode": "own_score_play",
+      "criterion": "Одну из собственных вариаций.",
+      "skillCandidates": [
+        "S-103A-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.1-T01",
+      "lesson": "103B",
+      "screen": "103B.1",
+      "sourceLines": [
+        3429,
+        3432
+      ],
+      "mode": "quiz",
+      "criterion": "E–F полутон во втором такте.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": "semitone",
+        "scoreRefs": [
+          "103B.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.1-T02",
+      "lesson": "103B",
+      "screen": "103B.1",
+      "sourceLines": [
+        3429,
+        3432
+      ],
+      "mode": "timed_practice",
+      "criterion": "Секвенция, перенос кисти.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "103B.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.2-T01",
+      "lesson": "103B",
+      "screen": "103B.2",
+      "sourceLines": [
+        3433,
+        3436
+      ],
+      "mode": "quiz",
+      "criterion": "Точное сохранение 2+2 в третьем такте.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [
+          "103B.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.2-T02",
+      "lesson": "103B",
+      "screen": "103B.2",
+      "sourceLines": [
+        3433,
+        3436
+      ],
+      "mode": "timed_practice",
+      "criterion": "Все три фрагмента.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "103B.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.3-T01",
+      "lesson": "103B",
+      "screen": "103B.3",
+      "sourceLines": [
+        3437,
+        3440
+      ],
+      "mode": "timed_practice",
+      "criterion": "9 атак, секвенция вниз.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpmRange": [
+          45,
+          60
+        ],
+        "scoreRefs": [
+          "103B.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.3-T02",
+      "lesson": "103B",
+      "screen": "103B.3",
+      "sourceLines": [
+        3437,
+        3440
+      ],
+      "mode": "creative_control",
+      "criterion": "Следующий такт от E4.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "diatonic_down"
+        ],
+        "revealOnly": [
+          "103B.3-N002"
+        ],
+        "sourceRef": "103B.3-N001",
+        "answer": [
+          64,
+          62,
+          60
+        ],
+        "scoreRefs": [
+          "103B.3-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-T01",
+      "lesson": "103B",
+      "screen": "103B.4",
+      "sourceLines": [
+        3441,
+        3443
+      ],
+      "mode": "creative_control",
+      "criterion": "F G A на G по ступеням и на E точно.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "diatonic_up",
+          "chromatic_transpose"
+        ],
+        "revealOnly": [
+          "103B.4-N002",
+          "103B.4-N003"
+        ],
+        "starts": [
+          67,
+          64
+        ],
+        "scoreRefs": [
+          "103B.4-N001",
+          "103B.4-N002",
+          "103B.4-N003"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-T02",
+      "lesson": "103B",
+      "screen": "103B.4",
+      "sourceLines": [
+        3441,
+        3443
+      ],
+      "mode": "quiz",
+      "criterion": "Знаки сохраняют 2+2 полутона.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          2,
+          2
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-T03",
+      "lesson": "103B",
+      "screen": "103B.4",
+      "sourceLines": [
+        3441,
+        3443
+      ],
+      "mode": "own_score_play",
+      "criterion": "Оба переноса.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "103B.4-T04",
+      "lesson": "103B",
+      "screen": "103B.4",
+      "sourceLines": [
+        3441,
+        3443
+      ],
+      "mode": "creative_control",
+      "criterion": "Свой трехнотный мотив и перенос.",
+      "skillCandidates": [
+        "S-103B-01",
+        "S-103B-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "own_diatonic_up"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.1-T01",
+      "lesson": "104",
+      "screen": "104.1",
+      "sourceLines": [
+        3448,
+        3451
+      ],
+      "mode": "free_sequence",
+      "criterion": "Семь ступеней и пять ступеней.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            60,
+            62,
+            64,
+            67,
+            69,
+            72
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.1-T02",
+      "lesson": "104",
+      "screen": "104.1",
+      "sourceLines": [
+        3448,
+        3451
+      ],
+      "mode": "quiz",
+      "criterion": "Отсутствуют F и B.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          "F",
+          "B"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.2-T01",
+      "lesson": "104",
+      "screen": "104.2",
+      "sourceLines": [
+        3452,
+        3455
+      ],
+      "mode": "timed_practice",
+      "criterion": "C major и A minor пентатоники.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bassByRef": [
+          48,
+          45
+        ],
+        "scoreRefs": [
+          "104.2-N001",
+          "104.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.2-T02",
+      "lesson": "104",
+      "screen": "104.2",
+      "sourceLines": [
+        3452,
+        3455
+      ],
+      "mode": "free_sequence",
+      "criterion": "C minor pentatonic; написание отдельно.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            63,
+            65,
+            67,
+            70,
+            72
+          ]
+        ],
+        "spelling": [
+          "Eb",
+          "Bb"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.3-T01",
+      "lesson": "104",
+      "screen": "104.3",
+      "sourceLines": [
+        3456,
+        3459
+      ],
+      "mode": "timed_practice",
+      "criterion": "Пример на черных клавишах.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "optionalBass": 54,
+        "scoreRefs": [
+          "104.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.3-T02",
+      "lesson": "104",
+      "screen": "104.3",
+      "sourceLines": [
+        3456,
+        3459
+      ],
+      "mode": "creative_editor",
+      "criterion": "Один такт на черных клавишах.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "black_pentatonic"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.4-T01",
+      "lesson": "104",
+      "screen": "104.4",
+      "sourceLines": [
+        3460,
+        3462
+      ],
+      "mode": "creative_control",
+      "criterion": "Два такта, выбранная пентатоника, опора в конце.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "pentatonic_C",
+          "pentatonic_Am"
+        ],
+        "chooseOne": true,
+        "revealOnly": [
+          "104.4-N001",
+          "104.4-N002"
+        ],
+        "scoreRefs": [
+          "104.4-N001",
+          "104.4-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.4-T02",
+      "lesson": "104",
+      "screen": "104.4",
+      "sourceLines": [
+        3460,
+        3462
+      ],
+      "mode": "free_control",
+      "criterion": "Построить обе пентатоники.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            67,
+            69
+          ],
+          [
+            57,
+            60,
+            62,
+            64,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "104.4-T03",
+      "lesson": "104",
+      "screen": "104.4",
+      "sourceLines": [
+        3460,
+        3462
+      ],
+      "mode": "own_score_play",
+      "criterion": "Сыграть свою пьесу.",
+      "skillCandidates": [
+        "S-104-01",
+        "S-104-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.1-T01",
+      "lesson": "105A",
+      "screen": "105A.1",
+      "sourceLines": [
+        3467,
+        3470
+      ],
+      "mode": "audio_demo",
+      "criterion": "12 тактов, трезвучия и септаккорды.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "C",
+          "C",
+          "C",
+          "F",
+          "F",
+          "C",
+          "C",
+          "G",
+          "F",
+          "C",
+          "C"
+        ],
+        "alternate": [
+          "C7",
+          "C7",
+          "C7",
+          "C7",
+          "F7",
+          "F7",
+          "C7",
+          "C7",
+          "G7",
+          "F7",
+          "C7",
+          "C7"
+        ],
+        "answer": 4,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.2-T01",
+      "lesson": "105A",
+      "screen": "105A.2",
+      "sourceLines": [
+        3471,
+        3474
+      ],
+      "mode": "harmony_map",
+      "criterion": "Заполнить 12 клеток по слуху.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          "C",
+          "C",
+          "C",
+          "C",
+          "F",
+          "F",
+          "C",
+          "C",
+          "G",
+          "F",
+          "C",
+          "C"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.2-T02",
+      "lesson": "105A",
+      "screen": "105A.2",
+      "sourceLines": [
+        3471,
+        3474
+      ],
+      "mode": "timed_practice",
+      "criterion": "12 отдельных басовых атак.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpmRange": [
+          48,
+          60
+        ],
+        "scoreRefs": [
+          "105A.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.3-T01",
+      "lesson": "105A",
+      "screen": "105A.3",
+      "sourceLines": [
+        3475,
+        3478
+      ],
+      "mode": "timed_chord_practice",
+      "criterion": "4 аккорда, затем полный цикл.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "rules": [
+          "blues_chords"
+        ],
+        "harmony": [
+          "C",
+          "C",
+          "C",
+          "C",
+          "F",
+          "F",
+          "C",
+          "C",
+          "G",
+          "F",
+          "C",
+          "C"
+        ],
+        "declaredVoicings": true,
+        "scoreRefs": [
+          "105A.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.3-T02",
+      "lesson": "105A",
+      "screen": "105A.3",
+      "sourceLines": [
+        3475,
+        3478
+      ],
+      "mode": "adapted_practice",
+      "criterion": "Бас отдельно.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "externalRefs": [
+          "105A.2-N001"
+        ],
+        "noEquivalentMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.4-T01",
+      "lesson": "105A",
+      "screen": "105A.4",
+      "sourceLines": [
+        3479,
+        3481
+      ],
+      "mode": "harmony_control",
+      "criterion": "Карта 12 тактов, места F/G.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          "C",
+          "C",
+          "C",
+          "C",
+          "F",
+          "F",
+          "C",
+          "C",
+          "G",
+          "F",
+          "C",
+          "C"
+        ],
+        "F": [
+          5,
+          6,
+          10
+        ],
+        "G": [
+          9
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105A.4-T02",
+      "lesson": "105A",
+      "screen": "105A.4",
+      "sourceLines": [
+        3479,
+        3481
+      ],
+      "mode": "blues_cycle_control",
+      "criterion": "Бас или аккорды, обязательные смены.",
+      "skillCandidates": [
+        "S-105A-01",
+        "S-105A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "externalRefs": [
+          "105A.2-N001"
+        ],
+        "rules": [
+          "blues_bass",
+          "blues_chords"
+        ],
+        "chooseOne": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.1-T01",
+      "lesson": "105B",
+      "screen": "105B.1",
+      "sourceLines": [
+        3486,
+        3489
+      ],
+      "mode": "free_sequence",
+      "criterion": "Пентатоника, блюзовый набор, F–Gb–G.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            63,
+            65,
+            67,
+            70,
+            72
+          ],
+          [
+            60,
+            63,
+            65,
+            66,
+            67,
+            70,
+            72
+          ],
+          [
+            65,
+            66,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.1-T02",
+      "lesson": "105B",
+      "screen": "105B.1",
+      "sourceLines": [
+        3486,
+        3489
+      ],
+      "mode": "quiz",
+      "criterion": "Добавлен Gb.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": "Gb",
+        "spellingSeparate": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.2-T01",
+      "lesson": "105B",
+      "screen": "105B.2",
+      "sourceLines": [
+        3490,
+        3493
+      ],
+      "mode": "audio_compare",
+      "criterion": "Gb в A, повтор F в B.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "C"
+        ],
+        "answer": "bar1 beat3 and",
+        "scoreRefs": [
+          "105B.2-N001",
+          "105B.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.2-T02",
+      "lesson": "105B",
+      "screen": "105B.2",
+      "sourceLines": [
+        3490,
+        3493
+      ],
+      "mode": "timed_practice",
+      "criterion": "Обе мелодии.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "105B.2-N001",
+          "105B.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.3-T01",
+      "lesson": "105B",
+      "screen": "105B.3",
+      "sourceLines": [
+        3494,
+        3497
+      ],
+      "mode": "audio_compare",
+      "criterion": "Ровные и триольное приближение.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "ratios": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "answer": "triplet",
+        "scoreRefs": [
+          "105B.3-N001",
+          "105B.3-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.3-T02",
+      "lesson": "105B",
+      "screen": "105B.3",
+      "sourceLines": [
+        3494,
+        3497
+      ],
+      "mode": "timed_optional",
+      "criterion": "Выбранный вариант, swing не обязателен.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "105B.3-N001",
+          "105B.3-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.4-T01",
+      "lesson": "105B",
+      "screen": "105B.4",
+      "sourceLines": [
+        3498,
+        3500
+      ],
+      "mode": "free_control",
+      "criterion": "Найти Gb и сыграть F Gb G.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "sequences": [
+          [
+            66
+          ],
+          [
+            65,
+            66,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "105B.4-T02",
+      "lesson": "105B",
+      "screen": "105B.4",
+      "sourceLines": [
+        3498,
+        3500
+      ],
+      "mode": "creative_control",
+      "criterion": "4 такта, 3 высоты, пауза от восьмой.",
+      "skillCandidates": [
+        "S-105B-01",
+        "S-105B-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "blues_phrase"
+        ],
+        "revealOnly": [
+          "105B.4-N001"
+        ],
+        "allowLive": true,
+        "scoreRefs": [
+          "105B.4-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.1-T01",
+      "lesson": "106",
+      "screen": "106.1",
+      "sourceLines": [
+        3505,
+        3508
+      ],
+      "mode": "audio_demo",
+      "criterion": "Изменен второй такт.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpm": 55,
+        "answer": 2,
+        "scoreRefs": [
+          "106.1-N001",
+          "106.1-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.1-T02",
+      "lesson": "106",
+      "screen": "106.1",
+      "sourceLines": [
+        3505,
+        3508
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть исходник.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpm": 55,
+        "scoreRefs": [
+          "106.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.1-T03",
+      "lesson": "106",
+      "screen": "106.1",
+      "sourceLines": [
+        3505,
+        3508
+      ],
+      "mode": "improv_practice",
+      "criterion": "Придумать ответ без подсказок.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "harmony": [
+          "C",
+          "C"
+        ],
+        "bpm": 55,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.2-T01",
+      "lesson": "106",
+      "screen": "106.2",
+      "sourceLines": [
+        3509,
+        3512
+      ],
+      "mode": "timed_practice",
+      "criterion": "Два образца пауз.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "106.2-N001",
+          "106.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.2-T02",
+      "lesson": "106",
+      "screen": "106.2",
+      "sourceLines": [
+        3509,
+        3512
+      ],
+      "mode": "improv_practice",
+      "criterion": "C D E, четверть физической тишины.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "silence_practice"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.3-T01",
+      "lesson": "106",
+      "screen": "106.3",
+      "sourceLines": [
+        3513,
+        3516
+      ],
+      "mode": "audio_demo",
+      "criterion": "Идея, вариант, пауза, возврат.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [
+          "106.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.3-T02",
+      "lesson": "106",
+      "screen": "106.3",
+      "sourceLines": [
+        3513,
+        3516
+      ],
+      "mode": "improv_practice",
+      "criterion": "4 такта C D E G A, фон C/C/F/C.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "improv"
+        ],
+        "trainingOnly": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.4-T01",
+      "lesson": "106",
+      "screen": "106.4",
+      "sourceLines": [
+        3517,
+        3519
+      ],
+      "mode": "improv_control",
+      "criterion": "4 атаки, 2 высоты, четверть тишины за 16 долей.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "improv"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "106.4-T02",
+      "lesson": "106",
+      "screen": "106.4",
+      "sourceLines": [
+        3517,
+        3519
+      ],
+      "mode": "self_check",
+      "criterion": "Прослушать, отметить повтор или изменение.",
+      "skillCandidates": [
+        "S-106-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.1-T01",
+      "lesson": "107",
+      "screen": "107.1",
+      "sourceLines": [
+        3524,
+        3527
+      ],
+      "mode": "audio_demo",
+      "criterion": "ABA, три секции, две разные.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "order": [
+          "A",
+          "B",
+          "A"
+        ],
+        "harmony": [
+          "C",
+          "C",
+          "C",
+          "G",
+          "C",
+          "C"
+        ],
+        "answer": [
+          3,
+          2
+        ],
+        "scoreRefs": [
+          "107.1-N001",
+          "107.1-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.2-T01",
+      "lesson": "107",
+      "screen": "107.2",
+      "sourceLines": [
+        3528,
+        3531
+      ],
+      "mode": "audio_compare",
+      "criterion": "B1 содержит больше атак.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": "B1",
+        "scoreRefs": [
+          "107.2-N001",
+          "107.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.2-T02",
+      "lesson": "107",
+      "screen": "107.2",
+      "sourceLines": [
+        3528,
+        3531
+      ],
+      "mode": "timed_practice",
+      "criterion": "A, выбранная B, A.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "externalRefs": [
+          "107.1-N001"
+        ],
+        "chooseOneB": true,
+        "scoreRefs": [
+          "107.2-N001",
+          "107.2-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.3-T01",
+      "lesson": "107",
+      "screen": "107.3",
+      "sourceLines": [
+        3532,
+        3535
+      ],
+      "mode": "creative_editor",
+      "criterion": "B два такта, отличается от A.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "aba_middle"
+        ],
+        "source": "own_A_or_107.1",
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.3-T02",
+      "lesson": "107",
+      "screen": "107.3",
+      "sourceLines": [
+        3532,
+        3535
+      ],
+      "mode": "own_score_play",
+      "criterion": "Сыграть свою B.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.4-T01",
+      "lesson": "107",
+      "screen": "107.4",
+      "sourceLines": [
+        3536,
+        3538
+      ],
+      "mode": "construction",
+      "criterion": "Собрать A B A, 6 тактов.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": [
+          "A",
+          "B",
+          "A"
+        ],
+        "scoreRefs": [
+          "107.4-N001",
+          "107.4-N002"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.4-T02",
+      "lesson": "107",
+      "screen": "107.4",
+      "sourceLines": [
+        3536,
+        3538
+      ],
+      "mode": "creative_control",
+      "criterion": "Своя ABA.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "aba"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "107.4-T03",
+      "lesson": "107",
+      "screen": "107.4",
+      "sourceLines": [
+        3536,
+        3538
+      ],
+      "mode": "own_score_play",
+      "criterion": "Сыграть три секции.",
+      "skillCandidates": [
+        "S-107-01",
+        "S-107-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.1-T01",
+      "lesson": "108A",
+      "screen": "108A.1",
+      "sourceLines": [
+        3543,
+        3546
+      ],
+      "mode": "audio_demo",
+      "criterion": "D не входит в C, проходящий звук допустим.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "answers": [
+          false,
+          false
+        ],
+        "scoreRefs": [
+          "108A.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.1-T02",
+      "lesson": "108A",
+      "screen": "108A.1",
+      "sourceLines": [
+        3543,
+        3546
+      ],
+      "mode": "timed_practice",
+      "criterion": "Мелодия под фон.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "harmony": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "scoreRefs": [
+          "108A.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.2-T01",
+      "lesson": "108A",
+      "screen": "108A.2",
+      "sourceLines": [
+        3547,
+        3550
+      ],
+      "mode": "audio_compare",
+      "criterion": "C содержится в C/F/Am.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "maps": [
+          [
+            "C",
+            "C"
+          ],
+          [
+            "Am",
+            "F"
+          ],
+          [
+            "Am",
+            "C"
+          ]
+        ],
+        "answer": [
+          "C",
+          "F",
+          "Am"
+        ],
+        "scoreRefs": [
+          "108A.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.2-T02",
+      "lesson": "108A",
+      "screen": "108A.2",
+      "sourceLines": [
+        3547,
+        3550
+      ],
+      "mode": "chord_practice",
+      "criterion": "Три трезвучия, допустимые обращения заранее.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "symbols": [
+          "C",
+          "F",
+          "Am"
+        ],
+        "declaredVoicings": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.3-T01",
+      "lesson": "108A",
+      "screen": "108A.3",
+      "sourceLines": [
+        3551,
+        3554
+      ],
+      "mode": "creative_editor",
+      "criterion": "Две разные карты на 4 такта.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "two_harmony_maps"
+        ],
+        "source": "own_or_108A.1",
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.3-T02",
+      "lesson": "108A",
+      "screen": "108A.3",
+      "sourceLines": [
+        3551,
+        3554
+      ],
+      "mode": "chord_optional",
+      "criterion": "Сыграть аккорды отдельно.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "noEquivalentMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.4-T01",
+      "lesson": "108A",
+      "screen": "108A.4",
+      "sourceLines": [
+        3555,
+        3557
+      ],
+      "mode": "harmony_control",
+      "criterion": "Опорные звуки и финальный C.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "rules": [
+          "anchor_harmony"
+        ],
+        "answer": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "scoreRefs": [
+          "108A.4-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.4-T02",
+      "lesson": "108A",
+      "screen": "108A.4",
+      "sourceLines": [
+        3555,
+        3557
+      ],
+      "mode": "creative_control",
+      "criterion": "Своя мелодия, две карты, объяснение.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "two_harmony_maps"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108A.4-T03",
+      "lesson": "108A",
+      "screen": "108A.4",
+      "sourceLines": [
+        3555,
+        3557
+      ],
+      "mode": "own_score_play",
+      "criterion": "Мелодия под фон или аккорды отдельно.",
+      "skillCandidates": [
+        "S-108A-01",
+        "S-108A-02"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.1-T01",
+      "lesson": "108B",
+      "screen": "108B.1",
+      "sourceLines": [
+        3562,
+        3565
+      ],
+      "mode": "mix_demo",
+      "criterion": "Целые басы или разложенные аккорды, одна мелодия.",
+      "skillCandidates": [
+        "S-108B-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "groups": [
+          "108B.1-T01",
+          "108B.1-T02"
+        ],
+        "harmony": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "scoreRefs": [
+          "108B.1-N001",
+          "108B.1-N002",
+          "108B.1-N003"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.2-T01",
+      "lesson": "108B",
+      "screen": "108B.2",
+      "sourceLines": [
+        3566,
+        3569
+      ],
+      "mode": "part_practice",
+      "criterion": "Квинты или одиночный бас, раздельно и вместе.",
+      "skillCandidates": [
+        "S-108B-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "externalRefs": [
+          "108B.1-N001"
+        ],
+        "adaptedBassSeparate": true,
+        "scoreRefs": [
+          "108B.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.3-T01",
+      "lesson": "108B",
+      "screen": "108B.3",
+      "sourceLines": [
+        3570,
+        3573
+      ],
+      "mode": "creative_editor",
+      "criterion": "Две аранжировки с той же мелодией, темпом и картой.",
+      "skillCandidates": [
+        "S-108B-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "arrangement_compare"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.4-T01",
+      "lesson": "108B",
+      "screen": "108B.4",
+      "sourceLines": [
+        3574,
+        3576
+      ],
+      "mode": "creative_control",
+      "criterion": "Целый основной звук, затем половинные/четвертные.",
+      "skillCandidates": [
+        "S-108B-01"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "arrangement_control"
+        ],
+        "scoreRefs": [
+          "108B.4-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "108B.4-T02",
+      "lesson": "108B",
+      "screen": "108B.4",
+      "sourceLines": [
+        3574,
+        3576
+      ],
+      "mode": "own_score_play",
+      "criterion": "Одна версия под фон или двумя руками.",
+      "skillCandidates": [
+        "S-108B-01"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.1-T01",
+      "lesson": "109",
+      "screen": "109.1",
+      "sourceLines": [
+        3581,
+        3584
+      ],
+      "mode": "quiz",
+      "criterion": "MIDI позволяет сменить программный тембр.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "answer": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.1-T02",
+      "lesson": "109",
+      "screen": "109.1",
+      "sourceLines": [
+        3581,
+        3584
+      ],
+      "mode": "record_practice",
+      "criterion": "Запись и прослушивание с двумя тембрами.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сохранить исходные события и отдельную правку.",
+      "payload": {
+        "audioNotExactHardware": true,
+        "scoreRefs": [
+          "109.1-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.2-T01",
+      "lesson": "109",
+      "screen": "109.2",
+      "sourceLines": [
+        3585,
+        3588
+      ],
+      "mode": "record_practice",
+      "criterion": "Два дубля при 55 BPM.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сохранить исходные события и отдельную правку.",
+      "payload": {
+        "bpm": 55,
+        "preserveOriginal": true,
+        "scoreRefs": [
+          "109.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.2-T02",
+      "lesson": "109",
+      "screen": "109.2",
+      "sourceLines": [
+        3585,
+        3588
+      ],
+      "mode": "self_check",
+      "criterion": "Выбрать участок для улучшения.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.3-T01",
+      "lesson": "109",
+      "screen": "109.3",
+      "sourceLines": [
+        3589,
+        3592
+      ],
+      "mode": "quantize_preview",
+      "criterion": "Четвертная сетка, raw неизменен.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "bpm": 60,
+        "raw": [
+          [
+            60,
+            0,
+            960
+          ],
+          [
+            62,
+            1040,
+            1940
+          ],
+          [
+            64,
+            1990,
+            3990
+          ]
+        ],
+        "gridTicks": 480,
+        "scoreRefs": [
+          "109.3-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.3-T02",
+      "lesson": "109",
+      "screen": "109.3",
+      "sourceLines": [
+        3589,
+        3592
+      ],
+      "mode": "edit_practice",
+      "criterion": "Принять или отменить отдельную версию.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сохранить исходные события и отдельную правку.",
+      "payload": {
+        "preserveOriginal": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.4-T01",
+      "lesson": "109",
+      "screen": "109.4",
+      "sourceLines": [
+        3593,
+        3595
+      ],
+      "mode": "record_control",
+      "criterion": "4 такта, дубль, прослушивание, сохранение, новый дубль/версия.",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сохранить исходные события и отдельную правку.",
+      "payload": {
+        "externalRefs": [
+          "109.2-N001"
+        ],
+        "rules": [
+          "record_workflow"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "109.4-T02",
+      "lesson": "109",
+      "screen": "109.4",
+      "sourceLines": [
+        3593,
+        3595
+      ],
+      "mode": "self_check",
+      "criterion": "Почему выбран дубль?",
+      "skillCandidates": [
+        "S-109-01",
+        "S-109-02",
+        "S-109-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.1-T01",
+      "lesson": "110",
+      "screen": "110.1",
+      "sourceLines": [
+        3600,
+        3603
+      ],
+      "mode": "project_choice",
+      "criterion": "Выбрать разговор A, ABA B или блюз C.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "project_A",
+          "project_B",
+          "project_C"
+        ],
+        "preserveDrafts": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.2-T01",
+      "lesson": "110",
+      "screen": "110.2",
+      "sourceLines": [
+        3604,
+        3607
+      ],
+      "mode": "creative_editor",
+      "criterion": "Собрать свою форму, примеры по запросу.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "externalRefs": [
+          "107.1-N001",
+          "107.1-N002",
+          "105B.4-N001"
+        ],
+        "optionalExamples": true,
+        "rules": [
+          "project_A",
+          "project_B",
+          "project_C"
+        ],
+        "scoreRefs": [
+          "110.2-N001"
+        ],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.3-T01",
+      "lesson": "110",
+      "screen": "110.3",
+      "sourceLines": [
+        3608,
+        3611
+      ],
+      "mode": "creative_editor",
+      "criterion": "Фон и минимум одно осознанное решение.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "project_expression"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.3-T02",
+      "lesson": "110",
+      "screen": "110.3",
+      "sourceLines": [
+        3608,
+        3611
+      ],
+      "mode": "own_score_play",
+      "criterion": "Репетиция по собственной партитуре.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false,
+        "tempoPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.4-T01",
+      "lesson": "110",
+      "screen": "110.4",
+      "sourceLines": [
+        3612,
+        3615
+      ],
+      "mode": "record_practice",
+      "criterion": "Полный дубль и переслушивание.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Сохранить исходные события и отдельную правку.",
+      "payload": {
+        "rules": [
+          "project_record"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.4-T02",
+      "lesson": "110",
+      "screen": "110.4",
+      "sourceLines": [
+        3612,
+        3615
+      ],
+      "mode": "self_check",
+      "criterion": "Идея, изменение, конец.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.5-T01",
+      "lesson": "110",
+      "screen": "110.5",
+      "sourceLines": [
+        3616,
+        3618
+      ],
+      "mode": "project_control",
+      "criterion": "Технические условия выбранной формы.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Показать нарушенное техническое условие, оставить выбор автору.",
+      "payload": {
+        "rules": [
+          "project_A",
+          "project_B",
+          "project_C"
+        ],
+        "chooseOne": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "110.5-T02",
+      "lesson": "110",
+      "screen": "110.5",
+      "sourceLines": [
+        3616,
+        3618
+      ],
+      "mode": "portfolio",
+      "criterion": "Название, сохранение, дубль либо непроверенный статус, объяснение.",
+      "skillCandidates": [
+        "S-110-01",
+        "S-110-02",
+        "S-110-03"
+      ],
+      "feedback": "Сравнить с заданной или собственной подтвержденной партитурой; вкус не оценивать.",
+      "payload": {
+        "rules": [
+          "portfolio"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false,
+        "tasteScored": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Все правила кандидатные; связи навыков на уровне урока. Никакой оценки художественного вкуса. Нотные примеры после ответа не единственные решения.",
+    "109.1-N001 в банке meter=null; восстановлен 4/4 из текста строки 3583, источник не изменен.",
+    "104.3 3–5 нот трактованы как атаки, а не разные высоты; уточнить. 104.4 согласованный диапазон, точная октавная опора.",
+    "105A.4 расположения/удвоения и численный допуск смен не утверждены. Бас и аккорды раздельно; фон исключать по доверенному источнику, не по высоте. Swing только выбранный вариант, триольное приближение не универсальное определение.",
+    "105B.4/106/110.C непрерывный интервал без атак и удерживаемых клавиш, педаль выключена; не считать акустический хвост фона нарушением. Свободный режим отдельно; тайм-аут отпусканий и допуск конечной границы требуют решения.",
+    "108B.4 второй фон трактован как единообразные половинные или четвертные в каждом такте; смешивание требует согласования. Никаких обязательных растяжек.",
+    "109.4 число завершенных пар не задано точно; пустая дорожка или одна нота недостаточны. Исходные события неизменяемы, квантование только предложение, версии отдельны. Реальное сохранение/экспорт/редактор/плеер не реализованы.",
+    "110.A октава финальной тоники согласуется отдельно. 110.C диапазон согласуется; свободная версия не подтверждает ограничения. Без MIDI сохранить композицию, исполнение не подтверждено.",
+    "Неуказанные темпы и критерии собственного исполнения pending; модель правил пока данные, не валидатор. Независимые резервы, реальное аудио/MIDI, Android и APK не проверены. CURRICULUM.md не менялся."
+  ]
+}
