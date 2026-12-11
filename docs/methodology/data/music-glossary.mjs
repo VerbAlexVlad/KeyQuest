@@ -79,3 +79,13 @@ export function explainSymbol(compiled,symbol,kind,ctx){
  }
  return null;
 }
+
+export function learnerDefinition(compiled,termId,ctx,{introduction=false}={}){
+ const t=compiled.terms.get(termId);
+ need(t,"unknown term");
+ if(ctx.surface==="assessment"||ctx.answerLocked===false)return null;
+ if(ctx.surface==="reference")return {title:t.title,definition:t.definition};
+ need(compiled.order.has(ctx.screenId),"invalid screen");
+ if(!known(compiled,t,ctx)&&!(ctx.surface==="lesson"&&introduction===true&&t.introducedAt===ctx.screenId))return null;
+ return {title:t.title,definition:t.introDefinition??t.definition};
+}
