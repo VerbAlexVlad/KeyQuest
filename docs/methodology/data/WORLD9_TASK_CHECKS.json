@@ -1,0 +1,7234 @@
+{
+  "version": "0.23.0",
+  "type": "executed static JS checks",
+  "passed": 1796,
+  "total": 1796,
+  "checks": [
+    {
+      "name": "15 lessons",
+      "pass": true
+    },
+    {
+      "name": "60 screens",
+      "pass": true
+    },
+    {
+      "name": "23 skills",
+      "pass": true
+    },
+    {
+      "name": "all bank records covered",
+      "pass": true
+    },
+    {
+      "name": "source starts",
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "disabled",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "082.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "082.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "082.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "083.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "083.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.3-N004 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N004 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N005 total ticks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 bar 0",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 bar 1",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 closed tie",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "086B.4-N006 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087A.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087B.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 6240",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 6240",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 named pitches 6720",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 new attack 6720",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087B.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 6240",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 6240",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 named pitches 6720",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 new attack 6720",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "087B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 rest untied 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 rest untied 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 2640",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 rest untied 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 3120",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 named pitches 1200",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 rest untied 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 rest untied 2400",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088A.4-N004 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 120",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 360",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 segment 160",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 named pitches 160",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 new attack 160",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 segment 320",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 named pitches 320",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 new attack 320",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 segment 720",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.1-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 360",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 rest untied 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 tie 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 2640",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 tie 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 segment 640",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 named pitches 640",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 new attack 640",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 segment 800",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 named pitches 800",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 new attack 800",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 720",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.3-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 120",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 360",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 1320",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 1320",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 1320",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 rest untied 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 tie 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 named pitches 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 segment 160",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 named pitches 160",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 new attack 160",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 segment 320",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 named pitches 320",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 new attack 320",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 segment 240",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 named pitches 240",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 segment 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 segment 720",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 named pitches 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N004 total ticks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 bar 0",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 tie 1920",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 bar 1",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 closed tie",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "088B.4-N005 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089A.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089A.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089B.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 5280",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 2160",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 rest untied 5280",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 named pitches 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "089B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 5280",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 6720",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 6720",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 segment 7200",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 named pitches 7200",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 new attack 7200",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "090.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "090.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 rest untied 3360",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 5280",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "090.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 4320",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 4800",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "090.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 named pitches 3840",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 named pitches 5760",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "090.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 0",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 480",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 720",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 960",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 1920",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 2400",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 2880",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 named pitches 3360",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "090.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "081.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "081.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "082.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "082.4-T02 timing threshold",
+      "pass": true
+    },
+    {
+      "name": "083.2-T01 change 0",
+      "pass": true
+    },
+    {
+      "name": "083.2-T01 change 1",
+      "pass": true
+    },
+    {
+      "name": "083.2-T01 change 2",
+      "pass": true
+    },
+    {
+      "name": "083.2-T01 change 3",
+      "pass": true
+    },
+    {
+      "name": "083.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "083.4-T02 change 0",
+      "pass": true
+    },
+    {
+      "name": "083.4-T02 change 1",
+      "pass": true
+    },
+    {
+      "name": "083.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "084A.1-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084A.1-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084A.2-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084A.2-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084A.2-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "084A.2-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "084A.2-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "084A.2-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "084A.3-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084A.3-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084A.3-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "084A.3-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 6",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 7",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 8",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 interval 9",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T01 class minimum",
+      "pass": true
+    },
+    {
+      "name": "084A.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "084B.1-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084B.1-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084B.1-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "084B.1-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "084B.2-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084B.2-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084B.2-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "084B.2-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "084B.2-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "084B.2-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 6",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 7",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 interval 8",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T01 class minimum",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T03 interval 0",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T03 interval 1",
+      "pass": true
+    },
+    {
+      "name": "084B.4-T03 interval 2",
+      "pass": true
+    },
+    {
+      "name": "085.1-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "085.1-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "085.1-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "085.1-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 6",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 7",
+      "pass": true
+    },
+    {
+      "name": "085.2-T01 interval 8",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 6",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 7",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 8",
+      "pass": true
+    },
+    {
+      "name": "085.3-T01 interval 9",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 0",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 1",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 2",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 3",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 4",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 5",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 6",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 7",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 8",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 9",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 10",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 interval 11",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "085.4-T01 class minimum",
+      "pass": true
+    },
+    {
+      "name": "085.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "086A.1-T01 chord 0",
+      "pass": true
+    },
+    {
+      "name": "086A.1-T01 chord 1",
+      "pass": true
+    },
+    {
+      "name": "086A.2-T01 chord 0",
+      "pass": true
+    },
+    {
+      "name": "086A.2-T01 chord 1",
+      "pass": true
+    },
+    {
+      "name": "086A.2-T01 chord 2",
+      "pass": true
+    },
+    {
+      "name": "086A.2-T01 chord 3",
+      "pass": true
+    },
+    {
+      "name": "086A.2-T01 chord 4",
+      "pass": true
+    },
+    {
+      "name": "086A.2-T01 chord 5",
+      "pass": true
+    },
+    {
+      "name": "086A.3-T01 chord 0",
+      "pass": true
+    },
+    {
+      "name": "086A.3-T01 chord 1",
+      "pass": true
+    },
+    {
+      "name": "086A.3-T01 chord 2",
+      "pass": true
+    },
+    {
+      "name": "086A.3-T01 chord 3",
+      "pass": true
+    },
+    {
+      "name": "086A.3-T01 chord 4",
+      "pass": true
+    },
+    {
+      "name": "086A.3-T01 chord 5",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 0",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 1",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 2",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 3",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 4",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 5",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 6",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 7",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 8",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 9",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 10",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 chord 11",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T01 class minimum",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T02 chord 0",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T02 chord 1",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "086A.4-T03 threshold",
+      "pass": true
+    },
+    {
+      "name": "086B.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "086B.4-T01 class minimum",
+      "pass": true
+    },
+    {
+      "name": "086B.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "087A.2-T01 function 0",
+      "pass": true
+    },
+    {
+      "name": "087A.2-T01 function 1",
+      "pass": true
+    },
+    {
+      "name": "087A.2-T01 function 2",
+      "pass": true
+    },
+    {
+      "name": "087A.2-T01 function 3",
+      "pass": true
+    },
+    {
+      "name": "087A.2-T01 function 4",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 function 0",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 function 1",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 function 2",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 function 3",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 function 4",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 function 5",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "087A.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "087B.2-T01 bass 0",
+      "pass": true
+    },
+    {
+      "name": "087B.2-T01 bass 1",
+      "pass": true
+    },
+    {
+      "name": "087B.2-T01 bass 2",
+      "pass": true
+    },
+    {
+      "name": "087B.3-T03 timing threshold",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T02 timing threshold",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T03 bass 0",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T03 bass 1",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T03 bass 2",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T03 bass 3",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T03 threshold",
+      "pass": true
+    },
+    {
+      "name": "088A.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "088A.4-T02 timing threshold",
+      "pass": true
+    },
+    {
+      "name": "088B.1-T01 pulse units",
+      "pass": true
+    },
+    {
+      "name": "088B.3-T01 pulse units",
+      "pass": true
+    },
+    {
+      "name": "088B.4-T01 threshold",
+      "pass": true
+    },
+    {
+      "name": "088B.4-T02 pulse units",
+      "pass": true
+    },
+    {
+      "name": "090.2-T01 pitch count",
+      "pass": true
+    },
+    {
+      "name": "090.3-T02 timing threshold",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 0",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 1",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 2",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 3",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 4",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 5",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 6",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 interval 7",
+      "pass": true
+    },
+    {
+      "name": "090.4-T02 threshold",
+      "pass": true
+    },
+    {
+      "name": "086B.3-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "086B.3-T01 lower line",
+      "pass": true
+    },
+    {
+      "name": "086B.3-T02 aligned",
+      "pass": true
+    },
+    {
+      "name": "086B.3-T02 lower line",
+      "pass": true
+    },
+    {
+      "name": "087B.1-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "087B.1-T01 lower line",
+      "pass": true
+    },
+    {
+      "name": "087B.3-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "087B.3-T01 lower line",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "087B.4-T01 lower line",
+      "pass": true
+    },
+    {
+      "name": "090.1-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "090.1-T01 lower line",
+      "pass": true
+    },
+    {
+      "name": "090.3-T01 aligned",
+      "pass": true
+    },
+    {
+      "name": "090.3-T01 lower line",
+      "pass": true
+    },
+    {
+      "name": "090.2 twelve notes",
+      "pass": true
+    },
+    {
+      "name": "090.2 one pause",
+      "pass": true
+    },
+    {
+      "name": "088B cross-bar tie",
+      "pass": true
+    },
+    {
+      "name": "088B triplet exactly 160",
+      "pass": true
+    },
+    {
+      "name": "089B key F sharp",
+      "pass": true
+    },
+    {
+      "name": "089B Bb",
+      "pass": true
+    },
+    {
+      "name": "090.2 stage isolation",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 15,
+    "screens": 60,
+    "tasks": 121,
+    "noteRefs": 63,
+    "skillCandidates": 23,
+    "scoreProfiles": 63,
+    "cardProfiles": 111,
+    "cardCount": 353,
+    "mixProfiles": 7,
+    "intervalItems": 87,
+    "chordItems": 28,
+    "byLesson": {
+      "081": 8,
+      "082": 7,
+      "083": 6,
+      "084A": 8,
+      "084B": 9,
+      "085": 7,
+      "086A": 10,
+      "086B": 8,
+      "087A": 9,
+      "087B": 9,
+      "088A": 6,
+      "088B": 7,
+      "089A": 8,
+      "089B": 8,
+      "090": 11
+    }
+  },
+  "limitations": [
+    "Слуховые профили содержат партитуры и параметры, не готовое аудио. Перед публикацией прослушать тембр, громкость, хвосты, баланс и отсутствие подсказок. Данные ответа остаются в служебных профилях, UI/доступность должны получать только нейтральные поля.",
+    "081.3 требует предварительных уроков мира 5; ранний диагностический маршрут 081–083 не подтверждает транспозицию. Известная первая нота не тест абсолютного слуха.",
+    "085.4 слабые классы требуют двух новых пар до полного подтверждения, независимые резервные банки ещё не подготовлены; 090.4 7/8 не заменяет прежнюю поклассовую проверку.",
+    "087A.4 расположения для оборотов и разрешённые варианты воспроизведения требуют утверждения; не выводить функцию из одного баса или субъективной эмоции.",
+    "Для диктанта акустически равные записи сравнивать по атакам/длительностям/паузам; нотную орфографию, ключевые знаки, группировку отдельно. Пока это данные эталона, валидатор редактора не реализован.",
+    "089A.4 слух и запись независимы, при неверном слухе нужен новый известный ряд для отдельной грамотности. 089B.4 лимит 3/2 относится к примерам A/B; распределение повторов между ответами уточнить, не умножать лимит автоматически.",
+    "090.2 три ответа без раскрытия до общей фиксации, отдельные счётчики прослушиваний; 090.3 четыре баса и две функции отдельны. Нет итогового усреднения навыков.",
+    "В контекстах 086B.2 достроены короткие возвраты III–II–I по тексту; 081.3 контраст +2/+3 выбран как C–D–F. Эти кандидатные решения не утверждены.",
+    "Сессия: остановленный образец не считается полным прослушиванием; превышение лимита переводит в тренировку без зачёта, но правило для частичных повторов против злоупотребления предстоит определить. Прерывания не считать ошибкой.",
+    "Неуказанные темпы, критерии свободного эха, совместности и аппаратные допуски пока кандидаты. Нет реального аудиопотока, UI, MIDI на инструменте, редактора, APK; CURRICULUM.md не менялся. Все assessmentEnabled=false."
+  ]
+}

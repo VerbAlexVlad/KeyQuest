@@ -1,0 +1,6681 @@
+{
+  "version": "0.23.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 15,
+    "screens": 60,
+    "tasks": 121,
+    "noteRefs": 63,
+    "skillCandidates": 23,
+    "scoreProfiles": 63,
+    "cardProfiles": 111,
+    "cardCount": 353,
+    "mixProfiles": 7,
+    "intervalItems": 87,
+    "chordItems": 28,
+    "byLesson": {
+      "081": 8,
+      "082": 7,
+      "083": 6,
+      "084A": 8,
+      "084B": 9,
+      "085": 7,
+      "086A": 10,
+      "086B": 8,
+      "087A": 9,
+      "087B": 9,
+      "088A": 6,
+      "088B": 7,
+      "089A": 8,
+      "089B": 8,
+      "090": 11
+    }
+  },
+  "tasks": [
+    {
+      "id": "081.1-T01",
+      "lesson": "081",
+      "screen": "081.1",
+      "sourceLines": [
+        2805,
+        2808
+      ],
+      "mode": "audio_demo",
+      "criterion": "Вверх, вниз, ровно; одинаковая длительность.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "contours": [
+          {
+            "notes": [
+              60,
+              62,
+              64
+            ],
+            "answer": [
+              1,
+              1
+            ]
+          },
+          {
+            "notes": [
+              64,
+              62,
+              60
+            ],
+            "answer": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "notes": [
+              62,
+              62,
+              62
+            ],
+            "answer": [
+              0,
+              0
+            ]
+          }
+        ],
+        "noteMs": 500,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.1-T02",
+      "lesson": "081",
+      "screen": "081.1",
+      "sourceLines": [
+        2805,
+        2808
+      ],
+      "mode": "listen_practice",
+      "criterion": "Громкий До и тихий Соль: выше Соль.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "notes": [
+          60,
+          67
+        ],
+        "velocity": [
+          80,
+          45
+        ],
+        "answer": 67,
+        "contrastNotPitchCue": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.2-T01",
+      "lesson": "081",
+      "screen": "081.2",
+      "sourceLines": [
+        2809,
+        2812
+      ],
+      "mode": "listen_practice",
+      "criterion": "Выбрать рисунок движения.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "contours": [
+          {
+            "notes": [
+              60,
+              64,
+              62
+            ],
+            "answer": [
+              1,
+              -1
+            ]
+          },
+          {
+            "notes": [
+              67,
+              64,
+              65
+            ],
+            "answer": [
+              -1,
+              1
+            ]
+          },
+          {
+            "notes": [
+              62,
+              62,
+              64
+            ],
+            "answer": [
+              0,
+              1
+            ]
+          },
+          {
+            "notes": [
+              65,
+              64,
+              64
+            ],
+            "answer": [
+              -1,
+              0
+            ]
+          }
+        ],
+        "options": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.2-T02",
+      "lesson": "081",
+      "screen": "081.2",
+      "sourceLines": [
+        2809,
+        2812
+      ],
+      "mode": "echo_free",
+      "criterion": "После выбора показать только первую ноту; подбор отдельно.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            62
+          ],
+          [
+            67,
+            64,
+            65
+          ],
+          [
+            62,
+            62,
+            64
+          ],
+          [
+            65,
+            64,
+            64
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.3-T01",
+      "lesson": "081",
+      "screen": "081.3",
+      "sourceLines": [
+        2813,
+        2816
+      ],
+      "mode": "listen_practice",
+      "criterion": "Сравнить одинаковые интервальные расстояния, не одинаковую высоту.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            62,
+            64,
+            66
+          ],
+          [
+            60,
+            62,
+            65
+          ]
+        ],
+        "answerPair": [
+          0,
+          1
+        ],
+        "prerequisites": [
+          "041A",
+          "041B",
+          "042",
+          "049"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.3-T02",
+      "lesson": "081",
+      "screen": "081.3",
+      "sourceLines": [
+        2813,
+        2816
+      ],
+      "mode": "transpose_echo",
+      "criterion": "Перенести C D E от F4, без произвольной смены октав.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "source": [
+          60,
+          62,
+          64
+        ],
+        "start": 65,
+        "answer": [
+          65,
+          67,
+          69
+        ],
+        "prerequisites": [
+          "041A",
+          "041B",
+          "042",
+          "049"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.4-T01",
+      "lesson": "081",
+      "screen": "081.4",
+      "sourceLines": [
+        2817,
+        2819
+      ],
+      "mode": "listen_control",
+      "criterion": "10 новых контуров, 8/10.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "contours": [
+          {
+            "notes": [
+              64,
+              65,
+              67
+            ],
+            "answer": [
+              1,
+              1
+            ]
+          },
+          {
+            "notes": [
+              55,
+              53,
+              52
+            ],
+            "answer": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "notes": [
+              69,
+              69,
+              69
+            ],
+            "answer": [
+              0,
+              0
+            ]
+          },
+          {
+            "notes": [
+              64,
+              67,
+              65
+            ],
+            "answer": [
+              1,
+              -1
+            ]
+          },
+          {
+            "notes": [
+              65,
+              62,
+              64
+            ],
+            "answer": [
+              -1,
+              1
+            ]
+          },
+          {
+            "notes": [
+              62,
+              62,
+              65
+            ],
+            "answer": [
+              0,
+              1
+            ]
+          },
+          {
+            "notes": [
+              67,
+              65,
+              65
+            ],
+            "answer": [
+              -1,
+              0
+            ]
+          },
+          {
+            "notes": [
+              57,
+              60,
+              59
+            ],
+            "answer": [
+              1,
+              -1
+            ]
+          },
+          {
+            "notes": [
+              64,
+              64,
+              62
+            ],
+            "answer": [
+              0,
+              -1
+            ]
+          },
+          {
+            "notes": [
+              65,
+              67,
+              67
+            ],
+            "answer": [
+              1,
+              0
+            ]
+          }
+        ],
+        "minCorrect": 8,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "081.4-T02",
+      "lesson": "081",
+      "screen": "081.4",
+      "sourceLines": [
+        2817,
+        2819
+      ],
+      "mode": "echo_control",
+      "criterion": "Три мотива, 2/3 полностью точных.",
+      "skillCandidates": [
+        "S-081-01",
+        "S-081-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            67,
+            64
+          ],
+          [
+            65,
+            64,
+            67
+          ],
+          [
+            67,
+            67,
+            64
+          ]
+        ],
+        "minCorrect": 2,
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.1-T01",
+      "lesson": "082",
+      "screen": "082.1",
+      "sourceLines": [
+        2824,
+        2827
+      ],
+      "mode": "echo_free",
+      "criterion": "Двухнотное эхо, включая повтор той же клавиши.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62
+          ],
+          [
+            64,
+            62
+          ],
+          [
+            67,
+            67
+          ],
+          [
+            65,
+            69
+          ]
+        ],
+        "firstNoteGiven": true,
+        "rearticulate": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.2-T01",
+      "lesson": "082",
+      "screen": "082.2",
+      "sourceLines": [
+        2828,
+        2831
+      ],
+      "mode": "listen_practice",
+      "criterion": "Сравнить соседний шаг и скачок.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            60
+          ],
+          [
+            60,
+            64,
+            60
+          ],
+          [
+            64,
+            62,
+            64
+          ],
+          [
+            64,
+            60,
+            64
+          ]
+        ],
+        "answer": 1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.2-T02",
+      "lesson": "082",
+      "screen": "082.2",
+      "sourceLines": [
+        2828,
+        2831
+      ],
+      "mode": "echo_free",
+      "criterion": "Повтор трёх звуков, скрыть подсветку после показа.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            60
+          ],
+          [
+            60,
+            64,
+            60
+          ],
+          [
+            64,
+            62,
+            64
+          ],
+          [
+            64,
+            60,
+            64
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.3-T01",
+      "lesson": "082",
+      "screen": "082.3",
+      "sourceLines": [
+        2832,
+        2835
+      ],
+      "mode": "echo_free",
+      "criterion": "Сначала без темпа, затем с пульсом.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "082.3-N001",
+          "082.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.3-T02",
+      "lesson": "082",
+      "screen": "082.3",
+      "sourceLines": [
+        2832,
+        2835
+      ],
+      "mode": "echo_timed",
+      "criterion": "Два примера, 55–60, отдельный отсчёт.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpmRange": [
+          55,
+          60
+        ],
+        "allPitches": true,
+        "holdRequired": true,
+        "timingRatioPending": true,
+        "scoreRefs": [
+          "082.3-N001",
+          "082.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.4-T01",
+      "lesson": "082",
+      "screen": "082.4",
+      "sourceLines": [
+        2836,
+        2838
+      ],
+      "mode": "echo_control",
+      "criterion": "Пять новых мотивов, 4/5, не более двух прослушиваний.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            67,
+            65
+          ],
+          [
+            67,
+            64,
+            67
+          ],
+          [
+            62,
+            62,
+            65
+          ],
+          [
+            64,
+            65,
+            62
+          ],
+          [
+            60,
+            65,
+            64
+          ]
+        ],
+        "minCorrect": 4,
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "082.4-T02",
+      "lesson": "082",
+      "screen": "082.4",
+      "sourceLines": [
+        2836,
+        2838
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "6 высот, 5/6 атак, обе половинные.",
+      "skillCandidates": [
+        "S-082-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 50,
+        "minTimed": 5,
+        "requiredDurations": [
+          960
+        ],
+        "allPitches": true,
+        "scoreRefs": [
+          "082.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "083.1-T01",
+      "lesson": "083",
+      "screen": "083.1",
+      "sourceLines": [
+        2843,
+        2846
+      ],
+      "mode": "echo_free",
+      "criterion": "Два мотива по пять звуков, группировка 3+2 после ответа.",
+      "skillCandidates": [
+        "S-083-01",
+        "S-083-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ],
+          [
+            67,
+            64,
+            67,
+            65,
+            64
+          ]
+        ],
+        "groupAfter": [
+          3,
+          2
+        ],
+        "firstNoteGiven": true,
+        "maxFullPlays": 2,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "083.2-T01",
+      "lesson": "083",
+      "screen": "083.2",
+      "sourceLines": [
+        2847,
+        2850
+      ],
+      "mode": "listen_practice",
+      "criterion": "Назвать изменившуюся позицию или одинаковые.",
+      "skillCandidates": [
+        "S-083-01",
+        "S-083-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "changes": [
+          {
+            "A": [
+              60,
+              62,
+              64,
+              62
+            ],
+            "B": [
+              60,
+              62,
+              64,
+              60
+            ],
+            "answer": 4
+          },
+          {
+            "A": [
+              64,
+              67,
+              65,
+              64
+            ],
+            "B": [
+              64,
+              67,
+              65,
+              64
+            ],
+            "answer": 0
+          },
+          {
+            "A": [
+              67,
+              65,
+              64,
+              62
+            ],
+            "B": [
+              67,
+              64,
+              64,
+              62
+            ],
+            "answer": 2
+          },
+          {
+            "A": [
+              62,
+              64,
+              65,
+              64
+            ],
+            "B": [
+              62,
+              64,
+              67,
+              64
+            ],
+            "answer": 3
+          }
+        ],
+        "betweenMs": 1000,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "083.2-T02",
+      "lesson": "083",
+      "screen": "083.2",
+      "sourceLines": [
+        2847,
+        2850
+      ],
+      "mode": "echo_free",
+      "criterion": "Воспроизвести вторую фразу каждого примера.",
+      "skillCandidates": [
+        "S-083-01",
+        "S-083-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            60
+          ],
+          [
+            64,
+            67,
+            65,
+            64
+          ],
+          [
+            67,
+            64,
+            64,
+            62
+          ],
+          [
+            62,
+            64,
+            67,
+            64
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "083.3-T01",
+      "lesson": "083",
+      "screen": "083.3",
+      "sourceLines": [
+        2851,
+        2854
+      ],
+      "mode": "echo_memory",
+      "criterion": "После образца пять секунд тишины, ответ без темпа.",
+      "skillCandidates": [
+        "S-083-01",
+        "S-083-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 60,
+        "silenceMs": 5000,
+        "trainingDelayAdjustable": true,
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "083.3-N001",
+          "083.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "083.4-T01",
+      "lesson": "083",
+      "screen": "083.4",
+      "sourceLines": [
+        2855,
+        2857
+      ],
+      "mode": "echo_control",
+      "criterion": "Пять мотивов, 4/5, 5 секунд тишины.",
+      "skillCandidates": [
+        "S-083-01",
+        "S-083-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            62,
+            64,
+            60
+          ],
+          [
+            67,
+            65,
+            64,
+            62,
+            60
+          ],
+          [
+            64,
+            67,
+            64,
+            62,
+            60
+          ],
+          [
+            62,
+            65,
+            64,
+            62,
+            65
+          ],
+          [
+            60,
+            62,
+            64,
+            60,
+            62,
+            64
+          ]
+        ],
+        "silenceMs": 5000,
+        "minCorrect": 4,
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "083.4-T02",
+      "lesson": "083",
+      "screen": "083.4",
+      "sourceLines": [
+        2855,
+        2857
+      ],
+      "mode": "listen_control",
+      "criterion": "Две пары на изменение, обе верны.",
+      "skillCandidates": [
+        "S-083-01",
+        "S-083-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "changes": [
+          {
+            "A": [
+              67,
+              64,
+              65,
+              62
+            ],
+            "B": [
+              67,
+              64,
+              65,
+              60
+            ],
+            "answer": 4
+          },
+          {
+            "A": [
+              65,
+              64,
+              62,
+              64
+            ],
+            "B": [
+              65,
+              64,
+              62,
+              64
+            ],
+            "answer": 0
+          }
+        ],
+        "minCorrect": 2,
+        "reservePending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.1-T01",
+      "lesson": "084A",
+      "screen": "084A.1",
+      "sourceLines": [
+        2862,
+        2865
+      ],
+      "mode": "interval_demo",
+      "criterion": "Малая и большая секунда, по очереди и вместе.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              64,
+              65
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              67
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "G4"
+            ]
+          }
+        ],
+        "presentations": [
+          "sequential",
+          "simultaneous"
+        ],
+        "answer": "M2",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.1-T02",
+      "lesson": "084A",
+      "screen": "084A.1",
+      "sourceLines": [
+        2862,
+        2865
+      ],
+      "mode": "interval_play",
+      "criterion": "Сыграть обе пары отдельно и вместе.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            65
+          ],
+          [
+            65,
+            67
+          ]
+        ],
+        "sets": [
+          [
+            64,
+            65
+          ],
+          [
+            65,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.2-T01",
+      "lesson": "084A",
+      "screen": "084A.2",
+      "sourceLines": [
+        2866,
+        2869
+      ],
+      "mode": "listen_practice",
+      "criterion": "Три пары контрастов на разных стартах.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              60,
+              61
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "Db4"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              68
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "G4",
+              "Ab4"
+            ]
+          },
+          {
+            "notes": [
+              59,
+              60
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "B3",
+              "C4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              62
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              69
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "G4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              59,
+              61
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "B3",
+              "C#4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.2-T02",
+      "lesson": "084A",
+      "screen": "084A.2",
+      "sourceLines": [
+        2866,
+        2869
+      ],
+      "mode": "spelling",
+      "criterion": "C–Db — секунда, C–C# — увеличенная прима, звучание одинаково.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "spellings": [
+          [
+            "C4",
+            "Db4"
+          ],
+          [
+            "C4",
+            "C#4"
+          ]
+        ],
+        "answers": [
+          "m2",
+          "A1"
+        ],
+        "audioCannotDistinguish": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.3-T01",
+      "lesson": "084A",
+      "screen": "084A.3",
+      "sourceLines": [
+        2870,
+        2873
+      ],
+      "mode": "listen_practice",
+      "criterion": "Вниз и вместе, один/два полутона.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              69,
+              68
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "A4",
+              "G#4"
+            ]
+          },
+          {
+            "notes": [
+              69,
+              67
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "A4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              63
+            ],
+            "label": "m2",
+            "style": "simultaneous",
+            "spelling": [
+              "D4",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              64
+            ],
+            "label": "M2",
+            "style": "simultaneous",
+            "spelling": [
+              "D4",
+              "E4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.3-T02",
+      "lesson": "084A",
+      "screen": "084A.3",
+      "sourceLines": [
+        2870,
+        2873
+      ],
+      "mode": "interval_echo",
+      "criterion": "Перед ответом сообщить способ и первую/нижнюю ноту.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            69,
+            68
+          ],
+          [
+            69,
+            67
+          ]
+        ],
+        "sets": [
+          [
+            62,
+            63
+          ],
+          [
+            62,
+            64
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.4-T01",
+      "lesson": "084A",
+      "screen": "084A.4",
+      "sourceLines": [
+        2874,
+        2876
+      ],
+      "mode": "listen_control",
+      "criterion": "10 пар, 8/10 и 4/5 каждого класса.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              65,
+              66
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "Gb4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              63
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              71,
+              72
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "B4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              66
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "G4",
+              "F#4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              65
+            ],
+            "label": "m2",
+            "style": "simultaneous",
+            "spelling": [
+              "E4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              66
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "F#4"
+            ]
+          },
+          {
+            "notes": [
+              58,
+              60
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "Bb3",
+              "C4"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              67
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              62
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              69
+            ],
+            "label": "M2",
+            "style": "simultaneous",
+            "spelling": [
+              "G4",
+              "A4"
+            ]
+          }
+        ],
+        "minCorrect": 8,
+        "minByClass": 4,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084A.4-T02",
+      "lesson": "084A",
+      "screen": "084A.4",
+      "sourceLines": [
+        2874,
+        2876
+      ],
+      "mode": "echo_control",
+      "criterion": "Две пары точно, старт известен.",
+      "skillCandidates": [
+        "S-084A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            65,
+            64
+          ],
+          [
+            60,
+            62
+          ]
+        ],
+        "minCorrect": 2,
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.1-T01",
+      "lesson": "084B",
+      "screen": "084B.1",
+      "sourceLines": [
+        2881,
+        2884
+      ],
+      "mode": "listen_practice",
+      "criterion": "Малая и большая терции.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              60,
+              63
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              65
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              64
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              66
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "F#4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.1-T02",
+      "lesson": "084B",
+      "screen": "084B.1",
+      "sourceLines": [
+        2881,
+        2884
+      ],
+      "mode": "interval_play",
+      "criterion": "Обе терции от D4.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            65
+          ],
+          [
+            62,
+            66
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.2-T01",
+      "lesson": "084B",
+      "screen": "084B.2",
+      "sourceLines": [
+        2885,
+        2888
+      ],
+      "mode": "listen_practice",
+      "criterion": "Кварта против терций.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              60,
+              63
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              67
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              71
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "G4",
+              "B4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              65
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              72
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "G4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              69
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "A4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.2-T02",
+      "lesson": "084B",
+      "screen": "084B.2",
+      "sourceLines": [
+        2885,
+        2888
+      ],
+      "mode": "echo_free",
+      "criterion": "Воспроизвести G4 C5.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            72
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.3-T01",
+      "lesson": "084B",
+      "screen": "084B.3",
+      "sourceLines": [
+        2889,
+        2892
+      ],
+      "mode": "listen_practice",
+      "criterion": "Назвать первый интервал четырёх мотивов.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            65
+          ],
+          [
+            62,
+            65,
+            67
+          ],
+          [
+            67,
+            72,
+            71
+          ],
+          [
+            65,
+            69,
+            67
+          ]
+        ],
+        "answers": [
+          "M3",
+          "m3",
+          "P4",
+          "M3"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.3-T02",
+      "lesson": "084B",
+      "screen": "084B.3",
+      "sourceLines": [
+        2889,
+        2892
+      ],
+      "mode": "echo_free",
+      "criterion": "Воспроизвести целые мотивы.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            65
+          ],
+          [
+            62,
+            65,
+            67
+          ],
+          [
+            67,
+            72,
+            71
+          ],
+          [
+            65,
+            69,
+            67
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.4-T01",
+      "lesson": "084B",
+      "screen": "084B.4",
+      "sourceLines": [
+        2893,
+        2895
+      ],
+      "mode": "listen_control",
+      "criterion": "9 пар, 7/9, минимум 2/3 каждого вида.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              64,
+              67
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              59,
+              62
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "B3",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              69,
+              66
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "A4",
+              "F#4"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              69
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              58,
+              62
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "Bb3",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              67,
+              63
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "G4",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              67
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              72,
+              67
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "C5",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              70
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "Bb4"
+            ]
+          }
+        ],
+        "minCorrect": 7,
+        "minByClass": 2,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.4-T02",
+      "lesson": "084B",
+      "screen": "084B.4",
+      "sourceLines": [
+        2893,
+        2895
+      ],
+      "mode": "echo_control",
+      "criterion": "Два новых мотива, оба точно.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            69,
+            67
+          ],
+          [
+            62,
+            66,
+            64
+          ]
+        ],
+        "firstNoteGiven": true,
+        "minCorrect": 2,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "084B.4-T03",
+      "lesson": "084B",
+      "screen": "084B.4",
+      "sourceLines": [
+        2893,
+        2895
+      ],
+      "mode": "interval_optional",
+      "criterion": "Совместные пары отдельно от мелодического результата.",
+      "skillCandidates": [
+        "S-084B-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              64,
+              67
+            ],
+            "label": "m3",
+            "style": "simultaneous",
+            "spelling": [
+              "E4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              69
+            ],
+            "label": "M3",
+            "style": "simultaneous",
+            "spelling": [
+              "F4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              65
+            ],
+            "label": "P4",
+            "style": "simultaneous",
+            "spelling": [
+              "C4",
+              "F4"
+            ]
+          }
+        ],
+        "optional": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.1-T01",
+      "lesson": "085",
+      "screen": "085.1",
+      "sourceLines": [
+        2900,
+        2903
+      ],
+      "mode": "interval_demo",
+      "criterion": "Квинта и октава, по очереди и вместе.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              60,
+              67
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              62
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "G3",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              72
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              67
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "G3",
+              "G4"
+            ]
+          }
+        ],
+        "presentations": [
+          "sequential",
+          "simultaneous"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.1-T02",
+      "lesson": "085",
+      "screen": "085.1",
+      "sourceLines": [
+        2900,
+        2903
+      ],
+      "mode": "interval_echo",
+      "criterion": "Широкие пары последовательно, без растяжки.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            67
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            55,
+            62
+          ],
+          [
+            55,
+            67
+          ]
+        ],
+        "firstNoteGiven": true,
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.2-T01",
+      "lesson": "085",
+      "screen": "085.2",
+      "sourceLines": [
+        2904,
+        2907
+      ],
+      "mode": "interval_demo",
+      "criterion": "От октавы до малой сексты, затем другие старты.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              60,
+              72
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              71
+            ],
+            "label": "M7",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "B4"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              66
+            ],
+            "label": "M7",
+            "style": "sequential",
+            "spelling": [
+              "G3",
+              "F#4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              70
+            ],
+            "label": "m7",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "Bb4"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              65
+            ],
+            "label": "m7",
+            "style": "sequential",
+            "spelling": [
+              "G3",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              69
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              71
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "B4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              68
+            ],
+            "label": "m6",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "Ab4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              70
+            ],
+            "label": "m6",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "Bb4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.2-T02",
+      "lesson": "085",
+      "screen": "085.2",
+      "sourceLines": [
+        2904,
+        2907
+      ],
+      "mode": "interval_play",
+      "criterion": "Все широкие пары последовательно.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            71
+          ],
+          [
+            60,
+            70
+          ],
+          [
+            60,
+            69
+          ],
+          [
+            60,
+            68
+          ],
+          [
+            62,
+            71
+          ],
+          [
+            62,
+            70
+          ],
+          [
+            55,
+            65
+          ],
+          [
+            55,
+            66
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.3-T01",
+      "lesson": "085",
+      "screen": "085.3",
+      "sourceLines": [
+        2908,
+        2911
+      ],
+      "mode": "listen_practice",
+      "criterion": "Три контраста и нисходящие варианты.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              60,
+              67
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              72,
+              65
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "C5",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              72
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              70
+            ],
+            "label": "m6",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "Bb4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              71
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "B4"
+            ]
+          },
+          {
+            "notes": [
+              69,
+              60
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "A4",
+              "C4"
+            ]
+          },
+          {
+            "notes": [
+              71,
+              62
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "B4",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              53,
+              63
+            ],
+            "label": "m7",
+            "style": "sequential",
+            "spelling": [
+              "F3",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              72,
+              62
+            ],
+            "label": "m7",
+            "style": "sequential",
+            "spelling": [
+              "C5",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              53,
+              64
+            ],
+            "label": "M7",
+            "style": "sequential",
+            "spelling": [
+              "F3",
+              "E4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.4-T01",
+      "lesson": "085",
+      "screen": "085.4",
+      "sourceLines": [
+        2912,
+        2914
+      ],
+      "mode": "listen_control",
+      "criterion": "12 пар: 10/12, минимум 1/2 каждого класса; слабый класс перепроверить.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              53,
+              60
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "F3",
+              "C4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              57
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "A3"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              73
+            ],
+            "label": "m6",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "Db5"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              72
+            ],
+            "label": "m6",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              53,
+              62
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "F3",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              52,
+              61
+            ],
+            "label": "M6",
+            "style": "sequential",
+            "spelling": [
+              "E3",
+              "C#4"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              67
+            ],
+            "label": "m7",
+            "style": "sequential",
+            "spelling": [
+              "A3",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              74,
+              64
+            ],
+            "label": "m7",
+            "style": "sequential",
+            "spelling": [
+              "D5",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              68
+            ],
+            "label": "M7",
+            "style": "sequential",
+            "spelling": [
+              "A3",
+              "G#4"
+            ]
+          },
+          {
+            "notes": [
+              74,
+              63
+            ],
+            "label": "M7",
+            "style": "sequential",
+            "spelling": [
+              "D5",
+              "Eb4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              76
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "E5"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              53
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "F4",
+              "F3"
+            ]
+          }
+        ],
+        "minCorrect": 10,
+        "minByClass": 1,
+        "weakClassRetest": 2,
+        "reservePending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "085.4-T02",
+      "lesson": "085",
+      "screen": "085.4",
+      "sourceLines": [
+        2912,
+        2914
+      ],
+      "mode": "echo_control",
+      "criterion": "Три широких пары, 3/3.",
+      "skillCandidates": [
+        "S-085-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            59,
+            66
+          ],
+          [
+            62,
+            74
+          ],
+          [
+            60,
+            69
+          ]
+        ],
+        "firstNoteGiven": true,
+        "minCorrect": 3,
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.1-T01",
+      "lesson": "086A",
+      "screen": "086A.1",
+      "sourceLines": [
+        2919,
+        2922
+      ],
+      "mode": "chord_demo",
+      "criterion": "Одна изменившаяся терция, вместе и арпеджио.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "chords": [
+          {
+            "notes": [
+              60,
+              64,
+              67
+            ],
+            "quality": "major",
+            "spelling": [
+              "C4",
+              "E4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              63,
+              67
+            ],
+            "quality": "minor",
+            "spelling": [
+              "C4",
+              "Eb4",
+              "G4"
+            ]
+          }
+        ],
+        "durationMs": 1500,
+        "presentations": [
+          "simultaneous",
+          "arpeggio"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.1-T02",
+      "lesson": "086A",
+      "screen": "086A.1",
+      "sourceLines": [
+        2919,
+        2922
+      ],
+      "mode": "chord_play",
+      "criterion": "Обе формы по схеме, без педали.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            63,
+            67
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.1-T03",
+      "lesson": "086A",
+      "screen": "086A.1",
+      "sourceLines": [
+        2919,
+        2922
+      ],
+      "mode": "quiz",
+      "criterion": "Ми меняется на ми-бемоль.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "answer": [
+          "E4",
+          "Eb4"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.2-T01",
+      "lesson": "086A",
+      "screen": "086A.2",
+      "sourceLines": [
+        2923,
+        2926
+      ],
+      "mode": "listen_practice",
+      "criterion": "Три пары разных корней.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "chords": [
+          {
+            "notes": [
+              62,
+              66,
+              69
+            ],
+            "quality": "major",
+            "spelling": [
+              "D4",
+              "F#4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              59,
+              62
+            ],
+            "quality": "major",
+            "spelling": [
+              "G3",
+              "B3",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              53,
+              57,
+              60
+            ],
+            "quality": "major",
+            "spelling": [
+              "F3",
+              "A3",
+              "C4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              65,
+              69
+            ],
+            "quality": "minor",
+            "spelling": [
+              "D4",
+              "F4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              58,
+              62
+            ],
+            "quality": "minor",
+            "spelling": [
+              "G3",
+              "Bb3",
+              "D4"
+            ]
+          },
+          {
+            "notes": [
+              53,
+              56,
+              60
+            ],
+            "quality": "minor",
+            "spelling": [
+              "F3",
+              "Ab3",
+              "C4"
+            ]
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.2-T02",
+      "lesson": "086A",
+      "screen": "086A.2",
+      "sourceLines": [
+        2923,
+        2926
+      ],
+      "mode": "chord_echo",
+      "criterion": "Воспроизвести услышанные наборы от известного корня.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sets": [
+          [
+            62,
+            66,
+            69
+          ],
+          [
+            62,
+            65,
+            69
+          ],
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            55,
+            58,
+            62
+          ],
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            53,
+            56,
+            60
+          ]
+        ],
+        "exactSet": true,
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.3-T01",
+      "lesson": "086A",
+      "screen": "086A.3",
+      "sourceLines": [
+        2927,
+        2930
+      ],
+      "mode": "listen_practice",
+      "criterion": "Основной вид и два обращения, обе категории на каждом тембре.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "chords": [
+          {
+            "notes": [
+              60,
+              64,
+              67
+            ],
+            "quality": "major",
+            "spelling": [
+              "C4",
+              "E4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              67,
+              72
+            ],
+            "quality": "major",
+            "spelling": [
+              "E4",
+              "G4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              60,
+              64
+            ],
+            "quality": "major",
+            "spelling": [
+              "G3",
+              "C4",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              63,
+              67
+            ],
+            "quality": "minor",
+            "spelling": [
+              "C4",
+              "Eb4",
+              "G4"
+            ]
+          },
+          {
+            "notes": [
+              63,
+              67,
+              72
+            ],
+            "quality": "minor",
+            "spelling": [
+              "Eb4",
+              "G4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              55,
+              60,
+              63
+            ],
+            "quality": "minor",
+            "spelling": [
+              "G3",
+              "C4",
+              "Eb4"
+            ]
+          }
+        ],
+        "timbreCrossed": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.3-T02",
+      "lesson": "086A",
+      "screen": "086A.3",
+      "sourceLines": [
+        2927,
+        2930
+      ],
+      "mode": "quiz",
+      "criterion": "Основной звук C/E — C.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "answer": "C",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.4-T01",
+      "lesson": "086A",
+      "screen": "086A.4",
+      "sourceLines": [
+        2931,
+        2933
+      ],
+      "mode": "listen_control",
+      "criterion": "12 аккордов, 10/12, 5/6 каждого класса.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "chords": [
+          {
+            "notes": [
+              58,
+              62,
+              65
+            ],
+            "quality": "major",
+            "spelling": [
+              "Bb3",
+              "D4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              52,
+              56,
+              59
+            ],
+            "quality": "major",
+            "spelling": [
+              "E3",
+              "G#3",
+              "B3"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              61,
+              64
+            ],
+            "quality": "major",
+            "spelling": [
+              "A3",
+              "C#4",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              50,
+              54,
+              57
+            ],
+            "quality": "major",
+            "spelling": [
+              "D3",
+              "F#3",
+              "A3"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              69,
+              72
+            ],
+            "quality": "major",
+            "spelling": [
+              "F4",
+              "A4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              62,
+              66
+            ],
+            "quality": "major",
+            "spelling": [
+              "A3",
+              "D4",
+              "F#4"
+            ]
+          },
+          {
+            "notes": [
+              58,
+              61,
+              65
+            ],
+            "quality": "minor",
+            "spelling": [
+              "Bb3",
+              "Db4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              52,
+              55,
+              59
+            ],
+            "quality": "minor",
+            "spelling": [
+              "E3",
+              "G3",
+              "B3"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              60,
+              64
+            ],
+            "quality": "minor",
+            "spelling": [
+              "A3",
+              "C4",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              50,
+              53,
+              57
+            ],
+            "quality": "minor",
+            "spelling": [
+              "D3",
+              "F3",
+              "A3"
+            ]
+          },
+          {
+            "notes": [
+              65,
+              68,
+              72
+            ],
+            "quality": "minor",
+            "spelling": [
+              "F4",
+              "Ab4",
+              "C5"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              62,
+              65
+            ],
+            "quality": "minor",
+            "spelling": [
+              "A3",
+              "D4",
+              "F4"
+            ]
+          }
+        ],
+        "minCorrect": 10,
+        "minByClass": 5,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.4-T02",
+      "lesson": "086A",
+      "screen": "086A.4",
+      "sourceLines": [
+        2931,
+        2933
+      ],
+      "mode": "listen_control",
+      "criterion": "Два первых обращения, 2/2.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "chords": [
+          {
+            "notes": [
+              55,
+              59,
+              64
+            ],
+            "quality": "minor",
+            "spelling": [
+              "G3",
+              "B3",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              56,
+              59,
+              64
+            ],
+            "quality": "major",
+            "spelling": [
+              "G#3",
+              "B3",
+              "E4"
+            ]
+          }
+        ],
+        "minCorrect": 2,
+        "reservePending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086A.4-T03",
+      "lesson": "086A",
+      "screen": "086A.4",
+      "sourceLines": [
+        2931,
+        2933
+      ],
+      "mode": "chord_echo_control",
+      "criterion": "Два точных набора одновременно.",
+      "skillCandidates": [
+        "S-086A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sets": [
+          [
+            64,
+            67,
+            71
+          ],
+          [
+            58,
+            62,
+            65
+          ]
+        ],
+        "minCorrect": 2,
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.1-T01",
+      "lesson": "086B",
+      "screen": "086B.1",
+      "sourceLines": [
+        2938,
+        2941
+      ],
+      "mode": "audio_demo",
+      "criterion": "Одна тоника, два лада, предварительные трезвучия только в обучении.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "bpm": 60,
+        "tonics": [
+          60,
+          60
+        ],
+        "labels": [
+          "major",
+          "minor"
+        ],
+        "introChords": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60,
+            63,
+            67
+          ]
+        ],
+        "scoreRefs": [
+          "086B.1-N001",
+          "086B.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.1-T02",
+      "lesson": "086B",
+      "screen": "086B.1",
+      "sourceLines": [
+        2938,
+        2941
+      ],
+      "mode": "quiz",
+      "criterion": "Изменена III ступень.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.2-T01",
+      "lesson": "086B",
+      "screen": "086B.2",
+      "sourceLines": [
+        2942,
+        2945
+      ],
+      "mode": "listen_practice",
+      "criterion": "Одноимённые лады D и G; без III возможен неопределённый ответ.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            64,
+            66,
+            69,
+            66,
+            64,
+            62
+          ],
+          [
+            62,
+            64,
+            65,
+            69,
+            65,
+            64,
+            62
+          ],
+          [
+            55,
+            57,
+            59,
+            62,
+            59,
+            57,
+            55
+          ],
+          [
+            55,
+            57,
+            58,
+            62,
+            58,
+            57,
+            55
+          ],
+          [
+            60,
+            62,
+            67,
+            60
+          ]
+        ],
+        "answers": [
+          "major",
+          "minor",
+          "major",
+          "minor",
+          "insufficient_context"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.2-T02",
+      "lesson": "086B",
+      "screen": "086B.2",
+      "sourceLines": [
+        2942,
+        2945
+      ],
+      "mode": "echo_free",
+      "criterion": "Минорный мотив от D4.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            64,
+            65,
+            64,
+            62
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.3-T01",
+      "lesson": "086B",
+      "screen": "086B.3",
+      "sourceLines": [
+        2946,
+        2949
+      ],
+      "mode": "mix_listen",
+      "criterion": "Обе партии, белые клавиши и два тональных центра.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "groups": [
+          "086B.3-T01",
+          "086B.3-T02"
+        ],
+        "tonics": [
+          60,
+          57
+        ],
+        "answers": [
+          "C",
+          "A"
+        ],
+        "scoreRefs": [
+          "086B.3-N001",
+          "086B.3-N002",
+          "086B.3-N003",
+          "086B.3-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.3-T02",
+      "lesson": "086B",
+      "screen": "086B.3",
+      "sourceLines": [
+        2946,
+        2949
+      ],
+      "mode": "echo_free",
+      "criterion": "Повтор RH после прослушивания; не одновременно с образцом.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "086B.3-N001",
+          "086B.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.4-T01",
+      "lesson": "086B",
+      "screen": "086B.4",
+      "sourceLines": [
+        2950,
+        2952
+      ],
+      "mode": "listen_control",
+      "criterion": "6 фраз F/G/D, 5/6, 2/3 каждого лада; предварительная одиночная тоника.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "tonics": [
+          65,
+          65,
+          67,
+          67,
+          62,
+          62
+        ],
+        "labels": [
+          "major",
+          "minor",
+          "major",
+          "minor",
+          "major",
+          "minor"
+        ],
+        "minCorrect": 5,
+        "minByClass": 2,
+        "bpmPending": true,
+        "scoreRefs": [
+          "086B.4-N001",
+          "086B.4-N002",
+          "086B.4-N003",
+          "086B.4-N004",
+          "086B.4-N005",
+          "086B.4-N006"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "086B.4-T02",
+      "lesson": "086B",
+      "screen": "086B.4",
+      "sourceLines": [
+        2950,
+        2952
+      ],
+      "mode": "echo_control",
+      "criterion": "Пять высот G A Bb A G.",
+      "skillCandidates": [
+        "S-086B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            69,
+            70,
+            69,
+            67
+          ]
+        ],
+        "firstNoteGiven": true,
+        "minCorrect": 1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.1-T01",
+      "lesson": "087A",
+      "screen": "087A.1",
+      "sourceLines": [
+        2957,
+        2960
+      ],
+      "mode": "audio_demo",
+      "criterion": "T–S–D и T–S–D–T, не обрывать звук.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "bpm": 60,
+        "appendRef": true,
+        "answer": "C",
+        "scoreRefs": [
+          "087A.1-N001",
+          "087A.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.1-T02",
+      "lesson": "087A",
+      "screen": "087A.1",
+      "sourceLines": [
+        2957,
+        2960
+      ],
+      "mode": "chord_echo",
+      "criterion": "G→C, полностью отпустить первый набор.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sets": [
+          [
+            67,
+            71,
+            74
+          ],
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "releaseAll": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.2-T01",
+      "lesson": "087A",
+      "screen": "087A.2",
+      "sourceLines": [
+        2961,
+        2964
+      ],
+      "mode": "function_listen",
+      "criterion": "T/S/D после опоры C; перенос в G.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "functionCards": [
+          {
+            "key": "C",
+            "intro": [
+              60,
+              64,
+              67
+            ],
+            "target": [
+              60,
+              64,
+              67
+            ],
+            "answer": "T"
+          },
+          {
+            "key": "C",
+            "intro": [
+              60,
+              64,
+              67
+            ],
+            "target": [
+              60,
+              65,
+              69
+            ],
+            "answer": "S"
+          },
+          {
+            "key": "C",
+            "intro": [
+              60,
+              64,
+              67
+            ],
+            "target": [
+              59,
+              62,
+              67
+            ],
+            "answer": "D"
+          },
+          {
+            "key": "G",
+            "intro": [
+              55,
+              59,
+              62
+            ],
+            "target": [
+              55,
+              60,
+              64
+            ],
+            "answer": "S"
+          },
+          {
+            "key": "G",
+            "intro": [
+              55,
+              59,
+              62
+            ],
+            "target": [
+              57,
+              62,
+              66
+            ],
+            "answer": "D"
+          }
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.2-T02",
+      "lesson": "087A",
+      "screen": "087A.2",
+      "sourceLines": [
+        2961,
+        2964
+      ],
+      "mode": "chord_play",
+      "criterion": "Сыграть опору и целевую гармонию после раскрытия.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "afterReveal": true,
+        "fromFunctionCards": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.3-T01",
+      "lesson": "087A",
+      "screen": "087A.3",
+      "sourceLines": [
+        2965,
+        2968
+      ],
+      "mode": "interval_play",
+      "criterion": "B→C, F→E, затем вместе.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "sequences": [
+          [
+            59,
+            60
+          ],
+          [
+            65,
+            64
+          ]
+        ],
+        "sets": [
+          [
+            59,
+            65
+          ],
+          [
+            60,
+            64
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.3-T02",
+      "lesson": "087A",
+      "screen": "087A.3",
+      "sourceLines": [
+        2965,
+        2968
+      ],
+      "mode": "audio_demo",
+      "criterion": "Компактный G7→C, не строгое четырёхголосие.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "answer": "F_down",
+        "scoreRefs": [
+          "087A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.4-T01",
+      "lesson": "087A",
+      "screen": "087A.4",
+      "sourceLines": [
+        2969,
+        2971
+      ],
+      "mode": "function_control",
+      "criterion": "Шесть функций, 5/6; известная тональность.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "functionCards": [
+          {
+            "key": "C",
+            "intro": [
+              60,
+              64,
+              67
+            ],
+            "target": [
+              65,
+              69,
+              72
+            ],
+            "answer": "S"
+          },
+          {
+            "key": "C",
+            "intro": [
+              60,
+              64,
+              67
+            ],
+            "target": [
+              55,
+              59,
+              62
+            ],
+            "answer": "D"
+          },
+          {
+            "key": "C",
+            "intro": [
+              60,
+              64,
+              67
+            ],
+            "target": [
+              64,
+              67,
+              72
+            ],
+            "answer": "T"
+          },
+          {
+            "key": "G",
+            "intro": [
+              55,
+              59,
+              62
+            ],
+            "target": [
+              62,
+              66,
+              69
+            ],
+            "answer": "D"
+          },
+          {
+            "key": "G",
+            "intro": [
+              55,
+              59,
+              62
+            ],
+            "target": [
+              60,
+              64,
+              67
+            ],
+            "answer": "S"
+          },
+          {
+            "key": "G",
+            "intro": [
+              55,
+              59,
+              62
+            ],
+            "target": [
+              59,
+              62,
+              67
+            ],
+            "answer": "T"
+          }
+        ],
+        "minCorrect": 5,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.4-T02",
+      "lesson": "087A",
+      "screen": "087A.4",
+      "sourceLines": [
+        2969,
+        2971
+      ],
+      "mode": "cadence_control",
+      "criterion": "Четыре оборота, 3/4, заканчивается ли на тонике.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "progressions": [
+          [
+            "C",
+            "F",
+            "G"
+          ],
+          [
+            "C",
+            "G7",
+            "C"
+          ],
+          [
+            "G",
+            "C",
+            "D"
+          ],
+          [
+            "G",
+            "D",
+            "G"
+          ]
+        ],
+        "keys": [
+          "C",
+          "C",
+          "G",
+          "G"
+        ],
+        "answers": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "minCorrect": 3,
+        "voicingPending": true,
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087A.4-T03",
+      "lesson": "087A",
+      "screen": "087A.4",
+      "sourceLines": [
+        2969,
+        2971
+      ],
+      "mode": "chord_echo_control",
+      "criterion": "G→C, известные расположения.",
+      "skillCandidates": [
+        "S-087A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sets": [
+          [
+            55,
+            59,
+            62
+          ],
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "minCorrect": 1,
+        "releaseAll": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.1-T01",
+      "lesson": "087B",
+      "screen": "087B.1",
+      "sourceLines": [
+        2976,
+        2979
+      ],
+      "mode": "mix_demo",
+      "criterion": "LH, RH, затем микс; солирование только в тренировке.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "groups": [
+          "087B.1-T01"
+        ],
+        "allowSolo": true,
+        "scoreRefs": [
+          "087B.1-N001",
+          "087B.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.2-T01",
+      "lesson": "087B",
+      "screen": "087B.2",
+      "sourceLines": [
+        2980,
+        2983
+      ],
+      "mode": "bass_listen",
+      "criterion": "Три обращения с одним основным звуком.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sets": [
+          [
+            48,
+            60,
+            64,
+            67
+          ],
+          [
+            52,
+            60,
+            64,
+            67
+          ],
+          [
+            55,
+            60,
+            64,
+            67
+          ]
+        ],
+        "bassAnswers": [
+          48,
+          52,
+          55
+        ],
+        "rootAnswer": "C",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.2-T02",
+      "lesson": "087B",
+      "screen": "087B.2",
+      "sourceLines": [
+        2980,
+        2983
+      ],
+      "mode": "bass_echo",
+      "criterion": "Сыграть отдельно каждый бас.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "sequences": [
+          [
+            48
+          ],
+          [
+            52
+          ],
+          [
+            55
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.3-T01",
+      "lesson": "087B",
+      "screen": "087B.3",
+      "sourceLines": [
+        2984,
+        2987
+      ],
+      "mode": "mix_listen",
+      "criterion": "Обе дорожки, соло баса разрешено в тренировке.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "groups": [
+          "087B.3-T01"
+        ],
+        "allowSolo": true,
+        "scoreRefs": [
+          "087B.3-N001",
+          "087B.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.3-T02",
+      "lesson": "087B",
+      "screen": "087B.3",
+      "sourceLines": [
+        2984,
+        2987
+      ],
+      "mode": "echo_free",
+      "criterion": "Бас по памяти, 4/4 высот.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "allPitches": true,
+        "scoreRefs": [
+          "087B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.3-T03",
+      "lesson": "087B",
+      "screen": "087B.3",
+      "sourceLines": [
+        2984,
+        2987
+      ],
+      "mode": "echo_timed",
+      "criterion": "Бас по тактам, 55 BPM, 4/4 атак.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 55,
+        "minTimed": 4,
+        "holdRequired": true,
+        "scoreRefs": [
+          "087B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.4-T01",
+      "lesson": "087B",
+      "screen": "087B.4",
+      "sourceLines": [
+        2988,
+        2990
+      ],
+      "mode": "bass_control",
+      "criterion": "Новый микс, старт G3, два прослушивания, 4/4 высот.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "groups": [
+          "087B.4-T01"
+        ],
+        "responseRef": "087B.4-N001",
+        "firstNoteGiven": true,
+        "noSolo": true,
+        "allPitches": true,
+        "scoreRefs": [
+          "087B.4-N001",
+          "087B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.4-T02",
+      "lesson": "087B",
+      "screen": "087B.4",
+      "sourceLines": [
+        2988,
+        2990
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "Четыре басовые атаки, ритм отдельно.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 55,
+        "minTimed": 4,
+        "allPitches": true,
+        "scoreRefs": [
+          "087B.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "087B.4-T03",
+      "lesson": "087B",
+      "screen": "087B.4",
+      "sourceLines": [
+        2988,
+        2990
+      ],
+      "mode": "bass_control",
+      "criterion": "Четыре вертикали, нижняя нота 3/4.",
+      "skillCandidates": [
+        "S-087B-01",
+        "S-087B-02"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sets": [
+          [
+            53,
+            65,
+            69,
+            72
+          ],
+          [
+            57,
+            65,
+            69,
+            72
+          ],
+          [
+            50,
+            62,
+            66,
+            69
+          ],
+          [
+            54,
+            62,
+            66,
+            69
+          ]
+        ],
+        "bassAnswers": [
+          53,
+          57,
+          50,
+          54
+        ],
+        "minCorrect": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088A.1-T01",
+      "lesson": "088A",
+      "screen": "088A.1",
+      "sourceLines": [
+        2995,
+        2998
+      ],
+      "mode": "rhythm_dictation_practice",
+      "criterion": "Три атаки, четыре доли, пустые клетки.",
+      "skillCandidates": [
+        "S-088A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "bpm": 60,
+        "answerAttacks": 3,
+        "editorPending": true,
+        "scoreRefs": [
+          "088A.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088A.2-T01",
+      "lesson": "088A",
+      "screen": "088A.2",
+      "sourceLines": [
+        2999,
+        3002
+      ],
+      "mode": "rhythm_dictation_practice",
+      "criterion": "Сравнить удержание и паузу, собрать тренировочные такты.",
+      "skillCandidates": [
+        "S-088A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "maxPlaysPerBar": 2,
+        "allowUserPlayback": true,
+        "editorPending": true,
+        "scoreRefs": [
+          "088A.2-N001",
+          "088A.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088A.3-T01",
+      "lesson": "088A",
+      "screen": "088A.3",
+      "sourceLines": [
+        3003,
+        3006
+      ],
+      "mode": "rhythm_dictation_practice",
+      "criterion": "Два такта, заполнение и нейтральная индикация.",
+      "skillCandidates": [
+        "S-088A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "editorPending": true,
+        "scoreRefs": [
+          "088A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088A.3-T02",
+      "lesson": "088A",
+      "screen": "088A.3",
+      "sourceLines": [
+        3003,
+        3006
+      ],
+      "mode": "echo_timed",
+      "criterion": "Одна клавиша C4 после отсчёта.",
+      "skillCandidates": [
+        "S-088A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpmPending": true,
+        "allPitches": true,
+        "scoreRefs": [
+          "088A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088A.4-T01",
+      "lesson": "088A",
+      "screen": "088A.4",
+      "sourceLines": [
+        3007,
+        3009
+      ],
+      "mode": "rhythm_dictation_control",
+      "criterion": "Три записи, 3/3, точные атаки, удержания и паузы.",
+      "skillCandidates": [
+        "S-088A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "minCorrect": 3,
+        "equivalentTiesAllowed": true,
+        "notationSeparate": true,
+        "scoreRefs": [
+          "088A.4-N001",
+          "088A.4-N002",
+          "088A.4-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088A.4-T02",
+      "lesson": "088A",
+      "screen": "088A.4",
+      "sourceLines": [
+        3007,
+        3009
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "Новый такт, 4/4 атак.",
+      "skillCandidates": [
+        "S-088A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "minTimed": 4,
+        "bpmPending": true,
+        "holdRequired": true,
+        "scoreRefs": [
+          "088A.4-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.1-T01",
+      "lesson": "088B",
+      "screen": "088B.1",
+      "sourceLines": [
+        3014,
+        3017
+      ],
+      "mode": "audio_demo",
+      "criterion": "Шестнадцатые, триоль, 6/8 в своей единице пульса.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "bpm": 45,
+        "pulseTicksByRef": [
+          480,
+          480,
+          720
+        ],
+        "answers": [
+          4,
+          3,
+          3
+        ],
+        "scoreRefs": [
+          "088B.1-N001",
+          "088B.1-N002",
+          "088B.1-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.2-T01",
+      "lesson": "088B",
+      "screen": "088B.2",
+      "sourceLines": [
+        3018,
+        3021
+      ],
+      "mode": "rhythm_dictation_practice",
+      "criterion": "Пунктир и синкопа, различать продолжение от атаки.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "equivalentTiesAllowed": true,
+        "editorPending": true,
+        "scoreRefs": [
+          "088B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.2-T02",
+      "lesson": "088B",
+      "screen": "088B.2",
+      "sourceLines": [
+        3018,
+        3021
+      ],
+      "mode": "echo_timed",
+      "criterion": "Одна клавиша, 36–45, без педали.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "criticalDotted": true,
+        "criticalTies": true,
+        "scoreRefs": [
+          "088B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.3-T01",
+      "lesson": "088B",
+      "screen": "088B.3",
+      "sourceLines": [
+        3022,
+        3025
+      ],
+      "mode": "rhythm_dictation_practice",
+      "criterion": "Межтактовая лига, триоль и 6/8.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "pulseTicksByRef": [
+          480,
+          480,
+          720
+        ],
+        "editorPending": true,
+        "scoreRefs": [
+          "088B.3-N001",
+          "088B.3-N002",
+          "088B.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.3-T02",
+      "lesson": "088B",
+      "screen": "088B.3",
+      "sourceLines": [
+        3022,
+        3025
+      ],
+      "mode": "echo_timed",
+      "criterion": "После прослушивания, без переатаки связки.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpmPending": true,
+        "criticalTies": true,
+        "criticalTriplets": true,
+        "scoreRefs": [
+          "088B.3-N001",
+          "088B.3-N002",
+          "088B.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.4-T01",
+      "lesson": "088B",
+      "screen": "088B.4",
+      "sourceLines": [
+        3026,
+        3028
+      ],
+      "mode": "rhythm_dictation_control",
+      "criterion": "Пять структур, каждая отдельно подтверждена.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "minCorrect": 5,
+        "equivalentTiesAllowed": true,
+        "notationSeparate": true,
+        "reservePending": true,
+        "scoreRefs": [
+          "088B.4-N001",
+          "088B.4-N002",
+          "088B.4-N003",
+          "088B.4-N004",
+          "088B.4-N005"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "088B.4-T02",
+      "lesson": "088B",
+      "screen": "088B.4",
+      "sourceLines": [
+        3026,
+        3028
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "B и D, все атаки и лига.",
+      "skillCandidates": [
+        "S-088B-01",
+        "S-088B-02"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "allAttacksRequired": true,
+        "bpmPending": true,
+        "criticalTies": true,
+        "pulseTicksByRef": [
+          480,
+          720
+        ],
+        "scoreRefs": [
+          "088B.4-N002",
+          "088B.4-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.1-T01",
+      "lesson": "089A",
+      "screen": "089A.1",
+      "sourceLines": [
+        3033,
+        3036
+      ],
+      "mode": "echo_free",
+      "criterion": "Слуховой подбор четырёх высот.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "089A.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.1-T02",
+      "lesson": "089A",
+      "screen": "089A.1",
+      "sourceLines": [
+        3033,
+        3036
+      ],
+      "mode": "pitch_dictation_practice",
+      "criterion": "Четыре позиции на стане, первая дана.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "clef": "treble",
+        "answerE4": "line1",
+        "editorPending": true,
+        "scoreRefs": [
+          "089A.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.2-T01",
+      "lesson": "089A",
+      "screen": "089A.2",
+      "sourceLines": [
+        3037,
+        3040
+      ],
+      "mode": "echo_free",
+      "criterion": "Сначала MIDI, в тренировке открыть имена.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "089A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.2-T02",
+      "lesson": "089A",
+      "screen": "089A.2",
+      "sourceLines": [
+        3037,
+        3040
+      ],
+      "mode": "pitch_dictation_practice",
+      "criterion": "Пустой стан, белые клавиши, известная первая.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "clef": "treble",
+        "editorPending": true,
+        "scoreRefs": [
+          "089A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.3-T01",
+      "lesson": "089A",
+      "screen": "089A.3",
+      "sourceLines": [
+        3041,
+        3044
+      ],
+      "mode": "echo_free",
+      "criterion": "Басовый диапазон C3–G3.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "089A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.3-T02",
+      "lesson": "089A",
+      "screen": "089A.3",
+      "sourceLines": [
+        3041,
+        3044
+      ],
+      "mode": "pitch_dictation_practice",
+      "criterion": "F3 четвёртая линия, E3 и G3 соседние промежутки.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "clef": "bass",
+        "editorPending": true,
+        "scoreRefs": [
+          "089A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.4-T01",
+      "lesson": "089A",
+      "screen": "089A.4",
+      "sourceLines": [
+        3045,
+        3047
+      ],
+      "mode": "echo_control",
+      "criterion": "Две строки, 8/8 высот каждой, без темпа.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "allPitches": true,
+        "maxFullPlays": 2,
+        "lockBeforeNext": true,
+        "scoreRefs": [
+          "089A.4-N001",
+          "089A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089A.4-T02",
+      "lesson": "089A",
+      "screen": "089A.4",
+      "sourceLines": [
+        3045,
+        3047
+      ],
+      "mode": "pitch_dictation_control",
+      "criterion": "Записать обе строки без показа сыгранных имён.",
+      "skillCandidates": [
+        "S-089A-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "clefs": [
+          "treble",
+          "bass"
+        ],
+        "allPitches": true,
+        "noRevealUntilAllResponses": true,
+        "separateNotationTransferPending": true,
+        "scoreRefs": [
+          "089A.4-N001",
+          "089A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "all_locked_responses",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.1-T01",
+      "lesson": "089B",
+      "screen": "089B.1",
+      "sourceLines": [
+        3052,
+        3055
+      ],
+      "mode": "full_dictation_practice",
+      "criterion": "Сначала ритм, затем высоты; черновик не доказательство.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "bpm": 55,
+        "key": "C",
+        "clef": "treble",
+        "firstNoteGiven": true,
+        "editorPending": true,
+        "scoreRefs": [
+          "089B.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.1-T02",
+      "lesson": "089B",
+      "screen": "089B.1",
+      "sourceLines": [
+        3052,
+        3055
+      ],
+      "mode": "echo_timed",
+      "criterion": "Сыграть свою запись после сдачи.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 55,
+        "studentScorePlaybackPending": true,
+        "scoreRefs": [
+          "089B.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.2-T01",
+      "lesson": "089B",
+      "screen": "089B.2",
+      "sourceLines": [
+        3056,
+        3059
+      ],
+      "mode": "full_dictation_practice",
+      "criterion": "G major и F major, проверить ключевые знаки отдельно.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "keys": [
+          "G",
+          "F"
+        ],
+        "clef": "treble",
+        "keyAlterations": [
+          [
+            "F#"
+          ],
+          [
+            "Bb"
+          ]
+        ],
+        "firstNoteGiven": true,
+        "scoreRefs": [
+          "089B.2-N001",
+          "089B.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.2-T02",
+      "lesson": "089B",
+      "screen": "089B.2",
+      "sourceLines": [
+        3056,
+        3059
+      ],
+      "mode": "quiz",
+      "criterion": "Знак у ключа действует в нужных октавах.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "answer": "key_signature",
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.3-T01",
+      "lesson": "089B",
+      "screen": "089B.3",
+      "sourceLines": [
+        3060,
+        3063
+      ],
+      "mode": "full_dictation_practice",
+      "criterion": "Четыре такта, проиграть черновик без эталона.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "key": "C",
+        "clef": "treble",
+        "firstNoteGiven": true,
+        "editorPending": true,
+        "showFirstMismatchAfterSubmit": true,
+        "scoreRefs": [
+          "089B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.4-T01",
+      "lesson": "089B",
+      "screen": "089B.4",
+      "sourceLines": [
+        3064,
+        3066
+      ],
+      "mode": "echo_control",
+      "criterion": "Высоты отдельно, без темпа.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "firstNoteGiven": true,
+        "allPitches": true,
+        "maxFullPlaysByRef": [
+          3,
+          2
+        ],
+        "lockBeforeNext": true,
+        "scoreRefs": [
+          "089B.4-N001",
+          "089B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": "per_ref",
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.4-T02",
+      "lesson": "089B",
+      "screen": "089B.4",
+      "sourceLines": [
+        3064,
+        3066
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "Отдельная MIDI-фиксация при 50 BPM.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 50,
+        "allPitches": true,
+        "timingRatioPending": true,
+        "noRevealUntilAllResponses": true,
+        "scoreRefs": [
+          "089B.4-N001",
+          "089B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "all_locked_responses",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "089B.4-T03",
+      "lesson": "089B",
+      "screen": "089B.4",
+      "sourceLines": [
+        3064,
+        3066
+      ],
+      "mode": "full_dictation_control",
+      "criterion": "A C major 4/4, B G major 3/4, точная структура и знаки.",
+      "skillCandidates": [
+        "S-089B-01"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "keys": [
+          "C",
+          "G"
+        ],
+        "clef": "treble",
+        "maxFullPlaysByRef": [
+          3,
+          2
+        ],
+        "equivalentTiesAllowed": true,
+        "notationSeparate": true,
+        "noRevealUntilAllResponses": true,
+        "scoreRefs": [
+          "089B.4-N001",
+          "089B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": "per_ref",
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "all_locked_responses",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.1-T01",
+      "lesson": "090",
+      "screen": "090.1",
+      "sourceLines": [
+        3071,
+        3074
+      ],
+      "mode": "mix_demo",
+      "criterion": "Дорога к дому, четыре стадии подбора.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "groups": [
+          "090.1-T01"
+        ],
+        "key": "C",
+        "bpm": 60,
+        "allowSolo": true,
+        "scoreRefs": [
+          "090.1-N001",
+          "090.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.1-T02",
+      "lesson": "090",
+      "screen": "090.1",
+      "sourceLines": [
+        3071,
+        3074
+      ],
+      "mode": "harmony_practice",
+      "criterion": "Учебный выбор C–F–G–C, не единственный возможный.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "progression": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.2-T01",
+      "lesson": "090",
+      "screen": "090.2",
+      "sourceLines": [
+        3075,
+        3077
+      ],
+      "mode": "echo_control",
+      "criterion": "Окно в сад, свободные 12 высот точно.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "key": "G",
+        "firstNoteGiven": true,
+        "expectedCount": 12,
+        "allPitches": true,
+        "maxFullPlays": 2,
+        "responseStage": 1,
+        "lockBeforeNext": true,
+        "scoreRefs": [
+          "090.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.2-T02",
+      "lesson": "090",
+      "screen": "090.2",
+      "sourceLines": [
+        3075,
+        3077
+      ],
+      "mode": "rhythm_dictation_control",
+      "criterion": "Точный ритм без раскрытия мелодического ответа.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "maxFullPlays": 2,
+        "responseStage": 2,
+        "lockBeforeNext": true,
+        "scoreRefs": [
+          "090.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.2-T03",
+      "lesson": "090",
+      "screen": "090.2",
+      "sourceLines": [
+        3075,
+        3077
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "55 BPM, ≥80% атак, пауза и длинные ноты отдельно.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "bpm": 55,
+        "minAttackRatio": 0.8,
+        "requiredDurations": [
+          960,
+          1920
+        ],
+        "maxFullPlays": 2,
+        "responseStage": 3,
+        "noRevealUntilAllResponses": true,
+        "scoreRefs": [
+          "090.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "all_locked_responses",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.3-T01",
+      "lesson": "090",
+      "screen": "090.3",
+      "sourceLines": [
+        3078,
+        3080
+      ],
+      "mode": "bass_control",
+      "criterion": "Вечерний шаг, полный микс, 4/4 высот, старт F3.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "groups": [
+          "090.3-T01"
+        ],
+        "responseRef": "090.3-N002",
+        "firstNoteGiven": true,
+        "noSolo": true,
+        "allPitches": true,
+        "scoreRefs": [
+          "090.3-N001",
+          "090.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.3-T02",
+      "lesson": "090",
+      "screen": "090.3",
+      "sourceLines": [
+        3078,
+        3080
+      ],
+      "mode": "echo_timed_control",
+      "criterion": "Четыре басовые атаки по тактам.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "После фиксации сравнить образец и сыгранное, локализовать первое различие.",
+      "payload": {
+        "minTimed": 4,
+        "bpmPending": true,
+        "scoreRefs": [
+          "090.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.3-T03",
+      "lesson": "090",
+      "screen": "090.3",
+      "sourceLines": [
+        3078,
+        3080
+      ],
+      "mode": "function_control",
+      "criterion": "Отдельный вариант с трезвучиями, тоника и доминанта 2/2.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "sets": [
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            46,
+            50,
+            53
+          ],
+          [
+            48,
+            52,
+            55
+          ],
+          [
+            53,
+            57,
+            60
+          ]
+        ],
+        "key": "F",
+        "answers": [
+          "F",
+          "C"
+        ],
+        "minCorrect": 2,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.4-T01",
+      "lesson": "090",
+      "screen": "090.4",
+      "sourceLines": [
+        3081,
+        3084
+      ],
+      "mode": "full_dictation_control",
+      "criterion": "Два такта, точные высоты, длительности и пауза.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "После фиксации сравнить первую неверную высоту, атаку, удержание или паузу; оформление оценивать отдельно.",
+      "payload": {
+        "key": "C",
+        "clef": "treble",
+        "firstNoteGiven": true,
+        "maxFullPlays": 2,
+        "scoreRefs": [
+          "090.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.4-T02",
+      "lesson": "090",
+      "screen": "090.4",
+      "sourceLines": [
+        3081,
+        3084
+      ],
+      "mode": "listen_control",
+      "criterion": "8 новых пар, 7/8; не замена прежних категорий.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "Раскрыть ответ после сдачи, дать контраст без оценивания вкуса.",
+      "payload": {
+        "intervals": [
+          {
+            "notes": [
+              64,
+              65
+            ],
+            "label": "m2",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              64
+            ],
+            "label": "M2",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "E4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              65
+            ],
+            "label": "m3",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "F4"
+            ]
+          },
+          {
+            "notes": [
+              57,
+              61
+            ],
+            "label": "M3",
+            "style": "sequential",
+            "spelling": [
+              "A3",
+              "C#4"
+            ]
+          },
+          {
+            "notes": [
+              64,
+              69
+            ],
+            "label": "P4",
+            "style": "sequential",
+            "spelling": [
+              "E4",
+              "A4"
+            ]
+          },
+          {
+            "notes": [
+              50,
+              57
+            ],
+            "label": "P5",
+            "style": "sequential",
+            "spelling": [
+              "D3",
+              "A3"
+            ]
+          },
+          {
+            "notes": [
+              60,
+              71
+            ],
+            "label": "M7",
+            "style": "sequential",
+            "spelling": [
+              "C4",
+              "B4"
+            ]
+          },
+          {
+            "notes": [
+              62,
+              74
+            ],
+            "label": "P8",
+            "style": "sequential",
+            "spelling": [
+              "D4",
+              "D5"
+            ]
+          }
+        ],
+        "minCorrect": 7,
+        "priorCategoryEvidenceRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": true,
+        "fullPlayLimit": 2,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "090.4-T03",
+      "lesson": "090",
+      "screen": "090.4",
+      "sourceLines": [
+        3081,
+        3084
+      ],
+      "mode": "self_check",
+      "criterion": "Отдельные результаты направления, эха, памяти, интервалов, аккордов, лада, функций, баса, ритма и записи.",
+      "skillCandidates": [
+        "S-090-01",
+        "S-090-02",
+        "S-090-03",
+        "S-090-04",
+        "S-090-05"
+      ],
+      "feedback": "Объяснить и повторить короткий пример.",
+      "payload": {
+        "repeatDays": [
+          1,
+          3,
+          7
+        ],
+        "noCompositeScore": true,
+        "noAutoAward": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "session": {
+        "hiddenAnswer": false,
+        "fullPlayLimit": null,
+        "listenThenResponse": true,
+        "discardPlaybackMidi": true,
+        "revealAfter": "locked_response",
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Слуховые профили содержат партитуры и параметры, не готовое аудио. Перед публикацией прослушать тембр, громкость, хвосты, баланс и отсутствие подсказок. Данные ответа остаются в служебных профилях, UI/доступность должны получать только нейтральные поля.",
+    "081.3 требует предварительных уроков мира 5; ранний диагностический маршрут 081–083 не подтверждает транспозицию. Известная первая нота не тест абсолютного слуха.",
+    "085.4 слабые классы требуют двух новых пар до полного подтверждения, независимые резервные банки ещё не подготовлены; 090.4 7/8 не заменяет прежнюю поклассовую проверку.",
+    "087A.4 расположения для оборотов и разрешённые варианты воспроизведения требуют утверждения; не выводить функцию из одного баса или субъективной эмоции.",
+    "Для диктанта акустически равные записи сравнивать по атакам/длительностям/паузам; нотную орфографию, ключевые знаки, группировку отдельно. Пока это данные эталона, валидатор редактора не реализован.",
+    "089A.4 слух и запись независимы, при неверном слухе нужен новый известный ряд для отдельной грамотности. 089B.4 лимит 3/2 относится к примерам A/B; распределение повторов между ответами уточнить, не умножать лимит автоматически.",
+    "090.2 три ответа без раскрытия до общей фиксации, отдельные счётчики прослушиваний; 090.3 четыре баса и две функции отдельны. Нет итогового усреднения навыков.",
+    "В контекстах 086B.2 достроены короткие возвраты III–II–I по тексту; 081.3 контраст +2/+3 выбран как C–D–F. Эти кандидатные решения не утверждены.",
+    "Сессия: остановленный образец не считается полным прослушиванием; превышение лимита переводит в тренировку без зачёта, но правило для частичных повторов против злоупотребления предстоит определить. Прерывания не считать ошибкой.",
+    "Неуказанные темпы, критерии свободного эха, совместности и аппаратные допуски пока кандидаты. Нет реального аудиопотока, UI, MIDI на инструменте, редактора, APK; CURRICULUM.md не менялся. Все assessmentEnabled=false."
+  ]
+}
