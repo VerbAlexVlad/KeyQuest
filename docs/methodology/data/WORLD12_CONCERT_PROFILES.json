@@ -1,0 +1,8015 @@
+{
+  "version": "0.26.0",
+  "sourceBankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "sourceGroupBlobs": [
+    "1e2699b31eac5b1cc0c46d0af29a24104beda024",
+    "9e0fe249c377f19f986edbeb5c0fa235f7429721"
+  ],
+  "appendixLines": [
+    3817,
+    3887
+  ],
+  "ppq": 480,
+  "scoreProfiles": [
+    {
+      "id": "111.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "112.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 6240,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 6720,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "112.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2640,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "113.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 240,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "113.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        55
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "113.2-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 240,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        60
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "113.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "113.3-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 960,
+      "partial": true,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          }
+        ]
+      ],
+      "range": [
+        65,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": true
+    },
+    {
+      "id": "113.3-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ]
+      ],
+      "range": [
+        64,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": true
+    },
+    {
+      "id": "113.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "114.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ]
+      ],
+      "range": [
+        62,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "114.1-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ]
+      ],
+      "range": [
+        62,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": true
+    },
+    {
+      "id": "114.1-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": true
+    },
+    {
+      "id": "114.1-N004",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 1200,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [
+        {
+          "attackAt": 720,
+          "continuationAt": 960,
+          "midi": [
+            62
+          ],
+          "crossBar": false
+        }
+      ],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ],
+            "tieToNext": true
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ],
+            "tieFromPrevious": true
+          }
+        ]
+      ],
+      "range": [
+        62,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": true
+    },
+    {
+      "id": "114.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 720,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ]
+      ],
+      "range": [
+        64,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "114.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          }
+        ]
+      ],
+      "range": [
+        64,
+        65
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "114.2-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            53
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "F3"
+            ],
+            "midi": [
+              53
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        53
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "114.2-N004",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ]
+      ],
+      "range": [
+        62,
+        71
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "116.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "116.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "116.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        55
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "116.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "midi": [
+            65,
+            69,
+            72
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C4",
+              "E4",
+              "G4"
+            ],
+            "midi": [
+              60,
+              64,
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "F4",
+              "A4",
+              "C5"
+            ],
+            "midi": [
+              65,
+              69,
+              72
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        72
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "117.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "117.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "119.1-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 1920,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        64
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.2-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ]
+      ],
+      "range": [
+        62,
+        71
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.2-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 720,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 4560,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "Bb4"
+            ],
+            "midi": [
+              70
+            ]
+          },
+          {
+            "at": 1200,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C5"
+            ],
+            "midi": [
+              72
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "Bb4"
+            ],
+            "midi": [
+              70
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 4560,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          }
+        ]
+      ],
+      "range": [
+        64,
+        72
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.2-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 7680,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "midi": [
+            73
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            74
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2160,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C#5"
+            ],
+            "midi": [
+              73
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D5"
+            ],
+            "midi": [
+              74
+            ]
+          },
+          {
+            "at": 6720,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ]
+      ],
+      "range": [
+        62,
+        74
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.2-N004",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2160,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.2-N005",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            52
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            50
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E3"
+            ],
+            "midi": [
+              52
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D3"
+            ],
+            "midi": [
+              50
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        55
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.3-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 2880,
+          "duration": 960
+        }
+      ],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [],
+            "midi": []
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.3-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 2880,
+          "duration": 960
+        }
+      ],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1200,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [],
+            "midi": []
+          }
+        ]
+      ],
+      "range": [
+        66,
+        71
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.3-N003",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            70
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 720,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 3120,
+          "duration": 240,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 240,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C5"
+            ],
+            "midi": [
+              72
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "Bb4"
+            ],
+            "midi": [
+              70
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 3120,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          }
+        ]
+      ],
+      "range": [
+        65,
+        72
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.4-N001",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 120,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1080,
+          "duration": 120,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 1440,
+          "duration": 480
+        }
+      ],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 240,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 120,
+            "notation": "s",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1080,
+            "duration": 120,
+            "notation": "s",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1200,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [],
+            "midi": []
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2640,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        60
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.4-N002",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 3840,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 160,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1120,
+          "duration": 160,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1280,
+          "duration": 160,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2160,
+          "duration": 720,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 0,
+          "duration": 240
+        },
+        {
+          "at": 3360,
+          "duration": 480
+        }
+      ],
+      "ties": [
+        {
+          "attackAt": 2160,
+          "continuationAt": 2640,
+          "midi": [
+            60
+          ],
+          "crossBar": false
+        }
+      ],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 240,
+            "notation": "e",
+            "names": [],
+            "midi": []
+          },
+          {
+            "at": 240,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 160,
+            "notation": "t",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1120,
+            "duration": 160,
+            "notation": "t",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1280,
+            "duration": 160,
+            "notation": "t",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2160,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ],
+            "tieToNext": true
+          },
+          {
+            "at": 2640,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ],
+            "tieFromPrevious": true
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [],
+            "midi": []
+          }
+        ]
+      ],
+      "range": [
+        60,
+        60
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    },
+    {
+      "id": "120B.4-N003",
+      "meter": [
+        6,
+        8
+      ],
+      "barTicks": 1440,
+      "pulseTicks": 720,
+      "totalTicks": 2880,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 720,
+          "duration": 720,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [
+        {
+          "at": 2160,
+          "duration": 240
+        }
+      ],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 240,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 720,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2160,
+            "duration": 240,
+            "notation": "e",
+            "names": [],
+            "midi": []
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        60
+      ],
+      "assessmentEnabled": false,
+      "meterFromContext": false
+    }
+  ],
+  "repertoireScores": [
+    {
+      "id": "A-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 15360,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 240,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 4080,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 8160,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 8640,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 9120,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 720,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 10320,
+          "duration": 240,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 10560,
+          "duration": 960,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 12000,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 12480,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 12960,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 4080,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 6720,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 7680,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 8160,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 8640,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 9120,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 9600,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 10320,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 10560,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 11520,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 12000,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 12480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 12960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 13440,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "A-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 15360,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48,
+            55
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3",
+              "G3"
+            ],
+            "midi": [
+              48,
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 7680,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "F3"
+            ],
+            "midi": [
+              53
+            ]
+          }
+        ],
+        [
+          {
+            "at": 9600,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 11520,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 13440,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        55
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "A-LH-single",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 15360,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 1920,
+          "midi": [
+            53
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 1920,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 7680,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "F3"
+            ],
+            "midi": [
+              53
+            ]
+          }
+        ],
+        [
+          {
+            "at": 9600,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 11520,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 13440,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        55
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "B-RH",
+      "meter": [
+        3,
+        4
+      ],
+      "barTicks": 1440,
+      "pulseTicks": 480,
+      "totalTicks": 11520,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 960,
+          "midi": [
+            74
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            72
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 960,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6240,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 7200,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 8160,
+          "duration": 480,
+          "midi": [
+            71
+          ]
+        },
+        {
+          "at": 8640,
+          "duration": 480,
+          "midi": [
+            69
+          ]
+        },
+        {
+          "at": 9120,
+          "duration": 480,
+          "midi": [
+            66
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 10080,
+          "duration": 1440,
+          "midi": [
+            67
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1440,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D5"
+            ],
+            "midi": [
+              74
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          }
+        ],
+        [
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C5"
+            ],
+            "midi": [
+              72
+            ]
+          }
+        ],
+        [
+          {
+            "at": 4320,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 6240,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 6720,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          }
+        ],
+        [
+          {
+            "at": 7200,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 7680,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 8160,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "B4"
+            ],
+            "midi": [
+              71
+            ]
+          }
+        ],
+        [
+          {
+            "at": 8640,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "A4"
+            ],
+            "midi": [
+              69
+            ]
+          },
+          {
+            "at": 9120,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F#4"
+            ],
+            "midi": [
+              66
+            ]
+          },
+          {
+            "at": 9600,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 10080,
+            "duration": 1440,
+            "notation": "dh",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ]
+      ],
+      "range": [
+        62,
+        74
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "D-RH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 15360,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 4320,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 4800,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 720,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 6480,
+          "duration": 240,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 8160,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 8640,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 9120,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 480,
+          "midi": [
+            67
+          ]
+        },
+        {
+          "at": 10080,
+          "duration": 480,
+          "midi": [
+            65
+          ]
+        },
+        {
+          "at": 10560,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 11040,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 12000,
+          "duration": 480,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 12480,
+          "duration": 480,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 12960,
+          "duration": 480,
+          "midi": [
+            64
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 720,
+          "midi": [
+            62
+          ]
+        },
+        {
+          "at": 14160,
+          "duration": 240,
+          "midi": [
+            60
+          ]
+        },
+        {
+          "at": 14400,
+          "duration": 960,
+          "midi": [
+            60
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 6480,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 6720,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 7680,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 8160,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 8640,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 9120,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          }
+        ],
+        [
+          {
+            "at": 9600,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G4"
+            ],
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 10080,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "F4"
+            ],
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 10560,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 11040,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          }
+        ],
+        [
+          {
+            "at": 11520,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 12000,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 12480,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 12960,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "E4"
+            ],
+            "midi": [
+              64
+            ]
+          }
+        ],
+        [
+          {
+            "at": 13440,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "D4"
+            ],
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 14160,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 14400,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C4"
+            ],
+            "midi": [
+              60
+            ]
+          }
+        ]
+      ],
+      "range": [
+        60,
+        67
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "D-LH",
+      "meter": [
+        4,
+        4
+      ],
+      "barTicks": 1920,
+      "pulseTicks": 480,
+      "totalTicks": 15360,
+      "partial": false,
+      "attacks": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 7680,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 9600,
+          "duration": 960,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 10560,
+          "duration": 480,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 11040,
+          "duration": 480,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 11520,
+          "duration": 1920,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 13440,
+          "duration": 720,
+          "midi": [
+            55
+          ]
+        },
+        {
+          "at": 14160,
+          "duration": 240,
+          "midi": [
+            48
+          ]
+        },
+        {
+          "at": 14400,
+          "duration": 960,
+          "midi": [
+            48
+          ]
+        }
+      ],
+      "rests": [],
+      "ties": [],
+      "measures": [
+        [
+          {
+            "at": 0,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 1920,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 3840,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 5760,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 6720,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 7680,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 9600,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 10560,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 11040,
+            "duration": 480,
+            "notation": "q",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          }
+        ],
+        [
+          {
+            "at": 11520,
+            "duration": 1920,
+            "notation": "w",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ],
+        [
+          {
+            "at": 13440,
+            "duration": 720,
+            "notation": "dq",
+            "names": [
+              "G3"
+            ],
+            "midi": [
+              55
+            ]
+          },
+          {
+            "at": 14160,
+            "duration": 240,
+            "notation": "e",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          },
+          {
+            "at": 14400,
+            "duration": 960,
+            "notation": "h",
+            "names": [
+              "C3"
+            ],
+            "midi": [
+              48
+            ]
+          }
+        ]
+      ],
+      "range": [
+        48,
+        55
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "versions": [
+    {
+      "id": "A-full",
+      "project": "A",
+      "scoreVersion": "0.26.0/A-full",
+      "parts": {
+        "RH": "A-RH",
+        "LH": "A-LH"
+      },
+      "key": "C",
+      "meter": [
+        4,
+        4
+      ],
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "bars": 8,
+      "totalTicks": 15360,
+      "range": [
+        48,
+        67
+      ],
+      "title": "Дорога домой",
+      "suggestedBpm": [
+        45,
+        70
+      ],
+      "phrases": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "workBars": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "A-single-bass",
+      "project": "A",
+      "scoreVersion": "0.26.0/A-single-bass",
+      "parts": {
+        "RH": "A-RH",
+        "LH": "A-LH-single"
+      },
+      "key": "C",
+      "meter": [
+        4,
+        4
+      ],
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "bars": 8,
+      "totalTicks": 15360,
+      "range": [
+        48,
+        67
+      ],
+      "adapted": true,
+      "notFifthEvidence": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "B-melody",
+      "project": "B",
+      "scoreVersion": "0.26.0/B-melody",
+      "parts": {
+        "RH": "B-RH"
+      },
+      "key": "G",
+      "meter": [
+        3,
+        4
+      ],
+      "studentParts": [
+        "RH"
+      ],
+      "bars": 8,
+      "totalTicks": 11520,
+      "range": [
+        62,
+        74
+      ],
+      "title": "Танец фонарей",
+      "suggestedBpm": [
+        60,
+        80
+      ],
+      "introBars": 2,
+      "endingBars": 1,
+      "background": {
+        "symbols": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "D7",
+          "G"
+        ],
+        "pitchClasses": {
+          "G": [
+            7,
+            11,
+            2
+          ],
+          "C": [
+            0,
+            4,
+            7
+          ],
+          "D": [
+            2,
+            6,
+            9
+          ],
+          "D7": [
+            2,
+            6,
+            9,
+            0
+          ]
+        },
+        "source": "internal_audio",
+        "studentEventsExcluded": true,
+        "voicingAndAudioPending": true
+      },
+      "phrases": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "D-solo",
+      "project": "D",
+      "scoreVersion": "0.26.0/D-solo",
+      "parts": {
+        "RH": "D-RH"
+      },
+      "key": "C",
+      "meter": [
+        4,
+        4
+      ],
+      "studentParts": [
+        "RH"
+      ],
+      "bars": 8,
+      "totalTicks": 15360,
+      "range": [
+        60,
+        67
+      ],
+      "title": "Ода к радости",
+      "attribution": "Л. ван Бетховен, фрагмент темы финала Девятой симфонии, учебное переложение KeyQuest",
+      "suggestedBpm": [
+        45,
+        60
+      ],
+      "phrases": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "D-bass",
+      "project": "D",
+      "scoreVersion": "0.26.0/D-bass",
+      "parts": {
+        "RH": "D-RH",
+        "LH": "D-LH"
+      },
+      "key": "C",
+      "meter": [
+        4,
+        4
+      ],
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "bars": 8,
+      "totalTicks": 15360,
+      "range": [
+        48,
+        67
+      ],
+      "suggestedBpm": [
+        45,
+        60
+      ],
+      "phrases": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "customProject": {
+    "id": "C-own",
+    "barsRange": [
+      4,
+      12
+    ],
+    "confirmedScoreRequired": true,
+    "freePerformanceSeparate": true,
+    "assessmentEnabled": false
+  },
+  "partProfiles": [
+    {
+      "id": "114.2-T01",
+      "parts": {
+        "RH": "114.2-N002",
+        "LH": "114.2-N003"
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "playbackParts": [],
+      "coincidentTicks": [
+        0,
+        960
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.2-T01",
+      "parts": {
+        "RH": "116.2-N001",
+        "LH": "116.2-N002"
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "playbackParts": [],
+      "coincidentTicks": [
+        0,
+        1920,
+        2880
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.2-T01",
+      "parts": {
+        "RH": "120B.2-N004",
+        "LH": "120B.2-N005"
+      },
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "playbackParts": [],
+      "coincidentTicks": [
+        0,
+        960,
+        1920,
+        2400,
+        2880
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "concertProfiles": [
+    {
+      "id": "A-full",
+      "scoreVersion": "0.26.0/A-full",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "introBars": 1,
+      "endingBars": 0,
+      "parts": {
+        "RH": {
+          "ref": "A-RH",
+          "expectedGroups": 26,
+          "expectedKeyAttacks": 26,
+          "minPitch": 24,
+          "minTimed": 21,
+          "minHeldKeyPairs": 21,
+          "maxExtraGroups": 2,
+          "final": {
+            "at": 13440,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          },
+          "rests": []
+        },
+        "LH": {
+          "ref": "A-LH",
+          "expectedGroups": 9,
+          "expectedKeyAttacks": 10,
+          "minPitch": 9,
+          "minTimed": 8,
+          "minHeldKeyPairs": 8,
+          "maxExtraGroups": 0,
+          "final": {
+            "at": 13440,
+            "duration": 1920,
+            "midi": [
+              48
+            ]
+          },
+          "rests": []
+        }
+      },
+      "mandatoryEntry": false,
+      "noTargetHints": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "A-single-bass",
+      "scoreVersion": "0.26.0/A-single-bass",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "introBars": 1,
+      "endingBars": 0,
+      "parts": {
+        "RH": {
+          "ref": "A-RH",
+          "expectedGroups": 26,
+          "expectedKeyAttacks": 26,
+          "minPitch": 24,
+          "minTimed": 21,
+          "minHeldKeyPairs": 21,
+          "maxExtraGroups": 2,
+          "final": {
+            "at": 13440,
+            "duration": 1920,
+            "midi": [
+              60
+            ]
+          },
+          "rests": []
+        },
+        "LH": {
+          "ref": "A-LH-single",
+          "expectedGroups": 9,
+          "expectedKeyAttacks": 9,
+          "minPitch": 9,
+          "minTimed": 8,
+          "minHeldKeyPairs": 8,
+          "maxExtraGroups": 0,
+          "final": {
+            "at": 13440,
+            "duration": 1920,
+            "midi": [
+              48
+            ]
+          },
+          "rests": []
+        }
+      },
+      "mandatoryEntry": false,
+      "noTargetHints": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "B-melody",
+      "scoreVersion": "0.26.0/B-melody",
+      "studentParts": [
+        "RH"
+      ],
+      "introBars": 2,
+      "endingBars": 1,
+      "parts": {
+        "RH": {
+          "ref": "B-RH",
+          "expectedGroups": 20,
+          "expectedKeyAttacks": 20,
+          "minPitch": 18,
+          "minTimed": 16,
+          "minHeldKeyPairs": 16,
+          "maxExtraGroups": 2,
+          "final": {
+            "at": 10080,
+            "duration": 1440,
+            "midi": [
+              67
+            ]
+          },
+          "rests": []
+        }
+      },
+      "mandatoryEntry": true,
+      "noTargetHints": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "D-solo",
+      "scoreVersion": "0.26.0/D-solo",
+      "studentParts": [
+        "RH"
+      ],
+      "introBars": 1,
+      "endingBars": 0,
+      "parts": {
+        "RH": {
+          "ref": "D-RH",
+          "expectedGroups": 30,
+          "expectedKeyAttacks": 30,
+          "minPitch": 27,
+          "minTimed": 24,
+          "minHeldKeyPairs": 24,
+          "maxExtraGroups": 3,
+          "final": {
+            "at": 14400,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          },
+          "rests": []
+        }
+      },
+      "mandatoryEntry": false,
+      "noTargetHints": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "D-bass",
+      "scoreVersion": "0.26.0/D-bass",
+      "studentParts": [
+        "RH",
+        "LH"
+      ],
+      "introBars": 1,
+      "endingBars": 0,
+      "parts": {
+        "RH": {
+          "ref": "D-RH",
+          "expectedGroups": 30,
+          "expectedKeyAttacks": 30,
+          "minPitch": 27,
+          "minTimed": 24,
+          "minHeldKeyPairs": 24,
+          "maxExtraGroups": 3,
+          "final": {
+            "at": 14400,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          },
+          "rests": []
+        },
+        "LH": {
+          "ref": "D-LH",
+          "expectedGroups": 15,
+          "expectedKeyAttacks": 15,
+          "minPitch": 14,
+          "minTimed": 12,
+          "minHeldKeyPairs": 12,
+          "maxExtraGroups": 1,
+          "final": {
+            "at": 14400,
+            "duration": 960,
+            "midi": [
+              48
+            ]
+          },
+          "rests": []
+        }
+      },
+      "mandatoryEntry": false,
+      "noTargetHints": true,
+      "assessmentEnabled": false
+    }
+  ],
+  "diagnosticProfiles": [
+    {
+      "id": "120B.2-N001",
+      "domain": "reading",
+      "key": "G",
+      "criticalTicks": [
+        2880,
+        4800
+      ],
+      "minPitch": 11,
+      "minTimed": 10,
+      "maxExtra": 1,
+      "previousExposureDisqualifies": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.2-N002",
+      "domain": "reading",
+      "key": "F",
+      "criticalTicks": [
+        960,
+        3360
+      ],
+      "minPitch": 12,
+      "minTimed": 11,
+      "maxExtra": 1,
+      "previousExposureDisqualifies": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.2-N003",
+      "domain": "reading",
+      "key": "D",
+      "criticalTicks": [
+        480,
+        2160,
+        4800
+      ],
+      "minPitch": 11,
+      "minTimed": 10,
+      "maxExtra": 1,
+      "previousExposureDisqualifies": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.2-T01",
+      "domain": "reading_two_parts",
+      "optional": true,
+      "parts": {
+        "RH": "120B.2-N004",
+        "LH": "120B.2-N005"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.3-N001",
+      "domain": "ear",
+      "firstNote": 64,
+      "expectedSequence": [
+        64,
+        67,
+        65,
+        62,
+        64,
+        60
+      ],
+      "minTimed": 5,
+      "mandatoryRests": [
+        {
+          "at": 2880,
+          "duration": 960
+        }
+      ],
+      "maxFullPlaysPerAnswer": 3,
+      "lockBothBeforeReveal": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.3-N002",
+      "domain": "ear",
+      "firstNote": 69,
+      "expectedSequence": [
+        69,
+        71,
+        67,
+        69,
+        66,
+        67
+      ],
+      "minTimed": 5,
+      "mandatoryRests": [
+        {
+          "at": 2880,
+          "duration": 960
+        }
+      ],
+      "maxFullPlaysPerAnswer": 3,
+      "lockBothBeforeReveal": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.3-N003",
+      "domain": "ear",
+      "firstNote": 65,
+      "expectedSequence": [
+        65,
+        67,
+        69,
+        72,
+        70,
+        69,
+        65,
+        67,
+        65
+      ],
+      "minTimed": 8,
+      "mandatoryRests": [],
+      "maxFullPlaysPerAnswer": 3,
+      "lockBothBeforeReveal": true,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-N001",
+      "domain": "rhythm",
+      "pulseTicks": 480,
+      "minTimed": 8,
+      "minHeld": 8,
+      "maxExtra": 0,
+      "rests": [
+        {
+          "at": 1440,
+          "duration": 480
+        }
+      ],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-N002",
+      "domain": "rhythm",
+      "pulseTicks": 480,
+      "minTimed": 8,
+      "minHeld": 8,
+      "maxExtra": 0,
+      "rests": [
+        {
+          "at": 0,
+          "duration": 240
+        },
+        {
+          "at": 3360,
+          "duration": 480
+        }
+      ],
+      "ties": [
+        {
+          "attackAt": 2160,
+          "continuationAt": 2640,
+          "midi": [
+            60
+          ],
+          "crossBar": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-N003",
+      "domain": "rhythm",
+      "pulseTicks": 720,
+      "minTimed": 6,
+      "minHeld": 6,
+      "maxExtra": 0,
+      "rests": [
+        {
+          "at": 2160,
+          "duration": 240
+        }
+      ],
+      "ties": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-harmony-1",
+      "domain": "harmony",
+      "groups": [
+        {
+          "symbol": "C",
+          "at": 0,
+          "duration": 1920,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "symbol": "F",
+          "at": 1920,
+          "duration": 1920,
+          "pitchClasses": [
+            5,
+            9,
+            0
+          ]
+        },
+        {
+          "symbol": "G7",
+          "at": 3840,
+          "duration": 1920,
+          "pitchClasses": [
+            7,
+            11,
+            2,
+            5
+          ]
+        },
+        {
+          "symbol": "C",
+          "at": 5760,
+          "duration": 1920,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        }
+      ],
+      "prerequisite": null,
+      "doublingPolicy": "declare_before_attempt",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-harmony-2",
+      "domain": "harmony",
+      "groups": [
+        {
+          "symbol": "G",
+          "at": 0,
+          "duration": 1920,
+          "pitchClasses": [
+            7,
+            11,
+            2
+          ]
+        },
+        {
+          "symbol": "C",
+          "at": 1920,
+          "duration": 1920,
+          "pitchClasses": [
+            0,
+            4,
+            7
+          ]
+        },
+        {
+          "symbol": "D7",
+          "at": 3840,
+          "duration": 1920,
+          "pitchClasses": [
+            2,
+            6,
+            9,
+            0
+          ]
+        },
+        {
+          "symbol": "G",
+          "at": 5760,
+          "duration": 1920,
+          "pitchClasses": [
+            7,
+            11,
+            2
+          ]
+        }
+      ],
+      "prerequisite": "D7",
+      "doublingPolicy": "declare_before_attempt",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-harmony-3",
+      "domain": "harmony",
+      "groups": [
+        {
+          "symbol": "F",
+          "at": 0,
+          "duration": 1920,
+          "pitchClasses": [
+            5,
+            9,
+            0
+          ]
+        },
+        {
+          "symbol": "Bb",
+          "at": 1920,
+          "duration": 1920,
+          "pitchClasses": [
+            10,
+            2,
+            5
+          ]
+        },
+        {
+          "symbol": "C7",
+          "at": 3840,
+          "duration": 1920,
+          "pitchClasses": [
+            0,
+            4,
+            7,
+            10
+          ]
+        },
+        {
+          "symbol": "F",
+          "at": 5760,
+          "duration": 1920,
+          "pitchClasses": [
+            5,
+            9,
+            0
+          ]
+        }
+      ],
+      "prerequisite": "C7",
+      "doublingPolicy": "declare_before_attempt",
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Все профили исследовательские, не дают зачёт. Навыки привязаны к уроку, не индивидуальным событиям; Android, APK, CURRICULUM.md не изменены.",
+    "A/B/D разобраны непосредственно из приложения A: 6 уникальных дорожек, 5 фиксированных версий. B фон пока карта гармонии, не звуковой файл; два такта вступления и один окончания исключены из ожидаемых атак. A-single-bass и D-solo не доказывают навык квинты/двухручной игры. Для C собственной пьесы требуется подтверждённая неизменяемая версия и привязка дубля; свободный режим отдельный, не доказывает ритм.",
+    "113.3-N002 — двухдольный отрывок в контексте 4/4, не полноценный такт; остальные четыре записи без размера восстановлены из контекста. Исходный NOTE_BANK не менялся. Извлечение фрагментов с лигами через границы, режимы повторов и UI пока не реализованы.",
+    "Предварительные пороги 120A: 90% совпавших групп, 80% своевременных групп и 80% ожидаемых физических пар удержаний, 10% лишних групп; знаменатель для аккордовых удержаний выбран по отдельным клавишам, единица лишних групп требует определения. Конечный звук, паузы, вход B и завершённость отдельно. Допуски штрихов и устойчивого темпа требуют апробации; свободный концерт C не оценивается по метрономной сетке.",
+    "120B диагностика доступна даже при незачтённом концерте. A/B/C чтения и слуха — кандидаты резервов; независимость и сходство с прежним банком ещё не проверены. Для ритма повтор должен проверять тот же навык, не просто иной размер. 120B.3 три полных прослушивания на каждый отдельный ответ; политика частичных стартов из W9 требует согласования.",
+    "Гармонические B/C доступны только после подтверждения D7/C7; точные классы и объявленные удвоения, не фиксированная аппликатура. Отдельная проверка обращения. MIDI не доказывает физическую руку, акустический баланс или художественность.",
+    "119.2 raw MIDI только по выбору, metrics_only хранит показатели, без обещания проигрывания; реальные удаление/экспорт/хранилище и плеер не подключены. Неполные дубли не дают зачёт. Без микрофона и камеры.",
+    "Для D зафиксированы атрибуция и собственное учебное переложение по уже описанному в методике источнику. Новую внешнюю сверку не проводил; статус конкретных будущих изображений/записей и нотный рендер требуют проверки."
+  ],
+  "assessmentEnabled": false
+}

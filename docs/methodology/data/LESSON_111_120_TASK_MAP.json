@@ -1,0 +1,2118 @@
+{
+  "version": "0.26.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 9,
+    "screens": 40,
+    "tasks": 72,
+    "noteRefs": 36,
+    "skillCandidates": 23,
+    "repertoireTracks": 6,
+    "fixedVersions": 5,
+    "partProfiles": 3,
+    "concertProfiles": 5,
+    "diagnosticProfiles": 13,
+    "byLesson": {
+      "111": 7,
+      "112": 8,
+      "113": 9,
+      "114": 11,
+      "116": 10,
+      "117": 6,
+      "119": 6,
+      "120A": 5,
+      "120B": 10
+    }
+  },
+  "tasks": [
+    {
+      "id": "111.1-T01",
+      "lesson": "111",
+      "screen": "111.1",
+      "sourceLines": [
+        3633,
+        3636
+      ],
+      "mode": "compare_modes",
+      "criterion": "Разучивание допускает образец, первое чтение нет.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "answers": [
+          true,
+          false
+        ],
+        "knownMaterial": true,
+        "scoreRefs": [
+          "111.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "111.1-T02",
+      "lesson": "111",
+      "screen": "111.1",
+      "sourceLines": [
+        3633,
+        3636
+      ],
+      "mode": "free_practice",
+      "criterion": "C4 E4 G4, разминка.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "sequence": [
+          60,
+          64,
+          67
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "111.2-T01",
+      "lesson": "111",
+      "screen": "111.2",
+      "sourceLines": [
+        3637,
+        3640
+      ],
+      "mode": "project_choice",
+      "criterion": "Выбрать A/B/C/D и конкретную версию.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "versions": [
+          "A-full",
+          "A-single-bass",
+          "B-melody",
+          "C-own",
+          "D-solo",
+          "D-bass"
+        ],
+        "optionalOthers": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "111.3-T01",
+      "lesson": "111",
+      "screen": "111.3",
+      "sourceLines": [
+        3641,
+        3644
+      ],
+      "mode": "project_trial",
+      "criterion": "Первые два такта каждой обязательной партии отдельно.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "bars": [
+          1,
+          2
+        ],
+        "freeFirst": true,
+        "noCompositeTwoHandCredit": true,
+        "rangeCheck": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "111.3-T02",
+      "lesson": "111",
+      "screen": "111.3",
+      "sourceLines": [
+        3641,
+        3644
+      ],
+      "mode": "self_check",
+      "criterion": "Подходит / нужна помощь / другой вариант.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "111.4-T01",
+      "lesson": "111",
+      "screen": "111.4",
+      "sourceLines": [
+        3645,
+        3647
+      ],
+      "mode": "project_commit",
+      "criterion": "Версия, диапазон, темп, знакомый навык, трудность.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "required": [
+          "projectId",
+          "scoreVersion",
+          "mode",
+          "range",
+          "tempo",
+          "goal",
+          "knownSkill",
+          "difficulty"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "111.4-T02",
+      "lesson": "111",
+      "screen": "111.4",
+      "sourceLines": [
+        3645,
+        3647
+      ],
+      "mode": "project_trial_control",
+      "criterion": "Первые два такта: точные высоты и порядок каждой партии.",
+      "skillCandidates": [
+        "S-111-01"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "bars": [
+          1,
+          2
+        ],
+        "freeOrSlow": true,
+        "keepChoiceOnFailure": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.1-T01",
+      "lesson": "112",
+      "screen": "112.1",
+      "sourceLines": [
+        3652,
+        3655
+      ],
+      "mode": "audio_compare",
+      "criterion": "Фразы 1–2 и 3–4.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "harmony": [
+          "C",
+          "G",
+          "C",
+          "C"
+        ],
+        "answer": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "scoreRefs": [
+          "112.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.1-T02",
+      "lesson": "112",
+      "screen": "112.1",
+      "sourceLines": [
+        3652,
+        3655
+      ],
+      "mode": "phrase_practice",
+      "criterion": "Сыграть отдельно; отметить фразы своего проекта.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "subjectiveBoundaries": true,
+        "scoreRefs": [
+          "112.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.2-T01",
+      "lesson": "112",
+      "screen": "112.2",
+      "sourceLines": [
+        3656,
+        3659
+      ],
+      "mode": "score_passport",
+      "criterion": "Размер, ключи, знаки, первые и крайние высоты из версии.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "source": "selected_version",
+        "explainD7BeforeUse": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.2-T02",
+      "lesson": "112",
+      "screen": "112.2",
+      "sourceLines": [
+        3656,
+        3659
+      ],
+      "mode": "project_free",
+      "criterion": "Старт и крайние высоты отдельно, без растяжки.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.3-T01",
+      "lesson": "112",
+      "screen": "112.3",
+      "sourceLines": [
+        3660,
+        3663
+      ],
+      "mode": "work_map",
+      "criterion": "Метки по тактам: высота, ритм, перенос, совместность, выразительность.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "allowOwnMarkers": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.3-T02",
+      "lesson": "112",
+      "screen": "112.3",
+      "sourceLines": [
+        3660,
+        3663
+      ],
+      "mode": "timed_practice",
+      "criterion": "Пунктир и повторная атака.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "eighthCounts": [
+          3,
+          1,
+          4
+        ],
+        "repeatRelease": true,
+        "scoreRefs": [
+          "112.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.4-T01",
+      "lesson": "112",
+      "screen": "112.4",
+      "sourceLines": [
+        3664,
+        3666
+      ],
+      "mode": "map_control",
+      "criterion": "Паспорт и минимум два рабочих участка (короткая пьеса: участок и переход).",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "minWorkAreas": 2,
+        "shortAlternative": true,
+        "concreteActions": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "112.4-T02",
+      "lesson": "112",
+      "screen": "112.4",
+      "sourceLines": [
+        3664,
+        3666
+      ],
+      "mode": "project_free_control",
+      "criterion": "Один выбранный участок и старт другого.",
+      "skillCandidates": [
+        "S-112-01",
+        "S-112-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "noPrecedingPlayback": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.1-T01",
+      "lesson": "113",
+      "screen": "113.1",
+      "sourceLines": [
+        3671,
+        3674
+      ],
+      "mode": "work_choice",
+      "criterion": "Выбрать трудный участок вместо повторения начала.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "answer": "bar6_and_transitions",
+        "attemptCountNotMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.1-T02",
+      "lesson": "113",
+      "screen": "113.1",
+      "sourceLines": [
+        3671,
+        3674
+      ],
+      "mode": "project_free",
+      "criterion": "Сыграть выбранный участок.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.2-T01",
+      "lesson": "113",
+      "screen": "113.2",
+      "sourceLines": [
+        3675,
+        3678
+      ],
+      "mode": "part_practice",
+      "criterion": "Высоты RH и LH отдельно.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "studentPartSeparate": true,
+        "scoreRefs": [
+          "113.2-N001",
+          "113.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.2-T02",
+      "lesson": "113",
+      "screen": "113.2",
+      "sourceLines": [
+        3675,
+        3678
+      ],
+      "mode": "rhythm_practice",
+      "criterion": "Ритм RH одной клавишей.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "note": 60,
+        "collapseSimultaneousAttacks": true,
+        "scoreRefs": [
+          "113.2-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.2-T03",
+      "lesson": "113",
+      "screen": "113.2",
+      "sourceLines": [
+        3675,
+        3678
+      ],
+      "mode": "project_part_practice",
+      "criterion": "Ритм, высоты и совместное исполнение отдельно.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "backgroundExcluded": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.3-T01",
+      "lesson": "113",
+      "screen": "113.3",
+      "sourceLines": [
+        3679,
+        3682
+      ],
+      "mode": "boundary_practice",
+      "criterion": "Две доли, четыре доли, затем два такта.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "order": [
+          2,
+          3,
+          1
+        ],
+        "fragmentMeter": "4/4_context",
+        "expandTies": true,
+        "noExtraCountIn": true,
+        "scoreRefs": [
+          "113.3-N001",
+          "113.3-N002",
+          "113.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.4-T01",
+      "lesson": "113",
+      "screen": "113.4",
+      "sourceLines": [
+        3683,
+        3686
+      ],
+      "mode": "rehearsal_plan",
+      "criterion": "Участок, соседний участок, соединение.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "durationOptional": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.4-T02",
+      "lesson": "113",
+      "screen": "113.4",
+      "sourceLines": [
+        3683,
+        3686
+      ],
+      "mode": "project_practice",
+      "criterion": "После разминки повторить без подсветки.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "noCompletionCreditForChecklist": true,
+        "scoreRefs": [
+          "113.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "113.5-T01",
+      "lesson": "113",
+      "screen": "113.5",
+      "sourceLines": [
+        3687,
+        3689
+      ],
+      "mode": "connection_control",
+      "criterion": "Два удачных непрерывных соединения; 2 доли до и после.",
+      "skillCandidates": [
+        "S-113-01",
+        "S-113-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "requiredSuccessfulRuns": 2,
+        "boundaryBeats": [
+          2,
+          2
+        ],
+        "allTargetPitches": true,
+        "allTargetAttacks": true,
+        "noExtra": true,
+        "noNewCountIn": true,
+        "shortUseAllEvents": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.1-T01",
+      "lesson": "114",
+      "screen": "114.1",
+      "sourceLines": [
+        3694,
+        3697
+      ],
+      "mode": "diagnostic_quiz",
+      "criterion": "B ритм, C высота, D отсутствует повторная атака.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "answers": [
+          "rhythm",
+          "pitch",
+          "missing_reattack"
+        ],
+        "reference": 1,
+        "scoreRefs": [
+          "114.1-N001",
+          "114.1-N002",
+          "114.1-N003",
+          "114.1-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.1-T02",
+      "lesson": "114",
+      "screen": "114.1",
+      "sourceLines": [
+        3694,
+        3697
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сыграть A с двумя отдельными D4.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "criticalTicks": [
+          720,
+          960
+        ],
+        "scoreRefs": [
+          "114.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.2-T01",
+      "lesson": "114",
+      "screen": "114.2",
+      "sourceLines": [
+        3698,
+        3701
+      ],
+      "mode": "free_practice",
+      "criterion": "G4 D5 B4, точная последовательность.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "sequence": [
+          67,
+          74,
+          71
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.2-T02",
+      "lesson": "114",
+      "screen": "114.2",
+      "sourceLines": [
+        3698,
+        3701
+      ],
+      "mode": "timed_practice",
+      "criterion": "Пунктир.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "criticalTicks": [
+          0,
+          720
+        ],
+        "scoreRefs": [
+          "114.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.2-T03",
+      "lesson": "114",
+      "screen": "114.2",
+      "sourceLines": [
+        3698,
+        3701
+      ],
+      "mode": "part_practice",
+      "criterion": "Совпадение начал RH/LH.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "group": "114.2-T01",
+        "criticalTicks": [
+          0,
+          960
+        ],
+        "scoreRefs": [
+          "114.2-N002",
+          "114.2-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.2-T04",
+      "lesson": "114",
+      "screen": "114.2",
+      "sourceLines": [
+        3698,
+        3701
+      ],
+      "mode": "timed_practice",
+      "criterion": "Перенос B4→D4, без растяжки.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "comfortSelfCheck": true,
+        "scoreRefs": [
+          "114.2-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.3-T01",
+      "lesson": "114",
+      "screen": "114.3",
+      "sourceLines": [
+        3702,
+        3705
+      ],
+      "mode": "tempo_practice",
+      "criterion": "Два комфортных прохода, добровольный прирост 2–5 BPM.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "suggestedBpm": [
+          45,
+          60
+        ],
+        "allowLower": true,
+        "increment": [
+          2,
+          5
+        ],
+        "minStableRuns": 2,
+        "noSpeedRanking": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.4-T01",
+      "lesson": "114",
+      "screen": "114.4",
+      "sourceLines": [
+        3706,
+        3709
+      ],
+      "mode": "context_practice",
+      "criterion": "Короткий исправленный фрагмент, затем контекст.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "barsByProject": {
+          "A": [
+            5,
+            7
+          ],
+          "B": [
+            4,
+            6
+          ],
+          "D": [
+            [
+              3,
+              5
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        "noOverwriteFullTake": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.4-T02",
+      "lesson": "114",
+      "screen": "114.4",
+      "sourceLines": [
+        3706,
+        3709
+      ],
+      "mode": "self_check",
+      "criterion": "Одно конкретное улучшение.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.5-T01",
+      "lesson": "114",
+      "screen": "114.5",
+      "sourceLines": [
+        3710,
+        3712
+      ],
+      "mode": "correction_control",
+      "criterion": "Два полных прохода без выбранной ошибки, тот же темп и версия.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "minStableRuns": 2,
+        "sameFragment": true,
+        "sameTempo": true,
+        "sameVersion": true,
+        "missingTargetNotCorrection": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "114.5-T02",
+      "lesson": "114",
+      "screen": "114.5",
+      "sourceLines": [
+        3710,
+        3712
+      ],
+      "mode": "tempo_commit",
+      "criterion": "Записать устойчивый концертный темп.",
+      "skillCandidates": [
+        "S-114-01",
+        "S-114-02",
+        "S-114-03"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "noFixedTarget": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.1-T01",
+      "lesson": "116",
+      "screen": "116.1",
+      "sourceLines": [
+        3717,
+        3720
+      ],
+      "mode": "expression_compare",
+      "criterion": "Высоты и ритм те же; динамика отличается.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "answer": [
+          "pitch",
+          "rhythm"
+        ],
+        "velocityCalibrationRequired": true,
+        "scoreRefs": [
+          "116.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.1-T02",
+      "lesson": "116",
+      "screen": "116.1",
+      "sourceLines": [
+        3717,
+        3720
+      ],
+      "mode": "expression_plan",
+      "criterion": "Одна динамическая метка своей фразы.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.2-T01",
+      "lesson": "116",
+      "screen": "116.2",
+      "sourceLines": [
+        3721,
+        3724
+      ],
+      "mode": "balance_compare",
+      "criterion": "Два баланса, субъективный выбор.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "group": "116.2-T01",
+        "allowSolo": true,
+        "tasteScored": false,
+        "scoreRefs": [
+          "116.2-N001",
+          "116.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.2-T02",
+      "lesson": "116",
+      "screen": "116.2",
+      "sourceLines": [
+        3721,
+        3724
+      ],
+      "mode": "balance_practice",
+      "criterion": "Сопоставленные атаки партий; либо настройка фона B.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "group": "116.2-T01",
+        "velocityCalibrationRequired": true,
+        "backgroundExcluded": true,
+        "acousticBalanceManual": true,
+        "scoreRefs": [
+          "116.2-N001",
+          "116.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.3-T01",
+      "lesson": "116",
+      "screen": "116.3",
+      "sourceLines": [
+        3725,
+        3728
+      ],
+      "mode": "pedal_compare",
+      "criterion": "Старый аккорд звучит с новым во второй версии.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "answer": 2,
+        "scoreRefs": [
+          "116.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.3-T02",
+      "lesson": "116",
+      "screen": "116.3",
+      "sourceLines": [
+        3725,
+        3728
+      ],
+      "mode": "pedal_optional",
+      "criterion": "Физическое отпускание перед второй атакой, смена CC64 после.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "optional": true,
+        "independentNoteOff": true,
+        "calibrationRequired": true,
+        "releaseAtEnd": true,
+        "scoreRefs": [
+          "116.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.4-T01",
+      "lesson": "116",
+      "screen": "116.4",
+      "sourceLines": [
+        3729,
+        3732
+      ],
+      "mode": "expression_plan",
+      "criterion": "Отдельные пользовательские метки, исходник неизменен.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "symbols": [
+          "p",
+          "mf",
+          "crescendo",
+          "diminuendo",
+          "legato",
+          "staccato",
+          "pedal"
+        ],
+        "pedalOptional": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.4-T02",
+      "lesson": "116",
+      "screen": "116.4",
+      "sourceLines": [
+        3729,
+        3732
+      ],
+      "mode": "project_practice",
+      "criterion": "Исполнить фразу и вариант.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "accuracyFirst": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.5-T01",
+      "lesson": "116",
+      "screen": "116.5",
+      "sourceLines": [
+        3733,
+        3735
+      ],
+      "mode": "expression_control",
+      "criterion": "Назвать два средства, исполнить 1–2 фразы.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "minDecisions": 2,
+        "optionalHardwareBranches": true,
+        "acousticBalanceManual": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "116.5-T02",
+      "lesson": "116",
+      "screen": "116.5",
+      "sourceLines": [
+        3733,
+        3735
+      ],
+      "mode": "self_check",
+      "criterion": "Характер и баланс по желанию.",
+      "skillCandidates": [
+        "S-116-01",
+        "S-116-02",
+        "S-116-03",
+        "S-116-04"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "117.1-T01",
+      "lesson": "117",
+      "screen": "117.1",
+      "sourceLines": [
+        3740,
+        3743
+      ],
+      "mode": "recovery_demo",
+      "criterion": "Остановка и непрерывный проход с пропуском E4.",
+      "skillCandidates": [
+        "S-117-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "answer": 2,
+        "skipTick": 960,
+        "resumeTick": 1440,
+        "scoreRefs": [
+          "117.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "117.1-T02",
+      "lesson": "117",
+      "screen": "117.1",
+      "sourceLines": [
+        3740,
+        3743
+      ],
+      "mode": "recovery_practice",
+      "criterion": "Обычный проход и намеренный пропуск.",
+      "skillCandidates": [
+        "S-117-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "skipTick": 960,
+        "resumeTick": 1440,
+        "noPitchCreditForSkip": true,
+        "scoreRefs": [
+          "117.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "117.2-T01",
+      "lesson": "117",
+      "screen": "117.2",
+      "sourceLines": [
+        3744,
+        3747
+      ],
+      "mode": "bookmark_practice",
+      "criterion": "Две разные точки начала, по 1–2 такта.",
+      "skillCandidates": [
+        "S-117-01"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "count": 2,
+        "bookmarksByProject": {
+          "A": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "B": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "D": [
+            1,
+            5
+          ]
+        },
+        "noStartInsideTie": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "117.3-T01",
+      "lesson": "117",
+      "screen": "117.3",
+      "sourceLines": [
+        3748,
+        3751
+      ],
+      "mode": "rehearsal_take",
+      "criterion": "Полный непрерывный проход, разбор после.",
+      "skillCandidates": [
+        "S-117-01"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "noHints": true,
+        "stopIncomplete": true,
+        "tempoFixed": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "117.4-T01",
+      "lesson": "117",
+      "screen": "117.4",
+      "sourceLines": [
+        3752,
+        3754
+      ],
+      "mode": "recovery_control",
+      "criterion": "Намеренный пропуск D4, точные G4/E4 после.",
+      "skillCandidates": [
+        "S-117-01"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "skipTick": 960,
+        "criticalTicks": [
+          1440,
+          1920
+        ],
+        "noRestart": true,
+        "noPitchCreditForSkip": true,
+        "scoreRefs": [
+          "117.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "117.4-T02",
+      "lesson": "117",
+      "screen": "117.4",
+      "sourceLines": [
+        3752,
+        3754
+      ],
+      "mode": "rehearsal_take",
+      "criterion": "Полная пьеса без намеренных ошибок.",
+      "skillCandidates": [
+        "S-117-01"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "separateResult": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "119.1-T01",
+      "lesson": "119",
+      "screen": "119.1",
+      "sourceLines": [
+        3759,
+        3762
+      ],
+      "mode": "preflight",
+      "criterion": "Подключение, Note On/Off, нулевая транспозиция, Accomp Out off.",
+      "skillCandidates": [
+        "S-119-01",
+        "S-119-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "required": [
+          "connected",
+          "notePairs",
+          "noHeldKeys",
+          "transposeZero",
+          "accompOutOff"
+        ],
+        "manual": [
+          "visibility",
+          "volume"
+        ],
+        "pedalOptional": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "119.1-T02",
+      "lesson": "119",
+      "screen": "119.1",
+      "sourceLines": [
+        3759,
+        3762
+      ],
+      "mode": "timed_practice",
+      "criterion": "Разминка; B отдельно тест фона.",
+      "skillCandidates": [
+        "S-119-01",
+        "S-119-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "backgroundNotScored": true,
+        "scoreRefs": [
+          "119.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "119.2-T01",
+      "lesson": "119",
+      "screen": "119.2",
+      "sourceLines": [
+        3763,
+        3766
+      ],
+      "mode": "record_take",
+      "criterion": "Выбрать raw или только результат; полный дубль.",
+      "skillCandidates": [
+        "S-119-01",
+        "S-119-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "privacyModes": [
+          "raw_midi",
+          "metrics_only"
+        ],
+        "noMicrophone": true,
+        "noCamera": true,
+        "saveIncompleteSeparately": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "119.3-T01",
+      "lesson": "119",
+      "screen": "119.3",
+      "sourceLines": [
+        3767,
+        3770
+      ],
+      "mode": "compare_takes",
+      "criterion": "Сравнить одинаковую версию и параметры; отметить темп.",
+      "skillCandidates": [
+        "S-119-01",
+        "S-119-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "sameVersion": true,
+        "showTempoDifference": true,
+        "noHiddenQuantization": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "119.3-T02",
+      "lesson": "119",
+      "screen": "119.3",
+      "sourceLines": [
+        3767,
+        3770
+      ],
+      "mode": "record_take",
+      "criterion": "Локальная репетиция и второй полный дубль.",
+      "skillCandidates": [
+        "S-119-01",
+        "S-119-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "keepOriginal": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "119.4-T01",
+      "lesson": "119",
+      "screen": "119.4",
+      "sourceLines": [
+        3771,
+        3773
+      ],
+      "mode": "readiness_control",
+      "criterion": "Один завершённый результат обязателен, два рекомендованы.",
+      "skillCandidates": [
+        "S-119-01",
+        "S-119-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "minCompleted": 1,
+        "recommended": 2,
+        "preferredTake": true,
+        "reasonRequired": true,
+        "readinessNotConcertCredit": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120A.1-T01",
+      "lesson": "120A",
+      "screen": "120A.1",
+      "sourceLines": [
+        3778,
+        3781
+      ],
+      "mode": "concert_commit",
+      "criterion": "Подтвердить версию, темп, поддержку, режим и приватность.",
+      "skillCandidates": [
+        "S-120A-01",
+        "S-120A-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "modes": [
+          "fixed",
+          "free_C"
+        ],
+        "withScoreOrMemory": true,
+        "privacyModes": [
+          "raw_midi",
+          "metrics_only"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120A.2-T01",
+      "lesson": "120A",
+      "screen": "120A.2",
+      "sourceLines": [
+        3782,
+        3785
+      ],
+      "mode": "concert_take",
+      "criterion": "Один непрерывный дубль без подсветки/ожидания.",
+      "skillCandidates": [
+        "S-120A-01",
+        "S-120A-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "BIntroBars": 2,
+        "BEndingBars": 1,
+        "excludeBackground": true,
+        "freeTempoOnlyC": true,
+        "abortIncomplete": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120A.3-T01",
+      "lesson": "120A",
+      "screen": "120A.3",
+      "sourceLines": [
+        3786,
+        3789
+      ],
+      "mode": "concert_report",
+      "criterion": "Высоты, время, удержания, паузы, завершённость отдельно.",
+      "skillCandidates": [
+        "S-120A-01",
+        "S-120A-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "pitchRatio": 0.9,
+        "timingRatio": 0.8,
+        "holdRatio": 0.8,
+        "maxExtraRatio": 0.1,
+        "denominator": "all_expected_attacks_or_holds",
+        "roundMin": "ceil",
+        "roundMax": "floor",
+        "noFreeTempoTimingClaim": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120A.3-T02",
+      "lesson": "120A",
+      "screen": "120A.3",
+      "sourceLines": [
+        3786,
+        3789
+      ],
+      "mode": "self_check",
+      "criterion": "Характер исполнения и заметка.",
+      "skillCandidates": [
+        "S-120A-01",
+        "S-120A-02"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120A.4-T01",
+      "lesson": "120A",
+      "screen": "120A.4",
+      "sourceLines": [
+        3790,
+        3792
+      ],
+      "mode": "concert_control",
+      "criterion": "Полная выбранная версия, обязательные партии, конец, паузы.",
+      "skillCandidates": [
+        "S-120A-01",
+        "S-120A-02"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "requiresComplete": true,
+        "perPart": true,
+        "finalMandatory": true,
+        "restsMandatory": true,
+        "BEntryMandatory": true,
+        "noAwardForFreeImprovisationAsScore": true,
+        "independentDiagnosticAlwaysAvailable": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.1-T01",
+      "lesson": "120B",
+      "screen": "120B.1",
+      "sourceLines": [
+        3797,
+        3800
+      ],
+      "mode": "diagnostic_choice",
+      "criterion": "Четыре независимые карточки, помощь переводит в тренировку.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "domains": [
+          "reading",
+          "ear",
+          "rhythm",
+          "harmony"
+        ],
+        "reserveHidden": true,
+        "noAggregateMastery": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.2-T01",
+      "lesson": "120B",
+      "screen": "120B.2",
+      "sourceLines": [
+        3801,
+        3804
+      ],
+      "mode": "reading_control",
+      "criterion": "Один новый A/B/C, 20–40 секунд просмотра.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "chooseOne": true,
+        "keys": [
+          "G",
+          "F",
+          "D"
+        ],
+        "bpmRange": [
+          45,
+          65
+        ],
+        "allowLower": true,
+        "previewSeconds": [
+          20,
+          40
+        ],
+        "noTargetAudio": true,
+        "pitchRatio": 0.85,
+        "timingRatio": 0.8,
+        "maxExtraRatio": 0.1,
+        "criticalPitchClassesByRef": [
+          [
+            6
+          ],
+          [
+            10
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "scoreRefs": [
+          "120B.2-N001",
+          "120B.2-N002",
+          "120B.2-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.2-T02",
+      "lesson": "120B",
+      "screen": "120B.2",
+      "sourceLines": [
+        3801,
+        3804
+      ],
+      "mode": "part_reading_optional",
+      "criterion": "Двухручная новая карточка отдельно.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "group": "120B.2-T01",
+        "key": "C",
+        "optional": true,
+        "perPart": true,
+        "pitchRatio": 0.85,
+        "timingRatio": 0.8,
+        "maxExtraRatio": 0.1,
+        "scoreRefs": [
+          "120B.2-N004",
+          "120B.2-N005"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.3-T01",
+      "lesson": "120B",
+      "screen": "120B.3",
+      "sourceLines": [
+        3805,
+        3808
+      ],
+      "mode": "ear_free_control",
+      "criterion": "Все высоты по порядку, без лишних атак.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "chooseOne": true,
+        "firstNoteGiven": true,
+        "maxFullPlays": 3,
+        "allPitches": true,
+        "lockBeforeReveal": true,
+        "scoreRefs": [
+          "120B.3-N001",
+          "120B.3-N002",
+          "120B.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.3-T02",
+      "lesson": "120B",
+      "screen": "120B.3",
+      "sourceLines": [
+        3805,
+        3808
+      ],
+      "mode": "ear_timed_control",
+      "criterion": "Отдельный ответ, 80% атак, финальная пауза A/B.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "chooseSameVariant": true,
+        "bpmRange": [
+          55,
+          65
+        ],
+        "maxFullPlays": 3,
+        "timingRatio": 0.8,
+        "restsMandatory": true,
+        "noRevealUntilBoth": true,
+        "scoreRefs": [
+          "120B.3-N001",
+          "120B.3-N002",
+          "120B.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-T01",
+      "lesson": "120B",
+      "screen": "120B.4",
+      "sourceLines": [
+        3809,
+        3812
+      ],
+      "mode": "rhythm_control",
+      "criterion": "Один новый ритм на C4, целевые паузы/лиги, 80% атак и удержаний.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "chooseOne": true,
+        "note": 60,
+        "timingRatio": 0.8,
+        "holdRatio": 0.8,
+        "noExtra": true,
+        "restsMandatory": true,
+        "tiesMandatory": true,
+        "pulseTicksByRef": [
+          480,
+          480,
+          720
+        ],
+        "compoundBpm": [
+          35,
+          50
+        ],
+        "sameSkillReserveRequired": true,
+        "scoreRefs": [
+          "120B.4-N001",
+          "120B.4-N002",
+          "120B.4-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-T02",
+      "lesson": "120B",
+      "screen": "120B.4",
+      "sourceLines": [
+        3809,
+        3812
+      ],
+      "mode": "harmony_control",
+      "criterion": "Один оборот: точные классы высот, B/C только с подтверждёнными предпосылками.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "variants": [
+          [
+            "C",
+            "F",
+            "G7",
+            "C"
+          ],
+          [
+            "G",
+            "C",
+            "D7",
+            "G"
+          ],
+          [
+            "F",
+            "Bb",
+            "C7",
+            "F"
+          ]
+        ],
+        "prerequisites": [
+          null,
+          "D7",
+          "C7"
+        ],
+        "allowDeclaredOctaveDoubling": true,
+        "noExtraClasses": true,
+        "allGroups": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.4-T03",
+      "lesson": "120B",
+      "screen": "120B.4",
+      "sourceLines": [
+        3809,
+        3812
+      ],
+      "mode": "inversion_optional",
+      "criterion": "C/E или G/B, набор плюс бас.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "choices": [
+          {
+            "symbol": "C/E",
+            "bassPc": 4
+          },
+          {
+            "symbol": "G/B",
+            "bassPc": 11
+          }
+        ],
+        "optional": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.5-T01",
+      "lesson": "120B",
+      "screen": "120B.5",
+      "sourceLines": [
+        3813,
+        3816
+      ],
+      "mode": "diagnostic_report",
+      "criterion": "Раздельные статусы, без среднего балла.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "После попытки показать конкретный параметр и предложить локальную репетицию; не усреднять навыки.",
+      "payload": {
+        "domains": [
+          "concert",
+          "reading",
+          "two_part_reading",
+          "ear_pitch",
+          "ear_rhythm",
+          "rhythm",
+          "harmony",
+          "expression",
+          "pedal",
+          "technique_self_check"
+        ],
+        "statuses": [
+          "confirmed",
+          "needs_practice",
+          "not_verified",
+          "unsupported"
+        ],
+        "noComposite": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "120B.5-T02",
+      "lesson": "120B",
+      "screen": "120B.5",
+      "sourceLines": [
+        3813,
+        3816
+      ],
+      "mode": "next_plan",
+      "criterion": "2–3 приоритета, следующая пьеса, новый материал через 7–14 дней.",
+      "skillCandidates": [
+        "S-120B-01",
+        "S-120B-02",
+        "S-120B-03",
+        "S-120B-04",
+        "S-120B-05",
+        "S-120B-06"
+      ],
+      "feedback": "Объяснить цель и дать короткий пример; не оценивать физическую руку или вкус.",
+      "payload": {
+        "priorityCount": [
+          2,
+          3
+        ],
+        "reviewDays": [
+          7,
+          14
+        ],
+        "practiceMinutes": [
+          3,
+          5,
+          10
+        ],
+        "flexible": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Все профили исследовательские, не дают зачёт. Навыки привязаны к уроку, не индивидуальным событиям; Android, APK, CURRICULUM.md не изменены.",
+    "A/B/D разобраны непосредственно из приложения A: 6 уникальных дорожек, 5 фиксированных версий. B фон пока карта гармонии, не звуковой файл; два такта вступления и один окончания исключены из ожидаемых атак. A-single-bass и D-solo не доказывают навык квинты/двухручной игры. Для C собственной пьесы требуется подтверждённая неизменяемая версия и привязка дубля; свободный режим отдельный, не доказывает ритм.",
+    "113.3-N002 — двухдольный отрывок в контексте 4/4, не полноценный такт; остальные четыре записи без размера восстановлены из контекста. Исходный NOTE_BANK не менялся. Извлечение фрагментов с лигами через границы, режимы повторов и UI пока не реализованы.",
+    "Предварительные пороги 120A: 90% совпавших групп, 80% своевременных групп и 80% ожидаемых физических пар удержаний, 10% лишних групп; знаменатель для аккордовых удержаний выбран по отдельным клавишам, единица лишних групп требует определения. Конечный звук, паузы, вход B и завершённость отдельно. Допуски штрихов и устойчивого темпа требуют апробации; свободный концерт C не оценивается по метрономной сетке.",
+    "120B диагностика доступна даже при незачтённом концерте. A/B/C чтения и слуха — кандидаты резервов; независимость и сходство с прежним банком ещё не проверены. Для ритма повтор должен проверять тот же навык, не просто иной размер. 120B.3 три полных прослушивания на каждый отдельный ответ; политика частичных стартов из W9 требует согласования.",
+    "Гармонические B/C доступны только после подтверждения D7/C7; точные классы и объявленные удвоения, не фиксированная аппликатура. Отдельная проверка обращения. MIDI не доказывает физическую руку, акустический баланс или художественность.",
+    "119.2 raw MIDI только по выбору, metrics_only хранит показатели, без обещания проигрывания; реальные удаление/экспорт/хранилище и плеер не подключены. Неполные дубли не дают зачёт. Без микрофона и камеры.",
+    "Для D зафиксированы атрибуция и собственное учебное переложение по уже описанному в методике источнику. Новую внешнюю сверку не проводил; статус конкретных будущих изображений/записей и нотный рендер требуют проверки."
+  ]
+}
