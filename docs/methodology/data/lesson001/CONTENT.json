@@ -1,0 +1,744 @@
+{
+  "schema": "0.7.0",
+  "revision": "17.0",
+  "status": "editorial_preview_not_runtime",
+  "policy": {
+    "source": "CURRICULUM.md full text remains authoritative; short copy is proposed for phone UI",
+    "showTechnicalFields": false,
+    "controlsUnapproved": true,
+    "physicalSimulatorCredit": false
+  },
+  "screens": [
+    {
+      "id": "001.01",
+      "title": "Послушай, что мы сможем сыграть",
+      "proposedCopy": "Синтезатор — электронный музыкальный инструмент с клавишами. Несколько звуков подряд могут образовать мелодию: музыкальную мысль, которую можно напеть. Послушай, а в конце занятия попробуешь сыграть её сам.",
+      "primaryAction": "Послушать",
+      "audioRefs": [
+        "first_light"
+      ],
+      "criterion": "Прослушивание не оценивается.",
+      "feedback": "Если звука нет, проверь громкость или повтори позже.",
+      "visual": "V01.svg",
+      "sourceMode": "demo",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.02",
+      "title": "Как подготовиться",
+      "proposedCopy": "Сядь удобно, чтобы ноги имели опору, плечи были расслаблены, а руки свободно доставали до клавиш. Выбери обычное звучание пианино без автоматически играющего фона. Если рука устала или появилась боль, остановись.",
+      "primaryAction": "Попробовать",
+      "audioRefs": [],
+      "criterion": "Самопроверка: удобная посадка, свободные плечи, нет боли.",
+      "feedback": "Подвинь стул или отдохни; приложение не проверяет осанку.",
+      "visual": "V02.svg",
+      "sourceMode": "self_check",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.03",
+      "title": "Клавиша, звук и нота",
+      "proposedCopy": "Клавиша — то, что нажимаешь. Звук — то, что слышишь. У музыкальных звуков есть имена, например До. Нотой называют музыкальный звук с его именем или знак для его записи. Писать ноты научимся позже.",
+      "primaryAction": "Нажать и отпустить три раза",
+      "audioRefs": [
+        "single_note"
+      ],
+      "criterion": "Два вопроса: клавиша; звук. Физическая проба необязательна.",
+      "feedback": "Клавишу можно потрогать, звук — услышать.",
+      "visual": "V03.svg",
+      "sourceMode": "concept_and_optional_midi",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.04",
+      "title": "Подключение синтезатора",
+      "proposedCopy": "MIDI — способ передать приложению сведения о том, какую клавишу ты нажал и когда отпустил. Это не запись звука с микрофона. Соедини инструмент с телефоном подходящим кабелем и разреши подключение. Без инструмента можно продолжить объяснения.",
+      "primaryAction": "Проверить подключение",
+      "audioRefs": [],
+      "criterion": "Получены нажатие и отпускание от выбранного устройства; не музыкальный зачёт.",
+      "feedback": "Проверь питание, кабель передачи данных, совместимость телефона и разрешение. Можно продолжить без инструмента.",
+      "visual": "V04.svg",
+      "sourceMode": "device_diagnostic",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.05",
+      "title": "Высокие и низкие звуки",
+      "proposedCopy": "Низкие звуки находятся слева, высокие справа. Высота — не громкость: тихий звук может быть высоким, а громкий — низким. Сравни два звука, затем сыграй сначала левую клавишу, потом правее. После этого наоборот.",
+      "primaryAction": "Сравнить звуки",
+      "audioRefs": [
+        "pitch_demo",
+        "pitch_loudness",
+        "ear_1",
+        "ear_2",
+        "ear_3"
+      ],
+      "criterion": "Два направления; три слуховых сравнения без изображения ответа.",
+      "feedback": "Слушай, какой звук выше, а не какой громче.",
+      "visual": "V05.svg",
+      "sourceMode": "compare_pitch",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.06",
+      "title": "Островки чёрных клавиш",
+      "proposedCopy": "Чёрные клавиши образуют группы по две и по три. Они помогают ориентироваться на клавиатуре. Найди группу из двух, сыграй её клавиши по очереди, затем другую такую группу и группу из трёх.",
+      "primaryAction": "Найти группу",
+      "audioRefs": [],
+      "criterion": "Пять экранных задач; две различные группы по две и одна группа по три на инструменте.",
+      "feedback": "Посмотри, где между соседними белыми клавишами нет чёрной.",
+      "visual": "V06.svg",
+      "sourceMode": "keyboard_groups",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.07",
+      "title": "Первое имя: До",
+      "proposedCopy": "Найди две чёрные рядом. Белая сразу слева от них называется До. Найди такую же клавишу в другом месте: имя то же, а высота другая. На краю клавиатуры соседних клавиш может не хватать.",
+      "primaryAction": "Найти До",
+      "audioRefs": [
+        "three_c"
+      ],
+      "criterion": "Одна До, затем три разные слева направо (две, если только две доступны); два экранных поиска и один без подсветки на инструменте.",
+      "feedback": "Нужна белая слева от пары чёрных, не между ними.",
+      "visual": "V07.svg",
+      "sourceMode": "find_note",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.08",
+      "title": "Где найти Ре и Ми",
+      "proposedCopy": "Белая между двумя чёрными — Ре, белая сразу справа от пары — Ми. Теперь ты знаешь До, Ре и Ми. Сыграй их сначала слева направо, затем обратно.",
+      "primaryAction": "Сыграть три звука",
+      "audioRefs": [
+        "cde_up",
+        "cde_down"
+      ],
+      "criterion": "Найти Ре и Ми; две последовательности; после двух успешных попыток убрать подсветку.",
+      "feedback": "Вспомни пару чёрных: Ре между ними, Ми справа.",
+      "visual": "V08.svg",
+      "sourceMode": "find_notes",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.09",
+      "title": "Три пальца",
+      "proposedCopy": "Пальцы на каждой руке считают от большого: первый, второй, третий, четвёртый и пятый. Положи большой палец правой руки на До, указательный на Ре, средний на Ми. Играй спокойно. Цифры на рисунке — номера пальцев, а не названия нот.",
+      "primaryAction": "Сыграть правой рукой",
+      "audioRefs": [
+        "first_light"
+      ],
+      "criterion": "Пять высот без таймера; пальцы и комфорт проверяешь сам.",
+      "feedback": "Если неудобно, измени положение кисти. Не продолжай через боль.",
+      "visual": "V09.svg",
+      "sourceMode": "motor_practice",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.10",
+      "title": "Первая маленькая мелодия",
+      "proposedCopy": "Послушай знакомую мелодию. Сначала сыграй по подсвеченным клавишам, потом только по именам, затем послушай и повтори без карточек. В конце До звучит дольше: подержи её, пока не закончится полоска. Не спеши.",
+      "primaryAction": "Начать с подсказкой",
+      "audioRefs": [
+        "first_light"
+      ],
+      "criterion": "Три режима, точный порядок пяти звуков; длительность только для обратной связи.",
+      "feedback": "Разбери трудное место с именами, затем попробуй ещё раз.",
+      "visual": "V10.svg",
+      "sourceMode": "guided_to_unguided",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.11",
+      "title": "Самостоятельная проверка",
+      "proposedCopy": "Ответь на пять вопросов, затем найди две разные До и сыграй новый короткий рисунок из знакомых звуков без подсветки. Не торопись. Если ошибёшься, вернись к объяснению и попробуй новый вариант.",
+      "primaryAction": "Начать проверку",
+      "audioRefs": [],
+      "criterion": "4/5 и исправление ошибки; две разные До и четыре правильных звука в выбранной области клавиатуры.",
+      "feedback": "Разбор после попытки; если новые варианты закончились, доступна практика без независимого зачёта.",
+      "visual": "V11.svg",
+      "sourceMode": "independent_control",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    },
+    {
+      "id": "001.12",
+      "title": "Что получилось",
+      "proposedCopy": "Сегодня ты познакомился с клавишами и музыкальными звуками. Посмотри отдельно, что получилось в объяснениях и что проверено на синтезаторе. Завтра попробуй найти До в разных местах и сыграть две короткие мелодии.",
+      "primaryAction": "Посмотреть результаты",
+      "audioRefs": [],
+      "criterion": "Отдельные результаты теории и физической игры; повторение не выдаётся за новый зачёт.",
+      "feedback": "Если MIDI не был подключён, вернись к практике после подключения.",
+      "visual": "V12.svg",
+      "sourceMode": "summary_and_repeat",
+      "teacherNote": "See original full text and draft; never expose developer metadata."
+    }
+  ],
+  "audio": [
+    {
+      "id": "first_light",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 60,
+          "atMs": 0,
+          "durationMs": 1000,
+          "velocity": 64
+        },
+        {
+          "midi": 62,
+          "atMs": 1000,
+          "durationMs": 1000,
+          "velocity": 64
+        },
+        {
+          "midi": 64,
+          "atMs": 2000,
+          "durationMs": 1000,
+          "velocity": 64
+        },
+        {
+          "midi": 62,
+          "atMs": 3000,
+          "durationMs": 1000,
+          "velocity": 64
+        },
+        {
+          "midi": 60,
+          "atMs": 4000,
+          "durationMs": 4000,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "single_note",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 60,
+          "atMs": 0,
+          "durationMs": 1000,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "pitch_demo",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 48,
+          "atMs": 0,
+          "durationMs": 700,
+          "velocity": 64
+        },
+        {
+          "midi": 72,
+          "atMs": 950,
+          "durationMs": 700,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "pitch_loudness",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 72,
+          "atMs": 0,
+          "durationMs": 700,
+          "velocity": 42
+        },
+        {
+          "midi": 48,
+          "atMs": 950,
+          "durationMs": 700,
+          "velocity": 78
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "ear_1",
+      "role": "guided_ear",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 48,
+          "atMs": 0,
+          "durationMs": 700,
+          "velocity": 64
+        },
+        {
+          "midi": 72,
+          "atMs": 950,
+          "durationMs": 700,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "ear_2",
+      "role": "guided_ear",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 72,
+          "atMs": 0,
+          "durationMs": 700,
+          "velocity": 42
+        },
+        {
+          "midi": 48,
+          "atMs": 950,
+          "durationMs": 700,
+          "velocity": 78
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "ear_3",
+      "role": "guided_ear",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 55,
+          "atMs": 0,
+          "durationMs": 700,
+          "velocity": 64
+        },
+        {
+          "midi": 67,
+          "atMs": 950,
+          "durationMs": 700,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "three_c",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 48,
+          "atMs": 0,
+          "durationMs": 600,
+          "velocity": 64
+        },
+        {
+          "midi": 60,
+          "atMs": 850,
+          "durationMs": 600,
+          "velocity": 64
+        },
+        {
+          "midi": 72,
+          "atMs": 1700,
+          "durationMs": 600,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "cde_up",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 60,
+          "atMs": 0,
+          "durationMs": 600,
+          "velocity": 64
+        },
+        {
+          "midi": 62,
+          "atMs": 850,
+          "durationMs": 600,
+          "velocity": 64
+        },
+        {
+          "midi": 64,
+          "atMs": 1700,
+          "durationMs": 600,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    },
+    {
+      "id": "cde_down",
+      "role": "demo",
+      "source": "original learning example, methodology 17.0 / draft",
+      "events": [
+        {
+          "midi": 64,
+          "atMs": 0,
+          "durationMs": 600,
+          "velocity": 64
+        },
+        {
+          "midi": 62,
+          "atMs": 850,
+          "durationMs": 600,
+          "velocity": 64
+        },
+        {
+          "midi": 60,
+          "atMs": 1700,
+          "durationMs": 600,
+          "velocity": 64
+        }
+      ],
+      "output": "internal_audio_only",
+      "assessmentInput": false
+    }
+  ],
+  "quiz": {
+    "source": "LESSON_001_DRAFT.json",
+    "practice": [
+      {
+        "id": "001.03-a",
+        "prompt": "Что мы нажимаем?",
+        "choices": [
+          "Клавишу",
+          "Звук"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "001.03-b",
+        "prompt": "Что мы слышим?",
+        "choices": [
+          "Клавишу",
+          "Звук"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "001.08-a",
+        "prompt": "Какая белая клавиша между двумя чёрными?",
+        "choices": [
+          "До",
+          "Ре",
+          "Ми"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "001.08-b",
+        "prompt": "Какая белая сразу справа от пары?",
+        "choices": [
+          "До",
+          "Ре",
+          "Ми"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "001.08-c",
+        "prompt": "Какая белая слева от пары?",
+        "choices": [
+          "До",
+          "Ре",
+          "Ми"
+        ],
+        "correctIndex": 0
+      }
+    ],
+    "control": [
+      {
+        "id": "q1",
+        "prompt": "Что происходит с высотой звука, когда мы идём по клавиатуре вправо?",
+        "choices": [
+          "Звук становится выше",
+          "Звук обязательно становится громче",
+          "Звук становится ниже"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "q2",
+        "prompt": "Где находится До около двух чёрных клавиш?",
+        "choices": [
+          "Сразу слева",
+          "Между ними",
+          "Сразу справа"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "q3",
+        "prompt": "Где находится Ре около двух чёрных клавиш?",
+        "choices": [
+          "Между ними",
+          "Сразу слева",
+          "Сразу справа"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "q4",
+        "prompt": "Какой палец правой руки называют первым?",
+        "choices": [
+          "Большой",
+          "Указательный",
+          "Мизинец"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "q5",
+        "prompt": "У двух клавиш До в разных местах клавиатуры одинаковое имя?",
+        "choices": [
+          "Да, но высота разная",
+          "Нет, имена разные",
+          "Да, и высота всегда одинаковая"
+        ],
+        "correct": 0
+      }
+    ],
+    "ear": [
+      {
+        "audioRef": "ear_1",
+        "correctIndex": 1,
+        "prompt": "Какой из двух звуков выше?",
+        "choices": [
+          "Первый",
+          "Второй"
+        ],
+        "answerVisible": false
+      },
+      {
+        "audioRef": "ear_2",
+        "correctIndex": 0,
+        "prompt": "Какой из двух звуков выше?",
+        "choices": [
+          "Первый",
+          "Второй"
+        ],
+        "answerVisible": false
+      },
+      {
+        "audioRef": "ear_3",
+        "correctIndex": 1,
+        "prompt": "Какой из двух звуков выше?",
+        "choices": [
+          "Первый",
+          "Второй"
+        ],
+        "answerVisible": false
+      }
+    ]
+  },
+  "controlCandidates": [
+    {
+      "id": "001.11-A",
+      "origin": "methodology_17.0",
+      "names": [
+        "До",
+        "Ми",
+        "Ре",
+        "До"
+      ],
+      "notes": [
+        60,
+        64,
+        62,
+        60
+      ],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-B",
+      "origin": "new_original_candidate",
+      "names": [
+        "Ре",
+        "До",
+        "Ми",
+        "Ре"
+      ],
+      "notes": [
+        62,
+        60,
+        64,
+        62
+      ],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-C",
+      "origin": "new_original_candidate",
+      "names": [
+        "Ми",
+        "До",
+        "Ре",
+        "Ми"
+      ],
+      "notes": [
+        64,
+        60,
+        62,
+        64
+      ],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-D",
+      "origin": "new_original_candidate",
+      "names": [
+        "До",
+        "Ре",
+        "До",
+        "Ми"
+      ],
+      "notes": [
+        60,
+        62,
+        60,
+        64
+      ],
+      "approved": false,
+      "role": "candidate_only"
+    },
+    {
+      "id": "001.11-E",
+      "origin": "new_original_candidate",
+      "names": [
+        "Ре",
+        "Ми",
+        "До",
+        "Ре"
+      ],
+      "notes": [
+        62,
+        64,
+        60,
+        62
+      ],
+      "approved": false,
+      "role": "candidate_only"
+    }
+  ],
+  "keyboardQuestions": [
+    {
+      "groupSize": 2,
+      "range": [
+        48,
+        77
+      ],
+      "choices": [
+        [
+          49,
+          51
+        ],
+        [
+          54,
+          56,
+          58
+        ]
+      ],
+      "correctIndex": 0
+    },
+    {
+      "groupSize": 3,
+      "range": [
+        48,
+        77
+      ],
+      "choices": [
+        [
+          61,
+          63
+        ],
+        [
+          66,
+          68,
+          70
+        ]
+      ],
+      "correctIndex": 1
+    },
+    {
+      "groupSize": 2,
+      "range": [
+        55,
+        84
+      ],
+      "choices": [
+        [
+          66,
+          68,
+          70
+        ],
+        [
+          73,
+          75
+        ]
+      ],
+      "correctIndex": 1
+    },
+    {
+      "groupSize": 3,
+      "range": [
+        60,
+        89
+      ],
+      "choices": [
+        [
+          61,
+          63
+        ],
+        [
+          78,
+          80,
+          82
+        ]
+      ],
+      "correctIndex": 1
+    },
+    {
+      "groupSize": 2,
+      "range": [
+        48,
+        77
+      ],
+      "choices": [
+        [
+          61,
+          63
+        ],
+        [
+          66,
+          68,
+          70
+        ]
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

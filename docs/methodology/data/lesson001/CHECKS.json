@@ -1,0 +1,25 @@
+{
+  "environment": "JS tool isolate; static content checks only",
+  "passed": 19,
+  "checks": [
+    "12 unique screen IDs",
+    "matches draft screen order",
+    "all visual refs exist",
+    "audio refs resolve",
+    "no early Latin note labels",
+    "no control diagram answer",
+    "summary has no fixed pass",
+    "first light exact pitches",
+    "first light exact timeline",
+    "audio internal only",
+    "audio values valid",
+    "ear answers derive from pitches",
+    "all quiz answer indices valid",
+    "five control questions",
+    "control candidates never approved",
+    "candidate names correspond",
+    "no exact candidate repeats",
+    "keyboard quiz full groups",
+    "keyboard quiz correct group sizes"
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "0.7.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "author_semantic_review_not_runtime",
+  "reviewed": 15,
+  "remainingUnreviewed": 190,
+  "counts": {
+    "context_supported": 11,
+    "timeline_or_editorial": 1,
+    "editorial_meter": 2,
+    "editorial_meter_needs_visible_signature": 1
+  },
+  "items": [
+    {
+      "id": "011A.05-N001",
+      "screen": "011A.05",
+      "sourceLine": 616,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "011A.04 задаёт 4/4; контроль 011A.05 продолжает тот же тип записи, две группы по четыре четверти.",
+      "sourceText": "**Контроль:** 10 случайных нот C4–G4, в том числе не менее двух F4 и двух G4, 8/10. Новый пример G4 q E4 q F4 q G4 q | E4 h D4 q C4 q, все высоты, не менее 80% атак, половинная отдельно. Повторить только ошибочные позиции, затем новый порядок. **Открывается:** 011B.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "011B.04-N001",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "011B.04: два самостоятельных такта по четыре четверти; контекст 011A.04, смена руки вне записи.",
+      "sourceText": "**Картинка V04.** Два самостоятельных такта с явной пометкой «перенеси руку» между упражнениями; после освоения соединённая строка. **MIDI:** C4 q D4 q E4 q G4 q; отдельно G4 q A4 q B4 q C5 q. Затем G4 q A4 q B4 q C5 q | C5 h B4 q G4 q, без смены позиции внутри. Темп 40–60.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "011B.04-N002",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Второй отдельный такт 011B.04, четыре четверти; остановка между упражнениями не пауза внутри такта.",
+      "sourceText": "**Картинка V04.** Два самостоятельных такта с явной пометкой «перенеси руку» между упражнениями; после освоения соединённая строка. **MIDI:** C4 q D4 q E4 q G4 q; отдельно G4 q A4 q B4 q C5 q. Затем G4 q A4 q B4 q C5 q | C5 h B4 q G4 q, без смены позиции внутри. Темп 40–60.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "011B.04-N003",
+      "screen": "011B.04",
+      "sourceLine": 640,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Соединённая строка 011B.04, два полных такта по четыре четверти; перенос руки отдельно.",
+      "sourceText": "**Картинка V04.** Два самостоятельных такта с явной пометкой «перенеси руку» между упражнениями; после освоения соединённая строка. **MIDI:** C4 q D4 q E4 q G4 q; отдельно G4 q A4 q B4 q C5 q. Затем G4 q A4 q B4 q C5 q | C5 h B4 q G4 q, без смены позиции внутри. Темп 40–60.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "011B.05-N001",
+      "screen": "011B.05",
+      "sourceLine": 643,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Продолжение двух фрагментов 011B.04, контроль содержит два такта по четыре четверти.",
+      "sourceText": "**Контроль:** 12 нот, все восемь высот присутствуют; минимум 10/12. Независимый пример A4 q B4 q C5 h | B4 q A4 q G4 h, темп 40–60. Точный диапазон, высоты, атаки и половинные. **Домашнее:** чередовать чтение нижних и верхних нот по 1–2 минуты. **Открывается:** 012.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "012.03-N001",
+      "screen": "012.03",
+      "sourceLine": 662,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Урок 012 явно посвящён размеру 4/4; 012.03 содержит два такта и вступление на пятый удар.",
+      "sourceText": "**Картинка V03.** Две группы времени с общей движущейся линией, без промежутка после черты. **MIDI:** C4 q D4 q E4 q F4 q | G4 h E4 q C4 q. Темп 40–60; правильная атака первого звука второго такта на пятом ударе от начала (после отсчёта), не после дополнительной паузы.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "013.01-N001",
+      "screen": "013.01",
+      "sourceLine": 679,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "timeline_or_editorial",
+      "semanticReason": "013.01 показывает четыре клетки времени и паузу, не требует определить размер; оставить временную сетку или явно назначить 4/4 в рендере.",
+      "sourceText": "**Картинка V01.** Четыре клетки: звук, пустая, звук, звук; пустая клетка подписана «тишина»; метроном проходит все четыре. **Аудио:** C4 q Rq C4 q C4 q. **Действие:** отметить, в какой доле молчали (2); повторить MIDI с подсветкой. Ошибка: «Не нажимай во второй доле, но продолжай считать».",
+      "meterDecision": null
+    },
+    {
+      "id": "013.02-N001",
+      "screen": "013.02",
+      "sourceLine": 684,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "013.02 — упражнения четвертных пауз, каждый фрагмент четыре доли, размер не назван; 4/4 допустимый редакционный выбор, не факт источника.",
+      "sourceText": "**Картинка V02.** Настоящие знаки четвертной ноты и паузы, одна клетка у каждого. **MIDI:** C4 q Rq D4 q E4 q; Rq E4 q D4 q C4 q. При начальной паузе атака на второй доле, при внутренней проверка отпускания. Сначала 40–50, затем выбранный темп.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "013.02-N002",
+      "screen": "013.02",
+      "sourceLine": 684,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Второй пример 013.02 с начальной паузой, четыре доли; тот же редакционный выбор.",
+      "sourceText": "**Картинка V02.** Настоящие знаки четвертной ноты и паузы, одна клетка у каждого. **MIDI:** C4 q Rq D4 q E4 q; Rq E4 q D4 q C4 q. При начальной паузе атака на второй доле, при внутренней проверка отпускания. Сначала 40–50, затем выбранный темп.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "018B.04-N001",
+      "screen": "018B.04",
+      "sourceLine": 849,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "018B.03 прямо задаёт 4/4, тот же рисунок dq+e+q+q в контрольной строке.",
+      "sourceText": "**Контроль:** сколько четвертных долей в dq? 1½; сколько восьмых? 3; чем точка отличается от прибавления фиксированной секунды? Зависит от исходной длительности и темпа. Новая строка G4 dq E4 e D4 q C4 q; все высоты, вход E4 на 2-и, удержание первой. Слух: сравнить q+q и dq+e, 3/4 правильных случайных примера. **Открывается:** 019A.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "019A.04-N001",
+      "screen": "019A.04",
+      "sourceLine": 871,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "019A.02 прямо использует два такта 4/4 с межтактовой лигой; контроль проверяет тот же навык, суммы обеих групп 4 четверти.",
+      "sourceText": "**Контроль:** 4 карточки с лигой/без, правильно определить количество атак (4/4); новый пример E4 q D4 q C4 q C4 q~ | C4 h D4 q E4 q. Первая C4 на третьей доле отдельно, следующая C4 на четвёртой длится три доли через границу; MIDI ожидает две разные атаки C4, не три. **Открывается:** 019B.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "020.01-N001",
+      "screen": "020.01",
+      "sourceLine": 914,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Developer choice for demonstration asking learner to identify meter; display meter in score, not answer before question.",
+      "reviewStatus": "editorial_meter_needs_visible_signature",
+      "semanticReason": "020.01 просит назвать размер: длительности сами по себе не доказывают 4/4. Назначить редакционно 4/4 и отобразить знак размера на учебной записи до вопроса.",
+      "sourceText": "**Картинка V01.** Четыре значка-чеклиста (ключ, размер, первая нота, особые знаки), без ответов. **Действие:** на демонстрационной записи G4 q F4 e E4 e D4 q C4 q назвать размер, первую ноту, две восьмые. Разрешить репетицию, не засчитывать её как контроль.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "022.04-N001",
+      "screen": "022.04",
+      "sourceLine": 988,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "022.02 фоны A/B явно 4/4, 022.04 использует оба; одинаковый темп, фон отделён от входящего MIDI.",
+      "sourceText": "**Картинка V04.** Дорожка нот над барабанами, длина ноты показана полосой. **MIDI:** `C4 q D4 q E4 h | E4 q D4 q C4 h` под фонами A/B при 60. Сначала без фона, затем под ним; внешний Rhythm необязателен. Встроенный трек использует тот же монотонный таймер, что и оценка MIDI, отдельное аудио не записывается как игра ученика.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "023.02-N001",
+      "screen": "023.02",
+      "sourceLine": 1007,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "023.01 явно 4/4, 023.02 описывает четыре доли в каждом такте верхней партии.",
+      "sourceText": "**Картинка V02.** Два горизонтальных ряда, общий старт и конец, подсветка после отсчёта. **MIDI:** верх `C4 w | E4 w`, фон `C3 w | C3 w`, 50 BPM. Сначала метроном, затем фон. Не требовать от ученика нижних нот. Если начал раньше — показать границу начала после отсчёта.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "023.02-N002",
+      "screen": "023.02",
+      "sourceLine": 1007,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "023.02 нижняя партия синхронна верхней, 4/4 из 023.01 и четырёхдольного счёта; фон, не игра ученика.",
+      "sourceText": "**Картинка V02.** Два горизонтальных ряда, общий старт и конец, подсветка после отсчёта. **MIDI:** верх `C4 w | E4 w`, фон `C3 w | C3 w`, 50 BPM. Сначала метроном, затем фон. Не требовать от ученика нижних нот. Если начал раньше — показать границу начала после отсчёта.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    }
+  ]
+}
