@@ -1,0 +1,4113 @@
+{
+  "version": "0.29.1",
+  "status": "world1_presentation_permissions_candidate",
+  "sources": {
+    "route": "5290e10d1a1383bb279501e00026e023b564e36c",
+    "curriculum": "c0b09373721e92616565ab3964edf52a94355b38",
+    "taskMaps": [
+      "ac88bc6abdc3353e07c8e875bff25db7ce149ca1",
+      "d423fc7e6564af143cf5babd45fe4453c9f95bc0"
+    ]
+  },
+  "summary": {
+    "lessons": 10,
+    "screens": 66,
+    "tasks": 129,
+    "checks": 412
+  },
+  "lessons": [
+    {
+      "id": "001",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Знакомство с инструментом: первый музыкальный звук",
+      "screens": [
+        {
+          "id": "001.01",
+          "title": "Послушай, что мы сможем сыграть",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.01-T01"
+          ]
+        },
+        {
+          "id": "001.02",
+          "title": "Как подготовиться",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.02-T01"
+          ]
+        },
+        {
+          "id": "001.03",
+          "title": "Что такое клавиша, звук и нота?",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.03-T01",
+            "001.03-T02"
+          ]
+        },
+        {
+          "id": "001.04",
+          "title": "Подключение к приложению",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.04-T01"
+          ]
+        },
+        {
+          "id": "001.05",
+          "title": "Высокие и низкие звуки",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.05-T01",
+            "001.05-T02"
+          ]
+        },
+        {
+          "id": "001.06",
+          "title": "Найди островки чёрных клавиш",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.06-T01",
+            "001.06-T02"
+          ]
+        },
+        {
+          "id": "001.07",
+          "title": "Первое имя: До",
+          "beforeExplanation": {
+            "ru": [],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.07-T01",
+            "001.07-T02",
+            "001.07-T03"
+          ]
+        },
+        {
+          "id": "001.08",
+          "title": "Где найти Ре и Ми",
+          "beforeExplanation": {
+            "ru": [
+              "До"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.08-T01",
+            "001.08-T02"
+          ]
+        },
+        {
+          "id": "001.09",
+          "title": "Три пальца",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": false,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.09-T01",
+            "001.09-T02",
+            "001.09-T03"
+          ]
+        },
+        {
+          "id": "001.10",
+          "title": "Первая маленькая мелодия",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.10-T01"
+          ]
+        },
+        {
+          "id": "001.11",
+          "title": "Самостоятельная проверка",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.11-T01",
+            "001.11-T02",
+            "001.11-T03"
+          ]
+        },
+        {
+          "id": "001.12",
+          "title": "Завершение",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "001.12-T01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Семь имён: от До до Си",
+      "screens": [
+        {
+          "id": "002.01",
+          "title": "Вспомним три знакомых звука",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "002.01-T01",
+            "002.01-T02"
+          ]
+        },
+        {
+          "id": "002.02",
+          "title": "Фа, Соль, Ля и Си",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "002.02-T01",
+            "002.02-T02"
+          ]
+        },
+        {
+          "id": "002.03",
+          "title": "Две особенные пары",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "002.03-T01",
+            "002.03-T02"
+          ]
+        },
+        {
+          "id": "002.04",
+          "title": "Музыкальный алфавит в обе стороны",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "002.04-T01",
+            "002.04-T02"
+          ]
+        },
+        {
+          "id": "002.05",
+          "title": "Слышим направление",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "002.05-T01",
+            "002.05-T02"
+          ]
+        },
+        {
+          "id": "002.06",
+          "title": "Проверка и закрепление",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "002.06-T01",
+            "002.06-T02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Буквы: До — это C",
+      "screens": [
+        {
+          "id": "003.01",
+          "title": "Два языка, один звук",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "003.01-T01",
+            "003.01-T02",
+            "003.01-T03"
+          ]
+        },
+        {
+          "id": "003.02",
+          "title": "Первые три буквы",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "003.02-T01",
+            "003.02-T02"
+          ]
+        },
+        {
+          "id": "003.03",
+          "title": "Вторая группа",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "003.03-T01",
+            "003.03-T02"
+          ]
+        },
+        {
+          "id": "003.04",
+          "title": "Не путай две системы",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "003.04-T01"
+          ]
+        },
+        {
+          "id": "003.05",
+          "title": "Музыкальная игра «Переводчик»",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "003.05-T01",
+            "003.05-T02"
+          ]
+        },
+        {
+          "id": "003.06",
+          "title": "Проверка и повторение",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "003.06-T01",
+            "003.06-T02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Октавы: почему До бывает низкой и высокой",
+      "screens": [
+        {
+          "id": "004.01",
+          "title": "Одно имя, разные голоса",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "004.01-T01",
+            "004.01-T02"
+          ]
+        },
+        {
+          "id": "004.02",
+          "title": "Что такое октава",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "004.02-T01",
+            "004.02-T02"
+          ]
+        },
+        {
+          "id": "004.03",
+          "title": "Русские названия октав",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "004.03-T01",
+            "004.03-T02"
+          ]
+        },
+        {
+          "id": "004.04",
+          "title": "Что значит цифра в C4",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": false,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "004.04-T01",
+            "004.04-T02"
+          ]
+        },
+        {
+          "id": "004.05",
+          "title": "Где меняется цифра",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "004.05-T01",
+            "004.05-T02"
+          ]
+        },
+        {
+          "id": "004.06",
+          "title": "Проверка карты инструмента",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "004.06-T01",
+            "004.06-T02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Пять пальцев и пять соседних клавиш",
+      "screens": [
+        {
+          "id": "005.01",
+          "title": "Как рука может отдохнуть и играть",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "005.01-T01",
+            "005.01-T02"
+          ]
+        },
+        {
+          "id": "005.02",
+          "title": "Номера пальцев",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "005.02-T01"
+          ]
+        },
+        {
+          "id": "005.03",
+          "title": "Пять клавиш под рукой",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "005.03-T01"
+          ]
+        },
+        {
+          "id": "005.04",
+          "title": "Не только подряд",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "005.04-T01"
+          ]
+        },
+        {
+          "id": "005.05",
+          "title": "Поменяем положение",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "005.05-T01",
+            "005.05-T02"
+          ]
+        },
+        {
+          "id": "005.06",
+          "title": "Музыкальное закрепление",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "005.06-T01",
+            "005.06-T02",
+            "005.06-T03",
+            "005.06-T04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Пульс, скорость и метроном",
+      "screens": [
+        {
+          "id": "006.01",
+          "title": "Услышь ровные шаги",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "006.01-T01",
+            "006.01-T02",
+            "006.01-T03"
+          ]
+        },
+        {
+          "id": "006.02",
+          "title": "Доля и темп",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "006.02-T01",
+            "006.02-T02"
+          ]
+        },
+        {
+          "id": "006.03",
+          "title": "Что такое BPM и метроном",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": false,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "006.03-T01",
+            "006.03-T02"
+          ]
+        },
+        {
+          "id": "006.04",
+          "title": "Пульс и ритм — разные вещи",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "006.04-T01",
+            "006.04-T02"
+          ]
+        },
+        {
+          "id": "006.05",
+          "title": "Меняем звуки, не меняя шаг",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "006.05-T01",
+            "006.05-T02"
+          ]
+        },
+        {
+          "id": "006.06",
+          "title": "Проверка",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "006.06-T01",
+            "006.06-T02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Нотный стан: как звук становится знаком",
+      "screens": [
+        {
+          "id": "007.01",
+          "title": "Зачем писать музыку",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "007.01-T01",
+            "007.01-T02"
+          ]
+        },
+        {
+          "id": "007.02",
+          "title": "Пять линий снизу вверх",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": false,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "007.02-T01"
+          ]
+        },
+        {
+          "id": "007.03",
+          "title": "Выше на странице — выше звук",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "007.03-T01",
+            "007.03-T02",
+            "007.03-T03"
+          ]
+        },
+        {
+          "id": "007.04",
+          "title": "Места за пределами пяти линий",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "007.04-T01",
+            "007.04-T02"
+          ]
+        },
+        {
+          "id": "007.05",
+          "title": "Проверка карты",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "007.05-T01",
+            "007.05-T02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Скрипичный ключ и первые три ноты",
+      "screens": [
+        {
+          "id": "008.01",
+          "title": "Ключ — это адрес",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": false,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "008.01-T01",
+            "008.01-T02"
+          ]
+        },
+        {
+          "id": "008.02",
+          "title": "Найдём Ми",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "008.02-T01",
+            "008.02-T02"
+          ]
+        },
+        {
+          "id": "008.03",
+          "title": "Ре под линией, До на короткой линии",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "008.03-T01"
+          ]
+        },
+        {
+          "id": "008.04",
+          "title": "Читаем слева направо",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "008.04-T01",
+            "008.04-T02"
+          ]
+        },
+        {
+          "id": "008.05",
+          "title": "Пишем музыку",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "008.05-T01",
+            "008.05-T02"
+          ]
+        },
+        {
+          "id": "008.06",
+          "title": "Контроль без подсказок",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "008.06-T01",
+            "008.06-T02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Сколько длится нота: четверть, половинная, целая",
+      "screens": [
+        {
+          "id": "009.01",
+          "title": "Высота и продолжительность",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.01-T01",
+            "009.01-T02"
+          ]
+        },
+        {
+          "id": "009.02",
+          "title": "Четвертная нота",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": false,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.02-T01",
+            "009.02-T02",
+            "009.02-T03"
+          ]
+        },
+        {
+          "id": "009.03",
+          "title": "Половинная нота",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": false,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.03-T01",
+            "009.03-T02"
+          ]
+        },
+        {
+          "id": "009.04",
+          "title": "Целая нота",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": false,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.04-T01",
+            "009.04-T02"
+          ]
+        },
+        {
+          "id": "009.05",
+          "title": "Ритмическая мозаика",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.05-T01",
+            "009.05-T02",
+            "009.05-T03"
+          ]
+        },
+        {
+          "id": "009.06",
+          "title": "Читаем высоту и время вместе",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.06-T01",
+            "009.06-T02"
+          ]
+        },
+        {
+          "id": "009.07",
+          "title": "Контроль",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "009.07-T01",
+            "009.07-T02",
+            "009.07-T03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Первый мини-концерт: читаем и играем",
+      "screens": [
+        {
+          "id": "010.01",
+          "title": "Четыре доли в одной группе",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": false,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "010.01-T01"
+          ]
+        },
+        {
+          "id": "010.02",
+          "title": "Послушай «Первые шаги»",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "010.02-T01",
+            "010.02-T02"
+          ]
+        },
+        {
+          "id": "010.03",
+          "title": "Первая половина пьесы",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "010.03-T01"
+          ]
+        },
+        {
+          "id": "010.04",
+          "title": "Вторая половина",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "010.04-T01"
+          ]
+        },
+        {
+          "id": "010.05",
+          "title": "Играем всё вместе",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "010.05-T01"
+          ]
+        },
+        {
+          "id": "010.06",
+          "title": "Проверка нового материала",
+          "beforeExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "afterExplanation": {
+            "ru": [
+              "До",
+              "Ре",
+              "Ми",
+              "Фа",
+              "Соль",
+              "Ля",
+              "Си"
+            ],
+            "latin": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "A",
+              "B"
+            ],
+            "octave": true,
+            "fingerNumbers": true,
+            "bpm": true,
+            "staff": true,
+            "trebleClef": true,
+            "quarter": true,
+            "half": true,
+            "whole": true,
+            "meter44": true,
+            "rawMidiNumbers": false
+          },
+          "taskIds": [
+            "010.06-T01",
+            "010.06-T02",
+            "010.06-T03"
+          ]
+        }
+      ]
+    }
+  ],
+  "otherCorrectedTitles": [
+    {
+      "lesson": "011B",
+      "title": "Ля, Си и До следующей октавы"
+    },
+    {
+      "screen": "067.3",
+      "title": "Приложение получает сигнал педали"
+    }
+  ],
+  "rules": [
+    "Permissions are maximum allowed notation after actual explanation, never mandatory labels. Before explanation use beforeExplanation; future topic titles do not prove mastery.",
+    "Independent tests may require hiding all permitted labels, target audio and hints; permissions never override assessment restrictions.",
+    "Do not send payload answers, score refs or raw MIDI numbers to student-facing view. Task IDs are internal routing keys, not display text.",
+    "Staff can be a neutral unlabelled preview before 007.02; conditional pitch map before durations, no conventional rhythm inference.",
+    "Catalog is not a full glossary or rendered UI, and prior lesson completion is not inferred from navigation."
+  ],
+  "assessmentEnabled": false
+}
