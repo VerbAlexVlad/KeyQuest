@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "0.11.0",
+  "status": "author_task_map_draft_not_runtime",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "scope": "Manual decomposition of lesson 001 only; grouped skills retained from existing draft. Reconcile finer skills before enabling scoring.",
+  "tasks": [
+    {
+      "screen": "001.01",
+      "id": "001.01-T01",
+      "mode": "demo",
+      "criterion": "Прослушивание первой мелодии; без зачёта.",
+      "skillRefs": [],
+      "assessmentEnabled": false,
+      "scoreRef": "001.01-N001",
+      "audioRef": "first_light"
+    },
+    {
+      "screen": "001.02",
+      "id": "001.02-T01",
+      "mode": "self_check",
+      "criterion": "Удобная посадка, нет боли; только самопроверка.",
+      "skillRefs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.03",
+      "id": "001.03-T01",
+      "mode": "guided_quiz",
+      "criterion": "Различить клавишу и звук; два ответа.",
+      "skillRefs": [
+        "keyboard_concept"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.03",
+      "id": "001.03-T02",
+      "mode": "optional_physical_practice",
+      "criterion": "Три нажатия и отпускания любой клавиши; добровольно.",
+      "skillRefs": [],
+      "assessmentEnabled": false,
+      "noMastery": true
+    },
+    {
+      "screen": "001.04",
+      "id": "001.04-T01",
+      "mode": "device_diagnostic",
+      "criterion": "Одна пара нажатие/отпускание с выбранного устройства и канала; не музыкальный результат.",
+      "skillRefs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.05",
+      "id": "001.05-T01",
+      "mode": "guided_listening",
+      "criterion": "Три сравнения высоты, не громкости; клавиатура скрыта до ответа.",
+      "skillRefs": [
+        "keyboard_concept"
+      ],
+      "assessmentEnabled": false,
+      "audioRefs": [
+        "ear_1",
+        "ear_2",
+        "ear_3"
+      ]
+    },
+    {
+      "screen": "001.05",
+      "id": "001.05-T02",
+      "mode": "physical_practice",
+      "criterion": "Две разные высоты вверх, затем вниз; свободный темп.",
+      "skillRefs": [
+        "keyboard_concept"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.06",
+      "id": "001.06-T01",
+      "mode": "guided_quiz",
+      "criterion": "Пять вопросов на группы из двух и трёх чёрных клавиш.",
+      "skillRefs": [
+        "keyboard_concept"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.06",
+      "id": "001.06-T02",
+      "mode": "physical_practice",
+      "criterion": "Две различные полные группы из двух, одна из трёх; внутри группы одна октава.",
+      "skillRefs": [
+        "keyboard_concept"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.07",
+      "id": "001.07-T01",
+      "mode": "physical_practice",
+      "criterion": "Найти До, затем три разные До вверх; две при доступности только двух, одна — ограничение.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.07",
+      "id": "001.07-T02",
+      "mode": "guided_quiz",
+      "criterion": "Два новых фрагмента клавиатуры без подсветки ответа.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.07",
+      "id": "001.07-T03",
+      "mode": "physical_practice",
+      "criterion": "Одна До без подсветки; тренировочный поиск.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.08",
+      "id": "001.08-T01",
+      "mode": "physical_practice",
+      "criterion": "Ре и Ми отдельно, затем До–Ре–Ми и обратно в одной общей октаве.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false,
+      "audioRefs": [
+        "cde_up",
+        "cde_down"
+      ]
+    },
+    {
+      "screen": "001.08",
+      "id": "001.08-T02",
+      "mode": "guided_quiz",
+      "criterion": "Три вопроса на положение До, Ре, Ми.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.09",
+      "id": "001.09-T01",
+      "mode": "physical_practice",
+      "criterion": "Пять высот по порядку, без таймера; не оценивать пальцы.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.09",
+      "id": "001.09-T02",
+      "mode": "self_check",
+      "criterion": "Удобство кисти и собственная проверка пальцев; не MIDI.",
+      "skillRefs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "screen": "001.10",
+      "id": "001.10-T01",
+      "mode": "rehearsal",
+      "criterion": "Первый огонёк: подсветка, имена, повтор после слушания; точный порядок, длительность только обратная связь.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false,
+      "scoreRef": "001.01-N001",
+      "audioRef": "first_light"
+    },
+    {
+      "screen": "001.11",
+      "id": "001.11-T01",
+      "mode": "theory_control_candidate",
+      "criterion": "Пять вопросов, 4/5 и исправление ошибки; повтор полного теста — устранение пробела, не новый независимый результат.",
+      "skillRefs": [
+        "keyboard_concept"
+      ],
+      "assessmentEnabled": false,
+      "source": "LESSON_001_DRAFT.json"
+    },
+    {
+      "screen": "001.11",
+      "id": "001.11-T02",
+      "mode": "retention_control_candidate",
+      "criterion": "Две разные До, без подсветки; повтор возможен, одна До — ограничение диапазона.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false,
+      "family": "find-two-distinct-c"
+    },
+    {
+      "screen": "001.11",
+      "id": "001.11-T03",
+      "mode": "independent_control_candidate",
+      "criterion": "Четыре верные высоты, одна общая октава, без таймера; не предъявлять знакомый мотив.",
+      "skillRefs": [
+        "find_cde"
+      ],
+      "assessmentEnabled": false,
+      "candidateRefs": [
+        "001.11-A",
+        "001.11-B",
+        "001.11-C",
+        "001.11-D",
+        "001.11-E"
+      ],
+      "approval": "pending"
+    },
+    {
+      "screen": "001.12",
+      "id": "001.12-T01",
+      "mode": "summary",
+      "criterion": "Показать отдельно результат теории и реальной игры; без MIDI — практика не проверена.",
+      "skillRefs": [],
+      "assessmentEnabled": false
+    }
+  ],
+  "policy": "Lesson route and individual skills are distinct. All task criteria are provisional; no independent variant approved."
+}
