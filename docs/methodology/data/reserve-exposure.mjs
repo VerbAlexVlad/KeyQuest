@@ -4,6 +4,12 @@ const need=(ok,msg)=>{if(!ok)throw Error(msg)};
 const clone=x=>JSON.parse(JSON.stringify(x));
 const norm=(a,kind)=>a.map(n=>n-(kind==="echo"?a[0]:Math.floor(a[0]/12)*12)).join(",");
 const contains=(a,b,kind)=>a.length<=b.length&&b.some((_,i)=>i+a.length<=b.length&&norm(a,kind)===norm(b.slice(i,i+a.length),kind));
+function containsExposure(a,b){
+ if(a.id===b.id)return true;
+ if(!a.notes?.length||!b.notes?.length)return false;
+ const kind=a.slot==="echo"||b.slot==="echo"?"echo":"pitch";
+ return contains(a.notes,b.notes,kind);
+}
 function conflicts(a,b){
  if(a.id===b.id)return true;
  if(!a.notes?.length||!b.notes?.length)return false;
@@ -25,7 +31,7 @@ function eligible(c,state,v){
  if(v.mode!=="independent")return {eligible:true,fresh:false,reason:"retention_only"};
  if(state.coverage!=="verified_complete")return {eligible:false,fresh:false,reason:"unknown_legacy_history"};
  if(c.review.get(v.id)?.decision!=="candidate_no_match_in_checked_scope")return {eligible:false,fresh:false,reason:"prior_source_match_review"};
- if(state.exposed.some(id=>conflicts(v,material(c,id))))return {eligible:false,fresh:false,reason:"prior_exposure"};
+ if(state.exposed.some(id=>containsExposure(v,material(c,id))))return {eligible:false,fresh:false,reason:"prior_exposure"};
  return {eligible:true,fresh:true,reason:"candidate_fresh"};
 }
 export function newJournal(c,{profileId,coverage}){
