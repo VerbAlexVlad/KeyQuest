@@ -1,0 +1,987 @@
+{
+  "version": "0.17.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 3,
+    "screens": 14,
+    "tasks": 24,
+    "byLesson": {
+      "021": 8,
+      "022": 8,
+      "023": 8
+    },
+    "noteRefs": 14,
+    "skillRefs": 6
+  },
+  "tasks": [
+    {
+      "id": "021.01-T01",
+      "screen": "021.01",
+      "lesson": "021",
+      "sourceLines": [
+        946,
+        950
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Две версии одной мелодии: фортепиано и орган; одинаковые высоты, атаки и сопоставимая слышимая громкость.",
+      "feedback": "Переслушать обе версии.",
+      "payload": {
+        "scoreRefs": [
+          "021.01-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 60,
+        "voices": [
+          "piano",
+          "organ"
+        ],
+        "audioOnly": true,
+        "renderLabels": [
+          "Первое звучание",
+          "Второе звучание"
+        ],
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.01-T02",
+      "screen": "021.01",
+      "lesson": "021",
+      "sourceLines": [
+        946,
+        950
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-021-01"
+      ],
+      "criterion": "Изменился характер звучания, а не последовательность нот; термин ещё не требуется.",
+      "feedback": "Напой мелодию или послушай её повторно.",
+      "payload": {
+        "answer": "характер звучания",
+        "noEarlyTerm": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.02-T01",
+      "screen": "021.02",
+      "lesson": "021",
+      "sourceLines": [
+        951,
+        955
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-021-01"
+      ],
+      "criterion": "Три сравнения: высота, громкость и тембр, без визуального ответа.",
+      "feedback": "Сравнить только изменённое свойство.",
+      "payload": {
+        "pairs": [
+          {
+            "notes": [
+              60,
+              64
+            ],
+            "voice": [
+              "piano",
+              "piano"
+            ],
+            "gainDb": [
+              0,
+              0
+            ],
+            "answer": "pitch"
+          },
+          {
+            "notes": [
+              60,
+              60
+            ],
+            "voice": [
+              "piano",
+              "piano"
+            ],
+            "gainDb": [
+              -9,
+              0
+            ],
+            "answer": "loudness"
+          },
+          {
+            "notes": [
+              60,
+              60
+            ],
+            "voice": [
+              "piano",
+              "organ"
+            ],
+            "gainDb": [
+              0,
+              0
+            ],
+            "answer": "timbre"
+          }
+        ],
+        "durationMs": 1000,
+        "velocity": 64,
+        "perceivedLevelMatchPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.03-T01",
+      "screen": "021.03",
+      "lesson": "021",
+      "sourceLines": [
+        956,
+        960
+      ],
+      "mode": "app_interaction",
+      "skillRefs": [],
+      "criterion": "Выбрать один из трёх тембров приложения; аппаратный Tone необязателен.",
+      "feedback": "Если слышны два инструмента сразу, отключить мониторинг приложения или уменьшить громкость инструмента.",
+      "payload": {
+        "voices": [
+          "piano",
+          "organ",
+          "strings"
+        ],
+        "hardwareToneOptional": true,
+        "hardwareSelfReport": true,
+        "verifiedModelPanelRequired": true,
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.03-T02",
+      "screen": "021.03",
+      "lesson": "021",
+      "sourceLines": [
+        956,
+        960
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-021-02"
+      ],
+      "criterion": "Дважды сыграть C4 E4 G4 E4 C4 в свободном темпе, меняя тембр, а не высоту.",
+      "feedback": "Не менять транспозицию или разделение клавиатуры.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            64,
+            67,
+            64,
+            60
+          ]
+        ],
+        "repetitions": 2,
+        "tempo": null,
+        "physicalToneAssessment": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.04-T01",
+      "screen": "021.04",
+      "lesson": "021",
+      "sourceLines": [
+        961,
+        965
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-021-02"
+      ],
+      "criterion": "Одна пьеса дважды с разным настроением, первая с подсказкой, вторая без.",
+      "feedback": "Высоты и ритм отдельно; выбор тембра свободный.",
+      "payload": {
+        "scoreRefs": [
+          "021.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          55,
+          65
+        ],
+        "knownMaterial": true,
+        "phases": [
+          "guided",
+          "unhighlighted"
+        ],
+        "moodScored": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.04-T02",
+      "screen": "021.04",
+      "lesson": "021",
+      "sourceLines": [
+        961,
+        965
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-021-01"
+      ],
+      "criterion": "4/5 — результат серии; каждое из трёх свойств подтверждается самостоятельным ответом, ошибочное или непроверенное свойство — новой парой.",
+      "feedback": "Объяснить ошибочное свойство после ответа.",
+      "payload": {
+        "total": 5,
+        "minCorrect": 4,
+        "itemBankRef": "timbre-control",
+        "approvalPending": true,
+        "requiredCategories": [
+          "pitch",
+          "loudness",
+          "timbre"
+        ],
+        "categoryEvidenceRequired": true,
+        "freshCategoryFollowupRequired": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.04-T03",
+      "screen": "021.04",
+      "lesson": "021",
+      "sourceLines": [
+        961,
+        965
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-021-02"
+      ],
+      "criterion": "Новый пример: все четыре высоты и ритм, длинные ноты отдельно.",
+      "feedback": "Показать конкретное отклонение.",
+      "payload": {
+        "scoreRefs": [
+          "021.04-N002"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          55,
+          65
+        ],
+        "proposedMinTimed": 4,
+        "holdBeats": [
+          2,
+          4
+        ],
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.01-T01",
+      "screen": "022.01",
+      "lesson": "022",
+      "sourceLines": [
+        970,
+        974
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Метроном, бочка на 1/3 и малый на 2/4, затем восьмые хай-хэта.",
+      "feedback": "Пульс остаётся ровным.",
+      "payload": {
+        "drumRefs": [
+          "metronome4",
+          "drums4a",
+          "drums4b"
+        ],
+        "bpm": 60,
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.01-T02",
+      "screen": "022.01",
+      "lesson": "022",
+      "sourceLines": [
+        970,
+        974
+      ],
+      "mode": "self_check",
+      "skillRefs": [],
+      "criterion": "Хлопать на четверти при изменении числа ударов.",
+      "feedback": "Хлопки не оценивать через MIDI.",
+      "payload": {
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.01-T03",
+      "screen": "022.01",
+      "lesson": "022",
+      "sourceLines": [
+        970,
+        974
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-022-02"
+      ],
+      "criterion": "Четыре отдельные атаки C4 по четвертям, не на каждый удар.",
+      "feedback": "Слушай основные доли.",
+      "payload": {
+        "notes": [
+          60,
+          60,
+          60,
+          60
+        ],
+        "attackBeats": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "holdBeats": 1,
+        "background": "drums4b",
+        "bpm": 60
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.02-T01",
+      "screen": "022.02",
+      "lesson": "022",
+      "sourceLines": [
+        975,
+        979
+      ],
+      "mode": "guided_listening",
+      "skillRefs": [
+        "S-022-01"
+      ],
+      "criterion": "Фоны A/B 4/4 в одинаковом темпе, третий 3/4; ответ темпы равны, в третьем три доли.",
+      "feedback": "Сравни расстояние между основными ударами.",
+      "payload": {
+        "drumRefs": [
+          "drums4a",
+          "drums4b",
+          "drums3a"
+        ],
+        "bpm": 60,
+        "answers": [
+          true,
+          3
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.03-T01",
+      "screen": "022.03",
+      "lesson": "022",
+      "sourceLines": [
+        980,
+        984
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-022-02"
+      ],
+      "criterion": "Шесть C4 после четырёх сигналов; атаки и удержания отдельно, курсор постепенно скрыть.",
+      "feedback": "Упростить фон до четвертей, затем вернуть восьмые.",
+      "payload": {
+        "scoreRefs": [
+          "022.03-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 60,
+        "countInBeats": 4,
+        "background": "drums4b"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.04-T01",
+      "screen": "022.04",
+      "lesson": "022",
+      "sourceLines": [
+        985,
+        989
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-022-02"
+      ],
+      "criterion": "Одна мелодия без фона, затем под A и B при 60; удерживать длинные ноты при новых ударах.",
+      "feedback": "Не отпускай клавишу из-за удара барабана.",
+      "payload": {
+        "scoreRefs": [
+          "022.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 60,
+        "phases": [
+          "metronome",
+          "drums4a",
+          "drums4b"
+        ],
+        "backgroundDoesNotWait": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.05-T01",
+      "screen": "022.05",
+      "lesson": "022",
+      "sourceLines": [
+        990,
+        994
+      ],
+      "mode": "listening_control_candidate",
+      "skillRefs": [
+        "S-022-01"
+      ],
+      "criterion": "5/6 ответов и хотя бы один верный по каждой группе 2/3/4, две задачи на группу.",
+      "feedback": "Сравнить места акцентов, не раскрывать ответ до выбора.",
+      "payload": {
+        "itemBankRef": "meter-control",
+        "total": 6,
+        "minCorrect": 5,
+        "coverage": [
+          2,
+          3,
+          4
+        ],
+        "minCorrectPerGroup": 1,
+        "approvalPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.05-T02",
+      "screen": "022.05",
+      "lesson": "022",
+      "sourceLines": [
+        990,
+        994
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-022-02"
+      ],
+      "criterion": "После двух тактов фона сыграть новый 4/4; 5 высот, 4/5 атак, обязательная пауза, без систематического сбоя.",
+      "feedback": "Повторить место сбоя, затем новый вариант.",
+      "payload": {
+        "scoreRefs": [
+          "022.05-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          55,
+          65
+        ],
+        "countInBeats": 8,
+        "background": "drums4b",
+        "minTimed": 4,
+        "totalAttacks": 5,
+        "restRequired": true,
+        "systematicDriftRulePending": true,
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.01-T01",
+      "screen": "023.01",
+      "lesson": "023",
+      "sourceLines": [
+        999,
+        1003
+      ],
+      "mode": "demonstration",
+      "skillRefs": [],
+      "criterion": "Мелодия, бас, затем обе партии вместе; две кнопки прослушивания.",
+      "feedback": "Сравнить изменение высоты, не громкость.",
+      "payload": {
+        "scoreRefs": [
+          "023.01-N001",
+          "023.01-N002"
+        ],
+        "partGroupRef": "023.01-T01",
+        "studentRefs": [],
+        "playbackRefs": [
+          "023.01-N001",
+          "023.01-N002"
+        ],
+        "phases": [
+          "melody",
+          "bass",
+          "both"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "noMastery": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.01-T02",
+      "screen": "023.01",
+      "lesson": "023",
+      "sourceLines": [
+        999,
+        1003
+      ],
+      "mode": "guided_quiz",
+      "skillRefs": [
+        "S-023-01"
+      ],
+      "criterion": "Верхняя линия меняет высоту, нижняя остаётся на До; какую легче напеть — личный выбор.",
+      "feedback": "Прослушай каждую линию отдельно.",
+      "payload": {
+        "answer": "upper_changes_lower_stays"
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.02-T01",
+      "screen": "023.02",
+      "lesson": "023",
+      "sourceLines": [
+        1004,
+        1008
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-023-02"
+      ],
+      "criterion": "После четырёх сигналов сыграть две целые верхней партии при 50, сначала метроном, затем фон.",
+      "feedback": "Бас не играешь ты. Начинай после отсчёта.",
+      "payload": {
+        "scoreRefs": [
+          "023.02-N001",
+          "023.02-N002"
+        ],
+        "partGroupRef": "023.02-T01",
+        "studentRefs": [
+          "023.02-N001"
+        ],
+        "playbackRefs": [
+          "023.02-N002"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 50,
+        "countInBeats": 4,
+        "phases": [
+          "metronome",
+          "bass"
+        ],
+        "holdBeats": [
+          4
+        ]
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.03-T01",
+      "screen": "023.03",
+      "lesson": "023",
+      "sourceLines": [
+        1009,
+        1013
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-023-02"
+      ],
+      "criterion": "Вечерняя тропа: такты 1–2, 3–4, затем целиком при 55; сначала подсветка, затем ноты.",
+      "feedback": "Разобрать неудобный переход без таймера.",
+      "payload": {
+        "scoreRefs": [
+          "023.03-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpm": 55,
+        "barGroups": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "phases": [
+          "guided",
+          "unhighlighted"
+        ],
+        "knownMaterial": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.04-T01",
+      "screen": "023.04",
+      "lesson": "023",
+      "sourceLines": [
+        1014,
+        1018
+      ],
+      "mode": "physical_practice",
+      "skillRefs": [
+        "S-023-02"
+      ],
+      "criterion": "Та же мелодия под басом C3,C3,G3,C3, 55–65; без педали.",
+      "feedback": "Сделай фон тише, не дави сильнее на клавиши.",
+      "payload": {
+        "scoreRefs": [
+          "023.03-N001",
+          "023.04-N001"
+        ],
+        "partGroupRef": "023.04-T01",
+        "studentRefs": [
+          "023.03-N001"
+        ],
+        "playbackRefs": [
+          "023.04-N001"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          55,
+          65
+        ],
+        "backgroundGainUserControlled": true,
+        "pedalOff": true,
+        "knownMaterial": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.05-T01",
+      "screen": "023.05",
+      "lesson": "023",
+      "sourceLines": [
+        1019,
+        1023
+      ],
+      "mode": "physical_control_candidate",
+      "skillRefs": [
+        "S-023-02"
+      ],
+      "criterion": "Новые два такта под басом, все 6 высот, минимум 5/6 атак, длительности отдельно, без лишних нот.",
+      "feedback": "После попытки разобрать такт и предложить новый вариант.",
+      "payload": {
+        "scoreRefs": [
+          "023.05-N001",
+          "023.05-N002"
+        ],
+        "partGroupRef": "023.05-T01",
+        "studentRefs": [
+          "023.05-N001"
+        ],
+        "playbackRefs": [
+          "023.05-N002"
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "bpmRange": [
+          55,
+          65
+        ],
+        "minTimed": 5,
+        "totalAttacks": 6,
+        "holdBeats": [
+          2
+        ],
+        "alternatePending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.05-T02",
+      "screen": "023.05",
+      "lesson": "023",
+      "sourceLines": [
+        1019,
+        1023
+      ],
+      "mode": "theory_control_candidate",
+      "skillRefs": [
+        "S-023-01"
+      ],
+      "criterion": "Кто играет бас? Приложение. Что делать с громким фоном? Уменьшить его громкость.",
+      "feedback": "Разделить собственную партию и фон.",
+      "payload": {
+        "answers": [
+          "приложение",
+          "уменьшить громкость фона"
+        ],
+        "thresholdPending": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.05-T03",
+      "screen": "023.05",
+      "lesson": "023",
+      "sourceLines": [
+        1019,
+        1023
+      ],
+      "mode": "rehearsal",
+      "skillRefs": [
+        "S-023-02"
+      ],
+      "criterion": "Повторить Вечернюю тропу на другом тембре с тем же фоном.",
+      "feedback": "Не считать знакомую мелодию независимым контролем.",
+      "payload": {
+        "scoreRefs": [
+          "023.03-N001",
+          "023.04-N001"
+        ],
+        "partGroupRef": "023.04-T01",
+        "studentRefs": [
+          "023.03-N001"
+        ],
+        "playbackRefs": [
+          "023.04-N001"
+        ],
+        "knownMaterial": true,
+        "noIndependentCredit": true
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "roleAudit": [
+    {
+      "id": "021.01-N001",
+      "uses": [
+        {
+          "task": "021.01-T01",
+          "mode": "demonstration",
+          "source": "internal_audio"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.04-N001",
+      "uses": [
+        {
+          "task": "021.04-T01",
+          "mode": "physical_practice",
+          "source": "task_defined"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "021.04-N002",
+      "uses": [
+        {
+          "task": "021.04-T03",
+          "mode": "physical_control_candidate",
+          "source": "task_defined"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.03-N001",
+      "uses": [
+        {
+          "task": "022.03-T01",
+          "mode": "physical_practice",
+          "source": "task_defined"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.04-N001",
+      "uses": [
+        {
+          "task": "022.04-T01",
+          "mode": "physical_practice",
+          "source": "task_defined"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "022.05-N001",
+      "uses": [
+        {
+          "task": "022.05-T02",
+          "mode": "physical_control_candidate",
+          "source": "task_defined"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.01-N001",
+      "uses": [
+        {
+          "task": "023.01-T01",
+          "mode": "demonstration",
+          "source": "internal_audio"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.01-N002",
+      "uses": [
+        {
+          "task": "023.01-T01",
+          "mode": "demonstration",
+          "source": "internal_audio"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.02-N001",
+      "uses": [
+        {
+          "task": "023.02-T01",
+          "mode": "physical_practice",
+          "source": "external_midi"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.02-N002",
+      "uses": [
+        {
+          "task": "023.02-T01",
+          "mode": "physical_practice",
+          "source": "internal_audio"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.03-N001",
+      "uses": [
+        {
+          "task": "023.03-T01",
+          "mode": "physical_practice",
+          "source": "task_defined"
+        },
+        {
+          "task": "023.04-T01",
+          "mode": "physical_practice",
+          "source": "external_midi"
+        },
+        {
+          "task": "023.05-T03",
+          "mode": "rehearsal",
+          "source": "external_midi"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.04-N001",
+      "uses": [
+        {
+          "task": "023.04-T01",
+          "mode": "physical_practice",
+          "source": "internal_audio"
+        },
+        {
+          "task": "023.05-T03",
+          "mode": "rehearsal",
+          "source": "internal_audio"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.05-N001",
+      "uses": [
+        {
+          "task": "023.05-T01",
+          "mode": "physical_control_candidate",
+          "source": "external_midi"
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "023.05-N002",
+      "uses": [
+        {
+          "task": "023.05-T01",
+          "mode": "physical_control_candidate",
+          "source": "internal_audio"
+        }
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "No acoustic samples rendered; perceived loudness equalization and drum accents require listening test.",
+    "Actual WK-240 Tone panel not verified in this step; no model-specific button instructions.",
+    "Independent reserve melodies pending; proposed timing/hold thresholds and no systematic drift rule pending.",
+    "Trusted MIDI input and internal audio adapter, common clock and real device calibration not implemented.",
+    "023.05 theory threshold and all audio question banks require approval."
+  ],
+  "editorialOverlay": {
+    "version": "0.29.0",
+    "sourceMapBlob": "3cdc32c0334ad847444e226995302025d13a0917",
+    "metadataPatchBlob": null,
+    "criteriaPatchBlob": "4b6cd71684bad442e73d37b11bfb636b5db39be5",
+    "assessmentEnabled": false,
+    "status": "generated_candidate_not_runtime"
+  }
+}
