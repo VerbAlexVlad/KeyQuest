@@ -1,0 +1,7714 @@
+{
+  "version": "0.22.0",
+  "type": "executed static JS checks",
+  "passed": 1916,
+  "total": 1916,
+  "checks": [
+    {
+      "name": "all lessons",
+      "pass": true
+    },
+    {
+      "name": "all screens",
+      "pass": true
+    },
+    {
+      "name": "33 skills",
+      "pass": true
+    },
+    {
+      "name": "all bank records covered",
+      "pass": true
+    },
+    {
+      "name": "source starts",
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "disabled",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "071.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "071.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "071.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "071.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "071.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "071.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "072A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "072A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "072A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "072B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "072B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "072B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 6240",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 new attack 6720",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 6240",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 new attack 6720",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 supported meter",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 bar 0",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 bar 1",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 closed tie",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "074.4-N004 total ticks",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 rest untied 3360",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 rest untied 5280",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "075.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 rest untied 3360",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 rest untied 5280",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "075.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 rest untied 3360",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 rest untied 5280",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "075.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 5280",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 new attack 5760",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.5-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "076.5-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 1080",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 1080",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 1320",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 1320",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 2520",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 2520",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 2760",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 2760",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 600",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 600",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 840",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 840",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077A.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 840",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 840",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 segment 1080",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 new attack 1080",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 rest untied 0",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 rest untied 720",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 840",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 new attack 840",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 840",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 840",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 120",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 840",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 840",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 rest untied 960",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 1080",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 1080",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "077B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 rest untied 0",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 tie 480",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078A.1-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 rest untied 0",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 tie 480",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 rest untied 720",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 rest untied 0",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 tie 480",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 rest untied 0",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 tie 480",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 rest untied 2400",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 tie 2880",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 tie 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 rest untied 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 tie 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 rest untied 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 tie 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 rest untied 1920",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "078B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 triplet 480",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 640",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 640",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 800",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 800",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 triplet 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 1600",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 1600",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 segment 1760",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 new attack 1760",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079A.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 triplet 0",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 160",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 160",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 320",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 320",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 triplet 2400",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 2560",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 2560",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 2720",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 2720",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079A.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 triplet 0",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 160",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 160",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 320",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 320",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 triplet 2400",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 2560",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 2560",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 2720",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 2720",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079A.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.1-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.2-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 3600",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 3600",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 4080",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 4080",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "079B.5-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 240",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 2280",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 2280",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 rest untied 2880",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 tie 3360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 3600",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 3600",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 3840",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 3840",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 4800",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 4800",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 5280",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 rest untied 5280",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 5520",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 5520",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 bar 2",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 5760",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 tie 5760",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 6000",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 6000",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 6240",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 6240",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 6720",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 6720",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 segment 7200",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 new attack 7200",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 bar 3",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "080.3-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 rest untied 2400",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 tie 2880",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "080.3-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 supported meter",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 480",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 960",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 rest untied 1440",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 1680",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 1680",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 tie 1920",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "080.3-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 supported meter",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 triplet 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 160",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 160",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 320",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 320",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 480",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 960",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 bar 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 1920",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 1920",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 2400",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 2400",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 triplet 2400",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 2560",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 2560",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 2720",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 2720",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 bar 1",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 closed tie",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "080.4-N001 total ticks",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 supported meter",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 240",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 240",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 480",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 480",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 720",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 960",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 960",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 1200",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 1200",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 bar 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 2640",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 2640",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 bar 1",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 3120",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 3120",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 3360",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 3360",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 3600",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 3600",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 bar 2",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 bar 3",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 closed tie",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "080.4-N002 total ticks",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 supported meter",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 720",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 720",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 bar 0",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 1440",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 1440",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 2160",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 2160",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 bar 1",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 2880",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 2880",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 3600",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 3600",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 bar 2",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 segment 4320",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 new attack 4320",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 bar 3",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 closed tie",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 reconstructed attacks",
+      "pass": true
+    },
+    {
+      "name": "080.4-N003 total ticks",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N001 scale eight",
+      "pass": true
+    },
+    {
+      "name": "073A.5-N002 scale eight",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N001 scale eight",
+      "pass": true
+    },
+    {
+      "name": "073B.1-N002 scale eight",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N001 scale eight",
+      "pass": true
+    },
+    {
+      "name": "073B.2-N002 scale eight",
+      "pass": true
+    },
+    {
+      "name": "079B.4-T01 aligned meter",
+      "pass": true
+    },
+    {
+      "name": "079B.4-T01 coincident ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.4-T01 no concurrent same key",
+      "pass": true
+    },
+    {
+      "name": "079B.5-T01 aligned meter",
+      "pass": true
+    },
+    {
+      "name": "079B.5-T01 coincident ticks",
+      "pass": true
+    },
+    {
+      "name": "079B.5-T01 no concurrent same key",
+      "pass": true
+    },
+    {
+      "name": "074.2-T01 aligned meter",
+      "pass": true
+    },
+    {
+      "name": "074.2-T01 coincident ticks",
+      "pass": true
+    },
+    {
+      "name": "074.2-T01 no concurrent same key",
+      "pass": true
+    },
+    {
+      "name": "074.3-T01 aligned meter",
+      "pass": true
+    },
+    {
+      "name": "074.3-T01 coincident ticks",
+      "pass": true
+    },
+    {
+      "name": "074.3-T01 no concurrent same key",
+      "pass": true
+    },
+    {
+      "name": "074.4-T01 aligned meter",
+      "pass": true
+    },
+    {
+      "name": "074.4-T01 coincident ticks",
+      "pass": true
+    },
+    {
+      "name": "074.4-T01 no concurrent same key",
+      "pass": true
+    },
+    {
+      "name": "074.4-T02 aligned meter",
+      "pass": true
+    },
+    {
+      "name": "074.4-T02 coincident ticks",
+      "pass": true
+    },
+    {
+      "name": "074.4-T02 no concurrent same key",
+      "pass": true
+    },
+    {
+      "name": "080.4 optional bass length",
+      "pass": true
+    },
+    {
+      "name": "074 shared pitch across time",
+      "pass": true
+    },
+    {
+      "name": "079B tempo at 40",
+      "pass": true
+    },
+    {
+      "name": "6/8 dotted duration unchanged",
+      "pass": true
+    },
+    {
+      "name": "triplet exact ticks",
+      "pass": true
+    },
+    {
+      "name": "cross bar tie",
+      "pass": true
+    },
+    {
+      "name": "sixteenth rests",
+      "pass": true
+    },
+    {
+      "name": "079A control 13",
+      "pass": true
+    },
+    {
+      "name": "079B control 9",
+      "pass": true
+    },
+    {
+      "name": "071.2-T01 finger annotation 071.2-N001",
+      "pass": true
+    },
+    {
+      "name": "071.2-T01 finger annotation 071.2-N002",
+      "pass": true
+    },
+    {
+      "name": "071.4-T01 count 071.4-N001",
+      "pass": true
+    },
+    {
+      "name": "071.4-T01 count 071.4-N002",
+      "pass": true
+    },
+    {
+      "name": "072A.2-T02 finger annotation 072A.2-N001",
+      "pass": true
+    },
+    {
+      "name": "072A.4-T01 count 072A.4-N001",
+      "pass": true
+    },
+    {
+      "name": "072A.4-T01 finger annotation 072A.4-N001",
+      "pass": true
+    },
+    {
+      "name": "072B.3-T02 finger annotation 072B.3-N001",
+      "pass": true
+    },
+    {
+      "name": "072B.4-T01 count 072B.4-N001",
+      "pass": true
+    },
+    {
+      "name": "073A.4-T01 finger annotation 073A.4-N001",
+      "pass": true
+    },
+    {
+      "name": "073A.5-T01 count 073A.5-N001",
+      "pass": true
+    },
+    {
+      "name": "073A.5-T01 count 073A.5-N002",
+      "pass": true
+    },
+    {
+      "name": "073B.1-T01 finger annotation 073B.1-N001",
+      "pass": true
+    },
+    {
+      "name": "073B.1-T01 finger annotation 073B.1-N002",
+      "pass": true
+    },
+    {
+      "name": "073B.2-T02 finger annotation 073B.2-N001",
+      "pass": true
+    },
+    {
+      "name": "073B.2-T02 finger annotation 073B.2-N002",
+      "pass": true
+    },
+    {
+      "name": "074.2-T01 finger annotation 074.2-N001",
+      "pass": true
+    },
+    {
+      "name": "074.2-T01 finger annotation 074.2-N002",
+      "pass": true
+    },
+    {
+      "name": "074.3-T01 finger annotation 074.3-N001",
+      "pass": true
+    },
+    {
+      "name": "074.3-T01 finger annotation 074.3-N002",
+      "pass": true
+    },
+    {
+      "name": "075.2-T01 finger annotation 075.2-N001",
+      "pass": true
+    },
+    {
+      "name": "075.4-T01 count 075.4-N001",
+      "pass": true
+    },
+    {
+      "name": "075.4-T01 finger annotation 075.4-N001",
+      "pass": true
+    },
+    {
+      "name": "076.5-T01 count 076.5-N001",
+      "pass": true
+    },
+    {
+      "name": "076.5-T01 count 076.5-N002",
+      "pass": true
+    },
+    {
+      "name": "077A.4-T02 count 077A.4-N001",
+      "pass": true
+    },
+    {
+      "name": "077A.4-T02 count 077A.4-N002",
+      "pass": true
+    },
+    {
+      "name": "077B.4-T02 count 077B.4-N002",
+      "pass": true
+    },
+    {
+      "name": "078A.4-T01 count 078A.4-N001",
+      "pass": true
+    },
+    {
+      "name": "078B.4-T01 count 078B.4-N001",
+      "pass": true
+    },
+    {
+      "name": "078B.4-T01 count 078B.4-N002",
+      "pass": true
+    },
+    {
+      "name": "079A.4-T01 count 079A.4-N001",
+      "pass": true
+    },
+    {
+      "name": "079B.5-T01 count 079B.5-N001",
+      "pass": true
+    },
+    {
+      "name": "080.3-T02 count 080.3-N003",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "lessons": 15,
+    "screens": 65,
+    "tasks": 114,
+    "noteRefs": 76,
+    "skillCandidates": 33,
+    "scoreProfiles": 76,
+    "scaleProfiles": 6,
+    "partProfiles": 7,
+    "tieContinuations": 12,
+    "tripletGroups": 8,
+    "sixteenthGroups": 7,
+    "byLesson": {
+      "071": 6,
+      "072A": 9,
+      "072B": 10,
+      "073A": 9,
+      "073B": 7,
+      "074": 6,
+      "075": 5,
+      "076": 8,
+      "077A": 6,
+      "077B": 8,
+      "078A": 5,
+      "078B": 7,
+      "079A": 6,
+      "079B": 11,
+      "080": 11
+    }
+  },
+  "limitations": [
+    "Все профили кандидаты, автоматический зачёт выключен; связи с навыками только на уровне урока.",
+    "Для 074.4 C4 принадлежит разным партиям в разные моменты. World4/6 отклоняют глобально общую высоту; требуется временное сопоставление каждой атаки, а не определение физической руки. Для 6/8 также нужен новый планировщик.",
+    "6/8: PPQ=480, восьмая=240, четверть с точкой=720, такт=1440; BPM больших долей. 3/4 тот же размер такта в ticks, но пульс=480. 079B.1 размер восстановлен из текста, не из поля банка.",
+    "Триоль=160 ticks и шестнадцатая=120; отдельные паузы, критические атаки, удержание связки и продолжение пульса должны оцениваться независимо от общего процента. Окно ближайшего интервала ограничено .4 как кандидат; конкретные допуски требуют аппаратной проверки.",
+    "074.2: альтернативный регистр только при доступности полного диапазона обеих партий; для WK-240 необходима проверка фактических MIDI-границ, не заявлять автоматически.",
+    "Аппликатура и комфорт — подсказки/самопроверка. Не измерять напряжение или силу через MIDI. Не ускорять автоматически, не требовать растяжки и неподвижности пальцев.",
+    "073A.1: четыре клетки вокруг перехода выбраны как кандидат D–E–F–G и F–G–A–B. 073B.4/080.2 известный маршрут — контроль исполнения, не чтение с листа. Обратные гаммы производные, не независимые резервы.",
+    "077B.2 критические ticks должны проверяться по фактической сетке; 077B.4 диктант требует отвлекающих шаблонов, 078A.4 резерв и 080.3 независимые формы ещё не готовы.",
+    "080.3 резерв N002 не подтверждает межтактовую лигу; N003 отдельный контроль. Нельзя заменить полный итог одним из этих фрагментов.",
+    "Неуказанные темпы, точное правило отсутствия остановки на гаммовых переходах и некоторые критерии оставлены pending; слуховые записи, аппаратная калибровка и Android отсутствуют. APK и CURRICULUM.md не изменены."
+  ]
+}

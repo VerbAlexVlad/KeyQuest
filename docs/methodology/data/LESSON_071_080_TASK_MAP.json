@@ -1,0 +1,3800 @@
+{
+  "version": "0.22.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "manual_author_task_map_draft_not_runtime",
+  "summary": {
+    "lessons": 15,
+    "screens": 65,
+    "tasks": 114,
+    "noteRefs": 76,
+    "skillCandidates": 33,
+    "scoreProfiles": 76,
+    "scaleProfiles": 6,
+    "partProfiles": 7,
+    "tieContinuations": 12,
+    "tripletGroups": 8,
+    "sixteenthGroups": 7,
+    "byLesson": {
+      "071": 6,
+      "072A": 9,
+      "072B": 10,
+      "073A": 9,
+      "073B": 7,
+      "074": 6,
+      "075": 5,
+      "076": 8,
+      "077A": 6,
+      "077B": 8,
+      "078A": 5,
+      "078B": 7,
+      "079A": 6,
+      "079B": 11,
+      "080": 11
+    }
+  },
+  "tasks": [
+    {
+      "id": "071.1-T01",
+      "lesson": "071",
+      "screen": "071.1",
+      "sourceLines": [
+        2513,
+        2516
+      ],
+      "mode": "demo",
+      "criterion": "Нейтральное положение руки, не удерживать другие пальцы силой.",
+      "skillCandidates": [
+        "S-071-01",
+        "S-071-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "assetPending": true,
+        "comfortSelfCheck": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "071.1-T02",
+      "lesson": "071",
+      "screen": "071.1",
+      "sourceLines": [
+        2513,
+        2516
+      ],
+      "mode": "free_sequence",
+      "criterion": "Три отдельные атаки До каждой рукой.",
+      "skillCandidates": [
+        "S-071-01",
+        "S-071-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            60,
+            60
+          ],
+          [
+            48,
+            48,
+            48
+          ]
+        ],
+        "hands": [
+          "RH",
+          "LH"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "071.2-T01",
+      "lesson": "071",
+      "screen": "071.2",
+      "sourceLines": [
+        2517,
+        2520
+      ],
+      "mode": "timed_practice",
+      "criterion": "Пять пальцев, свободно затем 48 BPM, отдельно.",
+      "skillCandidates": [
+        "S-071-01",
+        "S-071-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpm": 48,
+        "freeFirst": true,
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          [
+            5,
+            4,
+            3,
+            2,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "scoreRefs": [
+          "071.2-N001",
+          "071.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "071.3-T01",
+      "lesson": "071",
+      "screen": "071.3",
+      "sourceLines": [
+        2521,
+        2524
+      ],
+      "mode": "timed_practice",
+      "criterion": "Несоседние звуки, 48–56, отдельно каждой рукой.",
+      "skillCandidates": [
+        "S-071-01",
+        "S-071-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          48,
+          56
+        ],
+        "velocityObservationOnly": true,
+        "scoreRefs": [
+          "071.3-N001",
+          "071.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "071.4-T01",
+      "lesson": "071",
+      "screen": "071.4",
+      "sourceLines": [
+        2525,
+        2527
+      ],
+      "mode": "timed_control",
+      "criterion": "Два фрагмента, 7/8 атак в каждом, все высоты.",
+      "skillCandidates": [
+        "S-071-01",
+        "S-071-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "minTimed": 7,
+        "allPitches": true,
+        "bpmPending": true,
+        "noMovingHint": true,
+        "scoreRefs": [
+          "071.4-N001",
+          "071.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "071.4-T02",
+      "lesson": "071",
+      "screen": "071.4",
+      "sourceLines": [
+        2525,
+        2527
+      ],
+      "mode": "self_check",
+      "criterion": "Пальцы не пришлось удерживать силой?",
+      "skillCandidates": [
+        "S-071-01",
+        "S-071-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.1-T01",
+      "lesson": "072A",
+      "screen": "072A.1",
+      "sourceLines": [
+        2532,
+        2535
+      ],
+      "mode": "notation_demo",
+      "criterion": "Схема перехода правой руки 3→1.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "notes": [
+          60,
+          62,
+          64,
+          65
+        ],
+        "fingers": [
+          1,
+          2,
+          3,
+          1
+        ],
+        "assetPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.1-T02",
+      "lesson": "072A",
+      "screen": "072A.1",
+      "sourceLines": [
+        2532,
+        2535
+      ],
+      "mode": "quiz",
+      "criterion": "После Ми — Фа первым пальцем.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          "F4",
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.2-T01",
+      "lesson": "072A",
+      "screen": "072A.2",
+      "sourceLines": [
+        2536,
+        2539
+      ],
+      "mode": "free_sequence",
+      "criterion": "Маленький мостик, два коротких фрагмента.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            62,
+            64,
+            65,
+            67
+          ],
+          [
+            64,
+            65,
+            64,
+            65
+          ]
+        ],
+        "fingers": [
+          [
+            2,
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3,
+            1
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.2-T02",
+      "lesson": "072A",
+      "screen": "072A.2",
+      "sourceLines": [
+        2536,
+        2539
+      ],
+      "mode": "timed_practice",
+      "criterion": "Два такта, 40–48.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          48
+        ],
+        "fingers": [
+          [
+            2,
+            3,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "scoreRefs": [
+          "072A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.3-T01",
+      "lesson": "072A",
+      "screen": "072A.3",
+      "sourceLines": [
+        2540,
+        2543
+      ],
+      "mode": "free_sequence",
+      "criterion": "Обратный переход 1→3.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            65,
+            64,
+            62
+          ],
+          [
+            65,
+            64,
+            62,
+            60
+          ]
+        ],
+        "fingers": [
+          [
+            2,
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.3-T02",
+      "lesson": "072A",
+      "screen": "072A.3",
+      "sourceLines": [
+        2540,
+        2543
+      ],
+      "mode": "timed_practice",
+      "criterion": "После показа и без показа.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "reduceOnDifficulty": 5,
+        "legatoNotRequired": true,
+        "scoreRefs": [
+          "072A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.4-T01",
+      "lesson": "072A",
+      "screen": "072A.4",
+      "sourceLines": [
+        2544,
+        2546
+      ],
+      "mode": "timed_control",
+      "criterion": "8 высот, 7 атак, без остановки на переходах.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "minTimed": 7,
+        "criticalTransitions": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "criticalRulePending": true,
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            3,
+            1
+          ]
+        ],
+        "scoreRefs": [
+          "072A.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.4-T02",
+      "lesson": "072A",
+      "screen": "072A.4",
+      "sourceLines": [
+        2544,
+        2546
+      ],
+      "mode": "quiz",
+      "criterion": "Ми при спуске — третий палец.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072A.4-T03",
+      "lesson": "072A",
+      "screen": "072A.4",
+      "sourceLines": [
+        2544,
+        2546
+      ],
+      "mode": "self_check",
+      "criterion": "Удобство обеих смен.",
+      "skillCandidates": [
+        "S-072A-01",
+        "S-072A-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.1-T01",
+      "lesson": "072B",
+      "screen": "072B.1",
+      "sourceLines": [
+        2551,
+        2554
+      ],
+      "mode": "notation_demo",
+      "criterion": "LH 54321|321, не копия RH.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "notes": [
+          48,
+          50,
+          52,
+          53,
+          55,
+          57,
+          59,
+          60
+        ],
+        "fingers": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          3,
+          2,
+          1
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.1-T02",
+      "lesson": "072B",
+      "screen": "072B.1",
+      "sourceLines": [
+        2551,
+        2554
+      ],
+      "mode": "quiz",
+      "criterion": "Соль 1 → Ля 3.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answer": [
+          [
+            "G3",
+            1
+          ],
+          [
+            "A3",
+            3
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.2-T01",
+      "lesson": "072B",
+      "screen": "072B.2",
+      "sourceLines": [
+        2555,
+        2557
+      ],
+      "mode": "free_sequence",
+      "criterion": "F3 G3 A3 B3.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            53,
+            55,
+            57,
+            59
+          ]
+        ],
+        "fingers": [
+          [
+            2,
+            1,
+            3,
+            2
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.2-T02",
+      "lesson": "072B",
+      "screen": "072B.2",
+      "sourceLines": [
+        2555,
+        2557
+      ],
+      "mode": "timed_practice",
+      "criterion": "Переход вверх, 40–48, 3–4 прохода с отдыхом.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          48
+        ],
+        "maxSuggestedPasses": 4,
+        "scoreRefs": [
+          "072B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.3-T01",
+      "lesson": "072B",
+      "screen": "072B.3",
+      "sourceLines": [
+        2558,
+        2560
+      ],
+      "mode": "free_sequence",
+      "criterion": "B3 A3 G3 F3.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            59,
+            57,
+            55,
+            53
+          ]
+        ],
+        "fingers": [
+          [
+            2,
+            3,
+            1,
+            2
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.3-T02",
+      "lesson": "072B",
+      "screen": "072B.3",
+      "sourceLines": [
+        2558,
+        2560
+      ],
+      "mode": "timed_practice",
+      "criterion": "Спуск, по карте клавиатуры; новые басовые позиции не экзаменовать.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "keyboardMap": true,
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "scoreRefs": [
+          "072B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.4-T01",
+      "lesson": "072B",
+      "screen": "072B.4",
+      "sourceLines": [
+        2561,
+        2563
+      ],
+      "mode": "timed_control",
+      "criterion": "Все высоты, 7/8 атак.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "minTimed": 7,
+        "bpmPending": true,
+        "scoreRefs": [
+          "072B.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.4-T02",
+      "lesson": "072B",
+      "screen": "072B.4",
+      "sourceLines": [
+        2561,
+        2563
+      ],
+      "mode": "free_sequence",
+      "criterion": "Обратный переход.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            59,
+            57,
+            55
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.4-T03",
+      "lesson": "072B",
+      "screen": "072B.4",
+      "sourceLines": [
+        2561,
+        2563
+      ],
+      "mode": "quiz",
+      "criterion": "Назвать места смены RH и LH.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          [
+            "E4",
+            "F4"
+          ],
+          [
+            "G3",
+            "A3"
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "072B.4-T04",
+      "lesson": "072B",
+      "screen": "072B.4",
+      "sourceLines": [
+        2561,
+        2563
+      ],
+      "mode": "self_check",
+      "criterion": "Удобство обеих смен.",
+      "skillCandidates": [
+        "S-072B-01",
+        "S-072B-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.1-T01",
+      "lesson": "073A",
+      "screen": "073A.1",
+      "sourceLines": [
+        2568,
+        2571
+      ],
+      "mode": "notation_demo",
+      "criterion": "Маршруты До мажор вверх и вниз, раздельно.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "notes": [
+          [
+            60,
+            62,
+            64,
+            65,
+            67,
+            69,
+            71,
+            72
+          ],
+          [
+            48,
+            50,
+            52,
+            53,
+            55,
+            57,
+            59,
+            60
+          ]
+        ],
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            5,
+            4,
+            3,
+            2,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "reverseBoth": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.1-T02",
+      "lesson": "073A",
+      "screen": "073A.1",
+      "sourceLines": [
+        2568,
+        2571
+      ],
+      "mode": "construction",
+      "criterion": "Четыре клетки вокруг перехода каждой руки.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          [
+            2,
+            3,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3,
+            2
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.2-T01",
+      "lesson": "073A",
+      "screen": "073A.2",
+      "sourceLines": [
+        2572,
+        2574
+      ],
+      "mode": "free_sequence",
+      "criterion": "Два фрагмента RH.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            65
+          ],
+          [
+            65,
+            67,
+            69,
+            71,
+            72
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.2-T02",
+      "lesson": "073A",
+      "screen": "073A.2",
+      "sourceLines": [
+        2572,
+        2574
+      ],
+      "mode": "timed_practice",
+      "criterion": "Полная гамма, верхнее До один раз, финал половинная.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpm": 45,
+        "scoreRefs": [
+          "073A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.3-T01",
+      "lesson": "073A",
+      "screen": "073A.3",
+      "sourceLines": [
+        2575,
+        2577
+      ],
+      "mode": "free_sequence",
+      "criterion": "Два фрагмента LH.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            48,
+            50,
+            52,
+            53,
+            55
+          ],
+          [
+            55,
+            57,
+            59,
+            60
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.3-T02",
+      "lesson": "073A",
+      "screen": "073A.3",
+      "sourceLines": [
+        2575,
+        2577
+      ],
+      "mode": "timed_practice",
+      "criterion": "Полная гамма LH, верхнее До один раз.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "scoreRefs": [
+          "073A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.4-T01",
+      "lesson": "073A",
+      "screen": "073A.4",
+      "sourceLines": [
+        2578,
+        2581
+      ],
+      "mode": "timed_practice",
+      "criterion": "Восьмые и четверти в мелодическом маршруте.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          42,
+          50
+        ],
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "scoreRefs": [
+          "073A.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.5-T01",
+      "lesson": "073A",
+      "screen": "073A.5",
+      "sourceLines": [
+        2582,
+        2584
+      ],
+      "mode": "scale_control",
+      "criterion": "RH вверх/LH вниз и противоположные направления, знакомый материал.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "reverseRefs": true,
+        "bpmRange": [
+          45,
+          55
+        ],
+        "minTimed": 7,
+        "allPitches": true,
+        "noMovingHint": true,
+        "knownMaterial": true,
+        "criticalTransitionsPending": true,
+        "scoreRefs": [
+          "073A.5-N001",
+          "073A.5-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073A.5-T02",
+      "lesson": "073A",
+      "screen": "073A.5",
+      "sourceLines": [
+        2582,
+        2584
+      ],
+      "mode": "self_check",
+      "criterion": "Комфорт гаммовых переходов.",
+      "skillCandidates": [
+        "S-073A-01",
+        "S-073A-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.1-T01",
+      "lesson": "073B",
+      "screen": "073B.1",
+      "sourceLines": [
+        2589,
+        2592
+      ],
+      "mode": "scale_practice",
+      "criterion": "G major RH/LH, вверх и вниз; по карте при новых нотных позициях.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "reverseRefs": true,
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            5,
+            4,
+            3,
+            2,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "keyboardMap": true,
+        "bpmPending": true,
+        "key": "G",
+        "scoreRefs": [
+          "073B.1-N001",
+          "073B.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.2-T01",
+      "lesson": "073B",
+      "screen": "073B.2",
+      "sourceLines": [
+        2593,
+        2596
+      ],
+      "mode": "free_sequence",
+      "criterion": "Четыре ноты вокруг смены F major.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            69,
+            70,
+            72,
+            74
+          ],
+          [
+            58,
+            60,
+            62,
+            64
+          ]
+        ],
+        "fingers": [
+          [
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3,
+            2
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.2-T02",
+      "lesson": "073B",
+      "screen": "073B.2",
+      "sourceLines": [
+        2593,
+        2596
+      ],
+      "mode": "scale_practice",
+      "criterion": "F major, вверх и вниз.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "reverseRefs": true,
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            4,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            4,
+            3,
+            2,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "key": "F",
+        "bpmPending": true,
+        "scoreRefs": [
+          "073B.2-N001",
+          "073B.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.3-T01",
+      "lesson": "073B",
+      "screen": "073B.3",
+      "sourceLines": [
+        2597,
+        2599
+      ],
+      "mode": "listen_practice",
+      "criterion": "Сравнить G major с F natural и F major с B natural, порядок менять.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "После ответа сравнить пульс и рисунок; не подсказывать во время контроля.",
+      "payload": {
+        "sequences": [
+          [
+            67,
+            69,
+            71,
+            72,
+            74,
+            76,
+            78,
+            79
+          ],
+          [
+            67,
+            69,
+            71,
+            72,
+            74,
+            76,
+            77,
+            79
+          ],
+          [
+            65,
+            67,
+            69,
+            70,
+            72,
+            74,
+            76,
+            77
+          ],
+          [
+            65,
+            67,
+            69,
+            71,
+            72,
+            74,
+            76,
+            77
+          ]
+        ],
+        "correctIndices": [
+          0,
+          2
+        ],
+        "audioValidationPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.3-T02",
+      "lesson": "073B",
+      "screen": "073B.3",
+      "sourceLines": [
+        2597,
+        2599
+      ],
+      "mode": "free_sequence",
+      "criterion": "Последние четыре ноты выбранной гаммы, затем вся.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            74,
+            76,
+            78,
+            79
+          ],
+          [
+            67,
+            69,
+            71,
+            72,
+            74,
+            76,
+            78,
+            79
+          ],
+          [
+            72,
+            74,
+            76,
+            77
+          ],
+          [
+            65,
+            67,
+            69,
+            70,
+            72,
+            74,
+            76,
+            77
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.4-T01",
+      "lesson": "073B",
+      "screen": "073B.4",
+      "sourceLines": [
+        2600,
+        2602
+      ],
+      "mode": "scale_control",
+      "criterion": "Все четыре маршрута вверх/вниз, 7/8 атак каждый, не чтение новых позиций.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "externalRefs": [
+          "073B.1-N001",
+          "073B.1-N002",
+          "073B.2-N001",
+          "073B.2-N002"
+        ],
+        "reverseRefs": true,
+        "bpmRange": [
+          40,
+          55
+        ],
+        "minTimed": 7,
+        "allPitches": true,
+        "noMovingHint": true,
+        "knownMaterial": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "073B.4-T02",
+      "lesson": "073B",
+      "screen": "073B.4",
+      "sourceLines": [
+        2600,
+        2602
+      ],
+      "mode": "self_check",
+      "criterion": "Рекомендованные пальцы и комфорт.",
+      "skillCandidates": [
+        "S-073B-01",
+        "S-073B-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "074.1-T01",
+      "lesson": "074",
+      "screen": "074.1",
+      "sourceLines": [
+        2607,
+        2610
+      ],
+      "mode": "pair_demo",
+      "criterion": "Две дорожки, первые две пары одновременно.",
+      "skillCandidates": [
+        "S-074-01",
+        "S-074-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "pairs": [
+          [
+            48,
+            60
+          ],
+          [
+            50,
+            62
+          ]
+        ],
+        "syncRule": "min(150ms, .15 quarter)",
+        "orderIndependent": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "074.2-T01",
+      "lesson": "074",
+      "screen": "074.2",
+      "sourceLines": [
+        2611,
+        2614
+      ],
+      "mode": "pair_practice",
+      "criterion": "Расходящаяся гамма, по 4 пары затем целиком.",
+      "skillCandidates": [
+        "S-074-01",
+        "S-074-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "group": "074.2-T01",
+        "bpm": 40,
+        "rangeOptional": true,
+        "wholePairTranspose": [
+          0,
+          12
+        ],
+        "fingers": [
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "noCrossing": true,
+        "keyboardMap": true,
+        "scoreRefs": [
+          "074.2-N001",
+          "074.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "074.3-T01",
+      "lesson": "074",
+      "screen": "074.3",
+      "sourceLines": [
+        2615,
+        2617
+      ],
+      "mode": "pair_practice",
+      "criterion": "Разные смены рук, четыре пары.",
+      "skillCandidates": [
+        "S-074-01",
+        "S-074-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "group": "074.3-T01",
+        "bpmRange": [
+          40,
+          45
+        ],
+        "fingers": [
+          [
+            3,
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            1,
+            3
+          ]
+        ],
+        "scoreRefs": [
+          "074.3-N001",
+          "074.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "074.4-T01",
+      "lesson": "074",
+      "screen": "074.4",
+      "sourceLines": [
+        2618,
+        2620
+      ],
+      "mode": "pair_practice",
+      "criterion": "Полный подъём и спуск.",
+      "skillCandidates": [
+        "S-074-01",
+        "S-074-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "groups": [
+          "074.4-T01",
+          "074.4-T02"
+        ],
+        "bpmRange": [
+          40,
+          50
+        ],
+        "syncMsMax": 150,
+        "syncBeatFactor": 0.15,
+        "scoreRefs": [
+          "074.4-N001",
+          "074.4-N002",
+          "074.4-N003",
+          "074.4-N004"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "074.5-T01",
+      "lesson": "074",
+      "screen": "074.5",
+      "sourceLines": [
+        2621,
+        2623
+      ],
+      "mode": "pair_control",
+      "criterion": "Знакомый маршрут вверх и вниз на новом темпе из освоенного диапазона.",
+      "skillCandidates": [
+        "S-074-01",
+        "S-074-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "externalRefs": [
+          "074.4-N001",
+          "074.4-N002",
+          "074.4-N003",
+          "074.4-N004"
+        ],
+        "groups": [
+          "074.4-T01",
+          "074.4-T02"
+        ],
+        "minTimedPairs": 7,
+        "minSyncPairs": 7,
+        "allPitches": true,
+        "noMovingHint": true,
+        "knownMaterial": true,
+        "bpmRange": [
+          40,
+          50
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "074.5-T02",
+      "lesson": "074",
+      "screen": "074.5",
+      "sourceLines": [
+        2621,
+        2623
+      ],
+      "mode": "self_check",
+      "criterion": "Положение рук и комфорт.",
+      "skillCandidates": [
+        "S-074-01",
+        "S-074-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "075.1-T01",
+      "lesson": "075",
+      "screen": "075.1",
+      "sourceLines": [
+        2628,
+        2631
+      ],
+      "mode": "free_practice",
+      "criterion": "G4 после перемещения руки, не растягивать.",
+      "skillCandidates": [
+        "S-075-01",
+        "S-075-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "note": 67,
+        "fromFinger": 5,
+        "toFinger": 1,
+        "assetPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "075.2-T01",
+      "lesson": "075",
+      "screen": "075.2",
+      "sourceLines": [
+        2632,
+        2634
+      ],
+      "mode": "timed_practice",
+      "criterion": "Перенос RH во время четвертных пауз.",
+      "skillCandidates": [
+        "S-075-01",
+        "S-075-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          45,
+          55
+        ],
+        "restsMandatory": true,
+        "fingers": [
+          [
+            1,
+            3,
+            5,
+            1,
+            3,
+            5,
+            1,
+            3,
+            2,
+            1
+          ]
+        ],
+        "scoreRefs": [
+          "075.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "075.3-T01",
+      "lesson": "075",
+      "screen": "075.3",
+      "sourceLines": [
+        2635,
+        2637
+      ],
+      "mode": "timed_practice",
+      "criterion": "Перенос LH, карта клавиатуры, весь пример можно поднять на октаву.",
+      "skillCandidates": [
+        "S-075-01",
+        "S-075-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "allowedWholeTranspose": [
+          0,
+          12
+        ],
+        "bpmPending": true,
+        "restsMandatory": true,
+        "keyboardMap": true,
+        "scoreRefs": [
+          "075.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "075.4-T01",
+      "lesson": "075",
+      "screen": "075.4",
+      "sourceLines": [
+        2638,
+        2640
+      ],
+      "mode": "timed_control",
+      "criterion": "Новый маршрут, 8/10 атак, паузы обязательны.",
+      "skillCandidates": [
+        "S-075-01",
+        "S-075-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          45,
+          50
+        ],
+        "minTimed": 8,
+        "restsMandatory": true,
+        "fingers": [
+          [
+            3,
+            2,
+            1,
+            1,
+            2,
+            4,
+            5,
+            3,
+            1,
+            1
+          ]
+        ],
+        "scoreRefs": [
+          "075.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "075.4-T02",
+      "lesson": "075",
+      "screen": "075.4",
+      "sourceLines": [
+        2638,
+        2640
+      ],
+      "mode": "self_check",
+      "criterion": "Перенос всей руки без боли и усилия.",
+      "skillCandidates": [
+        "S-075-01",
+        "S-075-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.1-T01",
+      "lesson": "076",
+      "screen": "076.1",
+      "sourceLines": [
+        2645,
+        2648
+      ],
+      "mode": "audio_demo",
+      "criterion": "Трезвучие вместе и арпеджио по очереди.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ]
+        ],
+        "sequences": [
+          [
+            60,
+            64,
+            67,
+            72
+          ]
+        ],
+        "audioValidationPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.1-T02",
+      "lesson": "076",
+      "screen": "076.1",
+      "sourceLines": [
+        2645,
+        2648
+      ],
+      "mode": "listen_practice",
+      "criterion": "Вместе или по очереди.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "После ответа сравнить пульс и рисунок; не подсказывать во время контроля.",
+      "payload": {
+        "answers": [
+          "simultaneous",
+          "sequential"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.2-T01",
+      "lesson": "076",
+      "screen": "076.2",
+      "sourceLines": [
+        2649,
+        2651
+      ],
+      "mode": "timed_practice",
+      "criterion": "Три звука отдельно каждой рукой, без удержания формы.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          48,
+          60
+        ],
+        "noStretch": true,
+        "optionalFingers": [
+          [
+            1,
+            3,
+            5,
+            3,
+            1
+          ],
+          [
+            5,
+            3,
+            1,
+            3,
+            5
+          ]
+        ],
+        "scoreRefs": [
+          "076.2-N001",
+          "076.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.3-T01",
+      "lesson": "076",
+      "screen": "076.3",
+      "sourceLines": [
+        2652,
+        2654
+      ],
+      "mode": "timed_practice",
+      "criterion": "Арпеджио с паузой для переноса, не хватать октаву.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "restsMandatory": true,
+        "noStretch": true,
+        "scoreRefs": [
+          "076.3-N001",
+          "076.3-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.4-T01",
+      "lesson": "076",
+      "screen": "076.4",
+      "sourceLines": [
+        2655,
+        2657
+      ],
+      "mode": "timed_practice",
+      "criterion": "RH под внутренние C–G–C–C, LH отдельно.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          48
+        ],
+        "backgroundByRef": [
+          [
+            "C",
+            "G",
+            "C",
+            "C"
+          ],
+          null
+        ],
+        "sourceIsolationRequired": true,
+        "legatoNotRequired": true,
+        "keyboardMapLH": true,
+        "scoreRefs": [
+          "076.4-N001",
+          "076.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.5-T01",
+      "lesson": "076",
+      "screen": "076.5",
+      "sourceLines": [
+        2658,
+        2660
+      ],
+      "mode": "timed_control",
+      "criterion": "Am RH и G LH, 6/7 атак каждой.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "minTimed": 6,
+        "allPitches": true,
+        "legatoNotRequired": true,
+        "scoreRefs": [
+          "076.5-N001",
+          "076.5-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.5-T02",
+      "lesson": "076",
+      "screen": "076.5",
+      "sourceLines": [
+        2658,
+        2660
+      ],
+      "mode": "quiz",
+      "criterion": "Исходные трезвучия.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          "Am",
+          "G"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "076.5-T03",
+      "lesson": "076",
+      "screen": "076.5",
+      "sourceLines": [
+        2658,
+        2660
+      ],
+      "mode": "self_check",
+      "criterion": "Комфорт переноса.",
+      "skillCandidates": [
+        "S-076-01",
+        "S-076-02"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077A.1-T01",
+      "lesson": "077A",
+      "screen": "077A.1",
+      "sourceLines": [
+        2665,
+        2668
+      ],
+      "mode": "audio_demo",
+      "criterion": "q, ee, ssss: одинаковая доля.",
+      "skillCandidates": [
+        "S-077A-01",
+        "S-077A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "durationGroups": [
+          [
+            480
+          ],
+          [
+            240,
+            240
+          ],
+          [
+            120,
+            120,
+            120,
+            120
+          ]
+        ],
+        "note": 60,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077A.1-T02",
+      "lesson": "077A",
+      "screen": "077A.1",
+      "sourceLines": [
+        2665,
+        2668
+      ],
+      "mode": "quiz",
+      "criterion": "Число шестнадцатых в e/q/h/w.",
+      "skillCandidates": [
+        "S-077A-01",
+        "S-077A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077A.2-T01",
+      "lesson": "077A",
+      "screen": "077A.2",
+      "sourceLines": [
+        2669,
+        2672
+      ],
+      "mode": "timed_practice",
+      "criterion": "Одна клавиша, отдельные атаки и отпускания.",
+      "skillCandidates": [
+        "S-077A-01",
+        "S-077A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "trainingSubdivisions": 4,
+        "controlSubdivisions": 1,
+        "allNewAttacks": true,
+        "scoreRefs": [
+          "077A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077A.3-T01",
+      "lesson": "077A",
+      "screen": "077A.3",
+      "sourceLines": [
+        2673,
+        2675
+      ],
+      "mode": "timed_practice",
+      "criterion": "Четыре шестнадцатых в одной доле, две группы.",
+      "skillCandidates": [
+        "S-077A-01",
+        "S-077A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          48
+        ],
+        "trainingSubdivisions": 4,
+        "scoreRefs": [
+          "077A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077A.4-T01",
+      "lesson": "077A",
+      "screen": "077A.4",
+      "sourceLines": [
+        2676,
+        2678
+      ],
+      "mode": "construction",
+      "criterion": "Составить 4/4 из ssss, q, q, ee.",
+      "skillCandidates": [
+        "S-077A-01",
+        "S-077A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "cardTicks": [
+          480,
+          480,
+          480,
+          480
+        ],
+        "totalTicks": 1920,
+        "answerGroupTicks": 480,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077A.4-T02",
+      "lesson": "077A",
+      "screen": "077A.4",
+      "sourceLines": [
+        2676,
+        2678
+      ],
+      "mode": "timed_control",
+      "criterion": "Два рисунка, 7/8 и 6/7 атак, все четверки без пропуска/дублирования.",
+      "skillCandidates": [
+        "S-077A-01",
+        "S-077A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          48
+        ],
+        "minTimedByRef": [
+          7,
+          6
+        ],
+        "allPitches": true,
+        "criticalSixteenthGroups": true,
+        "nearestIntervalFraction": 0.4,
+        "scoreRefs": [
+          "077A.4-N001",
+          "077A.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.1-T01",
+      "lesson": "077B",
+      "screen": "077B.1",
+      "sourceLines": [
+        2683,
+        2686
+      ],
+      "mode": "timed_practice",
+      "criterion": "s+s+e и e+s+s.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpm": 40,
+        "scoreRefs": [
+          "077B.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.1-T02",
+      "lesson": "077B",
+      "screen": "077B.1",
+      "sourceLines": [
+        2683,
+        2686
+      ],
+      "mode": "quiz",
+      "criterion": "Клетки двух рисунков.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.2-T01",
+      "lesson": "077B",
+      "screen": "077B.2",
+      "sourceLines": [
+        2687,
+        2690
+      ],
+      "mode": "timed_practice",
+      "criterion": "Пунктир: 3+1 и 1+3.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "criticalTicks": [
+          360,
+          1080
+        ],
+        "scoreRefs": [
+          "077B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.2-T02",
+      "lesson": "077B",
+      "screen": "077B.2",
+      "sourceLines": [
+        2687,
+        2690
+      ],
+      "mode": "quiz",
+      "criterion": "Восьмая с точкой — три шестнадцатых.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answer": 3,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.3-T01",
+      "lesson": "077B",
+      "screen": "077B.3",
+      "sourceLines": [
+        2691,
+        2694
+      ],
+      "mode": "timed_practice",
+      "criterion": "Шестнадцатые паузы и точное вступление.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "restsMandatory": true,
+        "criticalTicks": [
+          120,
+          840
+        ],
+        "physicalSilenceOnly": true,
+        "scoreRefs": [
+          "077B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.4-T01",
+      "lesson": "077B",
+      "screen": "077B.4",
+      "sourceLines": [
+        2695,
+        2697
+      ],
+      "mode": "listen_control",
+      "criterion": "Диктант, три переставленных шаблона.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "После ответа сравнить пульс и рисунок; не подсказывать во время контроля.",
+      "payload": {
+        "answer": [
+          "e+s+s",
+          "de+s",
+          "q",
+          "q"
+        ],
+        "bankPending": true,
+        "scoreRefs": [
+          "077B.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.4-T02",
+      "lesson": "077B",
+      "screen": "077B.4",
+      "sourceLines": [
+        2695,
+        2697
+      ],
+      "mode": "timed_control",
+      "criterion": "8 звучащих нот, 7/8 атак, пунктир и пауза обязательны.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "minTimed": 7,
+        "allPitches": true,
+        "restsMandatory": true,
+        "criticalDottedPair": true,
+        "scoreRefs": [
+          "077B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "077B.4-T03",
+      "lesson": "077B",
+      "screen": "077B.4",
+      "sourceLines": [
+        2695,
+        2697
+      ],
+      "mode": "construction",
+      "criterion": "Собрать один полный такт из известных карточек.",
+      "skillCandidates": [
+        "S-077B-01",
+        "S-077B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "totalTicks": 1920,
+        "allowed": [
+          "q",
+          "e",
+          "s",
+          "de",
+          "Rs"
+        ],
+        "tasteScored": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078A.1-T01",
+      "lesson": "078A",
+      "screen": "078A.1",
+      "sourceLines": [
+        2702,
+        2705
+      ],
+      "mode": "audio_demo",
+      "criterion": "Сравнить прямой ритм и синкопу.",
+      "skillCandidates": [
+        "S-078A-01",
+        "S-078A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "samePulse": true,
+        "noReattackOnTie": true,
+        "scoreRefs": [
+          "078A.1-N001",
+          "078A.1-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078A.2-T01",
+      "lesson": "078A",
+      "screen": "078A.2",
+      "sourceLines": [
+        2706,
+        2708
+      ],
+      "mode": "timed_practice",
+      "criterion": "Счёт и одна атака связанной C4, две паузы.",
+      "skillCandidates": [
+        "S-078A-01",
+        "S-078A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpm": 45,
+        "restsMandatory": true,
+        "allTiesMandatory": true,
+        "scoreRefs": [
+          "078A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078A.3-T01",
+      "lesson": "078A",
+      "screen": "078A.3",
+      "sourceLines": [
+        2709,
+        2711
+      ],
+      "mode": "timed_practice",
+      "criterion": "Смещённое вступление в первом такте; обычная половинная во втором.",
+      "skillCandidates": [
+        "S-078A-01",
+        "S-078A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          45,
+          55
+        ],
+        "restsMandatory": true,
+        "allTiesMandatory": true,
+        "scoreRefs": [
+          "078A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078A.3-T02",
+      "lesson": "078A",
+      "screen": "078A.3",
+      "sourceLines": [
+        2709,
+        2711
+      ],
+      "mode": "quiz",
+      "criterion": "Где смещённое вступление?",
+      "skillCandidates": [
+        "S-078A-01",
+        "S-078A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answer": 1,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078A.4-T01",
+      "lesson": "078A",
+      "screen": "078A.4",
+      "sourceLines": [
+        2712,
+        2714
+      ],
+      "mode": "timed_control",
+      "criterion": "8 атак, 7/8 в допуске, обе связки одной атакой.",
+      "skillCandidates": [
+        "S-078A-01",
+        "S-078A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          45,
+          55
+        ],
+        "minTimed": 7,
+        "allTiesMandatory": true,
+        "restsMandatory": true,
+        "reservePending": true,
+        "scoreRefs": [
+          "078A.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.1-T01",
+      "lesson": "078B",
+      "screen": "078B.1",
+      "sourceLines": [
+        2719,
+        2722
+      ],
+      "mode": "timed_practice",
+      "criterion": "G4 через тактовую черту, одна атака.",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmPending": true,
+        "allTiesMandatory": true,
+        "restsMandatory": true,
+        "scoreRefs": [
+          "078B.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.1-T02",
+      "lesson": "078B",
+      "screen": "078B.1",
+      "sourceLines": [
+        2719,
+        2722
+      ],
+      "mode": "quiz",
+      "criterion": "Нажать G4 снова на черте?",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answer": false,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.2-T01",
+      "lesson": "078B",
+      "screen": "078B.2",
+      "sourceLines": [
+        2723,
+        2726
+      ],
+      "mode": "timed_practice",
+      "criterion": "Сравнить продолжение через черту и паузу в начале второго такта.",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "externalRefs": [
+          "078B.1-N001"
+        ],
+        "bpmPending": true,
+        "restsMandatory": true,
+        "allTiesMandatory": true,
+        "scoreRefs": [
+          "078B.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.2-T02",
+      "lesson": "078B",
+      "screen": "078B.2",
+      "sourceLines": [
+        2723,
+        2726
+      ],
+      "mode": "quiz",
+      "criterion": "A продолжение G4, B тишина.",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          "held_G4",
+          "rest"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.3-T01",
+      "lesson": "078B",
+      "screen": "078B.3",
+      "sourceLines": [
+        2727,
+        2729
+      ],
+      "mode": "timed_practice",
+      "criterion": "Восемь долей, время не сбрасывать на черте.",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          45,
+          52
+        ],
+        "restsMandatory": true,
+        "allTiesMandatory": true,
+        "scoreRefs": [
+          "078B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.4-T01",
+      "lesson": "078B",
+      "screen": "078B.4",
+      "sourceLines": [
+        2730,
+        2732
+      ],
+      "mode": "timed_control",
+      "criterion": "Два примера, 6/7 атак, связка/пауза и два отдельные C4.",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "minTimed": 6,
+        "bpmPending": true,
+        "allTiesMandatory": true,
+        "restsMandatory": true,
+        "scoreRefs": [
+          "078B.4-N001",
+          "078B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "078B.4-T02",
+      "lesson": "078B",
+      "screen": "078B.4",
+      "sourceLines": [
+        2730,
+        2732
+      ],
+      "mode": "construction",
+      "criterion": "Собственная связка через черту, два полных такта.",
+      "skillCandidates": [
+        "S-078B-01",
+        "S-078B-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "tieRequired": true,
+        "editorPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079A.1-T01",
+      "lesson": "079A",
+      "screen": "079A.1",
+      "sourceLines": [
+        2737,
+        2740
+      ],
+      "mode": "audio_demo",
+      "criterion": "ee, ttt, sse на одной четверти.",
+      "skillCandidates": [
+        "S-079A-01",
+        "S-079A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "durationGroups": [
+          [
+            240,
+            240
+          ],
+          [
+            160,
+            160,
+            160
+          ],
+          [
+            120,
+            120,
+            240
+          ]
+        ],
+        "bpm": 48,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079A.1-T02",
+      "lesson": "079A",
+      "screen": "079A.1",
+      "sourceLines": [
+        2737,
+        2740
+      ],
+      "mode": "quiz",
+      "criterion": "ttt и sse по три звука, только ttt равномерна.",
+      "skillCandidates": [
+        "S-079A-01",
+        "S-079A-02"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          [
+            "ttt",
+            "sse"
+          ],
+          "ttt"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079A.2-T01",
+      "lesson": "079A",
+      "screen": "079A.2",
+      "sourceLines": [
+        2741,
+        2743
+      ],
+      "mode": "timed_practice",
+      "criterion": "Чередование двоек и троек на одной клавише.",
+      "skillCandidates": [
+        "S-079A-01",
+        "S-079A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "trainingSubdivisionsByBeat": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "controlSubdivisions": 1,
+        "allNewAttacks": true,
+        "scoreRefs": [
+          "079A.2-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079A.3-T01",
+      "lesson": "079A",
+      "screen": "079A.3",
+      "sourceLines": [
+        2744,
+        2746
+      ],
+      "mode": "timed_practice",
+      "criterion": "Триоль в пьесе, начало следующей доли обязательно.",
+      "skillCandidates": [
+        "S-079A-01",
+        "S-079A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          48
+        ],
+        "criticalTriplets": true,
+        "criticalFollowingBeat": true,
+        "scoreRefs": [
+          "079A.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079A.4-T01",
+      "lesson": "079A",
+      "screen": "079A.4",
+      "sourceLines": [
+        2747,
+        2749
+      ],
+      "mode": "timed_control",
+      "criterion": "13 высот, 11/13 атак, обе триоли и следующие доли.",
+      "skillCandidates": [
+        "S-079A-01",
+        "S-079A-02"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          48
+        ],
+        "minTimed": 11,
+        "criticalTriplets": true,
+        "criticalFollowingBeat": true,
+        "nearestIntervalFraction": 0.4,
+        "scoreRefs": [
+          "079A.4-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079A.4-T02",
+      "lesson": "079A",
+      "screen": "079A.4",
+      "sourceLines": [
+        2747,
+        2749
+      ],
+      "mode": "listen_control",
+      "criterion": "4 пары, 3/4.",
+      "skillCandidates": [
+        "S-079A-01",
+        "S-079A-02"
+      ],
+      "feedback": "После ответа сравнить пульс и рисунок; не подсказывать во время контроля.",
+      "payload": {
+        "count": 4,
+        "minCorrect": 3,
+        "bankPending": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.1-T01",
+      "lesson": "079B",
+      "screen": "079B.1",
+      "sourceLines": [
+        2754,
+        2757
+      ],
+      "mode": "audio_demo",
+      "criterion": "6/8: шесть восьмых, два больших удара.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "meterOverride": [
+          6,
+          8
+        ],
+        "pulseTicks": 720,
+        "accentTicks": [
+          0,
+          720
+        ],
+        "scoreRefs": [
+          "079B.1-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.1-T02",
+      "lesson": "079B",
+      "screen": "079B.1",
+      "sourceLines": [
+        2754,
+        2757
+      ],
+      "mode": "quiz",
+      "criterion": "6 восьмых, 2 больших доли, четверть с точкой.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          6,
+          2,
+          720
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.2-T01",
+      "lesson": "079B",
+      "screen": "079B.2",
+      "sourceLines": [
+        2758,
+        2761
+      ],
+      "mode": "audio_demo",
+      "criterion": "3/4 против 6/8 при одинаковой восьмой 400 мс.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "eighthMs": 400,
+        "accentTicksByRef": [
+          [
+            0,
+            480,
+            960
+          ],
+          [
+            0,
+            720
+          ]
+        ],
+        "scoreRefs": [
+          "079B.2-N001",
+          "079B.2-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.2-T02",
+      "lesson": "079B",
+      "screen": "079B.2",
+      "sourceLines": [
+        2758,
+        2761
+      ],
+      "mode": "listen_control",
+      "criterion": "4 пары с метрическими подсказками, 3/4.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "После ответа сравнить пульс и рисунок; не подсказывать во время контроля.",
+      "payload": {
+        "count": 4,
+        "minCorrect": 3,
+        "bankPending": true,
+        "metricCueRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.3-T01",
+      "lesson": "079B",
+      "screen": "079B.3",
+      "sourceLines": [
+        2762,
+        2764
+      ],
+      "mode": "timed_practice",
+      "criterion": "6/8, длинные и короткие звуки.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          50
+        ],
+        "pulseTicks": 720,
+        "trainingSubdivisions": 3,
+        "controlSubdivisions": 1,
+        "scoreRefs": [
+          "079B.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.3-T02",
+      "lesson": "079B",
+      "screen": "079B.3",
+      "sourceLines": [
+        2762,
+        2764
+      ],
+      "mode": "quiz",
+      "criterion": "Длительности в восьмых по тактам.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            6
+          ]
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.4-T01",
+      "lesson": "079B",
+      "screen": "079B.4",
+      "sourceLines": [
+        2765,
+        2767
+      ],
+      "mode": "part_practice",
+      "criterion": "Сначала каждая партия отдельно.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          40,
+          45
+        ],
+        "pulseTicks": 720,
+        "scoreRefs": [
+          "079B.4-N001",
+          "079B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.4-T02",
+      "lesson": "079B",
+      "screen": "079B.4",
+      "sourceLines": [
+        2765,
+        2767
+      ],
+      "mode": "pair_practice",
+      "criterion": "Обе партии, четыре басовые атаки, без лишних событий.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "group": "079B.4-T01",
+        "bpmRange": [
+          40,
+          45
+        ],
+        "pulseTicks": 720,
+        "mandatoryBass": true,
+        "allPitches": true,
+        "scoreRefs": [
+          "079B.4-N001",
+          "079B.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.5-T01",
+      "lesson": "079B",
+      "screen": "079B.5",
+      "sourceLines": [
+        2768,
+        2770
+      ],
+      "mode": "timed_control",
+      "criterion": "RH 9/9 высот, 8/9 атак, все записанные атаки на больших долях.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "pulseTicks": 720,
+        "minTimed": 8,
+        "bpmPending": true,
+        "criticalBigBeatAttacks": true,
+        "scoreRefs": [
+          "079B.5-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.5-T02",
+      "lesson": "079B",
+      "screen": "079B.5",
+      "sourceLines": [
+        2768,
+        2770
+      ],
+      "mode": "pair_optional",
+      "criterion": "Двухручная ветвь, четыре басовые атаки и синхронность.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "group": "079B.5-T01",
+        "pulseTicks": 720,
+        "mandatoryBass": true,
+        "noEquivalentMastery": true,
+        "bpmPending": true,
+        "scoreRefs": [
+          "079B.5-N001",
+          "079B.5-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "079B.5-T03",
+      "lesson": "079B",
+      "screen": "079B.5",
+      "sourceLines": [
+        2768,
+        2770
+      ],
+      "mode": "quiz",
+      "criterion": "Группировка 3+3 — 6/8.",
+      "skillCandidates": [
+        "S-079B-01",
+        "S-079B-02",
+        "S-079B-03"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answer": [
+          6,
+          8
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.1-T01",
+      "lesson": "080",
+      "screen": "080.1",
+      "sourceLines": [
+        2775,
+        2778
+      ],
+      "mode": "self_check",
+      "criterion": "Выбрать трудное место, не рекорд скорости.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "planOneFragment": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.2-T01",
+      "lesson": "080",
+      "screen": "080.2",
+      "sourceLines": [
+        2779,
+        2781
+      ],
+      "mode": "scale_control",
+      "criterion": "G или F major, обе руки раздельно, оба направления.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "externalRefs": [
+          "073B.1-N001",
+          "073B.1-N002",
+          "073B.2-N001",
+          "073B.2-N002"
+        ],
+        "reverseRefs": true,
+        "chooseOneKey": true,
+        "minTimed": 7,
+        "bpmPending": true,
+        "knownMaterial": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.2-T02",
+      "lesson": "080",
+      "screen": "080.2",
+      "sourceLines": [
+        2779,
+        2781
+      ],
+      "mode": "pair_control",
+      "criterion": "C major вверх или вниз, 7/8 синхронных и своевременных пар.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "externalRefs": [
+          "074.4-N001",
+          "074.4-N002",
+          "074.4-N003",
+          "074.4-N004"
+        ],
+        "groups": [
+          "074.4-T01",
+          "074.4-T02"
+        ],
+        "chooseOneDirection": true,
+        "bpmRange": [
+          40,
+          50
+        ],
+        "minTimedPairs": 7,
+        "minSyncPairs": 7,
+        "allPitches": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.2-T03",
+      "lesson": "080",
+      "screen": "080.2",
+      "sourceLines": [
+        2779,
+        2781
+      ],
+      "mode": "free_sequence",
+      "criterion": "Перенос RH.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "sequences": [
+          [
+            64,
+            67,
+            72,
+            71,
+            67,
+            64
+          ]
+        ],
+        "noStretch": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.2-T04",
+      "lesson": "080",
+      "screen": "080.2",
+      "sourceLines": [
+        2779,
+        2781
+      ],
+      "mode": "self_check",
+      "criterion": "Подготовка руки без принудительного растягивания.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "comfortRequired": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.3-T01",
+      "lesson": "080",
+      "screen": "080.3",
+      "sourceLines": [
+        2782,
+        2784
+      ],
+      "mode": "timed_control",
+      "criterion": "Огоньки, шестнадцатые, пунктир, обе синкопы и паузы.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "minAttackRatio": 0.8,
+        "criticalSixteenthGroups": true,
+        "criticalDottedPair": true,
+        "allTiesMandatory": true,
+        "restsMandatory": true,
+        "noPreview": true,
+        "scoreRefs": [
+          "080.3-N001"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.3-T02",
+      "lesson": "080",
+      "screen": "080.3",
+      "sourceLines": [
+        2782,
+        2784
+      ],
+      "mode": "timed_reserve_candidate",
+      "criterion": "Раздельные резервы: внутритактовая и межтактовая связка.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "bpmRange": [
+          36,
+          45
+        ],
+        "minAttackRatio": 0.8,
+        "minTimedByRef": [
+          null,
+          6
+        ],
+        "allTiesMandatory": true,
+        "restsMandatory": true,
+        "coverage": [
+          "sixteenth_and_within_bar_tie",
+          "cross_bar_tie"
+        ],
+        "notEquivalentAsSingleReserve": true,
+        "scoreRefs": [
+          "080.3-N002",
+          "080.3-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.4-T01",
+      "lesson": "080",
+      "screen": "080.4",
+      "sourceLines": [
+        2785,
+        2787
+      ],
+      "mode": "timed_control",
+      "criterion": "A триоли 4/4, B Качели 6/8; отдельные результаты.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать конкретную неверную атаку, паузу или пару; повторить короткий фрагмент, не оценивать физические пальцы по MIDI.",
+      "payload": {
+        "bpmRanges": [
+          [
+            36,
+            48
+          ],
+          [
+            40,
+            50
+          ]
+        ],
+        "pulseTicksByRef": [
+          480,
+          720
+        ],
+        "minAttackRatio": 0.8,
+        "criticalTriplets": true,
+        "criticalFollowingBeat": true,
+        "criticalBigBeatAttacks": true,
+        "scoreRefs": [
+          "080.4-N001",
+          "080.4-N002"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.4-T02",
+      "lesson": "080",
+      "screen": "080.4",
+      "sourceLines": [
+        2785,
+        2787
+      ],
+      "mode": "pair_optional",
+      "criterion": "Бас для B, сначала раздельно.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "pulseTicks": 720,
+        "bpmRange": [
+          40,
+          50
+        ],
+        "mandatoryBass": true,
+        "noEquivalentMastery": true,
+        "scoreRefs": [
+          "080.4-N002",
+          "080.4-N003"
+        ],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.4-T03",
+      "lesson": "080",
+      "screen": "080.4",
+      "sourceLines": [
+        2785,
+        2787
+      ],
+      "mode": "quiz",
+      "criterion": "3 над группой и размер 6/8 — разные обозначения.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Показать короткий пример и объяснить отдельно от проверки.",
+      "payload": {
+        "answers": [
+          "tuplet",
+          "meter"
+        ],
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "080.5-T01",
+      "lesson": "080",
+      "screen": "080.5",
+      "sourceLines": [
+        2788,
+        2792
+      ],
+      "mode": "self_check",
+      "criterion": "Итоги и план повторения, не выводить технику пальцев из MIDI.",
+      "skillCandidates": [
+        "S-080-01",
+        "S-080-02",
+        "S-080-03",
+        "S-080-04"
+      ],
+      "feedback": "Комфорт оценивает ученик; при напряжении остановиться, упростить движение, не ускоряться.",
+      "payload": {
+        "noAutoAward": true,
+        "comfortRequired": true,
+        "planWeakFragment": true,
+        "scoreRefs": [],
+        "assessmentEnabled": false
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "pending": [
+    "Все профили кандидаты, автоматический зачёт выключен; связи с навыками только на уровне урока.",
+    "Для 074.4 C4 принадлежит разным партиям в разные моменты. World4/6 отклоняют глобально общую высоту; требуется временное сопоставление каждой атаки, а не определение физической руки. Для 6/8 также нужен новый планировщик.",
+    "6/8: PPQ=480, восьмая=240, четверть с точкой=720, такт=1440; BPM больших долей. 3/4 тот же размер такта в ticks, но пульс=480. 079B.1 размер восстановлен из текста, не из поля банка.",
+    "Триоль=160 ticks и шестнадцатая=120; отдельные паузы, критические атаки, удержание связки и продолжение пульса должны оцениваться независимо от общего процента. Окно ближайшего интервала ограничено .4 как кандидат; конкретные допуски требуют аппаратной проверки.",
+    "074.2: альтернативный регистр только при доступности полного диапазона обеих партий; для WK-240 необходима проверка фактических MIDI-границ, не заявлять автоматически.",
+    "Аппликатура и комфорт — подсказки/самопроверка. Не измерять напряжение или силу через MIDI. Не ускорять автоматически, не требовать растяжки и неподвижности пальцев.",
+    "073A.1: четыре клетки вокруг перехода выбраны как кандидат D–E–F–G и F–G–A–B. 073B.4/080.2 известный маршрут — контроль исполнения, не чтение с листа. Обратные гаммы производные, не независимые резервы.",
+    "077B.2 критические ticks должны проверяться по фактической сетке; 077B.4 диктант требует отвлекающих шаблонов, 078A.4 резерв и 080.3 независимые формы ещё не готовы.",
+    "080.3 резерв N002 не подтверждает межтактовую лигу; N003 отдельный контроль. Нельзя заменить полный итог одним из этих фрагментов.",
+    "Неуказанные темпы, точное правило отсутствия остановки на гаммовых переходах и некоторые критерии оставлены pending; слуховые записи, аппаратная калибровка и Android отсутствуют. APK и CURRICULUM.md не изменены."
+  ]
+}
