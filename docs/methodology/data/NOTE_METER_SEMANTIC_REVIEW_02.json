@@ -1,0 +1,1151 @@
+{
+  "schemaVersion": "0.8.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "status": "author_semantic_review_not_runtime",
+  "previous": "NOTE_METER_SEMANTIC_REVIEW_01.json",
+  "reviewedThisBatch": 50,
+  "reviewedCumulative": 65,
+  "remainingUnreviewed": 140,
+  "counts": {
+    "context_supported": 29,
+    "timeline_or_editorial": 2,
+    "editorial_meter": 19
+  },
+  "cumulativeCounts": {
+    "context_supported": 40,
+    "timeline_or_editorial": 3,
+    "editorial_meter": 21,
+    "editorial_meter_needs_visible_signature": 1
+  },
+  "items": [
+    {
+      "id": "023.04-N001",
+      "screen": "023.04",
+      "sourceLine": 1017,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Верх из 023.03 явно задан 4/4; фон синхронен верхней партии, не вход ученика.",
+      "sourceText": "**Картинка V04.** Две дорожки, регулятор только уровня фона приложения, визуальный отсчёт. **MIDI:** верх из 023.03, низ `C3 w | C3 w | G3 w | C3 w`; 55–65, без педали. Перед практикой показать необязательную карточку: «Если у тебя есть ножная педаль, пока не нажимай её. Она может продлевать звучание после отпускания клавиши; научимся пользоваться ею позже». Не требовать наличия педали. Для тренировки разрешить фон с метрономом, для контроля без подсветки клавиш. Обратная связь: показать такт с ранним/поздним началом, фон не изменяет свою скорость под ошибочные нажатия.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "031.04-N001",
+      "screen": "031.04",
+      "sourceLine": 1050,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "timeline_or_editorial",
+      "semanticReason": "Карточки длительностей, без басового стана; четыре четверти в группах, но конкретный размер не назван. Сохранить общую временную сетку; свободный вариант не оценивается по времени.",
+      "sourceText": "**Картинка V04.** Карточки нот C3–G3 с длительностями, без басового стана до 032A. **MIDI:** `C3 q D3 q E3 h | F3 q G3 q C3 h`, 45–55. Пальцы 5,4,3 | 2,1,5. Если неудобен скачок G3–C3, репетиция двух отдельных звуков. **Контроль:** свободно `G3 E3 F3 D3 C3`; затем `E3 q D3 q C3 h | C3 w` при 45–55, без подсвечивания; правильные ноты, отсутствие лишних атак, удержания по выбранной длительности доли. В свободной репетиции время не оценивается; в контроле после отсчёта использовать калиброванные допуски, а не абсолютные миллисекунды. **Закрепление:** 2 минуты на левую, не стремиться к скорости. Открывается 032A.",
+      "meterDecision": null
+    },
+    {
+      "id": "031.04-N003",
+      "screen": "031.04",
+      "sourceLine": 1050,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "timeline_or_editorial",
+      "semanticReason": "Карточки длительностей, без басового стана; четыре четверти в группах, но конкретный размер не назван. Сохранить общую временную сетку; свободный вариант не оценивается по времени.",
+      "sourceText": "**Картинка V04.** Карточки нот C3–G3 с длительностями, без басового стана до 032A. **MIDI:** `C3 q D3 q E3 h | F3 q G3 q C3 h`, 45–55. Пальцы 5,4,3 | 2,1,5. Если неудобен скачок G3–C3, репетиция двух отдельных звуков. **Контроль:** свободно `G3 E3 F3 D3 C3`; затем `E3 q D3 q C3 h | C3 w` при 45–55, без подсвечивания; правильные ноты, отсутствие лишних атак, удержания по выбранной длительности доли. В свободной репетиции время не оценивается; в контроле после отсчёта использовать калиброванные допуски, а не абсолютные миллисекунды. **Закрепление:** 2 минуты на левую, не стремиться к скорости. Открывается 032A.",
+      "meterDecision": null
+    },
+    {
+      "id": "032A.04-N001",
+      "screen": "032A.04",
+      "sourceLine": 1074,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Две нотные строки и новый такт по четыре четверти; в уроке размер не задан явно, 4/4 — редакционное решение, не исходное указание.",
+      "sourceText": "**Картинка V04.** Две строки нот, первая с именами при демонстрации, вторая без. **MIDI:** `E3 q F3 q G3 h | G3 q F3 q E3 h`, 45–55, пальцы 3,2,1 | 1,2,3. **Контроль:** 9 случайных отдельных нот E3/F3/G3, каждая минимум два раза, 8/9; незнакомый такт `G3 q E3 q F3 h`, все высоты, длительности и пульс. **Закрепление:** на пустом стане разместить F3, E3, G3 и прослушать. Открывается 032B.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "032A.04-N002",
+      "screen": "032A.04",
+      "sourceLine": 1074,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Две нотные строки и новый такт по четыре четверти; в уроке размер не задан явно, 4/4 — редакционное решение, не исходное указание.",
+      "sourceText": "**Картинка V04.** Две строки нот, первая с именами при демонстрации, вторая без. **MIDI:** `E3 q F3 q G3 h | G3 q F3 q E3 h`, 45–55, пальцы 3,2,1 | 1,2,3. **Контроль:** 9 случайных отдельных нот E3/F3/G3, каждая минимум два раза, 8/9; незнакомый такт `G3 q E3 q F3 h`, все высоты, длительности и пульс. **Закрепление:** на пустом стане разместить F3, E3, G3 и прослушать. Открывается 032B.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "032B.03-N002",
+      "screen": "032B.03",
+      "sourceLine": 1093,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Ритмизованный пример и 032B.04 с явным 4/4 продолжают одинаковую учебную сетку; свободная строка не относится к этой записи.",
+      "sourceText": "**Картинка V03.** Две ноты C3–G3, прозрачные промежуточные места без звучания; показать на клавиатуре. **MIDI:** `C3 G3 E3 D3 F3 C3` в свободном темпе; затем `C3 q E3 q G3 h | F3 q D3 q C3 h` при 45–55, левая 5–3–1 | 2–4–5. Без подписей после первого примера.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "032B.04-N002",
+      "screen": "032B.04",
+      "sourceLine": 1098,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Предшествующая партитура в том же экране явно 4/4; контроль продолжает этот формат.",
+      "sourceText": "**Картинка V04.** Четыре такта басового ключа, увеличение текущих двух, переключение репетиции. **MIDI:** `C3 q D3 q E3 h | G3 q F3 q E3 h | F3 q E3 q D3 q C3 q | C3 w` (4/4, 50). **Контроль:** 10 одиночных C3–G3, каждая дважды, 8/10; новый пример `D3 q F3 q E3 h | G3 q E3 q C3 h` при 45–55. Без названий и подсветки. **Закрепление:** прочитать два такта в другой день. Открывается 033.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "034.03-N001",
+      "screen": "034.03",
+      "sourceLine": 1141,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Две партии с совместными началами на 1 и 3, две половинные на такт. 4/4 разумный выбор, явно не указан.",
+      "sourceText": "**Картинка V03.** Общий курсор, две вертикали на долях 1 и 3. **MIDI:** LH `C3 h D3 h | E3 h C3 h`, RH `C4 h E4 h | G4 h C4 h`, 45–55. Ровно четыре пары, обе партии в одной временной сетке. Проверить синхронность внутри пары и начало пары относительно пульса отдельно.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "034.03-N002",
+      "screen": "034.03",
+      "sourceLine": 1141,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Две партии с совместными началами на 1 и 3, две половинные на такт. 4/4 разумный выбор, явно не указан.",
+      "sourceText": "**Картинка V03.** Общий курсор, две вертикали на долях 1 и 3. **MIDI:** LH `C3 h D3 h | E3 h C3 h`, RH `C4 h E4 h | G4 h C4 h`, 45–55. Ровно четыре пары, обе партии в одной временной сетке. Проверить синхронность внутри пары и начало пары относительно пульса отдельно.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "034.04-N001",
+      "screen": "034.04",
+      "sourceLine": 1146,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Контроль двух половинных и двух совместных начал, размер не назван; свободная пара отдельно.",
+      "sourceText": "**Контроль:** LH `G3 h C3 h`, RH `D4 h E4 h`, 45–55, затем свободная пара F3+F4. Все высоты, оба совместных начала в допуске, продолжительность обеих половинных. **Закрепление:** три спокойные пары без метронома, затем с ним. Открывается 036.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "034.04-N002",
+      "screen": "034.04",
+      "sourceLine": 1146,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Контроль двух половинных и двух совместных начал, размер не назван; свободная пара отдельно.",
+      "sourceText": "**Контроль:** LH `G3 h C3 h`, RH `D4 h E4 h`, 45–55, затем свободная пара F3+F4. Все высоты, оба совместных начала в допуске, продолжительность обеих половинных. **Закрепление:** три спокойные пары без метронома, затем с ним. Открывается 036.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "036.03-N001",
+      "screen": "036.03",
+      "sourceLine": 1165,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "036.02 явно задаёт 4/4 для чередующихся голосов; обе партии имеют два такта общей сетки.",
+      "sourceText": "**Картинка V03.** Крупная граница между второй и третьей долями; стрелка показывает момент передачи. **MIDI:** LH `C3 q D3 q Rh | Rh G3 q C3 q`; RH `Rh E4 q G4 q | C4 q E4 q Rh`, 50. Сначала по такту, затем вместе. Если поздний ответ — повторить только соседние доли 2–3 на общем счёте, затем восстановить такт. Не изменять темп автоматически в контрольной.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "036.03-N002",
+      "screen": "036.03",
+      "sourceLine": 1165,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "036.02 явно задаёт 4/4 для чередующихся голосов; обе партии имеют два такта общей сетки.",
+      "sourceText": "**Картинка V03.** Крупная граница между второй и третьей долями; стрелка показывает момент передачи. **MIDI:** LH `C3 q D3 q Rh | Rh G3 q C3 q`; RH `Rh E4 q G4 q | C4 q E4 q Rh`, 50. Сначала по такту, затем вместе. Если поздний ответ — повторить только соседние доли 2–3 на общем счёте, затем восстановить такт. Не изменять темп автоматически в контрольной.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "036.04-N001",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "036.02 явно 4/4; творческая верхняя партия повторяет её верх, контрольные партии используют ту же сетку. Вариативная нижняя партия задана отдельно.",
+      "sourceText": "**Картинка V04.** Два готовых верхних события и две пустые ячейки нижней партии. **MIDI-творчество:** RH `E4 q G4 q Rh`; LH `Rh [один из D3/E3/G3]q C3 q`; 45–55. Принимаются указанные три варианты, выбор не оценивается по вкусу. После записи показать оба стана, повторно прослушать. **Контроль:** LH `Rh E3 q C3 q | D3 q F3 q Rh`; RH `G4 q F4 q Rh | Rh E4 q C4 q`, все восемь атак и паузы, не менее 80% атак в допуске. **Закрепление:** сыграть свой ответ ещё раз по памяти. Открывается 035.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "036.04-N002",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "036.02 явно 4/4; творческая верхняя партия повторяет её верх, контрольные партии используют ту же сетку. Вариативная нижняя партия задана отдельно.",
+      "sourceText": "**Картинка V04.** Два готовых верхних события и две пустые ячейки нижней партии. **MIDI-творчество:** RH `E4 q G4 q Rh`; LH `Rh [один из D3/E3/G3]q C3 q`; 45–55. Принимаются указанные три варианты, выбор не оценивается по вкусу. После записи показать оба стана, повторно прослушать. **Контроль:** LH `Rh E3 q C3 q | D3 q F3 q Rh`; RH `G4 q F4 q Rh | Rh E4 q C4 q`, все восемь атак и паузы, не менее 80% атак в допуске. **Закрепление:** сыграть свой ответ ещё раз по памяти. Открывается 035.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "036.04-N003",
+      "screen": "036.04",
+      "sourceLine": 1170,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "036.02 явно 4/4; творческая верхняя партия повторяет её верх, контрольные партии используют ту же сетку. Вариативная нижняя партия задана отдельно.",
+      "sourceText": "**Картинка V04.** Два готовых верхних события и две пустые ячейки нижней партии. **MIDI-творчество:** RH `E4 q G4 q Rh`; LH `Rh [один из D3/E3/G3]q C3 q`; 45–55. Принимаются указанные три варианты, выбор не оценивается по вкусу. После записи показать оба стана, повторно прослушать. **Контроль:** LH `Rh E3 q C3 q | D3 q F3 q Rh`; RH `G4 q F4 q Rh | Rh E4 q C4 q`, все восемь атак и паузы, не менее 80% атак в допуске. **Закрепление:** сыграть свой ответ ещё раз по памяти. Открывается 035.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "035.04-N001",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "sourceText": "**Картинка V04.** Два стана и отдельные кнопки демонстрации партий; общий темп 50. **MIDI:** LH `C3 w | C3 w`; RH `E4 q G4 q E4 h | D4 q E4 q C4 h`. **Контроль:** новый такт LH `G3 w`; RH `D4 h E4 q G4 q`, затем LH `C3 w`; RH `E4 h D4 q C4 q`. Все высоты, отсутствие повторной атаки баса внутри такта, удержание баса, синхронность начал и минимум 80% атак мелодии. **Закрепление:** короткий двухдольный фрагмент, если нужно освежить независимость рук. Открывается 037.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "035.04-N002",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "sourceText": "**Картинка V04.** Два стана и отдельные кнопки демонстрации партий; общий темп 50. **MIDI:** LH `C3 w | C3 w`; RH `E4 q G4 q E4 h | D4 q E4 q C4 h`. **Контроль:** новый такт LH `G3 w`; RH `D4 h E4 q G4 q`, затем LH `C3 w`; RH `E4 h D4 q C4 q`. Все высоты, отсутствие повторной атаки баса внутри такта, удержание баса, синхронность начал и минимум 80% атак мелодии. **Закрепление:** короткий двухдольный фрагмент, если нужно освежить независимость рук. Открывается 037.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "035.04-N003",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "sourceText": "**Картинка V04.** Два стана и отдельные кнопки демонстрации партий; общий темп 50. **MIDI:** LH `C3 w | C3 w`; RH `E4 q G4 q E4 h | D4 q E4 q C4 h`. **Контроль:** новый такт LH `G3 w`; RH `D4 h E4 q G4 q`, затем LH `C3 w`; RH `E4 h D4 q C4 q`. Все высоты, отсутствие повторной атаки баса внутри такта, удержание баса, синхронность начал и минимум 80% атак мелодии. **Закрепление:** короткий двухдольный фрагмент, если нужно освежить независимость рук. Открывается 037.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "035.04-N004",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "sourceText": "**Картинка V04.** Два стана и отдельные кнопки демонстрации партий; общий темп 50. **MIDI:** LH `C3 w | C3 w`; RH `E4 q G4 q E4 h | D4 q E4 q C4 h`. **Контроль:** новый такт LH `G3 w`; RH `D4 h E4 q G4 q`, затем LH `C3 w`; RH `E4 h D4 q C4 q`. Все высоты, отсутствие повторной атаки баса внутри такта, удержание баса, синхронность начал и минимум 80% атак мелодии. **Закрепление:** короткий двухдольный фрагмент, если нужно освежить независимость рук. Открывается 037.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "035.04-N005",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "sourceText": "**Картинка V04.** Два стана и отдельные кнопки демонстрации партий; общий темп 50. **MIDI:** LH `C3 w | C3 w`; RH `E4 q G4 q E4 h | D4 q E4 q C4 h`. **Контроль:** новый такт LH `G3 w`; RH `D4 h E4 q G4 q`, затем LH `C3 w`; RH `E4 h D4 q C4 q`. Все высоты, отсутствие повторной атаки баса внутри такта, удержание баса, синхронность начал и минимум 80% атак мелодии. **Закрепление:** короткий двухдольный фрагмент, если нужно освежить независимость рук. Открывается 037.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "035.04-N006",
+      "screen": "035.04",
+      "sourceLine": 1194,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "035.03 прямо задаёт 4/4; упражнение удержания баса и оба контрольных такта используют эту сетку, отдельный двухдольный фрагмент не входит в банк.",
+      "sourceText": "**Картинка V04.** Два стана и отдельные кнопки демонстрации партий; общий темп 50. **MIDI:** LH `C3 w | C3 w`; RH `E4 q G4 q E4 h | D4 q E4 q C4 h`. **Контроль:** новый такт LH `G3 w`; RH `D4 h E4 q G4 q`, затем LH `C3 w`; RH `E4 h D4 q C4 q`. Все высоты, отсутствие повторной атаки баса внутри такта, удержание баса, синхронность начал и минимум 80% атак мелодии. **Закрепление:** короткий двухдольный фрагмент, если нужно освежить независимость рук. Открывается 037.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.01-N001",
+      "screen": "037.01",
+      "sourceLine": 1203,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Четыре общие доли, начала 1 и 3; 4/4 редакционно, не выводить размер только из длительностей. Телесное упражнение без зачёта.",
+      "sourceText": "**Картинка V01.** Две строки точек над цифрами 1–4, на 1 и 3 — вертикальная связь. **Задание:** отметить общие начала (1,3). Телесное упражнение без автоматической оценки. **MIDI:** LH `C3 h C3 h`, RH `C4 q C4 q C4 q C4 q`, 45–50. Проверить две отдельные атаки левой и четыре правой, то есть шесть атак в четырёх общих долях, а не шесть последовательных шагов.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.01-N002",
+      "screen": "037.01",
+      "sourceLine": 1203,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Четыре общие доли, начала 1 и 3; 4/4 редакционно, не выводить размер только из длительностей. Телесное упражнение без зачёта.",
+      "sourceText": "**Картинка V01.** Две строки точек над цифрами 1–4, на 1 и 3 — вертикальная связь. **Задание:** отметить общие начала (1,3). Телесное упражнение без автоматической оценки. **MIDI:** LH `C3 h C3 h`, RH `C4 q C4 q C4 q C4 q`, 45–50. Проверить две отдельные атаки левой и четыре правой, то есть шесть атак в четырёх общих долях, а не шесть последовательных шагов.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.02-N001",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "sourceText": "**Картинка V02.** Общая сетка и два стана; при демонстрации курсор показывает совпадения. **MIDI:** LH `C3 h G3 h`, RH `C4 q D4 q E4 q G4 q`, 45–55. Затем LH `G3 h C3 h`, RH `G4 q F4 q E4 q C4 q`. Сначала обе партии отдельно, затем вместе. Обратная связь: показать, на какой доле потеряна атака одной из партий.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.02-N002",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "sourceText": "**Картинка V02.** Общая сетка и два стана; при демонстрации курсор показывает совпадения. **MIDI:** LH `C3 h G3 h`, RH `C4 q D4 q E4 q G4 q`, 45–55. Затем LH `G3 h C3 h`, RH `G4 q F4 q E4 q C4 q`. Сначала обе партии отдельно, затем вместе. Обратная связь: показать, на какой доле потеряна атака одной из партий.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.02-N003",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "sourceText": "**Картинка V02.** Общая сетка и два стана; при демонстрации курсор показывает совпадения. **MIDI:** LH `C3 h G3 h`, RH `C4 q D4 q E4 q G4 q`, 45–55. Затем LH `G3 h C3 h`, RH `G4 q F4 q E4 q C4 q`. Сначала обе партии отдельно, затем вместе. Обратная связь: показать, на какой доле потеряна атака одной из партий.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.02-N004",
+      "screen": "037.02",
+      "sourceLine": 1208,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Продолжение сетки 037.01, два отдельных двухручных примера; 4/4 редакционно, партии не последовательные.",
+      "sourceText": "**Картинка V02.** Общая сетка и два стана; при демонстрации курсор показывает совпадения. **MIDI:** LH `C3 h G3 h`, RH `C4 q D4 q E4 q G4 q`, 45–55. Затем LH `G3 h C3 h`, RH `G4 q F4 q E4 q C4 q`. Сначала обе партии отдельно, затем вместе. Обратная связь: показать, на какой доле потеряна атака одной из партий.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.03-N001",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "sourceText": "**Картинка V03.** Кнопка смены ролей на двух полосах: верх 2 длинных, низ 4 коротких. **MIDI:** LH `C3 q C3 q C3 q C3 q`, RH `E4 h E4 h`; затем LH `C3 q D3 q E3 q G3 q`, RH `G4 h E4 h`, 45–50. Удержание и одновременность проверяются по каждой высоте, а не по тому, какая рука реально нажала клавишу.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.03-N002",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "sourceText": "**Картинка V03.** Кнопка смены ролей на двух полосах: верх 2 длинных, низ 4 коротких. **MIDI:** LH `C3 q C3 q C3 q C3 q`, RH `E4 h E4 h`; затем LH `C3 q D3 q E3 q G3 q`, RH `G4 h E4 h`, 45–50. Удержание и одновременность проверяются по каждой высоте, а не по тому, какая рука реально нажала клавишу.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.03-N003",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "sourceText": "**Картинка V03.** Кнопка смены ролей на двух полосах: верх 2 длинных, низ 4 коротких. **MIDI:** LH `C3 q C3 q C3 q C3 q`, RH `E4 h E4 h`; затем LH `C3 q D3 q E3 q G3 q`, RH `G4 h E4 h`, 45–50. Удержание и одновременность проверяются по каждой высоте, а не по тому, какая рука реально нажала клавишу.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.03-N004",
+      "screen": "037.03",
+      "sourceLine": 1213,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Смена ролей на сетке четырёх четвертей, размер не назван явно. 4/4 редакционно.",
+      "sourceText": "**Картинка V03.** Кнопка смены ролей на двух полосах: верх 2 длинных, низ 4 коротких. **MIDI:** LH `C3 q C3 q C3 q C3 q`, RH `E4 h E4 h`; затем LH `C3 q D3 q E3 q G3 q`, RH `G4 h E4 h`, 45–50. Удержание и одновременность проверяются по каждой высоте, а не по тому, какая рука реально нажала клавишу.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.04-N001",
+      "screen": "037.04",
+      "sourceLine": 1218,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Два такта с обменом ролями продолжают 037.01–03; 4/4 редакционно.",
+      "sourceText": "**Контроль:** LH `G3 h C3 h | C3 q E3 q F3 q G3 q`; RH `D4 q G4 q E4 q C4 q | E4 h G4 h`, 45–55. Вопрос: первая RH, вторая LH. Все высоты, отсутствие лишних повторных атак, длительности обеих партий, не менее 80% атак в допуске, совместные начала не расходятся систематически. **Закрепление:** ритм на коленях с перестановкой ролей, затем один такт на клавишах. Открывается 039.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "037.04-N002",
+      "screen": "037.04",
+      "sourceLine": 1218,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Два такта с обменом ролями продолжают 037.01–03; 4/4 редакционно.",
+      "sourceText": "**Контроль:** LH `G3 h C3 h | C3 q E3 q F3 q G3 q`; RH `D4 q G4 q E4 q C4 q | E4 h G4 h`, 45–55. Вопрос: первая RH, вторая LH. Все высоты, отсутствие лишних повторных атак, длительности обеих партий, не менее 80% атак в допуске, совместные начала не расходятся систематически. **Закрепление:** ритм на коленях с перестановкой ролей, затем один такт на клавишах. Открывается 039.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "039.02-N001",
+      "screen": "039.02",
+      "sourceLine": 1232,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "039.03 прямо говорит о четырёх долях каждого такта, 039.02 исключает целую в 3/4; бас синхронен верхней партии.",
+      "sourceText": "**Картинка V02.** Четыре такта баса C3/F3/G3/C3; на демонстрации выделение следующей ноты контуром. **MIDI:** LH `C3 w | F3 w | G3 w | C3 w`, 45–55. Сначала свободно, затем с отсчётом, потом без подсветки. Не использовать целую ноту в 3/4. Подсказка при задержке — отдельно потренировать последние и первые доли соседних тактов.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "039.03-N001",
+      "screen": "039.03",
+      "sourceLine": 1237,
+      "barTicks": [
+        1920,
+        1920,
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Текст экрана явно определяет четыре доли каждого такта и общий бас 039.02.",
+      "sourceText": "**Картинка V03.** Ноты верхнего стана, отдельно переключатель прослушивания баса. **MIDI:** RH `C4 q E4 q G4 h | F4 q G4 q F4 h | G4 q D4 q G4 h | E4 h C4 h`. Бас из 039.02. 50 BPM. Сначала только RH, затем с фоном приложения; приложение не засчитывает собственные басовые события как игру ученика.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "039.04-N001",
+      "screen": "039.04",
+      "sourceLine": 1242,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Контроль продолжает «Четыре опоры» с четырьмя долями из 039.03; обе партии синхронны.",
+      "sourceText": "**Картинка V04.** Общая партитура «Четыре опоры», переключатель LH/RH/обе, подсказка следующего баса только в тренировке. **MIDI:** LH и RH из 039.02–03, 45–55. Проверка смены баса, удержания и верхних атак. При повторе только одного такта сохранять общий отсчёт и корректный бас. **Контроль:** LH `G3 w | C3 w`; RH `D4 q G4 q D4 h | C4 w`, 45–55. Все высоты и оба басовых начала, длительности, минимум 80% атак в допуске. **Закрепление:** повторить одну трудную границу между тактами. Открывается 038.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "039.04-N002",
+      "screen": "039.04",
+      "sourceLine": 1242,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Контроль продолжает «Четыре опоры» с четырьмя долями из 039.03; обе партии синхронны.",
+      "sourceText": "**Картинка V04.** Общая партитура «Четыре опоры», переключатель LH/RH/обе, подсказка следующего баса только в тренировке. **MIDI:** LH и RH из 039.02–03, 45–55. Проверка смены баса, удержания и верхних атак. При повторе только одного такта сохранять общий отсчёт и корректный бас. **Контроль:** LH `G3 w | C3 w`; RH `D4 q G4 q D4 h | C4 w`, 45–55. Все высоты и оба басовых начала, длительности, минимум 80% атак в допуске. **Закрепление:** повторить одну трудную границу между тактами. Открывается 038.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "038.04-N001",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "sourceText": "**Картинка V04.** Две версии нижнего стана, общий верхний, кнопка сравнения. **MIDI:** LH A `C3 w | C3 w`, LH B `C3+G3 w | C3+G3 w`; RH `C4 q E4 q G4 h | E4 q D4 q C4 h`, 45–55. **Контроль:** 3 вопроса (расстояние — интервал; пять имён — квинта; вертикаль — одновременно), минимум 3/3 после объяснения; свободно C3 G3, C3+G3 (можно двумя руками); новый такт LH `C3+G3 w`, RH `G4 h E4 q C4 q` либо адаптированный одиночный бас. Не блокировать дальнейший курс из-за размера руки: отметить вариант и предложить вернуться к моторному навыку позже. **Закрепление:** сравнить звучание одиночного баса и пары, сыграть комфортный вариант. Открывается 040.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "038.04-N002",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "sourceText": "**Картинка V04.** Две версии нижнего стана, общий верхний, кнопка сравнения. **MIDI:** LH A `C3 w | C3 w`, LH B `C3+G3 w | C3+G3 w`; RH `C4 q E4 q G4 h | E4 q D4 q C4 h`, 45–55. **Контроль:** 3 вопроса (расстояние — интервал; пять имён — квинта; вертикаль — одновременно), минимум 3/3 после объяснения; свободно C3 G3, C3+G3 (можно двумя руками); новый такт LH `C3+G3 w`, RH `G4 h E4 q C4 q` либо адаптированный одиночный бас. Не блокировать дальнейший курс из-за размера руки: отметить вариант и предложить вернуться к моторному навыку позже. **Закрепление:** сравнить звучание одиночного баса и пары, сыграть комфортный вариант. Открывается 040.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "038.04-N003",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "sourceText": "**Картинка V04.** Две версии нижнего стана, общий верхний, кнопка сравнения. **MIDI:** LH A `C3 w | C3 w`, LH B `C3+G3 w | C3+G3 w`; RH `C4 q E4 q G4 h | E4 q D4 q C4 h`, 45–55. **Контроль:** 3 вопроса (расстояние — интервал; пять имён — квинта; вертикаль — одновременно), минимум 3/3 после объяснения; свободно C3 G3, C3+G3 (можно двумя руками); новый такт LH `C3+G3 w`, RH `G4 h E4 q C4 q` либо адаптированный одиночный бас. Не блокировать дальнейший курс из-за размера руки: отметить вариант и предложить вернуться к моторному навыку позже. **Закрепление:** сравнить звучание одиночного баса и пары, сыграть комфортный вариант. Открывается 040.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "038.04-N004",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "sourceText": "**Картинка V04.** Две версии нижнего стана, общий верхний, кнопка сравнения. **MIDI:** LH A `C3 w | C3 w`, LH B `C3+G3 w | C3+G3 w`; RH `C4 q E4 q G4 h | E4 q D4 q C4 h`, 45–55. **Контроль:** 3 вопроса (расстояние — интервал; пять имён — квинта; вертикаль — одновременно), минимум 3/3 после объяснения; свободно C3 G3, C3+G3 (можно двумя руками); новый такт LH `C3+G3 w`, RH `G4 h E4 q C4 q` либо адаптированный одиночный бас. Не блокировать дальнейший курс из-за размера руки: отметить вариант и предложить вернуться к моторному навыку позже. **Закрепление:** сравнить звучание одиночного баса и пары, сыграть комфортный вариант. Открывается 040.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "038.04-N005",
+      "screen": "038.04",
+      "sourceLine": 1266,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "038.03 задаёт 4/4; обе версии баса и новый контрольный такт продолжают этот формат. Адаптированный одиночный бас — отдельное доказательство.",
+      "sourceText": "**Картинка V04.** Две версии нижнего стана, общий верхний, кнопка сравнения. **MIDI:** LH A `C3 w | C3 w`, LH B `C3+G3 w | C3+G3 w`; RH `C4 q E4 q G4 h | E4 q D4 q C4 h`, 45–55. **Контроль:** 3 вопроса (расстояние — интервал; пять имён — квинта; вертикаль — одновременно), минимум 3/3 после объяснения; свободно C3 G3, C3+G3 (можно двумя руками); новый такт LH `C3+G3 w`, RH `G4 h E4 q C4 q` либо адаптированный одиночный бас. Не блокировать дальнейший курс из-за размера руки: отметить вариант и предложить вернуться к моторному навыку позже. **Закрепление:** сравнить звучание одиночного баса и пары, сыграть комфортный вариант. Открывается 040.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "040.04-N001",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "sourceText": "**Картинка V04.** Две нотные строки без имён, 30–60 секунд на просмотр без обязательного таймера. **Контроль A:** LH `C3 h G3 h | E3 w`; RH `D4 q F4 q G4 h | G4 q F4 q E4 h`. **Контроль B:** LH `G3 w | E3 q D3 q Rh`; RH `D4 q G4 q E4 h | Rh D4 q C4 q`. Использовать A при первой сдаче, B при повторе после разбора A. 45–55; обе партии, длительности и паузы, минимум 80% атак каждой партии; ни одной пропущенной басовой смены. Дополнительно 10 случайных нот из C3–G3 в басу и C4–G4 в скрипичном (по одной каждой), 8/10. Вопрос: где записывается C4 в басу? На добавочной линии над станом. При неуспехе дать новый вариант с теми же освоенными ритмами, а не тот же ответ после показа.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "040.04-N002",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "sourceText": "**Картинка V04.** Две нотные строки без имён, 30–60 секунд на просмотр без обязательного таймера. **Контроль A:** LH `C3 h G3 h | E3 w`; RH `D4 q F4 q G4 h | G4 q F4 q E4 h`. **Контроль B:** LH `G3 w | E3 q D3 q Rh`; RH `D4 q G4 q E4 h | Rh D4 q C4 q`. Использовать A при первой сдаче, B при повторе после разбора A. 45–55; обе партии, длительности и паузы, минимум 80% атак каждой партии; ни одной пропущенной басовой смены. Дополнительно 10 случайных нот из C3–G3 в басу и C4–G4 в скрипичном (по одной каждой), 8/10. Вопрос: где записывается C4 в басу? На добавочной линии над станом. При неуспехе дать новый вариант с теми же освоенными ритмами, а не тот же ответ после показа.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "040.04-N003",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "sourceText": "**Картинка V04.** Две нотные строки без имён, 30–60 секунд на просмотр без обязательного таймера. **Контроль A:** LH `C3 h G3 h | E3 w`; RH `D4 q F4 q G4 h | G4 q F4 q E4 h`. **Контроль B:** LH `G3 w | E3 q D3 q Rh`; RH `D4 q G4 q E4 h | Rh D4 q C4 q`. Использовать A при первой сдаче, B при повторе после разбора A. 45–55; обе партии, длительности и паузы, минимум 80% атак каждой партии; ни одной пропущенной басовой смены. Дополнительно 10 случайных нот из C3–G3 в басу и C4–G4 в скрипичном (по одной каждой), 8/10. Вопрос: где записывается C4 в басу? На добавочной линии над станом. При неуспехе дать новый вариант с теми же освоенными ритмами, а не тот же ответ после показа.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "040.04-N004",
+      "screen": "040.04",
+      "sourceLine": 1290,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "Партитура A в 040.01 явно 4/4, обе контрольные партитуры используют те же освоенные ритмы.",
+      "sourceText": "**Картинка V04.** Две нотные строки без имён, 30–60 секунд на просмотр без обязательного таймера. **Контроль A:** LH `C3 h G3 h | E3 w`; RH `D4 q F4 q G4 h | G4 q F4 q E4 h`. **Контроль B:** LH `G3 w | E3 q D3 q Rh`; RH `D4 q G4 q E4 h | Rh D4 q C4 q`. Использовать A при первой сдаче, B при повторе после разбора A. 45–55; обе партии, длительности и паузы, минимум 80% атак каждой партии; ни одной пропущенной басовой смены. Дополнительно 10 случайных нот из C3–G3 в басу и C4–G4 в скрипичном (по одной каждой), 8/10. Вопрос: где записывается C4 в басу? На добавочной линии над станом. При неуспехе дать новый вариант с теми же освоенными ритмами, а не тот же ответ после показа.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "042.04-N001",
+      "screen": "042.04",
+      "sourceLine": 1374,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "042.03 явно 4/4; новый пример сохраняет рисунок q q h. Отдельные карточки не являются тактами.",
+      "sourceText": "**Картинка V04.** Нотная строка без подписей; после ошибки отдельная карточка исходной ноты. **Контроль MIDI:** D#4, G#4, A#4, F#4, C#4 по случайным карточкам; 5/5 после тренировки. Незнакомый пример `D4 q D#4 q E4 h | G4 q G#4 q A4 h`, без демонстрации до сдачи, точные высоты, не менее 80% атак в стартовом допуске. **Закрепление:** назвать пять чёрных с диезами и сыграть их.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "043.04-N001",
+      "screen": "043.04",
+      "sourceLine": 1398,
+      "barTicks": [
+        1920,
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "context_supported",
+      "semanticReason": "043.03 и сам текст 043.04 явно содержат 4/4; новый двухтактовый пример.",
+      "sourceText": "**Картинка V04.** Чередовать MIDI и выбор символа. **Контроль:** Db4 Eb4 Gb4 Ab4 Bb4 (61,63,66,68,70), 5/5; вопросы «понизить Соль» = Gb, «повысить Фа» = F#, «понизить Си» = Bb, «повысить До» = C#, 4/4. Новый нотный пример `A4 q Ab4 q G4 h | D4 q Db4 q C4 h`. **Закрепление:** назвать одну чёрную двумя способами, показать на стане оба варианта.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "044.01-N001",
+      "screen": "044.01",
+      "sourceLine": 1407,
+      "barTicks": [
+        1920
+      ],
+      "assessmentStatus": "not_scorable_until_task_mapping",
+      "status": "proposed_meter",
+      "meter": [
+        4,
+        4
+      ],
+      "reason": "Proposed simple quadruple grouping for four-quarter segments, subject to semantic and notation review. Not a source-confirmed meter.",
+      "reviewStatus": "editorial_meter",
+      "semanticReason": "Рамка такта с двумя Фа и Соль; 4/4 допустимый редакционный размер, в тексте не назван. Не путать высоту второй Фа-диез с отсутствием повторного знака в записи.",
+      "sourceText": "**Картинка V01.** Два F4 с одним знаком, дуга области действия и рамка такта. **MIDI:** `F#4 q G4 q F#4 h`. Второй F без знака, G обычная. Вопрос: действует ли диез на Соль? Нет.",
+      "meterDecision": [
+        4,
+        4
+      ]
+    }
+  ]
+}

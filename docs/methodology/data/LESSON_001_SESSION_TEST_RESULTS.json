@@ -1,8 +1,18 @@
 {
-  "version": "0.6.0",
-  "environment": "JS tool isolate; not Node or Android",
-  "passed": 28,
-  "total": 28,
+  "version": "0.8.0",
+  "environment": "JS tool isolate; exact patched module executed using JS Function; not Node or Android",
+  "passed": 38,
+  "total": 38,
+  "regression": {
+    "old": {
+      "before": true,
+      "after": false
+    },
+    "new": {
+      "before": true,
+      "after": true
+    }
+  },
   "tests": [
     {
       "name": "legacy_is_not_mastery",
@@ -114,6 +124,46 @@
     },
     {
       "name": "no_mutation",
+      "passed": true
+    },
+    {
+      "name": "retry_success_late_correct_is_noop",
+      "passed": true
+    },
+    {
+      "name": "retry_success_late_wrong_is_noop",
+      "passed": true
+    },
+    {
+      "name": "corrected_success_late_wrong_is_noop",
+      "passed": true
+    },
+    {
+      "name": "invalid_correction_type_rejected",
+      "passed": true
+    },
+    {
+      "name": "failed_retry_not_passed",
+      "passed": true
+    },
+    {
+      "name": "restart_preserves_remediation",
+      "passed": true
+    },
+    {
+      "name": "cancel_reasons_abort",
+      "passed": true
+    },
+    {
+      "name": "cancel_stale_rejected",
+      "passed": true
+    },
+    {
+      "name": "late_result_after_cancel_rejected",
+      "passed": true
+    },
+    {
+      "name": "cancel_does_not_revoke_prior_pass",
       "passed": true
     }
   ]
