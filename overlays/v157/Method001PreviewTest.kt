@@ -181,4 +181,38 @@ class Method001PreviewTest {
             idle()
         }
     }
+
+    @Test fun cdeGuidedPassOpensWithBothSamplesAndSkipDoesNotClaimSuccess(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val prefs=a.getSharedPreferences("method001_preview_0294",Context.MODE_PRIVATE)
+                val state="state_001.08-T01"
+                val first="first_001.08-T01"
+                val beforeState=prefs.getString(state,null)
+                val beforeFirst=prefs.getString(first,null)
+                val data=a.assets.open("method001/content.json").bufferedReader().use{JSONObject(it.readText())}
+                val tasks=data.getJSONArray("tasks")
+                val idx=(0 until tasks.length()).first{tasks.getJSONObject(it).getString("id")=="001.08-T01"}
+                try{
+                    assertTrue(prefs.edit().remove(state).remove(first).commit())
+                    open(a,idx)
+                    assertTrue(labels(a).contains("Проход 1 из 3 · с подсказками"))
+                    assertTrue(clickableLabel(a,"Послушать движение вверх").isEnabled)
+                    assertTrue(clickableLabel(a,"Послушать движение вниз").isEnabled)
+                    assertFalse(labels(a).contains("Проход 3 из 3 · без подсказок"))
+                    assertTrue(clickableLabel(a,"Пропустить игру").performClick())
+                    assertEquals("not_checked",prefs.getString(state,null))
+                    assertEquals("not_checked",prefs.getString(first,null))
+                    open(a,idx)
+                    assertTrue(labels(a).contains("Проход 1 из 3 · с подсказками"))
+                }finally{
+                    val edit=prefs.edit()
+                    if(beforeState==null)edit.remove(state)else edit.putString(state,beforeState)
+                    if(beforeFirst==null)edit.remove(first)else edit.putString(first,beforeFirst)
+                    edit.commit()
+                }
+            }
+            idle()
+        }
+    }
 }
