@@ -1,0 +1,4204 @@
+{
+  "schemaVersion": "0.1.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "routeBlob": "5290e10d1a1383bb279501e00026e023b564e36c",
+  "status": "source_prerequisite_inventory_not_unlock_graph",
+  "summary": {
+    "lessons": 153,
+    "explicitPrerequisiteHeaders": 77,
+    "sourcePrerequisiteEdges": 262,
+    "missingExplicitHeaders": 76,
+    "specialRules": 9,
+    "forwardEdges": 0,
+    "cycles": 0
+  },
+  "rules": [
+    "Document order is navigation, not a mastery prerequisite.",
+    "Source prerequisites are candidate lesson dependencies, not hard gates on all modes.",
+    "Expand split identifiers and ranges in actual route order; hardware and optional branches need skill-specific gates.",
+    "No MIDI means not verified, not failed. Do not equate theory completion with physical performance.",
+    "Do not implement automatic unlocking from this file."
+  ],
+  "nodes": [
+    {
+      "id": "001",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Знакомство с инструментом: первый музыкальный звук",
+      "sourceLine": 215,
+      "navigation": {
+        "previous": null,
+        "next": "002",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "002",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Семь имён: от До до Си",
+      "sourceLine": 295,
+      "navigation": {
+        "previous": "001",
+        "next": "003",
+        "explicitNext": "003"
+      },
+      "sourcePrerequisites": [
+        "001"
+      ],
+      "sourceEvidence": [
+        "Вход: урок 001"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "003",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Буквы: До — это C",
+      "sourceLine": 329,
+      "navigation": {
+        "previous": "002",
+        "next": "004",
+        "explicitNext": "004"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "004",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Октавы: почему До бывает C4 и C5",
+      "sourceLine": 361,
+      "navigation": {
+        "previous": "003",
+        "next": "005",
+        "explicitNext": "005"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "005",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Пять пальцев и пять соседних клавиш",
+      "sourceLine": 393,
+      "navigation": {
+        "previous": "004",
+        "next": "006",
+        "explicitNext": "006"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "006",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Пульс, скорость и метроном",
+      "sourceLine": 427,
+      "navigation": {
+        "previous": "005",
+        "next": "007",
+        "explicitNext": "007"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "007",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Нотный стан: как звук становится знаком",
+      "sourceLine": 459,
+      "navigation": {
+        "previous": "006",
+        "next": "008",
+        "explicitNext": "008"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "008",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Скрипичный ключ и первые три ноты",
+      "sourceLine": 486,
+      "navigation": {
+        "previous": "007",
+        "next": "009",
+        "explicitNext": "009"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "009",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Сколько длится нота: четверть, половинная, целая",
+      "sourceLine": 518,
+      "navigation": {
+        "previous": "008",
+        "next": "010",
+        "explicitNext": "010"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "010",
+      "block": "Мир 1. Рождение музыканта",
+      "title": "Первый мини-концерт: читаем и играем",
+      "sourceLine": 555,
+      "navigation": {
+        "previous": "009",
+        "next": "011A",
+        "explicitNext": "011A"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "011A",
+      "block": "Мир 2. Язык музыки",
+      "title": "Читаем Фа и Соль",
+      "sourceLine": 591,
+      "navigation": {
+        "previous": "010",
+        "next": "011B",
+        "explicitNext": "011B"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "011B",
+      "block": "Мир 2. Язык музыки",
+      "title": "Верхняя часть первой октавы: Ля, Си, До",
+      "sourceLine": 618,
+      "navigation": {
+        "previous": "011A",
+        "next": "012",
+        "explicitNext": "012"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "012",
+      "block": "Мир 2. Язык музыки",
+      "title": "Размер 4/4: доли, сильное место и тактовая черта",
+      "sourceLine": 645,
+      "navigation": {
+        "previous": "011B",
+        "next": "013",
+        "explicitNext": "013"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "013",
+      "block": "Мир 2. Язык музыки",
+      "title": "Паузы: тишина тоже длится",
+      "sourceLine": 672,
+      "navigation": {
+        "previous": "012",
+        "next": "014",
+        "explicitNext": "014"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "014",
+      "block": "Мир 2. Язык музыки",
+      "title": "Размер 2/4: шаги марша",
+      "sourceLine": 699,
+      "navigation": {
+        "previous": "013",
+        "next": "015",
+        "explicitNext": "015"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "015",
+      "block": "Мир 2. Язык музыки",
+      "title": "Размер 3/4: танцевальное кружение",
+      "sourceLine": 721,
+      "navigation": {
+        "previous": "014",
+        "next": "016",
+        "explicitNext": "016"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "016",
+      "block": "Мир 2. Язык музыки",
+      "title": "Восьмые: два звука за одну долю",
+      "sourceLine": 748,
+      "navigation": {
+        "previous": "015",
+        "next": "017",
+        "explicitNext": "017"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "017",
+      "block": "Мир 2. Язык музыки",
+      "title": "Восьмая пауза и игра между ударами",
+      "sourceLine": 780,
+      "navigation": {
+        "previous": "016",
+        "next": "018A",
+        "explicitNext": "018A"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "018A",
+      "block": "Мир 2. Язык музыки",
+      "title": "Половинная с точкой: три доли",
+      "sourceLine": 807,
+      "navigation": {
+        "previous": "017",
+        "next": "018B",
+        "explicitNext": "018B"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "018B",
+      "block": "Мир 2. Язык музыки",
+      "title": "Четверть с точкой: полторы доли",
+      "sourceLine": 829,
+      "navigation": {
+        "previous": "018A",
+        "next": "019A",
+        "explicitNext": "019A"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "019A",
+      "block": "Мир 2. Язык музыки",
+      "title": "Соединительная лига: удерживаем один звук",
+      "sourceLine": 851,
+      "navigation": {
+        "previous": "018B",
+        "next": "019B",
+        "explicitNext": "019B"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "019B",
+      "block": "Мир 2. Язык музыки",
+      "title": "Реприза: повторяем записанный участок",
+      "sourceLine": 873,
+      "navigation": {
+        "previous": "019A",
+        "next": "019C",
+        "explicitNext": "019C"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "019C",
+      "block": "Мир 2. Язык музыки",
+      "title": "Затакт: начинаем до первого «раз»",
+      "sourceLine": 890,
+      "navigation": {
+        "previous": "019B",
+        "next": "020",
+        "explicitNext": "020"
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "020",
+      "block": "Мир 2. Язык музыки",
+      "title": "Страж языка музыки: читаем незнакомую музыку",
+      "sourceLine": 907,
+      "navigation": {
+        "previous": "019C",
+        "next": "021",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "021",
+      "block": "Мир 3. Звуковая мастерская",
+      "title": "Один звук — разные голоса",
+      "sourceLine": 942,
+      "navigation": {
+        "previous": "020",
+        "next": "022",
+        "explicitNext": "022"
+      },
+      "sourcePrerequisites": [
+        "020"
+      ],
+      "sourceEvidence": [
+        "Вход: 020"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "022",
+      "block": "Мир 3. Звуковая мастерская",
+      "title": "Барабаны, пульс и музыкальный стиль",
+      "sourceLine": 966,
+      "navigation": {
+        "previous": "021",
+        "next": "023",
+        "explicitNext": "023"
+      },
+      "sourcePrerequisites": [
+        "021"
+      ],
+      "sourceEvidence": [
+        "Вход: 021"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "023",
+      "block": "Мир 3. Звуковая мастерская",
+      "title": "Мелодия и музыкальный фон",
+      "sourceLine": 995,
+      "navigation": {
+        "previous": "022",
+        "next": "031",
+        "explicitNext": "031"
+      },
+      "sourcePrerequisites": [
+        "022"
+      ],
+      "sourceEvidence": [
+        "Вход: 022"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "031",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Знакомство с левой рукой",
+      "sourceLine": 1028,
+      "navigation": {
+        "previous": "023",
+        "next": "032A",
+        "explicitNext": "032A"
+      },
+      "sourcePrerequisites": [
+        "023"
+      ],
+      "sourceEvidence": [
+        "Вход: 023"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "032A",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Басовый ключ: три опорных ноты",
+      "sourceLine": 1052,
+      "navigation": {
+        "previous": "031",
+        "next": "032B",
+        "explicitNext": "032B"
+      },
+      "sourcePrerequisites": [
+        "031"
+      ],
+      "sourceEvidence": [
+        "Вход: 031"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "032B",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Ещё два басовых звука: До и Ре",
+      "sourceLine": 1076,
+      "navigation": {
+        "previous": "032A",
+        "next": "033",
+        "explicitNext": "033"
+      },
+      "sourcePrerequisites": [
+        "032A"
+      ],
+      "sourceEvidence": [
+        "Вход: 032A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "033",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Два нотных стана, один инструмент",
+      "sourceLine": 1100,
+      "navigation": {
+        "previous": "032B",
+        "next": "034",
+        "explicitNext": "034"
+      },
+      "sourcePrerequisites": [
+        "032B"
+      ],
+      "sourceEvidence": [
+        "Вход: 032B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "034",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Две руки начинают вместе",
+      "sourceLine": 1124,
+      "navigation": {
+        "previous": "033",
+        "next": "036",
+        "explicitNext": "036"
+      },
+      "sourcePrerequisites": [
+        "033"
+      ],
+      "sourceEvidence": [
+        "Вход: 033"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "036",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Музыкальный разговор двух рук",
+      "sourceLine": 1148,
+      "navigation": {
+        "previous": "034",
+        "next": "035",
+        "explicitNext": "035"
+      },
+      "sourcePrerequisites": [
+        "034"
+      ],
+      "sourceEvidence": [
+        "Вход: 034"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "035",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Держим бас, пока другая рука играет",
+      "sourceLine": 1172,
+      "navigation": {
+        "previous": "036",
+        "next": "037",
+        "explicitNext": "037"
+      },
+      "sourcePrerequisites": [
+        "036"
+      ],
+      "sourceEvidence": [
+        "Вход: 036"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "037",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Два разных ритма в одном такте",
+      "sourceLine": 1196,
+      "navigation": {
+        "previous": "035",
+        "next": "039",
+        "explicitNext": "039"
+      },
+      "sourcePrerequisites": [
+        "035"
+      ],
+      "sourceEvidence": [
+        "Вход: 035"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "039",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Бас меняет опору",
+      "sourceLine": 1220,
+      "navigation": {
+        "previous": "037",
+        "next": "038",
+        "explicitNext": "038"
+      },
+      "sourcePrerequisites": [
+        "037"
+      ],
+      "sourceEvidence": [
+        "Вход: 037"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "038",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Два звука в басу: квинта",
+      "sourceLine": 1244,
+      "navigation": {
+        "previous": "039",
+        "next": "040",
+        "explicitNext": "040"
+      },
+      "sourcePrerequisites": [
+        "039"
+      ],
+      "sourceEvidence": [
+        "Вход: 039"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "040",
+      "block": "Мир 4. Две руки — одна музыка",
+      "title": "Страж двух рук: первая пьеса с собственной нижней партией",
+      "sourceLine": 1268,
+      "navigation": {
+        "previous": "038",
+        "next": "041A",
+        "explicitNext": "041A"
+      },
+      "sourcePrerequisites": [
+        "038"
+      ],
+      "sourceEvidence": [
+        "Вход: 038; зачёт одиночного баса допустим"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "041A",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Полутон: самый маленький шаг",
+      "sourceLine": 1304,
+      "navigation": {
+        "previous": "040",
+        "next": "041B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "041B",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Тон и двенадцать маленьких шагов",
+      "sourceLine": 1328,
+      "navigation": {
+        "previous": "041A",
+        "next": "042",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "042",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Диез: знак повышения",
+      "sourceLine": 1352,
+      "navigation": {
+        "previous": "041B",
+        "next": "043",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "043",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Бемоль: знак понижения и два имени",
+      "sourceLine": 1376,
+      "navigation": {
+        "previous": "042",
+        "next": "044",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "044",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Бекар и срок действия знака",
+      "sourceLine": 1400,
+      "navigation": {
+        "previous": "043",
+        "next": "045A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "045A",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Тоника и музыкальный дом",
+      "sourceLine": 1424,
+      "navigation": {
+        "previous": "044",
+        "next": "045B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "045B",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Гамма До мажор и ступени",
+      "sourceLine": 1448,
+      "navigation": {
+        "previous": "045A",
+        "next": "046",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "046",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Соль мажор: один знак у ключа",
+      "sourceLine": 1472,
+      "navigation": {
+        "previous": "045B",
+        "next": "047",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "047",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Фа мажор: один бемоль у ключа",
+      "sourceLine": 1496,
+      "navigation": {
+        "previous": "046",
+        "next": "048",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "048",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Натуральный ля минор и родственные гаммы",
+      "sourceLine": 1520,
+      "navigation": {
+        "previous": "047",
+        "next": "049",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "049",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Транспозиция: та же мелодия в другом месте",
+      "sourceLine": 1544,
+      "navigation": {
+        "previous": "048",
+        "next": "050",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "050",
+      "block": "Мир 5. За пределами белых клавиш",
+      "title": "Страж чёрных клавиш: музыка со знаками",
+      "sourceLine": 1568,
+      "navigation": {
+        "previous": "049",
+        "next": "051",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "051",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Интервал: два способа измерить расстояние",
+      "sourceLine": 1602,
+      "navigation": {
+        "previous": "050",
+        "next": "052A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "052A",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Секунды: соседние имена",
+      "sourceLine": 1626,
+      "navigation": {
+        "previous": "051",
+        "next": "052B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "052B",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Терции: один звук между крайними",
+      "sourceLine": 1650,
+      "navigation": {
+        "previous": "052A",
+        "next": "053",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "053",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Чистые интервалы: прима, кварта, квинта и октава",
+      "sourceLine": 1674,
+      "navigation": {
+        "previous": "052B",
+        "next": "054A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "054A",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Сексты и септимы",
+      "sourceLine": 1698,
+      "navigation": {
+        "previous": "053",
+        "next": "054B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "054B",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Тритон и обращения интервалов",
+      "sourceLine": 1717,
+      "navigation": {
+        "previous": "054A",
+        "next": "055A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "055A",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Первый аккорд: мажорное трезвучие",
+      "sourceLine": 1741,
+      "navigation": {
+        "previous": "054B",
+        "next": "055B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "055B",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Минорное трезвучие и другие виды",
+      "sourceLine": 1765,
+      "navigation": {
+        "previous": "055A",
+        "next": "056A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "056A",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Устойчивые ступени и разрешение",
+      "sourceLine": 1789,
+      "navigation": {
+        "previous": "055B",
+        "next": "056B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "056B",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Три главных аккорда: T, S, D",
+      "sourceLine": 1813,
+      "navigation": {
+        "previous": "056A",
+        "next": "057A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "057A",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Обращения трезвучий",
+      "sourceLine": 1837,
+      "navigation": {
+        "previous": "056B",
+        "next": "057B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "057B",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Плавная смена аккордов",
+      "sourceLine": 1861,
+      "navigation": {
+        "previous": "057A",
+        "next": "058",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "058",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Септаккорд G7: напряжение и разрешение",
+      "sourceLine": 1885,
+      "navigation": {
+        "previous": "057B",
+        "next": "059A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "059A",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Разложенный аккорд: играем по очереди",
+      "sourceLine": 1909,
+      "navigation": {
+        "previous": "058",
+        "next": "059B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "059B",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Сопровождение левой рукой",
+      "sourceLine": 1933,
+      "navigation": {
+        "previous": "059A",
+        "next": "060",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "060",
+      "block": "Мир 6. Магия аккордов",
+      "title": "Страж аккордов: подбираем сопровождение",
+      "sourceLine": 1957,
+      "navigation": {
+        "previous": "059B",
+        "next": "024",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "024",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Аккорд как команда музыканту",
+      "sourceLine": 2003,
+      "navigation": {
+        "previous": "060",
+        "next": "026A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "060"
+      ],
+      "sourceEvidence": [
+        "Вход: 060"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "026A",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Зона аккордов и обычное распознавание",
+      "sourceLine": 2027,
+      "navigation": {
+        "previous": "024",
+        "next": "026B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "024"
+      ],
+      "sourceEvidence": [
+        "Вход: 024"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "026B",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Один палец — не одна гармоническая нота",
+      "sourceLine": 2051,
+      "navigation": {
+        "previous": "026A",
+        "next": "027",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "026A"
+      ],
+      "sourceEvidence": [
+        "Вход: 026A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "027",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Меняем гармонию вовремя",
+      "sourceLine": 2070,
+      "navigation": {
+        "previous": "026B",
+        "next": "028A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "026B"
+      ],
+      "sourceEvidence": [
+        "Вход: 026B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "028A",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Мелодия и фон: слышим себя",
+      "sourceLine": 2094,
+      "navigation": {
+        "previous": "027",
+        "next": "028B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "027"
+      ],
+      "sourceEvidence": [
+        "Вход: 027"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "028B",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Мелодия и аккорды одновременно",
+      "sourceLine": 2118,
+      "navigation": {
+        "previous": "028A",
+        "next": "029A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "028A",
+        "060"
+      ],
+      "sourceEvidence": [
+        "Вход: 028A и 060"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "029A",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Из чего складывается выступление",
+      "sourceLine": 2142,
+      "navigation": {
+        "previous": "028B",
+        "next": "029B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "028B"
+      ],
+      "sourceEvidence": [
+        "Вход: 028B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "029B",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Кнопки ансамбля на Casio WK-240",
+      "sourceLine": 2166,
+      "navigation": {
+        "previous": "029A",
+        "next": "030",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "029A"
+      ],
+      "sourceEvidence": [
+        "Вход: 029A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "030",
+      "block": "Прикладной блок. Твой первый ансамбль: синтезатор и сопровождение",
+      "title": "Страж ансамбля: маленькое выступление",
+      "sourceLine": 2190,
+      "navigation": {
+        "previous": "029B",
+        "next": "061A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "029B"
+      ],
+      "sourceEvidence": [
+        "Вход: 029B; аппаратные задания не блокируют"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "061A",
+      "block": "Мир 7. Живая музыка",
+      "title": "Тихо и громко: первые знаки динамики",
+      "sourceLine": 2234,
+      "navigation": {
+        "previous": "030",
+        "next": "061B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "061B",
+      "block": "Мир 7. Живая музыка",
+      "title": "От очень тихого к очень громкому: оттенки и баланс рук",
+      "sourceLine": 2264,
+      "navigation": {
+        "previous": "061A",
+        "next": "062",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "062",
+      "block": "Мир 7. Живая музыка",
+      "title": "Crescendo и diminuendo: звук приближается и удаляется",
+      "sourceLine": 2286,
+      "navigation": {
+        "previous": "061B",
+        "next": "063",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "063",
+      "block": "Мир 7. Живая музыка",
+      "title": "Legato: звуки передают друг другу эстафету",
+      "sourceLine": 2306,
+      "navigation": {
+        "previous": "062",
+        "next": "064",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "064",
+      "block": "Мир 7. Живая музыка",
+      "title": "Staccato: у звука появляется воздух",
+      "sourceLine": 2328,
+      "navigation": {
+        "previous": "063",
+        "next": "065",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "065",
+      "block": "Мир 7. Живая музыка",
+      "title": "Акцент: выдели именно эту ноту",
+      "sourceLine": 2348,
+      "navigation": {
+        "previous": "064",
+        "next": "066",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "066",
+      "block": "Мир 7. Живая музыка",
+      "title": "Фраза: музыкальное предложение",
+      "sourceLine": 2368,
+      "navigation": {
+        "previous": "065",
+        "next": "067",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "067",
+      "block": "Мир 7. Живая музыка",
+      "title": "Педаль сустейна: отпустил клавишу, а звук остался",
+      "sourceLine": 2388,
+      "navigation": {
+        "previous": "066",
+        "next": "068A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "068A",
+      "block": "Мир 7. Живая музыка",
+      "title": "Педаль меняется вместе с аккордами",
+      "sourceLine": 2410,
+      "navigation": {
+        "previous": "067",
+        "next": "068B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "068B",
+      "block": "Мир 7. Живая музыка",
+      "title": "Запаздывающая педаль: соединяем гармонии мягче",
+      "sourceLine": 2430,
+      "navigation": {
+        "previous": "068A",
+        "next": "069",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "069",
+      "block": "Мир 7. Живая музыка",
+      "title": "Одна пьеса — два характера",
+      "sourceLine": 2450,
+      "navigation": {
+        "previous": "068B",
+        "next": "070",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "070",
+      "block": "Мир 7. Живая музыка",
+      "title": "Страж выразительности: маленькое выступление",
+      "sourceLine": 2470,
+      "navigation": {
+        "previous": "069",
+        "next": "071",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "071",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Независимость пальцев и лёгкое движение",
+      "sourceLine": 2509,
+      "navigation": {
+        "previous": "070",
+        "next": "072A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "005",
+        "031",
+        "063",
+        "064"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 005, 031, 063, 064"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "072A",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Правая рука: большой палец переходит дальше",
+      "sourceLine": 2528,
+      "navigation": {
+        "previous": "071",
+        "next": "072B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "071",
+        "045B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 071, 045B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "072B",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Левая рука: третий палец пересекает большой",
+      "sourceLine": 2547,
+      "navigation": {
+        "previous": "072A",
+        "next": "073A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "072A",
+        "031",
+        "032A",
+        "032B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 072A, 031–032"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "073A",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Гамма До мажор одной рукой",
+      "sourceLine": 2564,
+      "navigation": {
+        "previous": "072B",
+        "next": "073B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "072A",
+        "072B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 072A/B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "073B",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Гаммы Соль и Фа мажор: где меняется палец",
+      "sourceLine": 2585,
+      "navigation": {
+        "previous": "073A",
+        "next": "074",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "046",
+        "047",
+        "073A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 046, 047, 073A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "074",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Гамма двумя руками: разные пальцы, один пульс",
+      "sourceLine": 2603,
+      "navigation": {
+        "previous": "073B",
+        "next": "075",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "034",
+        "073A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 034, 073A; 073B — для расширенной ветви"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "075",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Перенос позиции: перемещаем руку, не растягиваем пальцы",
+      "sourceLine": 2624,
+      "navigation": {
+        "previous": "074",
+        "next": "076",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "071",
+        "072A",
+        "072B",
+        "011B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 071, 072A/B, 011B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "076",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Арпеджио шире одной позиции",
+      "sourceLine": 2641,
+      "navigation": {
+        "previous": "075",
+        "next": "077A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "055A",
+        "055B",
+        "059A",
+        "075"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 055, 059A, 075"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "077A",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Шестнадцатые: четыре равные части одной доли",
+      "sourceLine": 2661,
+      "navigation": {
+        "previous": "076",
+        "next": "077B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "009",
+        "016"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 009, 016"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "077B",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Смешанные короткие ритмы и шестнадцатая пауза",
+      "sourceLine": 2679,
+      "navigation": {
+        "previous": "077A",
+        "next": "078A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "077A",
+        "018B",
+        "017"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 077A, 018B, 017"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "078A",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Синкопа внутри такта: звук начинается между ударами",
+      "sourceLine": 2698,
+      "navigation": {
+        "previous": "077B",
+        "next": "078B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "017",
+        "019A",
+        "065"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 017, 019A, 065"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "078B",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Синкопа через тактовую черту и пауза на сильной доле",
+      "sourceLine": 2715,
+      "navigation": {
+        "previous": "078A",
+        "next": "079A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "078A",
+        "019A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 078A, 019A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "079A",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Триоль: три равных звука вместо двух",
+      "sourceLine": 2733,
+      "navigation": {
+        "previous": "078B",
+        "next": "079B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "016",
+        "077B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 016, 077B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "079B",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Размер 6/8: два больших шага по три маленьких",
+      "sourceLine": 2750,
+      "navigation": {
+        "previous": "079A",
+        "next": "080",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "015",
+        "016",
+        "079A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 015, 016, 079A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "080",
+      "block": "Мир 8. Свобода исполнения",
+      "title": "Страж техники: музыка без спешки",
+      "sourceLine": 2771,
+      "navigation": {
+        "previous": "079B",
+        "next": "081",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "071",
+        "072A",
+        "072B",
+        "073A",
+        "073B",
+        "074",
+        "075",
+        "076",
+        "077A",
+        "077B",
+        "078A",
+        "078B",
+        "079A",
+        "079B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 071–079B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "081",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Относительный слух: направление и опорный звук",
+      "sourceLine": 2801,
+      "navigation": {
+        "previous": "080",
+        "next": "082",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "004",
+        "005",
+        "008"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 004, 005, 008"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "082",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Эхо: две и три ноты без подсказки",
+      "sourceLine": 2820,
+      "navigation": {
+        "previous": "081",
+        "next": "083",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "083",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Память на музыкальные фразы",
+      "sourceLine": 2839,
+      "navigation": {
+        "previous": "082",
+        "next": "084A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "082",
+        "066"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 082, 066"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "084A",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Слуховые секунды: полутон и тон",
+      "sourceLine": 2858,
+      "navigation": {
+        "previous": "083",
+        "next": "084B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "041A",
+        "041B",
+        "052A",
+        "081"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 041A/B, 052A, 081"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "084B",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Терции и кварта: слышим величину скачка",
+      "sourceLine": 2877,
+      "navigation": {
+        "previous": "084A",
+        "next": "085",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "052B",
+        "053",
+        "084A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 052B, 053, 084A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "085",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Широкие интервалы: квинта, секста, септима и октава",
+      "sourceLine": 2896,
+      "navigation": {
+        "previous": "084B",
+        "next": "086A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "053",
+        "054A",
+        "084B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 053, 054A, 084B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "086A",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Узнаём мажорное и минорное трезвучия",
+      "sourceLine": 2915,
+      "navigation": {
+        "previous": "085",
+        "next": "086B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "055A",
+        "055B",
+        "057A",
+        "057B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 055A/B, 057A/B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "086B",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Слышим лад в мелодии, а не только в аккорде",
+      "sourceLine": 2934,
+      "navigation": {
+        "previous": "086A",
+        "next": "087A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "045A",
+        "045B",
+        "048",
+        "086A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 045A/B, 048, 086A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "087A",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Слышим гармонические опоры и завершение",
+      "sourceLine": 2953,
+      "navigation": {
+        "previous": "086B",
+        "next": "087B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "056B",
+        "058",
+        "060"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 056B, 058, 060"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "087B",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Находим бас в многоголосной музыке",
+      "sourceLine": 2972,
+      "navigation": {
+        "previous": "087A",
+        "next": "088A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "039",
+        "057A",
+        "057B",
+        "087A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 039, 057A/B, 087A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "088A",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Ритмический диктант: слушаем, собираем, проверяем",
+      "sourceLine": 2991,
+      "navigation": {
+        "previous": "087B",
+        "next": "088B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "012",
+        "013",
+        "014",
+        "015",
+        "016",
+        "017",
+        "019A",
+        "020"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 012–017, 019A, 020"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "088B",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Диктант с шестнадцатыми, синкопой и тройным делением",
+      "sourceLine": 3010,
+      "navigation": {
+        "previous": "088A",
+        "next": "089A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "077A",
+        "077B",
+        "078A",
+        "078B",
+        "079A",
+        "079B",
+        "088A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 077A/B–079A/B, 088A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "089A",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Мелодический диктант: сначала высота",
+      "sourceLine": 3029,
+      "navigation": {
+        "previous": "088B",
+        "next": "089B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "008",
+        "011A",
+        "011B",
+        "032A",
+        "032B",
+        "083"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 008, 011A/B, 032A/B, 083"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "089B",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Полный мелодический диктант: высота и ритм вместе",
+      "sourceLine": 3048,
+      "navigation": {
+        "previous": "089A",
+        "next": "090",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "046",
+        "047",
+        "048",
+        "088A",
+        "088B",
+        "089A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 046–048, 088A/B, 089A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "090",
+      "block": "Мир 9. Музыкальный слух",
+      "title": "Страж слуха: подбираем музыку без готовых нот",
+      "sourceLine": 3067,
+      "navigation": {
+        "previous": "089B",
+        "next": "091",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "081",
+        "082",
+        "083",
+        "084A",
+        "084B",
+        "085",
+        "086A",
+        "086B",
+        "087A",
+        "087B",
+        "088A",
+        "088B",
+        "089A",
+        "089B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 081–089B; ранее зачтённые диагностические навыки не надо повторять без причины"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "091",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Как начинать читать незнакомую пьесу",
+      "sourceLine": 3094,
+      "navigation": {
+        "previous": "090",
+        "next": "092",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "020",
+        "040",
+        "050",
+        "080"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 020, 040, 050, 080"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "092",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Читаем музыкальные слова, а не буквы",
+      "sourceLine": 3113,
+      "navigation": {
+        "previous": "091",
+        "next": "093",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "093",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Смотрим на ноту вперёд и продолжаем после ошибки",
+      "sourceLine": 3132,
+      "navigation": {
+        "previous": "092",
+        "next": "094",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "094",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Читаем сложный ритм до игры мелодии",
+      "sourceLine": 3151,
+      "navigation": {
+        "previous": "093",
+        "next": "095A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "095A",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Читаем аккорды как вертикальные фигуры",
+      "sourceLine": 3170,
+      "navigation": {
+        "previous": "094",
+        "next": "095B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "095B",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Читаем одновременно верхний и нижний станы",
+      "sourceLine": 3189,
+      "navigation": {
+        "previous": "095A",
+        "next": "096A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "096A",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Высокие ноты и добавочные линии сверху",
+      "sourceLine": 3208,
+      "navigation": {
+        "previous": "095B",
+        "next": "096B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "096B",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Низкие ноты и добавочные линии снизу",
+      "sourceLine": 3227,
+      "navigation": {
+        "previous": "096A",
+        "next": "097",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "097",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Квинтовый круг: карта ключевых знаков",
+      "sourceLine": 3246,
+      "navigation": {
+        "previous": "096B",
+        "next": "098A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "098A",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Ре мажор: два диеза",
+      "sourceLine": 3265,
+      "navigation": {
+        "previous": "097",
+        "next": "098B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "098B",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Си-бемоль мажор: два бемоля",
+      "sourceLine": 3284,
+      "navigation": {
+        "previous": "098A",
+        "next": "099A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "099A",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Гармонический минор: сильнее тянемся домой",
+      "sourceLine": 3303,
+      "navigation": {
+        "previous": "098B",
+        "next": "099B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "099B",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Мелодический минор: сглаживаем подъём",
+      "sourceLine": 3322,
+      "navigation": {
+        "previous": "099A",
+        "next": "100",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [],
+      "sourceEvidence": [],
+      "prerequisiteStatus": "not_specified_in_lesson_header",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "100",
+      "block": "Мир 10. Мастер чтения",
+      "title": "Страж чтения: новая партитура",
+      "sourceLine": 3341,
+      "navigation": {
+        "previous": "099B",
+        "next": "101",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "091",
+        "092",
+        "093",
+        "094",
+        "095A",
+        "095B",
+        "096A",
+        "096B",
+        "097",
+        "098A",
+        "098B",
+        "099A",
+        "099B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 091–099B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "101",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Мотив: маленькая музыкальная идея",
+      "sourceLine": 3368,
+      "navigation": {
+        "previous": "100",
+        "next": "102",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "010",
+        "020",
+        "066",
+        "090"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 010, 020, 066, 090"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "102",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Вопрос и ответ в собственной мелодии",
+      "sourceLine": 3387,
+      "navigation": {
+        "previous": "101",
+        "next": "103A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "101",
+        "045A",
+        "056B",
+        "066"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 101, 045A, 056B, 066"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "103A",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Вариация: меняем одну деталь",
+      "sourceLine": 3406,
+      "navigation": {
+        "previous": "102",
+        "next": "103B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "101",
+        "102",
+        "018A",
+        "062"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 101, 102, 018A, 062"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "103B",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Секвенция: мотив переезжает выше или ниже",
+      "sourceLine": 3425,
+      "navigation": {
+        "previous": "103A",
+        "next": "104",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "103A",
+        "049",
+        "051"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 103A, 049, 051"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "104",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Пентатоника: пять звуков для творчества",
+      "sourceLine": 3444,
+      "navigation": {
+        "previous": "103B",
+        "next": "105A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "045B",
+        "048",
+        "101"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 045B, 048, 101"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "105A",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Блюз: двенадцать тактов музыкального разговора",
+      "sourceLine": 3463,
+      "navigation": {
+        "previous": "104",
+        "next": "105B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "057B",
+        "059B",
+        "030",
+        "104"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 057B, 059B, 030, 104"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "105B",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Блюзовые звуки: напряжение и разрешение",
+      "sourceLine": 3482,
+      "navigation": {
+        "previous": "105A",
+        "next": "106",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "104",
+        "105A",
+        "079A"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 104, 105A, 079A"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "106",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Импровизация: музыка рождается сейчас",
+      "sourceLine": 3501,
+      "navigation": {
+        "previous": "105B",
+        "next": "107",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "101",
+        "102",
+        "103A",
+        "103B",
+        "104",
+        "105A",
+        "105B",
+        "083"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 101–105B, 083"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "107",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Музыкальная форма A, B и A",
+      "sourceLine": 3520,
+      "navigation": {
+        "previous": "106",
+        "next": "108A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "102",
+        "103A",
+        "106"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 102, 103A, 106"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "108A",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Гармонизация: ищем опору для собственной мелодии",
+      "sourceLine": 3539,
+      "navigation": {
+        "previous": "107",
+        "next": "108B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "057B",
+        "060",
+        "102",
+        "107"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 057B, 060, 102, 107"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "108B",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Аранжировка: одна мелодия в разных одеждах",
+      "sourceLine": 3558,
+      "navigation": {
+        "previous": "108A",
+        "next": "109",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "108A",
+        "059A",
+        "059B",
+        "030",
+        "061B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 108A, 059A/B, 030, 061B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "109",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Запись, переслушивание и редактирование",
+      "sourceLine": 3577,
+      "navigation": {
+        "previous": "108B",
+        "next": "110",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "069",
+        "106",
+        "108B"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 069, 106, 108B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "110",
+      "block": "Мир 11. Создатель музыки",
+      "title": "Страж творчества: собственная мини-композиция",
+      "sourceLine": 3596,
+      "navigation": {
+        "previous": "109",
+        "next": "111",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "101",
+        "102",
+        "103A",
+        "103B",
+        "104",
+        "105A",
+        "105B",
+        "106",
+        "107",
+        "108A",
+        "108B",
+        "109",
+        "100"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 101–109, 100; при отсутствии педали и чувствительности допускается соответствующая резервная ветвь из мира 7"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "111",
+      "block": "Мир 12. Большая сцена",
+      "title": "Выбираем музыку для выступления",
+      "sourceLine": 3629,
+      "navigation": {
+        "previous": "110",
+        "next": "112",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "100",
+        "110"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 100, 110; 040 для A, 030 для B, 110 для C, 018B (четверть с точкой) и 073A для D; недостающий навык повторить из соответствующего урока"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "112",
+      "block": "Мир 12. Большая сцена",
+      "title": "Карта произведения",
+      "sourceLine": 3648,
+      "navigation": {
+        "previous": "111",
+        "next": "113",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "111",
+        "066",
+        "091",
+        "102",
+        "107"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 111, 066, 091, 102, 107"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "113",
+      "block": "Мир 12. Большая сцена",
+      "title": "Репетиция маленькими шагами",
+      "sourceLine": 3667,
+      "navigation": {
+        "previous": "112",
+        "next": "114",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "112"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 112"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "114",
+      "block": "Мир 12. Большая сцена",
+      "title": "Мастерская трудных мест (включает прежний 115)",
+      "sourceLine": 3690,
+      "navigation": {
+        "previous": "113",
+        "next": "116",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "113",
+        "080"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 113, 080"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "116",
+      "block": "Мир 12. Большая сцена",
+      "title": "Выразительность и баланс (включает прежний 118)",
+      "sourceLine": 3713,
+      "navigation": {
+        "previous": "114",
+        "next": "117",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "114",
+        "061A",
+        "061B",
+        "062",
+        "063",
+        "064",
+        "065",
+        "066",
+        "067",
+        "068A",
+        "068B",
+        "069",
+        "070"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 114, 061–070, 030 для B"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "117",
+      "block": "Мир 12. Большая сцена",
+      "title": "Продолжай музыку после ошибки",
+      "sourceLine": 3736,
+      "navigation": {
+        "previous": "116",
+        "next": "119",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "113",
+        "114",
+        "093"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 113, 114, 093"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "119",
+      "block": "Мир 12. Большая сцена",
+      "title": "Генеральная репетиция и запись",
+      "sourceLine": 3755,
+      "navigation": {
+        "previous": "117",
+        "next": "120A",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "116",
+        "117",
+        "109"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 116, 117, 109"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "120A",
+      "block": "Мир 12. Большая сцена",
+      "title": "Большая сцена: мой концерт",
+      "sourceLine": 3774,
+      "navigation": {
+        "previous": "119",
+        "next": "120B",
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "119"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 119"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    },
+    {
+      "id": "120B",
+      "block": "Мир 12. Большая сцена",
+      "title": "Итоговая проверка и следующий маршрут",
+      "sourceLine": 3793,
+      "navigation": {
+        "previous": "120A",
+        "next": null,
+        "explicitNext": null
+      },
+      "sourcePrerequisites": [
+        "100",
+        "090",
+        "060",
+        "080"
+      ],
+      "sourceEvidence": [
+        "Предпосылки 100, 090, 060, 080; концерт 120A желательно завершить, но диагностика доступна и после незачтённой попытки"
+      ],
+      "prerequisiteStatus": "source_transcribed_requires_skill_mapping",
+      "unlockPolicy": "not_approved_for_runtime"
+    }
+  ],
+  "edges": [
+    {
+      "from": "001",
+      "to": "002",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "020",
+      "to": "021",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "021",
+      "to": "022",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "022",
+      "to": "023",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "023",
+      "to": "031",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "031",
+      "to": "032A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "032A",
+      "to": "032B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "032B",
+      "to": "033",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "033",
+      "to": "034",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "034",
+      "to": "036",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "036",
+      "to": "035",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "035",
+      "to": "037",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "037",
+      "to": "039",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "039",
+      "to": "038",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "038",
+      "to": "040",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "060",
+      "to": "024",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "024",
+      "to": "026A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "026A",
+      "to": "026B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "026B",
+      "to": "027",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "027",
+      "to": "028A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "028A",
+      "to": "028B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "060",
+      "to": "028B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "028B",
+      "to": "029A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "029A",
+      "to": "029B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "029B",
+      "to": "030",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "005",
+      "to": "071",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "031",
+      "to": "071",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "063",
+      "to": "071",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "064",
+      "to": "071",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "071",
+      "to": "072A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "045B",
+      "to": "072A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072A",
+      "to": "072B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "031",
+      "to": "072B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "032A",
+      "to": "072B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "032B",
+      "to": "072B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072A",
+      "to": "073A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072B",
+      "to": "073A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "046",
+      "to": "073B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "047",
+      "to": "073B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "073A",
+      "to": "073B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "034",
+      "to": "074",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "073A",
+      "to": "074",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "071",
+      "to": "075",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072A",
+      "to": "075",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072B",
+      "to": "075",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "011B",
+      "to": "075",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "055A",
+      "to": "076",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "055B",
+      "to": "076",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "059A",
+      "to": "076",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "075",
+      "to": "076",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "009",
+      "to": "077A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "016",
+      "to": "077A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "077A",
+      "to": "077B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "018B",
+      "to": "077B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "017",
+      "to": "077B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "017",
+      "to": "078A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "019A",
+      "to": "078A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "065",
+      "to": "078A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "078A",
+      "to": "078B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "019A",
+      "to": "078B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "016",
+      "to": "079A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "077B",
+      "to": "079A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "015",
+      "to": "079B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "016",
+      "to": "079B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "079A",
+      "to": "079B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "071",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072A",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "072B",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "073A",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "073B",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "074",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "075",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "076",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "077A",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "077B",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "078A",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "078B",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "079A",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "079B",
+      "to": "080",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "004",
+      "to": "081",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "005",
+      "to": "081",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "008",
+      "to": "081",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "082",
+      "to": "083",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "066",
+      "to": "083",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "041A",
+      "to": "084A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "041B",
+      "to": "084A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "052A",
+      "to": "084A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "081",
+      "to": "084A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "052B",
+      "to": "084B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "053",
+      "to": "084B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "084A",
+      "to": "084B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "053",
+      "to": "085",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "054A",
+      "to": "085",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "084B",
+      "to": "085",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "055A",
+      "to": "086A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "055B",
+      "to": "086A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "057A",
+      "to": "086A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "057B",
+      "to": "086A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "045A",
+      "to": "086B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "045B",
+      "to": "086B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "048",
+      "to": "086B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "086A",
+      "to": "086B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "056B",
+      "to": "087A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "058",
+      "to": "087A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "060",
+      "to": "087A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "039",
+      "to": "087B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "057A",
+      "to": "087B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "057B",
+      "to": "087B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "087A",
+      "to": "087B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "012",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "013",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "014",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "015",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "016",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "017",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "019A",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "020",
+      "to": "088A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "077A",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "077B",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "078A",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "078B",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "079A",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "079B",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "088A",
+      "to": "088B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "008",
+      "to": "089A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "011A",
+      "to": "089A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "011B",
+      "to": "089A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "032A",
+      "to": "089A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "032B",
+      "to": "089A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "083",
+      "to": "089A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "046",
+      "to": "089B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "047",
+      "to": "089B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "048",
+      "to": "089B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "088A",
+      "to": "089B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "088B",
+      "to": "089B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "089A",
+      "to": "089B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "081",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "082",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "083",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "084A",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "084B",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "085",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "086A",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "086B",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "087A",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "087B",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "088A",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "088B",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "089A",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "089B",
+      "to": "090",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "020",
+      "to": "091",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "040",
+      "to": "091",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "050",
+      "to": "091",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "080",
+      "to": "091",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "091",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "092",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "093",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "094",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "095A",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "095B",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "096A",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "096B",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "097",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "098A",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "098B",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "099A",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "099B",
+      "to": "100",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "010",
+      "to": "101",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "020",
+      "to": "101",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "066",
+      "to": "101",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "090",
+      "to": "101",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "101",
+      "to": "102",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "045A",
+      "to": "102",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "056B",
+      "to": "102",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "066",
+      "to": "102",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "101",
+      "to": "103A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "102",
+      "to": "103A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "018A",
+      "to": "103A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "062",
+      "to": "103A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "103A",
+      "to": "103B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "049",
+      "to": "103B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "051",
+      "to": "103B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "045B",
+      "to": "104",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "048",
+      "to": "104",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "101",
+      "to": "104",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "057B",
+      "to": "105A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "059B",
+      "to": "105A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "030",
+      "to": "105A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "104",
+      "to": "105A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "104",
+      "to": "105B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "105A",
+      "to": "105B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "079A",
+      "to": "105B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "101",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "102",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "103A",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "103B",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "104",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "105A",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "105B",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "083",
+      "to": "106",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "102",
+      "to": "107",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "103A",
+      "to": "107",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "106",
+      "to": "107",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "057B",
+      "to": "108A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "060",
+      "to": "108A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "102",
+      "to": "108A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "107",
+      "to": "108A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "108A",
+      "to": "108B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "059A",
+      "to": "108B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "059B",
+      "to": "108B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "030",
+      "to": "108B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "061B",
+      "to": "108B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "069",
+      "to": "109",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "106",
+      "to": "109",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "108B",
+      "to": "109",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "101",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "102",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "103A",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "103B",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "104",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "105A",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "105B",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "106",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "107",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "108A",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "108B",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "109",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "100",
+      "to": "110",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "100",
+      "to": "111",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "110",
+      "to": "111",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "111",
+      "to": "112",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "066",
+      "to": "112",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "091",
+      "to": "112",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "102",
+      "to": "112",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "107",
+      "to": "112",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "112",
+      "to": "113",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "113",
+      "to": "114",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "080",
+      "to": "114",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "114",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "061A",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "061B",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "062",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "063",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "064",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "065",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "066",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "067",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "068A",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "068B",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "069",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "070",
+      "to": "116",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "113",
+      "to": "117",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "114",
+      "to": "117",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "093",
+      "to": "117",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "116",
+      "to": "119",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "117",
+      "to": "119",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "109",
+      "to": "119",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "119",
+      "to": "120A",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "100",
+      "to": "120B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "090",
+      "to": "120B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "060",
+      "to": "120B",
+      "kind": "source_prerequisite_candidate"
+    },
+    {
+      "from": "080",
+      "to": "120B",
+      "kind": "source_prerequisite_candidate"
+    }
+  ],
+  "special": [
+    {
+      "target": "029B",
+      "type": "optional_hardware_branch",
+      "source": "Вход: 029A; аппаратная ветка необязательна",
+      "rule": "симулятор доступен вместо аппаратного исполнения; сохранять отдельный результат"
+    },
+    {
+      "target": "030",
+      "type": "hardware_nonblocking",
+      "source": "Вход: 029B; аппаратные задания не блокируют",
+      "rule": "не требовать зачтённого аппаратного исполнения 029B"
+    },
+    {
+      "target": "040",
+      "type": "adapted_bass",
+      "source": "зачёт одиночного баса допустим",
+      "rule": "адаптированная версия не подтверждает квинту"
+    },
+    {
+      "target": "074",
+      "type": "conditional_prerequisite",
+      "from": [
+        "073B"
+      ],
+      "condition": "expanded_branch"
+    },
+    {
+      "target": "081.3",
+      "type": "conditional_prerequisite",
+      "from": [
+        "041A",
+        "041B",
+        "042",
+        "049"
+      ],
+      "condition": "semitones_sharps_transposition; early diagnostic may not award this skill",
+      "source": "**Цель:** по услышанному определить направление движения и перенести его на клавиатуру с известной первой нотой. 10–15 минут, диагностическое ускоренное прохождение после мира 1. Предпосылки 004, 005, 008. Для ранней диагностики после мира 1 использовать только направление и точные высоты на белых клавишах; экран 081.3 с полутонами, диезом и переносом доступен после 041A/B, 042 и 049. Ранний зачёт не подтверждает транспозицию."
+    },
+    {
+      "target": "110",
+      "type": "hardware_nonblocking",
+      "source": "при отсутствии педали и чувствительности допускается соответствующая резервная ветвь из мира 7"
+    },
+    {
+      "target": "111",
+      "type": "project_selection",
+      "branches": {
+        "A": [
+          "040"
+        ],
+        "B": [
+          "030"
+        ],
+        "C": [
+          "110"
+        ],
+        "D": [
+          "018B",
+          "073A"
+        ]
+      }
+    },
+    {
+      "target": "116",
+      "type": "conditional_prerequisite",
+      "from": [
+        "030"
+      ],
+      "condition": "project_B"
+    },
+    {
+      "target": "120B",
+      "type": "recommended_not_required",
+      "from": [
+        "120A"
+      ],
+      "source": "диагностика доступна и после незачтённой попытки"
+    }
+  ]
+}
