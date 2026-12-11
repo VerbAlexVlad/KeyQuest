@@ -1,0 +1,108 @@
+{
+  "version": "0.17.1",
+  "environment": "JS tool isolate; exact reference modules, synthetic events",
+  "passed": 25,
+  "total": 25,
+  "tests": [
+    {
+      "name": "14 plans",
+      "passed": true
+    },
+    {
+      "name": "demo no physical target",
+      "passed": true
+    },
+    {
+      "name": "all output internal",
+      "passed": true
+    },
+    {
+      "name": "student upper only",
+      "passed": true
+    },
+    {
+      "name": "bass only output",
+      "passed": true
+    },
+    {
+      "name": "rehearsal has 11 student attacks",
+      "passed": true
+    },
+    {
+      "name": "eight beat drum count-in",
+      "passed": true
+    },
+    {
+      "name": "one clock start",
+      "passed": true
+    },
+    {
+      "name": "schedule independent of student",
+      "passed": true
+    },
+    {
+      "name": "valid performance",
+      "passed": true
+    },
+    {
+      "name": "no runtime credit",
+      "passed": true
+    },
+    {
+      "name": "internal playback ignored",
+      "passed": true
+    },
+    {
+      "name": "simulator ignored",
+      "passed": true
+    },
+    {
+      "name": "stale attempt ignored",
+      "passed": true
+    },
+    {
+      "name": "stale generation ignored",
+      "passed": true
+    },
+    {
+      "name": "wrong device ignored",
+      "passed": true
+    },
+    {
+      "name": "hardware loopback unverified",
+      "passed": true
+    },
+    {
+      "name": "hardware rhythm unverified",
+      "passed": true
+    },
+    {
+      "name": "clock unverified",
+      "passed": true
+    },
+    {
+      "name": "no capture continuity",
+      "passed": true
+    },
+    {
+      "name": "cancelled",
+      "passed": true
+    },
+    {
+      "name": "disconnect",
+      "passed": true
+    },
+    {
+      "name": "background alone not enough",
+      "passed": true
+    },
+    {
+      "name": "demo never passed",
+      "passed": true
+    },
+    {
+      "name": "physical bass counts as wrong note",
+      "passed": true
+    }
+  ]
+}

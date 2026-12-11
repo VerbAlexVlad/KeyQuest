@@ -1,0 +1,3001 @@
+{
+  "version": "0.17.1",
+  "status": "reference_only",
+  "plans": [
+    {
+      "taskId": "022.01-T03",
+      "phase": "drums4b",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 1920,
+      "studentRefs": [],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1
+        ],
+        "sourceMeasureTicks": [
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 1920,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 240,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 720,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1200,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1680,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "022.03-T01",
+      "phase": "drums4b",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "022.03-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 240,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 720,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1200,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1680,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2160,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2640,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3120,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3360,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3600,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "022.04-T01",
+      "phase": "metronome",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "022.04-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "click",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "sound": "click",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3360,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "022.04-T01",
+      "phase": "drums4a",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "022.04-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3360,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4a",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "022.04-T01",
+      "phase": "drums4b",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "022.04-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 240,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 720,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1200,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1680,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2160,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2640,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3120,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3360,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3600,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "022.05-T02",
+      "phase": "drums4b",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 3840,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "022.05-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 67,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 62,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": null,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 67,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [
+          {
+            "start": 2400,
+            "end": 2880
+          }
+        ],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -3840,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -3600,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -3360,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -3120,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -2880,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -2640,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -2400,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -2160,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1920,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1680,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1200,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -720,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -240,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 240,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 720,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1200,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1680,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "sound": "kick",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2160,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2640,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "sound": "kick",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3120,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3360,
+          "sound": "snare",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3600,
+          "sound": "closed_hihat",
+          "accent": "weak",
+          "gain": 0.35,
+          "kind": "drum",
+          "ref": "drums4b",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.01-T01",
+      "phase": "melody",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 0,
+      "totalTicks": 3840,
+      "studentRefs": [],
+      "student": null,
+      "output": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 67,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.01-T01",
+      "phase": "bass",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 0,
+      "totalTicks": 3840,
+      "studentRefs": [],
+      "student": null,
+      "output": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.01-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.01-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.01-T01",
+      "phase": "both",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 0,
+      "totalTicks": 3840,
+      "studentRefs": [],
+      "student": null,
+      "output": [
+        {
+          "at": 0,
+          "duration": 480,
+          "note": 60,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.01-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "note": 64,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "note": 67,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "note": 64,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.01-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "note": 62,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "note": 60,
+          "kind": "note",
+          "ref": "023.01-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.02-T01",
+      "phase": "metronome",
+      "bpm": 50,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "023.02-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 1920,
+            "note": 60,
+            "notation": "w",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "note": 64,
+            "notation": "w",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 1920,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "note": 64,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "sound": "click",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 480,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 960,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1440,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "sound": "click",
+          "accent": "strong",
+          "gain": 1,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2400,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 2880,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3360,
+          "sound": "click",
+          "accent": "normal",
+          "gain": 0.6,
+          "kind": "drum",
+          "ref": "metronome4",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.02-T01",
+      "phase": "bass",
+      "bpm": 50,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "023.02-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 1920,
+            "note": 60,
+            "notation": "w",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "note": 64,
+            "notation": "w",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 1920,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 1920,
+            "note": 64,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.02-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.02-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.04-T01",
+      "phase": "bass",
+      "bpm": 55,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 7680,
+      "studentRefs": [
+        "023.03-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          },
+          {
+            "sourceMeasure": 3,
+            "start": 3840,
+            "end": 5760
+          },
+          {
+            "sourceMeasure": 4,
+            "start": 5760,
+            "end": 7680
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 67,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "note": 65,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "note": 60,
+            "notation": "w",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 67,
+            "tied": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "note": 65,
+            "tied": false
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 7680,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "note": 55,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.05-T01",
+      "phase": "bass",
+      "bpm": 60,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 3840,
+      "studentRefs": [
+        "023.05-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 67,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 67,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 3840,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.05-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.05-N002",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "taskId": "023.05-T03",
+      "phase": "bass",
+      "bpm": 55,
+      "ppq": 480,
+      "countInTicks": 1920,
+      "totalTicks": 7680,
+      "studentRefs": [
+        "023.03-N001"
+      ],
+      "student": {
+        "ppq": 480,
+        "meter": [
+          4,
+          4
+        ],
+        "pickup": false,
+        "countInTicks": 0,
+        "repeatCell": 1,
+        "playOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "sourceMeasureTicks": [
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "playedSegments": [
+          {
+            "sourceMeasure": 1,
+            "start": 0,
+            "end": 1920
+          },
+          {
+            "sourceMeasure": 2,
+            "start": 1920,
+            "end": 3840
+          },
+          {
+            "sourceMeasure": 3,
+            "start": 3840,
+            "end": 5760
+          },
+          {
+            "sourceMeasure": 4,
+            "start": 5760,
+            "end": 7680
+          }
+        ],
+        "segments": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 67,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "notation": "h",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "note": 65,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "note": 64,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "note": 62,
+            "notation": "q",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "note": 60,
+            "notation": "w",
+            "tieFromPrevious": false,
+            "tieToNext": false
+          }
+        ],
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "note": 67,
+            "tied": false
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "note": 60,
+            "tied": false
+          },
+          {
+            "at": 3840,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 4320,
+            "duration": 480,
+            "note": 65,
+            "tied": false
+          },
+          {
+            "at": 4800,
+            "duration": 480,
+            "note": 64,
+            "tied": false
+          },
+          {
+            "at": 5280,
+            "duration": 480,
+            "note": 62,
+            "tied": false
+          },
+          {
+            "at": 5760,
+            "duration": 1920,
+            "note": 60,
+            "tied": false
+          }
+        ],
+        "rests": [],
+        "totalTicks": 7680,
+        "assessmentEnabled": false
+      },
+      "output": [
+        {
+          "at": -1920,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -1440,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -960,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": -480,
+          "kind": "click",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 0,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 3840,
+          "duration": 1920,
+          "note": 55,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        },
+        {
+          "at": 5760,
+          "duration": 1920,
+          "note": 48,
+          "kind": "note",
+          "ref": "023.04-N001",
+          "source": "internal_audio",
+          "assessmentInput": false
+        }
+      ],
+      "assessmentEnabled": false
+    }
+  ],
+  "assessmentEnabled": false
+}
