@@ -1,0 +1,3669 @@
+{
+  "version": "0.29.1",
+  "status": "candidate_evidence_map_not_runtime",
+  "sourceBlobs": {
+    "skills": "af0bd9e69b87bbce803d6ad3297b1db66dcdec6b",
+    "route": "5290e10d1a1383bb279501e00026e023b564e36c",
+    "structuralAudit": "38393240973a1051184b151d6b7f1979bb76806c",
+    "maps": [
+      {
+        "path": "generated/LESSON_001_TASK_MAP_0290.json",
+        "sha": "ac88bc6abdc3353e07c8e875bff25db7ce149ca1"
+      },
+      {
+        "path": "generated/LESSON_002_010_TASK_MAP_0290.json",
+        "sha": "d423fc7e6564af143cf5babd45fe4453c9f95bc0"
+      },
+      {
+        "path": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+        "sha": "2609878d72be13a996e4845c32ec20c1127e5eae"
+      },
+      {
+        "path": "data/LESSON_011A_013_TASK_MAP.json",
+        "sha": "a1272b60709786c5aea93b182482d7edeb16e207"
+      },
+      {
+        "path": "generated/LESSON_014_020_TASK_MAP_0290.json",
+        "sha": "ee2acce9b9ba814ae83003b7dad9176f56a056d3"
+      },
+      {
+        "path": "generated/LESSON_021_023_TASK_MAP_0290.json",
+        "sha": "e36b1ae25d29e7f92ce8a7a612148962ecebd56b"
+      }
+    ]
+  },
+  "summary": {
+    "world1": 129,
+    "ensemble": 63,
+    "otherMissing": 12,
+    "classifiedTasks": 204,
+    "allMissingClassified": 93,
+    "skills": 41,
+    "skillsWithExplicitGap": 16,
+    "checks": 1187
+  },
+  "rows": [
+    {
+      "task": "001.01-T01",
+      "screen": "001.01",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [],
+      "note": "Прослушивание не является проверкой.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.02-T01",
+      "screen": "001.02",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [],
+      "components": [
+        "comfort"
+      ],
+      "note": "Подготовка и отсутствие боли, не присваивать освоение навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.03-T01",
+      "screen": "001.03",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.03-T02",
+      "screen": "001.03",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "press_release"
+      ],
+      "note": "Проба клавиатуры не подтверждает знание имени или высоты.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.04-T01",
+      "screen": "001.04",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "device_diagnostic",
+      "skillIds": [],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.05-T01",
+      "screen": "001.05",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [
+        "pitch_direction_listening"
+      ],
+      "note": "Не доказательство знания имён.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.05-T02",
+      "screen": "001.05",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [
+        "pitch_direction_midi"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.06-T01",
+      "screen": "001.06",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [
+        "black_key_groups"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.06-T02",
+      "screen": "001.06",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [
+        "black_key_groups_midi"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.07-T01",
+      "screen": "001.07",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.07-T02",
+      "screen": "001.07",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.07-T03",
+      "screen": "001.07",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.08-T01",
+      "screen": "001.08",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.08-T02",
+      "screen": "001.08",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.09-T01",
+      "screen": "001.09",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.09-T02",
+      "screen": "001.09",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [],
+      "components": [
+        "comfort",
+        "finger_choice"
+      ],
+      "note": "Не переносить самооценку на MIDI-навык.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.09-T03",
+      "screen": "001.09",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "finger_number_knowledge"
+      ],
+      "note": "Отдельный предмет знания, кандидата навыка пока нет; не подменять comfortable_motion.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.10-T01",
+      "screen": "001.10",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.11-T01",
+      "screen": "001.11",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "keyboard_concept"
+      ],
+      "components": [
+        "theory_series"
+      ],
+      "note": "4/5 и коррекция; серия не доказывает каждое понятие.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.11-T02",
+      "screen": "001.11",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "retention_candidate",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [
+        "two_distinct_c"
+      ],
+      "note": "Одна доступная До — ограничение, не полный результат.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.11-T03",
+      "screen": "001.11",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "find_cde"
+      ],
+      "components": [
+        "cde_sequence"
+      ],
+      "note": "Все четыре высоты; новый мотив, без таймера.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "001.12-T01",
+      "screen": "001.12",
+      "lesson": "001",
+      "sourceMap": "generated/LESSON_001_TASK_MAP_0290.json",
+      "role": "summary",
+      "skillIds": [],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.01-T01",
+      "screen": "002.01",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.01-T02",
+      "screen": "002.01",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.02-T01",
+      "screen": "002.02",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.02-T02",
+      "screen": "002.02",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.03-T01",
+      "screen": "002.03",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.03-T02",
+      "screen": "002.03",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.04-T01",
+      "screen": "002.04",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.04-T02",
+      "screen": "002.04",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.05-T01",
+      "screen": "002.05",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "pitch_direction_listening"
+      ],
+      "note": "Слуховой контур не доказывает имена белых клавиш.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.05-T02",
+      "screen": "002.05",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "echo_sequence_practice"
+      ],
+      "note": "Не зачёт белых имён.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.06-T01",
+      "screen": "002.06",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [
+        "name_series",
+        "all_seven_names"
+      ],
+      "note": "Нужны отдельные успешные ответы на все семь имён.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "002.06-T02",
+      "screen": "002.06",
+      "lesson": "002",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "white_names"
+      ],
+      "components": [
+        "white_key_relationships"
+      ],
+      "note": "Теория отдельно; не подтверждает физический поиск.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.01-T01",
+      "screen": "003.01",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "letter_translation"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.01-T02",
+      "screen": "003.01",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.01-T03",
+      "screen": "003.01",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_translation"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.02-T01",
+      "screen": "003.02",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_translation"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.02-T02",
+      "screen": "003.02",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.03-T01",
+      "screen": "003.03",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_translation"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.03-T02",
+      "screen": "003.03",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.04-T01",
+      "screen": "003.04",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_translation"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.05-T01",
+      "screen": "003.05",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "letter_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.05-T02",
+      "screen": "003.05",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "echo_sequence_practice"
+      ],
+      "note": "Без букв — не доказательство чтения букв.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.06-T01",
+      "screen": "003.06",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "letter_translation"
+      ],
+      "components": [
+        "translation_series"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "003.06-T02",
+      "screen": "003.06",
+      "lesson": "003",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "letter_play"
+      ],
+      "components": [
+        "letter_sequence_1",
+        "letter_sequence_2"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.01-T01",
+      "screen": "004.01",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.01-T02",
+      "screen": "004.01",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.02-T01",
+      "screen": "004.02",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.02-T02",
+      "screen": "004.02",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.03-T01",
+      "screen": "004.03",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "device_diagnostic",
+      "skillIds": [],
+      "components": [
+        "keyboard_mapping"
+      ],
+      "note": "Диапазон и транспозиция отдельно, не музыкальная оценка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.03-T02",
+      "screen": "004.03",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "absolute_pitch"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.04-T01",
+      "screen": "004.04",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.04-T02",
+      "screen": "004.04",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "absolute_pitch"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.05-T01",
+      "screen": "004.05",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "absolute_pitch"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.05-T02",
+      "screen": "004.05",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.06-T01",
+      "screen": "004.06",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "octave_concept"
+      ],
+      "components": [
+        "octave_questions"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "004.06-T02",
+      "screen": "004.06",
+      "lesson": "004",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "absolute_pitch"
+      ],
+      "components": [
+        "new_absolute_pitch_set"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.01-T01",
+      "screen": "005.01",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "five_finger_position"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.01-T02",
+      "screen": "005.01",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "comfortable_motion"
+      ],
+      "components": [
+        "comfort"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.02-T01",
+      "screen": "005.02",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "finger_number_knowledge"
+      ],
+      "note": "Знание номера пальца не доказывает удобство движения.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.03-T01",
+      "screen": "005.03",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "five_finger_position"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.04-T01",
+      "screen": "005.04",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "five_finger_position"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.05-T01",
+      "screen": "005.05",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "five_finger_position"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.05-T02",
+      "screen": "005.05",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "finger_number_knowledge"
+      ],
+      "note": "Знание не равно моторному навыку.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.06-T01",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "five_finger_position"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.06-T02",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "five_finger_position"
+      ],
+      "components": [
+        "pitch_sequence"
+      ],
+      "note": "MIDI проверяет последовательность высот, не физические пальцы.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.06-T03",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "echo_sequence_practice"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "005.06-T04",
+      "screen": "005.06",
+      "lesson": "005",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "comfortable_motion"
+      ],
+      "components": [
+        "comfort",
+        "finger_choice"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.01-T01",
+      "screen": "006.01",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.01-T02",
+      "screen": "006.01",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.01-T03",
+      "screen": "006.01",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.02-T01",
+      "screen": "006.02",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.02-T02",
+      "screen": "006.02",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [],
+      "components": [
+        "clapping_self_check"
+      ],
+      "note": "Нет измерения хлопков.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.03-T01",
+      "screen": "006.03",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.03-T02",
+      "screen": "006.03",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.04-T01",
+      "screen": "006.04",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.04-T02",
+      "screen": "006.04",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.05-T01",
+      "screen": "006.05",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.05-T02",
+      "screen": "006.05",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.06-T01",
+      "screen": "006.06",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "pulse_concept"
+      ],
+      "components": [
+        "pulse_questions"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "006.06-T02",
+      "screen": "006.06",
+      "lesson": "006",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "pulse_play"
+      ],
+      "components": [
+        "four_timed_attacks"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.01-T01",
+      "screen": "007.01",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.01-T02",
+      "screen": "007.01",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.02-T01",
+      "screen": "007.02",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.03-T01",
+      "screen": "007.03",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.03-T02",
+      "screen": "007.03",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "contour_by_keyboard"
+      ],
+      "note": "Не чтение нотного стана.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.03-T03",
+      "screen": "007.03",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "pitch_direction_listening"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.04-T01",
+      "screen": "007.04",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.04-T02",
+      "screen": "007.04",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.05-T01",
+      "screen": "007.05",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "staff_positions"
+      ],
+      "components": [
+        "staff_location_series",
+        "all_three_location_types"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "007.05-T02",
+      "screen": "007.05",
+      "lesson": "007",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "echo_sequence_practice"
+      ],
+      "note": "Не чтение нот.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.01-T01",
+      "screen": "008.01",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.01-T02",
+      "screen": "008.01",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_cde"
+      ],
+      "components": [
+        "g4_anchor"
+      ],
+      "note": "Опора G4 не зачёт чтения всего диапазона.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.02-T01",
+      "screen": "008.02",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.02-T02",
+      "screen": "008.02",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.03-T01",
+      "screen": "008.03",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.04-T01",
+      "screen": "008.04",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.04-T02",
+      "screen": "008.04",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "echo_sequence_practice"
+      ],
+      "note": "Не чтение.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.05-T01",
+      "screen": "008.05",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_cde"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.05-T02",
+      "screen": "008.05",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "treble_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.06-T01",
+      "screen": "008.06",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "treble_cde"
+      ],
+      "components": [
+        "reading_cards",
+        "notation_c_d"
+      ],
+      "note": "Карточки и размещение головок — разные компоненты.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "008.06-T02",
+      "screen": "008.06",
+      "lesson": "008",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "treble_play"
+      ],
+      "components": [
+        "unlabelled_pitch_line"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.01-T01",
+      "screen": "009.01",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.01-T02",
+      "screen": "009.01",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.02-T01",
+      "screen": "009.02",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.02-T02",
+      "screen": "009.02",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.02-T03",
+      "screen": "009.02",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.03-T01",
+      "screen": "009.03",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.03-T02",
+      "screen": "009.03",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.04-T01",
+      "screen": "009.04",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.04-T02",
+      "screen": "009.04",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.05-T01",
+      "screen": "009.05",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.05-T02",
+      "screen": "009.05",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.05-T03",
+      "screen": "009.05",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.06-T01",
+      "screen": "009.06",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.06-T02",
+      "screen": "009.06",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.07-T01",
+      "screen": "009.07",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "duration_concept"
+      ],
+      "components": [
+        "duration_questions"
+      ],
+      "note": "Критерий из карты задания; требуется утверждение, равноценный резерв и проверка режима.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.07-T02",
+      "screen": "009.07",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [
+        "timed_melody"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "009.07-T03",
+      "screen": "009.07",
+      "lesson": "009",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [
+        "whole_note_hold"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.01-T01",
+      "screen": "010.01",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "meter_intro"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.02-T01",
+      "screen": "010.02",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "meter_intro"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.02-T02",
+      "screen": "010.02",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "meter_intro"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.03-T01",
+      "screen": "010.03",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.04-T01",
+      "screen": "010.04",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "duration_play"
+      ],
+      "components": [],
+      "note": "Связь обучающая, не даёт автоматический зачёт.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.05-T01",
+      "screen": "010.05",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "prepared_performance",
+      "skillIds": [],
+      "components": [
+        "known_piece_performance"
+      ],
+      "note": "Не первое чтение, отдельная запись результата.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.06-T01",
+      "screen": "010.06",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "meter_intro"
+      ],
+      "components": [
+        "meter_and_first_note"
+      ],
+      "note": "Ответ сохраняется до игры, обратная связь после фиксации чтения; первая нота не доказывает весь размер.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.06-T02",
+      "screen": "010.06",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "first_reading"
+      ],
+      "components": [
+        "unseen_timed_score"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "010.06-T03",
+      "screen": "010.06",
+      "lesson": "010",
+      "sourceMap": "generated/LESSON_002_010_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "echo_sequence"
+      ],
+      "components": [
+        "echo_motif_1",
+        "echo_motif_2"
+      ],
+      "note": "Обе стартовые высоты даны, порог ещё не утверждён.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.01-T01",
+      "screen": "024.01",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "S-024-02"
+      ],
+      "components": [],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.01-T02",
+      "screen": "024.01",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "S-024-02"
+      ],
+      "components": [
+        "layer_roles"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.02-T01",
+      "screen": "024.02",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-024-01"
+      ],
+      "components": [
+        "chord_symbols"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.02-T02",
+      "screen": "024.02",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-024-01"
+      ],
+      "components": [
+        "single_vs_chord"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.03-T01",
+      "screen": "024.03",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-024-01"
+      ],
+      "components": [
+        "complete_chord_sets"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.04-T01",
+      "screen": "024.04",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-024-02"
+      ],
+      "components": [
+        "style_vs_harmony"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "024.04-T02",
+      "screen": "024.04",
+      "lesson": "024",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-024-01"
+      ],
+      "components": [
+        "chord_sequence"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.01-T01",
+      "screen": "026A.01",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-026A-01"
+      ],
+      "components": [
+        "zone_roles"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.01-T02",
+      "screen": "026A.01",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "device_diagnostic",
+      "skillIds": [],
+      "components": [
+        "received_pitches"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.02-T01",
+      "screen": "026A.02",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-026A-02"
+      ],
+      "components": [
+        "complete_triad"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.03-T01",
+      "screen": "026A.03",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-026A-03"
+      ],
+      "components": [
+        "fingered_mode"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.04-T01",
+      "screen": "026A.04",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "S-026A-01"
+      ],
+      "components": [
+        "source_distinction"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.04-T02",
+      "screen": "026A.04",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-026A-03"
+      ],
+      "components": [
+        "accomp_out_check"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026A.04-T03",
+      "screen": "026A.04",
+      "lesson": "026A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "S-026A-02"
+      ],
+      "components": [
+        "complete_c_f_g_sets"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026B.01-T01",
+      "screen": "026B.01",
+      "lesson": "026B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-026B-01"
+      ],
+      "components": [
+        "command_vs_notes"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026B.01-T02",
+      "screen": "026B.01",
+      "lesson": "026B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-026B-01"
+      ],
+      "components": [
+        "single_vs_triad"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026B.02-T01",
+      "screen": "026B.02",
+      "lesson": "026B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-026B-01"
+      ],
+      "components": [
+        "command_simulation"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026B.03-T01",
+      "screen": "026B.03",
+      "lesson": "026B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "S-026B-01"
+      ],
+      "components": [
+        "four_mode_situations"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026B.03-T02",
+      "screen": "026B.03",
+      "lesson": "026B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-026B-02"
+      ],
+      "components": [
+        "hardware_mode"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "026B.03-T03",
+      "screen": "026B.03",
+      "lesson": "026B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-026A-02"
+      ],
+      "components": [
+        "major_minor_sets"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.01-T01",
+      "screen": "027.01",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "bar_change_listening"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.01-T02",
+      "screen": "027.01",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "bar_start_timing"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.02-T01",
+      "screen": "027.02",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "free_transition"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.02-T02",
+      "screen": "027.02",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "timed_sets_holds"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.03-T01",
+      "screen": "027.03",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "half_bar_timing"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.03-T02",
+      "screen": "027.03",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "half_bar_chords"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.04-T01",
+      "screen": "027.04",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-027-02"
+      ],
+      "components": [
+        "recovery_after_skip"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "027.04-T02",
+      "screen": "027.04",
+      "lesson": "027",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "S-027-01"
+      ],
+      "components": [
+        "four_chord_groups"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028A.01-T01",
+      "screen": "028A.01",
+      "lesson": "028A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-028A-02"
+      ],
+      "components": [
+        "comfortable_balance"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028A.01-T02",
+      "screen": "028A.01",
+      "lesson": "028A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028A-01"
+      ],
+      "components": [
+        "solo_fragment"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028A.02-T01",
+      "screen": "028A.02",
+      "lesson": "028A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028A-01"
+      ],
+      "components": [
+        "melody_with_background"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028A.03-T01",
+      "screen": "028A.03",
+      "lesson": "028A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028A-01"
+      ],
+      "components": [
+        "two_styles"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028A.04-T01",
+      "screen": "028A.04",
+      "lesson": "028A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "S-028A-01"
+      ],
+      "components": [
+        "melody_pitch_timing_holds_rests"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028A.04-T02",
+      "screen": "028A.04",
+      "lesson": "028A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-028A-02"
+      ],
+      "components": [
+        "hardware_balance"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.01-T01",
+      "screen": "028B.01",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028B-01"
+      ],
+      "components": [
+        "simultaneous_four_notes"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.02-T01",
+      "screen": "028B.02",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028B-01"
+      ],
+      "components": [
+        "joint_starts"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.02-T02",
+      "screen": "028B.02",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028B-01"
+      ],
+      "components": [
+        "bar_boundary"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.03-T01",
+      "screen": "028B.03",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [],
+      "components": [
+        "keyboard_map"
+      ],
+      "note": "Не зачёт чтения басового ключа.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.03-T02",
+      "screen": "028B.03",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028B-01"
+      ],
+      "components": [
+        "two_parts"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.03-T03",
+      "screen": "028B.03",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-028B-02"
+      ],
+      "components": [
+        "adapted_bass"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.04-T01",
+      "screen": "028B.04",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "S-028B-01"
+      ],
+      "components": [
+        "left_part",
+        "right_part",
+        "joint_starts"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "028B.04-T02",
+      "screen": "028B.04",
+      "lesson": "028B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [],
+      "components": [
+        "hardware_observation"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029A.01-T01",
+      "screen": "029A.01",
+      "lesson": "029A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029A-03"
+      ],
+      "components": [
+        "entry_after_intro"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029A.02-T01",
+      "screen": "029A.02",
+      "lesson": "029A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029A-01"
+      ],
+      "components": [
+        "pattern_changes"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029A.03-T01",
+      "screen": "029A.03",
+      "lesson": "029A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029A-02"
+      ],
+      "components": [
+        "fill_request"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029A.03-T02",
+      "screen": "029A.03",
+      "lesson": "029A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029A-03"
+      ],
+      "components": [
+        "melody_over_fill"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029A.04-T01",
+      "screen": "029A.04",
+      "lesson": "029A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "knowledge_candidate",
+      "skillIds": [
+        "S-029A-01"
+      ],
+      "components": [
+        "form_length"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029A.04-T02",
+      "screen": "029A.04",
+      "lesson": "029A",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029A-03"
+      ],
+      "components": [
+        "intro_ending_boundaries"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.01-T01",
+      "screen": "029B.01",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029B-01"
+      ],
+      "components": [
+        "transport_states"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.01-T02",
+      "screen": "029B.01",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-029B-02"
+      ],
+      "components": [
+        "hardware_sync"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.02-T01",
+      "screen": "029B.02",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029B-01"
+      ],
+      "components": [
+        "pattern_commands"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.02-T02",
+      "screen": "029B.02",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-029B-02"
+      ],
+      "components": [
+        "hardware_patterns"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.03-T01",
+      "screen": "029B.03",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-029B-01"
+      ],
+      "components": [
+        "panel_roles"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.03-T02",
+      "screen": "029B.03",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-029B-02"
+      ],
+      "components": [
+        "hardware_ending"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.04-T01",
+      "screen": "029B.04",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "interaction_candidate",
+      "skillIds": [
+        "S-029B-01"
+      ],
+      "components": [
+        "ordered_commands"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "029B.04-T02",
+      "screen": "029B.04",
+      "lesson": "029B",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-029B-02"
+      ],
+      "components": [
+        "hardware_observation"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.01-T01",
+      "screen": "030.01",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-030-04"
+      ],
+      "components": [
+        "project_plan"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.02-T01",
+      "screen": "030.02",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-030-02"
+      ],
+      "components": [
+        "parts_rehearsal"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.03-T01",
+      "screen": "030.03",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "S-030-01",
+        "S-029A-03"
+      ],
+      "components": [
+        "melody",
+        "intro_ending_boundaries"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.04-T01",
+      "screen": "030.04",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "independent_candidate",
+      "skillIds": [
+        "S-030-02"
+      ],
+      "components": [
+        "left_part",
+        "right_part",
+        "joint_starts"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.05-T01",
+      "screen": "030.05",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "interaction_candidate",
+      "skillIds": [
+        "S-030-03",
+        "S-029A-02"
+      ],
+      "components": [
+        "form_requests",
+        "form_order"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.06-T01",
+      "screen": "030.06",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "project_record",
+      "skillIds": [
+        "S-030-04"
+      ],
+      "components": [
+        "optional_record"
+      ],
+      "note": "",
+      "masteryEnabled": false
+    },
+    {
+      "task": "030.06-T02",
+      "screen": "030.06",
+      "lesson": "030",
+      "sourceMap": "generated/APPLIED_ENSEMBLE_TASK_MAP_0290.json",
+      "role": "summary",
+      "skillIds": [
+        "S-030-01",
+        "S-030-02",
+        "S-030-03"
+      ],
+      "components": [],
+      "note": "Сводка не производит новые доказательства.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "012.01-T02",
+      "screen": "012.01",
+      "lesson": "012",
+      "sourceMap": "data/LESSON_011A_013_TASK_MAP.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-012-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "014.01-T02",
+      "screen": "014.01",
+      "lesson": "014",
+      "sourceMap": "generated/LESSON_014_020_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-014-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "015.01-T02",
+      "screen": "015.01",
+      "lesson": "015",
+      "sourceMap": "generated/LESSON_014_020_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-015-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "016.01-T01",
+      "screen": "016.01",
+      "lesson": "016",
+      "sourceMap": "generated/LESSON_014_020_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-016-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "019B.01-T02",
+      "screen": "019B.01",
+      "lesson": "019B",
+      "sourceMap": "generated/LESSON_014_020_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "S-019B-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "019C.01-T01",
+      "screen": "019C.01",
+      "lesson": "019C",
+      "sourceMap": "generated/LESSON_014_020_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "S-019C-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "020.05-T05",
+      "screen": "020.05",
+      "lesson": "020",
+      "sourceMap": "generated/LESSON_014_020_TASK_MAP_0290.json",
+      "role": "summary",
+      "skillIds": [],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "021.01-T01",
+      "screen": "021.01",
+      "lesson": "021",
+      "sourceMap": "generated/LESSON_021_023_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "S-021-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "021.03-T01",
+      "screen": "021.03",
+      "lesson": "021",
+      "sourceMap": "generated/LESSON_021_023_TASK_MAP_0290.json",
+      "role": "practice",
+      "skillIds": [
+        "S-021-02"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "022.01-T01",
+      "screen": "022.01",
+      "lesson": "022",
+      "sourceMap": "generated/LESSON_021_023_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "S-022-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "022.01-T02",
+      "screen": "022.01",
+      "lesson": "022",
+      "sourceMap": "generated/LESSON_021_023_TASK_MAP_0290.json",
+      "role": "self_report",
+      "skillIds": [
+        "S-022-02"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    },
+    {
+      "task": "023.01-T01",
+      "screen": "023.01",
+      "lesson": "023",
+      "sourceMap": "generated/LESSON_021_023_TASK_MAP_0290.json",
+      "role": "demonstration",
+      "skillIds": [
+        "S-023-01"
+      ],
+      "components": [],
+      "note": "Только учебная связь или самоотчёт, не доказательство музыкального навыка.",
+      "masteryEnabled": false
+    }
+  ],
+  "skills": [
+    {
+      "id": "keyboard_concept",
+      "lesson": "001",
+      "title": "Клавиша, звук, направление высоты",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "001.11-T01",
+          "component": "theory_series"
+        }
+      ],
+      "coverageGap": "Разбить 4/5 на подтверждение понятий; общий тест не доказывает каждое.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "find_cde",
+      "lesson": "001",
+      "title": "Поиск До, Ре, Ми",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "keyboard_concept"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "001.11-T02",
+          "component": "two_distinct_c"
+        },
+        {
+          "task": "001.11-T03",
+          "component": "cde_sequence"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "white_names",
+      "lesson": "002",
+      "title": "Семь русских имён",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "find_cde"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "002.06-T01",
+          "component": "all_seven_names"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "letter_translation",
+      "lesson": "003",
+      "title": "Перевод имён RU ↔ EN",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "white_names"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "003.06-T01",
+          "component": "translation_series"
+        }
+      ],
+      "coverageGap": "8/10 не гарантирует каждое имя: нужна покомпонентная проверка.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "letter_play",
+      "lesson": "003",
+      "title": "Игра по буквам",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "letter_translation"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "003.06-T02",
+          "component": "letter_sequence_1"
+        },
+        {
+          "task": "003.06-T02",
+          "component": "letter_sequence_2"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "octave_concept",
+      "lesson": "004",
+      "title": "Значение цифры октавы",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "white_names"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "004.06-T01",
+          "component": "octave_questions"
+        }
+      ],
+      "coverageGap": "3/4 — серия, требуется раздельный ответ о номере октавы.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "absolute_pitch",
+      "lesson": "004",
+      "title": "Поиск точного регистра",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "octave_concept",
+        "letter_play"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "004.06-T02",
+          "component": "new_absolute_pitch_set"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "five_finger_position",
+      "lesson": "005",
+      "title": "Пять соседних клавиш в правой руке",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "find_cde",
+        "absolute_pitch"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "005.06-T02",
+          "component": "pitch_sequence"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "comfortable_motion",
+      "lesson": "005",
+      "title": "Удобное движение кисти",
+      "originalMode": "self_check",
+      "prerequisiteKnowledgeCandidates": [],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "005.06-T04",
+          "component": "comfort"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "self_report_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "pulse_concept",
+      "lesson": "006",
+      "title": "Пульс, темп и отсчёт",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "006.06-T01",
+          "component": "pulse_questions"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "pulse_play",
+      "lesson": "006",
+      "title": "Четыре атаки на ровном пульсе",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "pulse_concept",
+        "find_cde"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "006.06-T02",
+          "component": "four_timed_attacks"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "staff_positions",
+      "lesson": "007",
+      "title": "Линии, промежутки, добавочная",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "007.05-T01",
+          "component": "staff_location_series"
+        },
+        {
+          "task": "007.05-T01",
+          "component": "all_three_location_types"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "treble_cde",
+      "lesson": "008",
+      "title": "Чтение C4–E4",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "staff_positions",
+        "octave_concept"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "008.06-T01",
+          "component": "reading_cards"
+        },
+        {
+          "task": "008.06-T01",
+          "component": "notation_c_d"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "treble_play",
+      "lesson": "008",
+      "title": "Игра по карте высот",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "treble_cde",
+        "absolute_pitch"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "008.06-T02",
+          "component": "unlabelled_pitch_line"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "duration_concept",
+      "lesson": "009",
+      "title": "Четверть, половинная, целая",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "pulse_concept"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "009.07-T01",
+          "component": "duration_questions"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "duration_play",
+      "lesson": "009",
+      "title": "Удержание и отдельные атаки",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "duration_concept",
+        "pulse_play",
+        "treble_play"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "009.07-T02",
+          "component": "timed_melody"
+        },
+        {
+          "task": "009.07-T03",
+          "component": "whole_note_hold"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "meter_intro",
+      "lesson": "010",
+      "title": "Начальное понимание 4/4",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "duration_concept"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "010.06-T01",
+          "component": "meter_and_first_note"
+        }
+      ],
+      "coverageGap": "В 010.06 нет независимой проверки значения обеих цифр/заполнения такта; существующий компонент только частичный.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "first_reading",
+      "lesson": "010",
+      "title": "Первое чтение короткой пьесы",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "meter_intro",
+        "duration_play"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "010.06-T02",
+          "component": "unseen_timed_score"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "echo_sequence",
+      "lesson": "010",
+      "title": "Подбор коротких мотивов на слух",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "find_cde"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "010.06-T03",
+          "component": "echo_motif_1"
+        },
+        {
+          "task": "010.06-T03",
+          "component": "echo_motif_2"
+        }
+      ],
+      "coverageGap": "Точный порог и равноценный резерв ещё не утверждены.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-024-01",
+      "lesson": "024",
+      "title": "Нота аккорд и команда сопровождению",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "S-055A-01",
+        "S-055B-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Нужна новая отдельная проверка нота/аккорд/команда; практика C/F/G/Am недостаточна.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-024-02",
+      "lesson": "024",
+      "title": "Роли инструментальных дорожек",
+      "originalMode": "listening_response",
+      "prerequisiteKnowledgeCandidates": [
+        "S-023-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Назвать роли не равно распознать их на слух; нужен скрытый новый микс.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-026A-01",
+      "lesson": "026A",
+      "title": "Зона аккордов и распознавание",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "S-024-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Объединить знание зон и распознавания с новым сценарием; routing_quiz только часть.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-026A-02",
+      "lesson": "026A",
+      "title": "Полное трезвучие",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-055A-02",
+        "S-057A-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "026A.04-T03",
+          "component": "complete_c_f_g_sets"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-026A-03",
+      "lesson": "026A",
+      "title": "Аппаратный FINGERED 1",
+      "originalMode": "optional_hardware_self_check",
+      "prerequisiteKnowledgeCandidates": [
+        "S-026A-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "026A.03-T01",
+          "component": "fingered_mode"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "self_report_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-026B-01",
+      "lesson": "026B",
+      "title": "Упрощённое распознавание не равно трезвучию",
+      "originalMode": "concept",
+      "prerequisiteKnowledgeCandidates": [
+        "S-026A-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "026B.03-T01",
+          "component": "four_mode_situations"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-026B-02",
+      "lesson": "026B",
+      "title": "Аппаратные режимы распознавания",
+      "originalMode": "optional_hardware_self_check",
+      "prerequisiteKnowledgeCandidates": [
+        "S-026B-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "026B.03-T02",
+          "component": "hardware_mode"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "self_report_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-027-01",
+      "lesson": "027",
+      "title": "Смены гармонии в начале и середине такта",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-026A-02",
+        "pulse_play",
+        "meter_intro"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Контроль четырёх наборов проверяет смену по тактам, а не обязательно середину такта; нужен отдельный контроль полутактов.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-027-02",
+      "lesson": "027",
+      "title": "Восстановление после пропуска",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "pulse_play"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Намеренный пропуск только тренировка; нужен новый сценарий восстановления, не зачёт точности.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-028A-01",
+      "lesson": "028A",
+      "title": "Мелодия с готовой гармонией",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-023-02",
+        "duration_play"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "028A.04-T01",
+          "component": "melody_pitch_timing_holds_rests"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-028A-02",
+      "lesson": "028A",
+      "title": "Настройка баланса",
+      "originalMode": "self_check_or_planning",
+      "prerequisiteKnowledgeCandidates": [],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "028A.01-T01",
+          "component": "comfortable_balance"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "self_report_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-028B-01",
+      "lesson": "028B",
+      "title": "Мелодия и полные аккорды вместе",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-027-01",
+        "S-037-01",
+        "S-055A-02"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "028B.04-T01",
+          "component": "left_part"
+        },
+        {
+          "task": "028B.04-T01",
+          "component": "right_part"
+        },
+        {
+          "task": "028B.04-T01",
+          "component": "joint_starts"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-028B-02",
+      "lesson": "028B",
+      "title": "Облегчённый одиночный бас",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-039-01",
+        "S-028A-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Только адаптированная практика, нет отдельного контроля одиночного баса.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-029A-01",
+      "lesson": "029A",
+      "title": "Части формы ансамбля",
+      "originalMode": "listening_response",
+      "prerequisiteKnowledgeCandidates": [
+        "S-024-02"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Сборка длины не доказывает слуховое различение частей формы; нужны новые слуховые вопросы.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-029A-02",
+      "lesson": "029A",
+      "title": "Управление вставкой и окончанием в симуляторе",
+      "originalMode": "app_interaction",
+      "prerequisiteKnowledgeCandidates": [
+        "S-029A-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "030.05 проверяет Fill/Ending как часть итоговой формы, но требуется отдельный компонент для этой цели; пока не выдавать навык автоматически.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-029A-03",
+      "lesson": "029A",
+      "title": "Вход в мелодию после вступления",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-028A-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "030.03-T01",
+          "component": "intro_ending_boundaries"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-029B-01",
+      "lesson": "029B",
+      "title": "Форма в симуляторе",
+      "originalMode": "app_interaction",
+      "prerequisiteKnowledgeCandidates": [
+        "S-029A-01",
+        "S-029A-02"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Проверка последовательности не покрывает все состояния и переключения рисунков.",
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-029B-02",
+      "lesson": "029B",
+      "title": "Аппаратное управление сопровождением",
+      "originalMode": "optional_hardware_self_check",
+      "prerequisiteKnowledgeCandidates": [
+        "S-029B-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Наблюдения аппаратных функций остаются самоотчётом, сводный критерий не задан.",
+      "policy": "self_report_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-030-01",
+      "lesson": "030",
+      "title": "Новая мелодия с фоном",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-028A-01",
+        "S-029A-03"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "030.03-T01",
+          "component": "melody"
+        },
+        {
+          "task": "030.03-T01",
+          "component": "intro_ending_boundaries"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-030-02",
+      "lesson": "030",
+      "title": "Новые аккорды и мелодия",
+      "originalMode": "physical_midi",
+      "prerequisiteKnowledgeCandidates": [
+        "S-028B-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "030.04-T01",
+          "component": "left_part"
+        },
+        {
+          "task": "030.04-T01",
+          "component": "right_part"
+        },
+        {
+          "task": "030.04-T01",
+          "component": "joint_starts"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-030-03",
+      "lesson": "030",
+      "title": "Самостоятельное управление формой",
+      "originalMode": "app_interaction",
+      "prerequisiteKnowledgeCandidates": [
+        "S-029B-01"
+      ],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [
+        {
+          "task": "030.05-T01",
+          "component": "form_requests"
+        },
+        {
+          "task": "030.05-T01",
+          "component": "form_order"
+        }
+      ],
+      "coverageGap": null,
+      "policy": "candidate_only",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "S-030-04",
+      "lesson": "030",
+      "title": "Концертная работа",
+      "originalMode": "creative_project",
+      "prerequisiteKnowledgeCandidates": [],
+      "prerequisitesAreNotUnlockGates": true,
+      "requiredEvidence": [],
+      "coverageGap": "Запись и выбор проекта не доказывают концертный результат; не требовать сохранения записи.",
+      "policy": "project_status_only",
+      "assessmentEnabled": false
+    }
+  ],
+  "limits": [
+    "Candidate links distinguish learning topic from evidence; no task automatically grants mastery.",
+    "Prerequisite knowledge candidates are not confirmed learning outcomes or unlock gates; external skill nodes not fully audited.",
+    "A task may have multiple measured components; a single aggregate pass cannot substitute for them.",
+    "Missing links classified even when no skill is appropriate; no automatic skill creation.",
+    "Some required evidence remains partial or needs independent reserves, thresholds, or source verification; all assessment disabled."
+  ]
+}
