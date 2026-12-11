@@ -1,0 +1,4135 @@
+{
+  "version": "0.29.3",
+  "status": "candidate_reserves_and_gap_extensions_not_runtime",
+  "sources": {
+    "existingReserves": "434742a2b05d2ded7873bc4ccd45c965590a36d9",
+    "lesson001": "846e3fdef060a2a076c4728a784be6329c0a2e2e",
+    "bank": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+    "maps": [
+      "ac88bc6abdc3353e07c8e875bff25db7ce149ca1",
+      "d423fc7e6564af143cf5babd45fe4453c9f95bc0"
+    ],
+    "evidence": "124e4a524ef7ca3a1062114b31bd1c365774bfd6"
+  },
+  "summary": {
+    "existingReserves": 23,
+    "existingLesson1": 5,
+    "newVariants": 20,
+    "total": 48,
+    "quizSets": 12,
+    "sourceInventory": 102,
+    "priorMatchCandidates": 3,
+    "peerMatchCandidates": 11,
+    "checks": 193,
+    "evidenceGapProposals": 5
+  },
+  "entries": [
+    {
+      "id": "002.06-R01",
+      "task": "002.06-T01",
+      "slot": "main",
+      "mode": "retention",
+      "type": "name_requests",
+      "origin": "existing_reserve",
+      "payload": {
+        "cards": [
+          "F",
+          "C",
+          "A",
+          "E",
+          "B",
+          "G",
+          "D",
+          "E"
+        ],
+        "display": "russian_names",
+        "pitchClasses": [
+          5,
+          0,
+          9,
+          4,
+          11,
+          7,
+          2,
+          4
+        ],
+        "octavePolicy": "any"
+      },
+      "criteria": {
+        "minCorrect": 7,
+        "total": 8,
+        "firstAttemptRecorded": true,
+        "eachNameConfirmed": true
+      },
+      "notes": null,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.06-R02",
+      "task": "002.06-T01",
+      "slot": "main",
+      "mode": "retention",
+      "type": "name_requests",
+      "origin": "existing_reserve",
+      "payload": {
+        "cards": [
+          "B",
+          "D",
+          "F",
+          "A",
+          "C",
+          "G",
+          "E",
+          "C"
+        ],
+        "display": "russian_names",
+        "pitchClasses": [
+          11,
+          2,
+          5,
+          9,
+          0,
+          7,
+          4,
+          0
+        ],
+        "octavePolicy": "any"
+      },
+      "criteria": {
+        "minCorrect": 7,
+        "total": 8,
+        "firstAttemptRecorded": true,
+        "eachNameConfirmed": true
+      },
+      "notes": null,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "002.06-R03",
+      "task": "002.06-T01",
+      "slot": "main",
+      "mode": "retention",
+      "type": "name_requests",
+      "origin": "existing_reserve",
+      "payload": {
+        "cards": [
+          "E",
+          "A",
+          "D",
+          "G",
+          "C",
+          "B",
+          "F",
+          "G"
+        ],
+        "display": "russian_names",
+        "pitchClasses": [
+          4,
+          9,
+          2,
+          7,
+          0,
+          11,
+          5,
+          7
+        ],
+        "octavePolicy": "any"
+      },
+      "criteria": {
+        "minCorrect": 7,
+        "total": 8,
+        "firstAttemptRecorded": true,
+        "eachNameConfirmed": true
+      },
+      "notes": null,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-R01",
+      "task": "003.06-T02",
+      "slot": "ordinary",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "G4",
+          "E4",
+          "F4",
+          "G4"
+        ],
+        "notes": [
+          67,
+          64,
+          65,
+          67
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "notes": [
+        67,
+        64,
+        65,
+        67
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-R02",
+      "task": "003.06-T02",
+      "slot": "boundary",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "B3",
+          "C4",
+          "B3",
+          "D4"
+        ],
+        "notes": [
+          59,
+          60,
+          59,
+          62
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "ascendingBC": true,
+        "tempo": null
+      },
+      "notes": [
+        59,
+        60,
+        59,
+        62
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-R03",
+      "task": "003.06-T02",
+      "slot": "ordinary",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "F4",
+          "E4",
+          "G4",
+          "E4"
+        ],
+        "notes": [
+          65,
+          64,
+          67,
+          64
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "notes": [
+        65,
+        64,
+        67,
+        64
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-R04",
+      "task": "003.06-T02",
+      "slot": "boundary",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "A3",
+          "B3",
+          "C4",
+          "D4"
+        ],
+        "notes": [
+          57,
+          59,
+          60,
+          62
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "ascendingBC": true,
+        "tempo": null
+      },
+      "notes": [
+        57,
+        59,
+        60,
+        62
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.06-R01",
+      "task": "004.06-T02",
+      "slot": "main",
+      "mode": "retention",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "F3",
+          "B4",
+          "D5",
+          "G4"
+        ],
+        "notes": [
+          53,
+          71,
+          74,
+          67
+        ]
+      },
+      "criteria": {
+        "correct": 4,
+        "total": 4
+      },
+      "notes": [
+        53,
+        71,
+        74,
+        67
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.06-R02",
+      "task": "004.06-T02",
+      "slot": "main",
+      "mode": "retention",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "B3",
+          "E4",
+          "F5",
+          "A4"
+        ],
+        "notes": [
+          59,
+          64,
+          77,
+          69
+        ]
+      },
+      "criteria": {
+        "correct": 4,
+        "total": 4
+      },
+      "notes": [
+        59,
+        64,
+        77,
+        69
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.06-R01",
+      "task": "005.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "C4",
+          "F4",
+          "E4",
+          "G4",
+          "D4",
+          "C4"
+        ],
+        "notes": [
+          60,
+          65,
+          64,
+          67,
+          62,
+          60
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "notes": [
+        60,
+        65,
+        64,
+        67,
+        62,
+        60
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "005.06-R02",
+      "task": "005.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "D4",
+          "F4",
+          "G4",
+          "E4",
+          "D4",
+          "C4"
+        ],
+        "notes": [
+          62,
+          65,
+          67,
+          64,
+          62,
+          60
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "notes": [
+        62,
+        65,
+        67,
+        64,
+        62,
+        60
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.06-R01",
+      "task": "006.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "raw": "F4 q D4 q G4 q C4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "exactPitchCount": 4,
+        "attacksInTolerance": 4,
+        "total": 4
+      },
+      "notes": [
+        65,
+        62,
+        67,
+        60
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.06-R02",
+      "task": "006.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "raw": "E4 q G4 q D4 q F4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "exactPitchCount": 4,
+        "attacksInTolerance": 4,
+        "total": 4
+      },
+      "notes": [
+        64,
+        67,
+        62,
+        65
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.05-R01",
+      "task": "007.05-T01",
+      "slot": "main",
+      "mode": "retention",
+      "type": "staff_locations",
+      "origin": "existing_reserve",
+      "payload": {
+        "locations": [
+          [
+            "line",
+            2
+          ],
+          [
+            "space",
+            4
+          ],
+          [
+            "ledgerBelow",
+            1
+          ],
+          [
+            "line",
+            5
+          ],
+          [
+            "space",
+            2
+          ],
+          [
+            "line",
+            1
+          ],
+          [
+            "space",
+            1
+          ],
+          [
+            "line",
+            4
+          ],
+          [
+            "space",
+            3
+          ],
+          [
+            "line",
+            3
+          ]
+        ],
+        "clef": null,
+        "pitchNames": false
+      },
+      "criteria": {
+        "minCorrect": 8,
+        "total": 10,
+        "coverage": [
+          "line",
+          "space",
+          "ledgerBelow"
+        ],
+        "eachLocationTypeConfirmed": true
+      },
+      "notes": null,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "007.05-R02",
+      "task": "007.05-T01",
+      "slot": "main",
+      "mode": "retention",
+      "type": "staff_locations",
+      "origin": "existing_reserve",
+      "payload": {
+        "locations": [
+          [
+            "space",
+            2
+          ],
+          [
+            "line",
+            3
+          ],
+          [
+            "line",
+            5
+          ],
+          [
+            "space",
+            1
+          ],
+          [
+            "line",
+            1
+          ],
+          [
+            "ledgerBelow",
+            1
+          ],
+          [
+            "space",
+            4
+          ],
+          [
+            "line",
+            2
+          ],
+          [
+            "line",
+            4
+          ],
+          [
+            "space",
+            3
+          ]
+        ],
+        "clef": null,
+        "pitchNames": false
+      },
+      "criteria": {
+        "minCorrect": 8,
+        "total": 10,
+        "coverage": [
+          "line",
+          "space",
+          "ledgerBelow"
+        ],
+        "eachLocationTypeConfirmed": true
+      },
+      "notes": null,
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.06-R01",
+      "task": "008.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "E4",
+          "C4",
+          "D4",
+          "E4",
+          "C4"
+        ],
+        "notes": [
+          64,
+          60,
+          62,
+          64,
+          60
+        ]
+      },
+      "criteria": {
+        "correct": 5,
+        "total": 5,
+        "tempo": null
+      },
+      "notes": [
+        64,
+        60,
+        62,
+        64,
+        60
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "008.06-R02",
+      "task": "008.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "C4",
+          "E4",
+          "C4",
+          "D4",
+          "E4"
+        ],
+        "notes": [
+          60,
+          64,
+          60,
+          62,
+          64
+        ]
+      },
+      "criteria": {
+        "correct": 5,
+        "total": 5,
+        "tempo": null
+      },
+      "notes": [
+        60,
+        64,
+        60,
+        62,
+        64
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-R01",
+      "task": "009.07-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "raw": "D4 h C4 q E4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "allPitches": true,
+        "allAttacks": true,
+        "halfNoteHold": true
+      },
+      "notes": [
+        62,
+        60,
+        64
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-R02",
+      "task": "009.07-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "raw": "D4 q E4 h C4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "allPitches": true,
+        "allAttacks": true,
+        "halfNoteHold": true
+      },
+      "notes": [
+        62,
+        64,
+        60
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R01",
+      "task": "010.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "raw": "D4 h C4 q E4 q | D4 q C4 q E4 h",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "totalTicks": 3840,
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "criteria": {
+        "allPitches": true,
+        "attacksInTolerance": 5,
+        "totalAttacks": 6,
+        "noExtra": true,
+        "bothHalfNotes": true
+      },
+      "notes": [
+        62,
+        60,
+        64,
+        62,
+        60,
+        64
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R02",
+      "task": "010.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "raw": "D4 q E4 q C4 h | E4 h C4 q D4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "totalTicks": 3840,
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "criteria": {
+        "allPitches": true,
+        "attacksInTolerance": 5,
+        "totalAttacks": 6,
+        "noExtra": true,
+        "bothHalfNotes": true
+      },
+      "notes": [
+        62,
+        64,
+        60,
+        64,
+        60,
+        62
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R03",
+      "task": "010.06-T03",
+      "slot": "echo",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "E4",
+          "D4",
+          "C4",
+          "E4"
+        ],
+        "notes": [
+          64,
+          62,
+          60,
+          64
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null,
+        "firstNoteGiven": true
+      },
+      "notes": [
+        64,
+        62,
+        60,
+        64
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R04",
+      "task": "010.06-T03",
+      "slot": "echo",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_reserve",
+      "payload": {
+        "pitches": [
+          "C4",
+          "D4",
+          "C4",
+          "E4"
+        ],
+        "notes": [
+          60,
+          62,
+          60,
+          64
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null,
+        "firstNoteGiven": true
+      },
+      "notes": [
+        60,
+        62,
+        60,
+        64
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-A",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_lesson1_candidate",
+      "notes": [
+        60,
+        64,
+        62,
+        60
+      ],
+      "payload": {
+        "notes": [
+          60,
+          64,
+          62,
+          60
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-B",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_lesson1_candidate",
+      "notes": [
+        62,
+        60,
+        64,
+        62
+      ],
+      "payload": {
+        "notes": [
+          62,
+          60,
+          64,
+          62
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-C",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_lesson1_candidate",
+      "notes": [
+        64,
+        60,
+        62,
+        64
+      ],
+      "payload": {
+        "notes": [
+          64,
+          60,
+          62,
+          64
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-D",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_lesson1_candidate",
+      "notes": [
+        60,
+        62,
+        60,
+        64
+      ],
+      "payload": {
+        "notes": [
+          60,
+          62,
+          60,
+          64
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-E",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "existing_lesson1_candidate",
+      "notes": [
+        62,
+        64,
+        60,
+        62
+      ],
+      "payload": {
+        "notes": [
+          62,
+          64,
+          60,
+          62
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-T01-Q1",
+      "task": "001.11-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "object_sound",
+            "prompt": "Что можно потрогать пальцем?",
+            "choices": [
+              "Клавишу",
+              "Звук",
+              "Высоту звука"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "b",
+            "component": "name",
+            "prompt": "Зачем музыкальному звуку дают имя?",
+            "choices": [
+              "Чтобы договориться, какой звук сыграть",
+              "Чтобы он стал громче",
+              "Чтобы клавиша изменила цвет"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "c",
+            "component": "direction",
+            "prompt": "Ты нажал клавишу правее первой. Как изменилась высота?",
+            "choices": [
+              "Стала ниже",
+              "Стала выше",
+              "Обязательно та же"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "d",
+            "component": "pitch_volume",
+            "prompt": "Тихий звук может быть высоким?",
+            "choices": [
+              "Нет",
+              "Да",
+              "Только на чёрной клавише"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "e",
+            "component": "same_name",
+            "prompt": "Две До в разных местах клавиатуры — что у них одинаковое?",
+            "choices": [
+              "Высота",
+              "Имя",
+              "Громкость"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 5,
+        "minCorrect": 4,
+        "requiredComponents": [
+          "object_sound",
+          "name",
+          "direction",
+          "pitch_volume",
+          "same_name"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-T01-Q2",
+      "task": "001.11-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "object_sound",
+            "prompt": "Что мы слышим после нажатия?",
+            "choices": [
+              "Цвет клавиши",
+              "Звук",
+              "Номер пальца"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "b",
+            "component": "name",
+            "prompt": "Друг просит сыграть Ре. Что он назвал?",
+            "choices": [
+              "Имя звука",
+              "Громкость",
+              "Номер пальца"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "c",
+            "component": "direction",
+            "prompt": "Вторая клавиша левее первой. Каким будет второй звук по высоте?",
+            "choices": [
+              "Выше",
+              "Ниже",
+              "Обязательно громче"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "d",
+            "component": "pitch_volume",
+            "prompt": "Громкий звук обязательно выше тихого?",
+            "choices": [
+              "Да",
+              "Нет",
+              "Только на белой клавише"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "e",
+            "component": "same_name",
+            "prompt": "Две разные клавиши обе называются До. Высота у них одинаковая?",
+            "choices": [
+              "Да",
+              "Нет",
+              "Их нельзя назвать одинаково"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 5,
+        "minCorrect": 4,
+        "requiredComponents": [
+          "object_sound",
+          "name",
+          "direction",
+          "pitch_volume",
+          "same_name"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-T01-Q1",
+      "task": "003.06-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "q1",
+            "component": "C",
+            "prompt": "Какая буква обозначает До?",
+            "choices": [
+              "C",
+              "D",
+              "E"
+            ],
+            "correct": 0,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q2",
+            "component": "F",
+            "prompt": "Какое имя обозначает F?",
+            "choices": [
+              "До",
+              "Ре",
+              "Фа"
+            ],
+            "correct": 2,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q3",
+            "component": "D",
+            "prompt": "Какая буква обозначает Ре?",
+            "choices": [
+              "E",
+              "D",
+              "C"
+            ],
+            "correct": 1,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q4",
+            "component": "A",
+            "prompt": "Какое имя обозначает A?",
+            "choices": [
+              "Ля",
+              "До",
+              "Ре"
+            ],
+            "correct": 0,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q5",
+            "component": "E",
+            "prompt": "Какая буква обозначает Ми?",
+            "choices": [
+              "C",
+              "D",
+              "E"
+            ],
+            "correct": 2,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q6",
+            "component": "B",
+            "prompt": "Какое имя обозначает B?",
+            "choices": [
+              "Ре",
+              "Си",
+              "До"
+            ],
+            "correct": 1,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q7",
+            "component": "G",
+            "prompt": "Какая буква обозначает Соль?",
+            "choices": [
+              "G",
+              "C",
+              "D"
+            ],
+            "correct": 0,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q8",
+            "component": "C",
+            "prompt": "Какое имя обозначает C?",
+            "choices": [
+              "Ре",
+              "Ми",
+              "До"
+            ],
+            "correct": 2,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q9",
+            "component": "E",
+            "prompt": "Какая буква обозначает Ми?",
+            "choices": [
+              "D",
+              "E",
+              "C"
+            ],
+            "correct": 1,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q10",
+            "component": "B",
+            "prompt": "Какое имя обозначает B?",
+            "choices": [
+              "Си",
+              "До",
+              "Ре"
+            ],
+            "correct": 0,
+            "direction": "en_to_ru"
+          }
+        ]
+      },
+      "criteria": {
+        "total": 10,
+        "minCorrect": 8,
+        "requiredComponents": [
+          "C",
+          "F",
+          "D",
+          "A",
+          "E",
+          "B",
+          "G"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "003.06-T01-Q2",
+      "task": "003.06-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "q1",
+            "component": "G",
+            "prompt": "Какое имя обозначает G?",
+            "choices": [
+              "До",
+              "Ре",
+              "Соль"
+            ],
+            "correct": 2,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q2",
+            "component": "B",
+            "prompt": "Какая буква обозначает Си?",
+            "choices": [
+              "D",
+              "B",
+              "C"
+            ],
+            "correct": 1,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q3",
+            "component": "E",
+            "prompt": "Какое имя обозначает E?",
+            "choices": [
+              "Ми",
+              "До",
+              "Ре"
+            ],
+            "correct": 0,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q4",
+            "component": "C",
+            "prompt": "Какая буква обозначает До?",
+            "choices": [
+              "D",
+              "E",
+              "C"
+            ],
+            "correct": 2,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q5",
+            "component": "A",
+            "prompt": "Какое имя обозначает A?",
+            "choices": [
+              "Ре",
+              "Ля",
+              "До"
+            ],
+            "correct": 1,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q6",
+            "component": "D",
+            "prompt": "Какая буква обозначает Ре?",
+            "choices": [
+              "D",
+              "C",
+              "E"
+            ],
+            "correct": 0,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q7",
+            "component": "F",
+            "prompt": "Какое имя обозначает F?",
+            "choices": [
+              "До",
+              "Ре",
+              "Фа"
+            ],
+            "correct": 2,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q8",
+            "component": "A",
+            "prompt": "Какая буква обозначает Ля?",
+            "choices": [
+              "D",
+              "A",
+              "C"
+            ],
+            "correct": 1,
+            "direction": "ru_to_en"
+          },
+          {
+            "id": "q9",
+            "component": "D",
+            "prompt": "Какое имя обозначает D?",
+            "choices": [
+              "Ре",
+              "До",
+              "Ми"
+            ],
+            "correct": 0,
+            "direction": "en_to_ru"
+          },
+          {
+            "id": "q10",
+            "component": "F",
+            "prompt": "Какая буква обозначает Фа?",
+            "choices": [
+              "C",
+              "D",
+              "F"
+            ],
+            "correct": 2,
+            "direction": "ru_to_en"
+          }
+        ]
+      },
+      "criteria": {
+        "total": 10,
+        "minCorrect": 8,
+        "requiredComponents": [
+          "G",
+          "B",
+          "E",
+          "C",
+          "A",
+          "D",
+          "F"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.06-T01-Q1",
+      "task": "004.06-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "letter",
+            "prompt": "Что означает буква D в D4?",
+            "choices": [
+              "Имя Ре",
+              "Четвёртый палец",
+              "Громкость"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "b",
+            "component": "octave_number",
+            "prompt": "Чем различаются C3 и C4?",
+            "choices": [
+              "Именем",
+              "Номером октавы и высотой",
+              "Цветом клавиши"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "c",
+            "component": "boundary_up",
+            "prompt": "Какая белая клавиша сразу правее B4?",
+            "choices": [
+              "C4",
+              "A4",
+              "C5"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "d",
+            "component": "boundary_down",
+            "prompt": "Какая белая клавиша сразу левее C4?",
+            "choices": [
+              "B3",
+              "B4",
+              "D4"
+            ],
+            "correct": 0
+          }
+        ]
+      },
+      "criteria": {
+        "total": 4,
+        "minCorrect": 3,
+        "requiredComponents": [
+          "letter",
+          "octave_number",
+          "boundary_up",
+          "boundary_down"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "004.06-T01-Q2",
+      "task": "004.06-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "letter",
+            "prompt": "Что означает буква G в G3?",
+            "choices": [
+              "Номер пальца",
+              "Имя Соль",
+              "Размер"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "b",
+            "component": "octave_number",
+            "prompt": "Что обозначает 5 в E5?",
+            "choices": [
+              "Номер октавы",
+              "Пятый палец",
+              "Пять нажатий"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "c",
+            "component": "boundary_up",
+            "prompt": "Какая белая клавиша сразу правее B3?",
+            "choices": [
+              "C3",
+              "C4",
+              "A3"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "d",
+            "component": "boundary_down",
+            "prompt": "Какая белая клавиша сразу левее C5?",
+            "choices": [
+              "B5",
+              "B4",
+              "D5"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 4,
+        "minCorrect": 3,
+        "requiredComponents": [
+          "letter",
+          "octave_number",
+          "boundary_up",
+          "boundary_down"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-T01-Q1",
+      "task": "010.06-T01",
+      "slot": "meter_extension",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "top_number",
+            "prompt": "В размере 4/4 что означает верхняя цифра?",
+            "choices": [
+              "Четыре доли в полном такте",
+              "Четыре пальца",
+              "Четыре клавиши одновременно"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "b",
+            "component": "bottom_number",
+            "prompt": "Что означает нижняя 4?",
+            "choices": [
+              "Одна доля равна четвертной ноте",
+              "Любая нота держится четыре доли",
+              "Четвёртый палец"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "c",
+            "component": "fill_measure",
+            "prompt": "В такте уже две четвертные ноты. Сколько долей осталось?",
+            "choices": [
+              "Одна",
+              "Две",
+              "Три"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "d",
+            "component": "full_measure",
+            "prompt": "Какой набор заполняет такт 4/4?",
+            "choices": [
+              "Две четверти",
+              "Одна половинная",
+              "Две половинные"
+            ],
+            "correct": 2
+          }
+        ]
+      },
+      "criteria": {
+        "total": 4,
+        "minCorrect": 4,
+        "requiredComponents": [
+          "top_number",
+          "bottom_number",
+          "fill_measure",
+          "full_measure"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-T01-Q2",
+      "task": "010.06-T01",
+      "slot": "meter_extension",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "top_number",
+            "prompt": "Сколько четвертных долей в полном такте 4/4?",
+            "choices": [
+              "Две",
+              "Четыре",
+              "Восемь"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "b",
+            "component": "bottom_number",
+            "prompt": "Какая нота соответствует одной доле в 4/4?",
+            "choices": [
+              "Целая",
+              "Половинная",
+              "Четвертная"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "c",
+            "component": "fill_measure",
+            "prompt": "В такте уже половинная и четвертная. Сколько долей осталось?",
+            "choices": [
+              "Одна",
+              "Две",
+              "Ни одной"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "d",
+            "component": "full_measure",
+            "prompt": "Какой набор занимает ровно четыре доли?",
+            "choices": [
+              "Половинная и две четвертные",
+              "Половинная и четвертная",
+              "Три половинные"
+            ],
+            "correct": 0
+          }
+        ]
+      },
+      "criteria": {
+        "total": 4,
+        "minCorrect": 4,
+        "requiredComponents": [
+          "top_number",
+          "bottom_number",
+          "fill_measure",
+          "full_measure"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.06-T01-Q1",
+      "task": "006.06-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "pulse",
+            "prompt": "Что остаётся ровным, даже если ноты разной длины?",
+            "choices": [
+              "Пульс",
+              "Громкость",
+              "Высота"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "b",
+            "component": "tempo",
+            "prompt": "Щелчки стали чаще. Что изменилось?",
+            "choices": [
+              "Имя ноты",
+              "Темп",
+              "Цвет клавиши"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "c",
+            "component": "count_in",
+            "prompt": "Зачем слышны сигналы до начала игры?",
+            "choices": [
+              "Чтобы выбрать палец",
+              "Чтобы подготовиться и начать вовремя",
+              "Чтобы сыграть дополнительные ноты"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 3,
+        "minCorrect": 3,
+        "requiredComponents": [
+          "pulse",
+          "tempo",
+          "count_in"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "006.06-T01-Q2",
+      "task": "006.06-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "pulse",
+            "prompt": "Что помогает сохранять равномерный счёт?",
+            "choices": [
+              "Пульс",
+              "Случайные нажатия",
+              "Смена тембра"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "b",
+            "component": "tempo",
+            "prompt": "Щелчки стали реже. Что произошло?",
+            "choices": [
+              "Темп стал быстрее",
+              "Темп стал медленнее",
+              "Звуки стали выше"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "c",
+            "component": "count_in",
+            "prompt": "Нужно ли играть мелодию во время подготовительных сигналов?",
+            "choices": [
+              "Да, всегда",
+              "Нет, начинаем после отсчёта",
+              "Только чёрными клавишами"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 3,
+        "minCorrect": 3,
+        "requiredComponents": [
+          "pulse",
+          "tempo",
+          "count_in"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-T01-Q1",
+      "task": "009.07-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "quarter",
+            "prompt": "Сколько долей в наших упражнениях держим четвертную?",
+            "choices": [
+              "Одну",
+              "Две",
+              "Четыре"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "b",
+            "component": "half",
+            "prompt": "Сколько долей держим половинную?",
+            "choices": [
+              "Одну",
+              "Две",
+              "Четыре"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "c",
+            "component": "whole",
+            "prompt": "Сколько долей держим целую?",
+            "choices": [
+              "Две",
+              "Четыре",
+              "Одну"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "d",
+            "component": "relation",
+            "prompt": "Сколько четвертей занимает половинная?",
+            "choices": [
+              "Четыре",
+              "Одна",
+              "Две"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "e",
+            "component": "reattack",
+            "prompt": "Две одинаковые четвертные ноты подряд без дуги. Сколько нажатий?",
+            "choices": [
+              "Одно",
+              "Два",
+              "Четыре"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 5,
+        "minCorrect": 4,
+        "requiredComponents": [
+          "quarter",
+          "half",
+          "whole",
+          "relation",
+          "reattack"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "009.07-T01-Q2",
+      "task": "009.07-T01",
+      "slot": "theory",
+      "mode": "retention",
+      "type": "quiz",
+      "origin": "new_author_candidate",
+      "payload": {
+        "items": [
+          {
+            "id": "a",
+            "component": "quarter",
+            "prompt": "Какую из трёх длительностей держим один шаг счёта?",
+            "choices": [
+              "Целую",
+              "Четвертную",
+              "Половинную"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "b",
+            "component": "half",
+            "prompt": "Какая нота занимает два шага счёта?",
+            "choices": [
+              "Половинная",
+              "Целая",
+              "Четвертная"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "c",
+            "component": "whole",
+            "prompt": "Какая нота занимает четыре шага счёта?",
+            "choices": [
+              "Четвертная",
+              "Половинная",
+              "Целая"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "d",
+            "component": "relation",
+            "prompt": "Половинная длится столько же, сколько сколько четвертных?",
+            "choices": [
+              "Две",
+              "Три",
+              "Четыре"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "e",
+            "component": "reattack",
+            "prompt": "Нужно сыграть две одинаковые отдельные ноты. Что делать?",
+            "choices": [
+              "Держать без отпускания",
+              "Отпустить и нажать снова",
+              "Пропустить вторую"
+            ],
+            "correct": 1
+          }
+        ]
+      },
+      "criteria": {
+        "total": 5,
+        "minCorrect": 4,
+        "requiredComponents": [
+          "quarter",
+          "half",
+          "whole",
+          "relation",
+          "reattack"
+        ],
+        "eachComponentAtLeastOneCorrect": true,
+        "firstAnswersImmutable": true,
+        "shuffleChoices": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R05",
+      "task": "010.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        64,
+        60,
+        62,
+        64,
+        62,
+        60
+      ],
+      "payload": {
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 3840,
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "ppq": 480
+      },
+      "criteria": {
+        "allPitches": true,
+        "attacksInTolerance": 5,
+        "totalAttacks": 6,
+        "noExtra": true,
+        "bothHalfNotes": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R06",
+      "task": "010.06-T02",
+      "slot": "main",
+      "mode": "independent",
+      "type": "timed_sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        62,
+        64,
+        60,
+        60,
+        62,
+        64
+      ],
+      "payload": {
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "totalTicks": 3840,
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "meter": [
+          4,
+          4
+        ],
+        "ppq": 480
+      },
+      "criteria": {
+        "allPitches": true,
+        "attacksInTolerance": 5,
+        "totalAttacks": 6,
+        "noExtra": true,
+        "bothHalfNotes": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R07",
+      "task": "010.06-T03",
+      "slot": "echo",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        64,
+        62,
+        64,
+        60
+      ],
+      "payload": {
+        "notes": [
+          64,
+          62,
+          64,
+          60
+        ],
+        "firstNoteGiven": true,
+        "display": "audio_and_start_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "firstPitchAbsolute": true,
+        "noExtra": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R08",
+      "task": "010.06-T03",
+      "slot": "echo",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        62,
+        60,
+        62,
+        64
+      ],
+      "payload": {
+        "notes": [
+          62,
+          60,
+          62,
+          64
+        ],
+        "firstNoteGiven": true,
+        "display": "audio_and_start_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "firstPitchAbsolute": true,
+        "noExtra": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R09",
+      "task": "010.06-T03",
+      "slot": "echo",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        60,
+        64,
+        60,
+        62
+      ],
+      "payload": {
+        "notes": [
+          60,
+          64,
+          60,
+          62
+        ],
+        "firstNoteGiven": true,
+        "display": "audio_and_start_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "firstPitchAbsolute": true,
+        "noExtra": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "010.06-R10",
+      "task": "010.06-T03",
+      "slot": "echo",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        64,
+        60,
+        64,
+        62
+      ],
+      "payload": {
+        "notes": [
+          64,
+          60,
+          64,
+          62
+        ],
+        "firstNoteGiven": true,
+        "display": "audio_and_start_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "firstPitchAbsolute": true,
+        "noExtra": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-F",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        64,
+        62,
+        60,
+        64
+      ],
+      "payload": {
+        "notes": [
+          64,
+          62,
+          60,
+          64
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-G",
+      "task": "001.11-T03",
+      "slot": "main",
+      "mode": "independent",
+      "type": "sequence",
+      "origin": "new_author_candidate",
+      "notes": [
+        60,
+        64,
+        60,
+        62
+      ],
+      "payload": {
+        "notes": [
+          60,
+          64,
+          60,
+          62
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "display": "russian_names_only",
+        "tempo": null
+      },
+      "criteria": {
+        "exactOrder": true,
+        "exactCount": 4,
+        "oneSharedOctaveShift": true
+      },
+      "assessmentEnabled": false
+    }
+  ],
+  "sourceInventory": [
+    {
+      "id": "001.08-T01:seq:0",
+      "task": "001.08-T01",
+      "screen": "001.08",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "001.08-T01:seq:1",
+      "task": "001.08-T01",
+      "screen": "001.08",
+      "notes": [
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "001.09-T01:seq:0",
+      "task": "001.09-T01",
+      "screen": "001.09",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "001.10-T01:seq:0",
+      "task": "001.10-T01",
+      "screen": "001.10",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        60
+      ],
+      "kind": "rehearsal"
+    },
+    {
+      "id": "002.01-T01:seq:0",
+      "task": "002.01-T01",
+      "screen": "002.01",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "002.01-T01:seq:1",
+      "task": "002.01-T01",
+      "screen": "002.01",
+      "notes": [
+        72,
+        74,
+        76
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "002.03-T02:seq:0",
+      "task": "002.03-T02",
+      "screen": "002.03",
+      "notes": [
+        64,
+        65
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.03-T02:seq:1",
+      "task": "002.03-T02",
+      "screen": "002.03",
+      "notes": [
+        71,
+        72
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.03-T02:seq:2",
+      "task": "002.03-T02",
+      "screen": "002.03",
+      "notes": [
+        65,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.03-T02:seq:3",
+      "task": "002.03-T02",
+      "screen": "002.03",
+      "notes": [
+        72,
+        71
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.04-T02:seq:0",
+      "task": "002.04-T02",
+      "screen": "002.04",
+      "notes": [
+        60,
+        62,
+        64,
+        65,
+        67,
+        69,
+        71,
+        72
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.04-T02:seq:1",
+      "task": "002.04-T02",
+      "screen": "002.04",
+      "notes": [
+        72,
+        71,
+        69,
+        67,
+        65,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.04-T02:seq:2",
+      "task": "002.04-T02",
+      "screen": "002.04",
+      "notes": [
+        65,
+        67,
+        69
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.04-T02:seq:3",
+      "task": "002.04-T02",
+      "screen": "002.04",
+      "notes": [
+        69,
+        67,
+        65
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.04-T02:seq:4",
+      "task": "002.04-T02",
+      "screen": "002.04",
+      "notes": [
+        64,
+        65,
+        67,
+        65,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "002.05-T02:seq:0",
+      "task": "002.05-T02",
+      "screen": "002.05",
+      "notes": [
+        67,
+        69,
+        67
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.01-T01:notes",
+      "task": "003.01-T01",
+      "screen": "003.01",
+      "notes": [
+        60
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "003.02-T02:seq:0",
+      "task": "003.02-T02",
+      "screen": "003.02",
+      "notes": [
+        62,
+        64,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.02-T02:seq:1",
+      "task": "003.02-T02",
+      "screen": "003.02",
+      "notes": [
+        60,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.03-T02:seq:0",
+      "task": "003.03-T02",
+      "screen": "003.03",
+      "notes": [
+        65,
+        67,
+        69,
+        71
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.03-T02:seq:1",
+      "task": "003.03-T02",
+      "screen": "003.03",
+      "notes": [
+        71,
+        69,
+        67,
+        65
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.05-T01:seq:0",
+      "task": "003.05-T01",
+      "screen": "003.05",
+      "notes": [
+        62,
+        60,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.05-T01:seq:1",
+      "task": "003.05-T01",
+      "screen": "003.05",
+      "notes": [
+        67,
+        65,
+        64,
+        67
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.05-T01:seq:2",
+      "task": "003.05-T01",
+      "screen": "003.05",
+      "notes": [
+        69,
+        71,
+        72,
+        71
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "003.05-T02:seq:0",
+      "task": "003.05-T02",
+      "screen": "003.05",
+      "notes": [
+        60,
+        64,
+        62
+      ],
+      "kind": "guided_listening"
+    },
+    {
+      "id": "003.06-T02:seq:0",
+      "task": "003.06-T02",
+      "screen": "003.06",
+      "notes": [
+        65,
+        67,
+        64,
+        65
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "003.06-T02:seq:1",
+      "task": "003.06-T02",
+      "screen": "003.06",
+      "notes": [
+        59,
+        60,
+        62,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "004.01-T01:seq:0",
+      "task": "004.01-T01",
+      "screen": "004.01",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        60
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "004.01-T01:seq:1",
+      "task": "004.01-T01",
+      "screen": "004.01",
+      "notes": [
+        72,
+        74,
+        76,
+        74,
+        72
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "004.02-T02:seq:0",
+      "task": "004.02-T02",
+      "screen": "004.02",
+      "notes": [
+        60,
+        62,
+        64,
+        65,
+        67,
+        69,
+        71,
+        72
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.02-T02:seq:1",
+      "task": "004.02-T02",
+      "screen": "004.02",
+      "notes": [
+        62,
+        74
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.02-T02:seq:2",
+      "task": "004.02-T02",
+      "screen": "004.02",
+      "notes": [
+        64,
+        76
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.03-T01:notes",
+      "task": "004.03-T01",
+      "screen": "004.03",
+      "notes": [
+        60,
+        48,
+        72
+      ],
+      "kind": "device_diagnostic"
+    },
+    {
+      "id": "004.03-T02:notes",
+      "task": "004.03-T02",
+      "screen": "004.03",
+      "notes": [
+        60,
+        48,
+        72,
+        62,
+        52
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.04-T02:notes",
+      "task": "004.04-T02",
+      "screen": "004.04",
+      "notes": [
+        60,
+        62,
+        64,
+        72,
+        48
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.05-T01:seq:0",
+      "task": "004.05-T01",
+      "screen": "004.05",
+      "notes": [
+        59,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.05-T01:seq:1",
+      "task": "004.05-T01",
+      "screen": "004.05",
+      "notes": [
+        71,
+        72
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.05-T01:seq:2",
+      "task": "004.05-T01",
+      "screen": "004.05",
+      "notes": [
+        72,
+        71
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.05-T01:seq:3",
+      "task": "004.05-T01",
+      "screen": "004.05",
+      "notes": [
+        50,
+        62,
+        74
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "004.06-T02:notes",
+      "task": "004.06-T02",
+      "screen": "004.06",
+      "notes": [
+        67,
+        48,
+        64,
+        71,
+        72
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "004.06-T02:secondSeries",
+      "task": "004.06-T02",
+      "screen": "004.06",
+      "notes": [
+        62,
+        57,
+        76,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "005.01-T01:seq:0",
+      "task": "005.01-T01",
+      "screen": "005.01",
+      "notes": [
+        60,
+        60,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.03-T01:seq:0",
+      "task": "005.03-T01",
+      "screen": "005.03",
+      "notes": [
+        60,
+        62,
+        64,
+        65,
+        67
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.03-T01:seq:1",
+      "task": "005.03-T01",
+      "screen": "005.03",
+      "notes": [
+        67,
+        65,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.04-T01:seq:0",
+      "task": "005.04-T01",
+      "screen": "005.04",
+      "notes": [
+        60,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.04-T01:seq:1",
+      "task": "005.04-T01",
+      "screen": "005.04",
+      "notes": [
+        64,
+        67,
+        65
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.04-T01:seq:2",
+      "task": "005.04-T01",
+      "screen": "005.04",
+      "notes": [
+        62,
+        65,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.04-T01:seq:3",
+      "task": "005.04-T01",
+      "screen": "005.04",
+      "notes": [
+        67,
+        64,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.05-T01:seq:0",
+      "task": "005.05-T01",
+      "screen": "005.05",
+      "notes": [
+        62,
+        64,
+        65,
+        67,
+        69
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.05-T01:seq:1",
+      "task": "005.05-T01",
+      "screen": "005.05",
+      "notes": [
+        69,
+        67,
+        65,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.06-T01:seq:0",
+      "task": "005.06-T01",
+      "screen": "005.06",
+      "notes": [
+        60,
+        62,
+        64,
+        67,
+        65,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "005.06-T02:seq:0",
+      "task": "005.06-T02",
+      "screen": "005.06",
+      "notes": [
+        60,
+        64,
+        67,
+        65,
+        62,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "005.06-T03:seq:0",
+      "task": "005.06-T03",
+      "screen": "005.06",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "guided_listening"
+    },
+    {
+      "id": "006.01-T01:006.01-N001",
+      "task": "006.01-T01",
+      "screen": "006.01",
+      "notes": [
+        60,
+        62,
+        64,
+        64,
+        60
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "006.01-T03:notes",
+      "task": "006.01-T03",
+      "screen": "006.01",
+      "notes": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "006.04-T01:notes",
+      "task": "006.04-T01",
+      "screen": "006.04",
+      "notes": [
+        60
+      ],
+      "kind": "guided_listening"
+    },
+    {
+      "id": "006.04-T02:notes",
+      "task": "006.04-T02",
+      "screen": "006.04",
+      "notes": [
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "006.05-T01:seq:0",
+      "task": "006.05-T01",
+      "screen": "006.05",
+      "notes": [
+        60,
+        62,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "006.05-T01:seq:1",
+      "task": "006.05-T01",
+      "screen": "006.05",
+      "notes": [
+        67,
+        65,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "006.06-T02:seq:0",
+      "task": "006.06-T02",
+      "screen": "006.06",
+      "notes": [
+        67,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "007.01-T01:seq:0",
+      "task": "007.01-T01",
+      "screen": "007.01",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "007.03-T02:seq:0",
+      "task": "007.03-T02",
+      "screen": "007.03",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "007.03-T02:seq:1",
+      "task": "007.03-T02",
+      "screen": "007.03",
+      "notes": [
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "008.01-T02:notes",
+      "task": "008.01-T02",
+      "screen": "008.01",
+      "notes": [
+        67
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "008.02-T01:notes",
+      "task": "008.02-T01",
+      "screen": "008.02",
+      "notes": [
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "008.04-T01:seq:0",
+      "task": "008.04-T01",
+      "screen": "008.04",
+      "notes": [
+        64,
+        62,
+        60,
+        62,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "008.04-T01:seq:1",
+      "task": "008.04-T01",
+      "screen": "008.04",
+      "notes": [
+        60,
+        60,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "008.04-T02:seq:0",
+      "task": "008.04-T02",
+      "screen": "008.04",
+      "notes": [
+        64,
+        60,
+        62
+      ],
+      "kind": "guided_listening"
+    },
+    {
+      "id": "008.05-T01:notes",
+      "task": "008.05-T01",
+      "screen": "008.05",
+      "notes": [
+        60,
+        64,
+        62,
+        60
+      ],
+      "kind": "notation_entry"
+    },
+    {
+      "id": "008.05-T02:seq:0",
+      "task": "008.05-T02",
+      "screen": "008.05",
+      "notes": [
+        60,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "008.06-T02:seq:0",
+      "task": "008.06-T02",
+      "screen": "008.06",
+      "notes": [
+        62,
+        60,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "009.01-T01:notes",
+      "task": "009.01-T01",
+      "screen": "009.01",
+      "notes": [
+        64,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "009.02-T02:009.02-N001",
+      "task": "009.02-T02",
+      "screen": "009.02",
+      "notes": [
+        60,
+        62,
+        64,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "009.03-T01:009.03-N001",
+      "task": "009.03-T01",
+      "screen": "009.03",
+      "notes": [
+        60,
+        60
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "009.03-T02:009.03-N002",
+      "task": "009.03-T02",
+      "screen": "009.03",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "009.04-T01:009.04-N001",
+      "task": "009.04-T01",
+      "screen": "009.04",
+      "notes": [
+        60,
+        62
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "009.06-T01:009.06-N001",
+      "task": "009.06-T01",
+      "screen": "009.06",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "009.06-T02:009.06-N002",
+      "task": "009.06-T02",
+      "screen": "009.06",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "009.06-T02:009.06-N003",
+      "task": "009.06-T02",
+      "screen": "009.06",
+      "notes": [
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "009.07-T02:009.07-N001",
+      "task": "009.07-T02",
+      "screen": "009.07",
+      "notes": [
+        64,
+        60,
+        62
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "010.02-T01:010.02-N001",
+      "task": "010.02-T01",
+      "screen": "010.02",
+      "notes": [
+        60,
+        62,
+        64,
+        64,
+        62,
+        60,
+        60,
+        64,
+        62,
+        62,
+        60
+      ],
+      "kind": "demonstration"
+    },
+    {
+      "id": "010.03-T01:010.02-N001",
+      "task": "010.03-T01",
+      "screen": "010.03",
+      "notes": [
+        60,
+        62,
+        64,
+        64,
+        62,
+        60,
+        60,
+        64,
+        62,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "010.04-T01:010.04-N001",
+      "task": "010.04-T01",
+      "screen": "010.04",
+      "notes": [
+        60,
+        64,
+        62,
+        62,
+        60
+      ],
+      "kind": "physical_practice"
+    },
+    {
+      "id": "010.05-T01:010.02-N001",
+      "task": "010.05-T01",
+      "screen": "010.05",
+      "notes": [
+        60,
+        62,
+        64,
+        64,
+        62,
+        60,
+        60,
+        64,
+        62,
+        62,
+        60
+      ],
+      "kind": "rehearsal"
+    },
+    {
+      "id": "010.06-T02:010.06-N001",
+      "task": "010.06-T02",
+      "screen": "010.06",
+      "notes": [
+        64,
+        60,
+        62,
+        60,
+        62,
+        64
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "010.06-T02:010.06-N002",
+      "task": "010.06-T02",
+      "screen": "010.06",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        64,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "010.06-T03:seq:0",
+      "task": "010.06-T03",
+      "screen": "010.06",
+      "notes": [
+        60,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "010.06-T03:seq:1",
+      "task": "010.06-T03",
+      "screen": "010.06",
+      "notes": [
+        62,
+        64,
+        62,
+        60
+      ],
+      "kind": "physical_control_candidate"
+    },
+    {
+      "id": "001.01-N001",
+      "task": null,
+      "screen": "001.01",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        60
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "006.01-N001",
+      "task": null,
+      "screen": "006.01",
+      "notes": [
+        60,
+        62,
+        64,
+        64,
+        60
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.02-N001",
+      "task": null,
+      "screen": "009.02",
+      "notes": [
+        60,
+        62,
+        64,
+        62
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.03-N001",
+      "task": null,
+      "screen": "009.03",
+      "notes": [
+        60,
+        60
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.03-N002",
+      "task": null,
+      "screen": "009.03",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.04-N001",
+      "task": null,
+      "screen": "009.04",
+      "notes": [
+        60,
+        62
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.06-N001",
+      "task": null,
+      "screen": "009.06",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.06-N002",
+      "task": null,
+      "screen": "009.06",
+      "notes": [
+        60,
+        62,
+        64
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.06-N003",
+      "task": null,
+      "screen": "009.06",
+      "notes": [
+        64,
+        62,
+        60
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "009.07-N001",
+      "task": null,
+      "screen": "009.07",
+      "notes": [
+        64,
+        60,
+        62
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "010.02-N001",
+      "task": null,
+      "screen": "010.02",
+      "notes": [
+        60,
+        62,
+        64,
+        64,
+        62,
+        60,
+        60,
+        64,
+        62,
+        62,
+        60
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "010.04-N001",
+      "task": null,
+      "screen": "010.04",
+      "notes": [
+        60,
+        64,
+        62,
+        62,
+        60
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "010.06-N001",
+      "task": null,
+      "screen": "010.06",
+      "notes": [
+        64,
+        60,
+        62,
+        60,
+        62,
+        64
+      ],
+      "kind": "bank"
+    },
+    {
+      "id": "010.06-N002",
+      "task": null,
+      "screen": "010.06",
+      "notes": [
+        60,
+        62,
+        64,
+        62,
+        64,
+        60
+      ],
+      "kind": "bank"
+    }
+  ],
+  "review": [
+    {
+      "id": "003.06-R01",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "003.06-R02",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "003.06-R03",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "003.06-R04",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "005.06-R01",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "005.06-R02",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "006.06-R01",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "006.06-R02",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "008.06-R01",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "008.06-R02",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "009.07-R01",
+      "comparison": "pitch",
+      "priorSourceMatches": [
+        "003.05-T01:seq:0",
+        "008.06-T02:seq:0"
+      ],
+      "peerMatches": [
+        "010.06-R01",
+        "010.06-R03",
+        "010.06-R04",
+        "001.11-B",
+        "001.11-D",
+        "001.11-F"
+      ],
+      "decision": "practice_or_manual_review"
+    },
+    {
+      "id": "009.07-R02",
+      "comparison": "pitch",
+      "priorSourceMatches": [
+        "003.02-T02:seq:0"
+      ],
+      "peerMatches": [
+        "008.06-R01",
+        "010.06-R02",
+        "001.11-E",
+        "010.06-R06",
+        "010.06-R07"
+      ],
+      "decision": "practice_or_manual_review"
+    },
+    {
+      "id": "010.06-R01",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R02",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R03",
+      "comparison": "echo",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "010.06-R01",
+        "001.11-F"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R04",
+      "comparison": "echo",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "001.11-D"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-A",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "010.06-R01"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-B",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "010.06-R01"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-C",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "008.06-R01",
+        "008.06-R02",
+        "010.06-R05"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-D",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "010.06-R04"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-E",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R05",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R06",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R07",
+      "comparison": "echo",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R08",
+      "comparison": "echo",
+      "priorSourceMatches": [
+        "008.04-T01:seq:0"
+      ],
+      "peerMatches": [],
+      "decision": "practice_or_manual_review"
+    },
+    {
+      "id": "010.06-R09",
+      "comparison": "echo",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "008.06-R02",
+        "010.06-R02",
+        "001.11-G"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R10",
+      "comparison": "echo",
+      "priorSourceMatches": [],
+      "peerMatches": [],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-F",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "010.06-R01",
+        "010.06-R03"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    },
+    {
+      "id": "001.11-G",
+      "comparison": "pitch",
+      "priorSourceMatches": [],
+      "peerMatches": [
+        "008.06-R02",
+        "010.06-R02",
+        "010.06-R09"
+      ],
+      "decision": "candidate_no_match_in_checked_scope"
+    }
+  ],
+  "evidenceUpdates": [
+    {
+      "skill": "keyboard_concept",
+      "task": "001.11-T01",
+      "component": "concept_coverage",
+      "criterion": "Самостоятельный верный ответ по каждому из 5 компонентов; прежний 4/5 — результат серии."
+    },
+    {
+      "skill": "letter_translation",
+      "task": "003.06-T01",
+      "component": "all_seven_letter_names",
+      "criterion": "8/10 и хотя бы один верный ответ по каждому имени. Два направления представлены в серии; не доказательство двунаправленного владения каждым именем."
+    },
+    {
+      "skill": "octave_concept",
+      "task": "004.06-T01",
+      "component": "octave_coverage",
+      "criterion": "Подтверждены буква, номер, переходы B→C и C→B по отдельности."
+    },
+    {
+      "skill": "meter_intro",
+      "task": "010.06-T01",
+      "component": "meter_extension",
+      "criterion": "4 самостоятельных ответа: значение обеих цифр, оставшиеся доли, полный такт. Исходный вопрос о первой ноте остаётся отдельной предварительной проверкой."
+    },
+    {
+      "skill": "echo_sequence",
+      "task": "010.06-T03",
+      "component": "echo_pair",
+      "criterion": "Два непредъявленных разных мотива по 4 атаки, обе первые высоты даны, точно 4/4 в каждом, без нотной подсказки, без оценки времени; звуковой образец разрешён только в текущем эхо."
+    }
+  ],
+  "policy": {
+    "priorMatch": "Do not use as fresh automatically; potential curriculum exposure differs from actual user exposure.",
+    "peerMatch": "Same sequence/contour across tasks may not be independently used twice; journal conservatively blocks.",
+    "quiz": "Retention of facts; same fact different question not proof of independent mastery.",
+    "twoEcho": "Choose two distinct eligible motifs; no stitching two failed attempts, audio only during active echo session.",
+    "thresholds": "Candidate only. Existing reserve time thresholds and calibration not approved."
+  },
+  "limits": [
+    "Source inventory covers explicit monophonic note sequences, notes/secondSeries, score refs and bank attacks in World 1. No exhaustive extraction of all prose, nested fields, previous app versions, audio or historical user exposure.",
+    "Contiguous comparisons ignore rhythm conservatively; echo compares interval contour across transposition. Prior matches are risk signals, not proof of viewing.",
+    "New variants author-reviewed structurally, equivalence and physical/audio performance not established.",
+    "Five evidence gaps get candidate extensions, original evidence map unchanged, no credit."
+  ],
+  "assessmentEnabled": false
+}
