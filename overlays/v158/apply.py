@@ -6,6 +6,7 @@ runpy.run_path(str(src/"catalog.py"))
 app=root/"app/src/main/java/ru/keyquest/app"
 core=root/"core/src/main/kotlin/ru/keyquest/core"
 shutil.copyfile(src/"MethodCourseLogic.kt",core/"MethodCourseLogic.kt")
+shutil.copyfile(src/"MethodTiming.kt",core/"MethodTiming.kt")
 shutil.copyfile(src/"MethodCourseAssetsTest.kt",root/"app/src/androidTest/java/ru/keyquest/app/MethodCourseAssetsTest.kt")
 p=app/"MainActivity.kt"
 s=p.read_text(encoding="utf-8")
@@ -28,12 +29,13 @@ p.write_text(s.replace(old,'mapOf(0 to "До",2 to "Ре",4 to "Ми",5 to "Фа
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.15-method001-preview"' in v and "versionCode = 159" in v
-g.write_text(v.replace('versionName = "4.0.15-method001-preview"','versionName = "4.0.16-methodcourse-preview"').replace("versionCode = 159","versionCode = 160"),encoding="utf-8")
+g.write_text(v.replace('versionName = "4.0.15-method001-preview"','versionName = "4.0.17-methodcourse-preview"').replace("versionCode = 159","versionCode = 161"),encoding="utf-8")
 test=root/"tests/CoreTest.kt"
 t=test.read_text(encoding="utf-8")
 anchor='    auditMethod001 { condition,message -> ok(condition,message) }'
 assert t.count(anchor)==1
 t=t.replace(anchor,anchor+'\n    auditMethodCourse { condition,message -> ok(condition,message) }')
-t+="\n"+(src/"MethodCourseChecks.inc").read_text(encoding="utf-8")
+t=t.replace(anchor,anchor+'\n    auditMethodTiming { condition,message -> ok(condition,message) }')
+t+="\n"+(src/"MethodCourseChecks.inc").read_text(encoding="utf-8")+"\n"+(src/"MethodTimingChecks.inc").read_text(encoding="utf-8")
 test.write_text(t,encoding="utf-8")
-print("4.0.16 preview: complete catalogue, lesson 002 training, no course credit.")
+print("4.0.17 preview: timing, simultaneous practice, no course credit.")

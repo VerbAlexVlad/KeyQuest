@@ -15,7 +15,7 @@ class MethodCourseAssetsTest {
         val idx=read("index")
         val blocks=idx.getJSONArray("blocks")
         val ids=mutableSetOf<String>();val screens=mutableSetOf<String>();val tasks=mutableSetOf<String>()
-        var ready=0;var drills=0;var texts=0;var links=0
+        var ready=0;var drills=0;var timed=0;var chords=0;var texts=0;var links=0
         for(b in 0 until blocks.length()){
             val ls=blocks.getJSONObject(b).getJSONArray("lessons")
             for(l in 0 until ls.length()){
@@ -45,6 +45,22 @@ class MethodCourseAssetsTest {
                             assertTrue(p.getString("policy") in setOf("exact","pitch_class","octave_shift"))
                             assertTrue(p.getJSONArray("patterns").length()>0)
                             drills++
+                        }else if(t.optString("adapter")=="timed_drill"){
+                            val p=t.getJSONObject("payload");val frames=p.getJSONArray("frames")
+                            assertFalse(t.getString("mode").contains("control"))
+                            assertTrue(frames.length()>0)
+                            for(k in 0 until frames.length()){
+                                val f=frames.getJSONObject(k);val total=f.getInt("totalTicks");val notes=f.getJSONArray("notes")
+                                assertTrue(total>0&&notes.length()>0)
+                                assertTrue(f.getInt("pulseTicks") in setOf(480,720))
+                                for(q in 0 until notes.length()){
+                                    val n=notes.getJSONObject(q)
+                                    assertTrue(n.getInt("pitch") in 36..96&&n.getInt("at")>=0&&n.getInt("duration")>0&&n.getInt("at")+n.getInt("duration")<=total)
+                                }
+                            };timed++
+                        }else if(t.optString("adapter")=="chord_drill"){
+                            assertFalse(t.getString("mode").contains("control"))
+                            assertTrue(t.getJSONObject("payload").getJSONArray("sets").length()>0);chords++
                         }else assertFalse(t.has("payload"))
                     }
                 }
@@ -52,6 +68,8 @@ class MethodCourseAssetsTest {
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
         assertEquals(531,texts);assertEquals(12,ready);assertEquals(84,drills)
+        assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
+        assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
         assertEquals(idx.getInt("glossaryLinks"),links);assertTrue(links>0)
         assertEquals(303,read("glossary").getJSONArray("terms").length())
     }

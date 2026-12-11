@@ -1,5 +1,5 @@
 from pathlib import Path
-import json, re, collections, subprocess
+import json, re, collections, subprocess, runpy
 root=Path("KeyQuest-v2.0")
 data=Path("docs/methodology/data")
 gen=Path("docs/methodology/generated")
@@ -57,6 +57,7 @@ def pitch_drill(t):
         if isinstance(fingers,list) and len(fingers)==len(seq) and isinstance(fingers[i],list) and len(fingers[i])==len(a) and all(type(n) is int and 1<=n<=5 for n in fingers[i]): f["fingers"]=fingers[i]
         frames.append(f)
     return {"patterns":frames*reps,"policy":policy,"noStretch":bool(p.get("noStretch"))}
+chord_drill,timed_drill=runpy.run_path("overlays/v158/timing_catalog.py")["make_adapters"](data,load)
 for lesson in route:
     lid=lesson["id"]
     cards=[]
@@ -90,15 +91,26 @@ for lesson in route:
                     entry["adapter"]="pitch_drill"
                     entry["payload"]=drill
                     counts["pitchDrills"]+=1
+                else:
+                    chord=chord_drill(t)
+                    timed=timed_drill(t) if not chord else None
+                    if chord:
+                        entry["adapter"]="chord_drill"
+                        entry["payload"]=chord
+                        counts["chordDrills"]+=1
+                    elif timed:
+                        entry["adapter"]="timed_drill"
+                        entry["payload"]=timed
+                        counts["timedDrills"]+=1
             ts.append(entry)
         cards.append({"id":sid,"title":title,"text":text,"tasks":ts})
         counts["screens"]+=1
         counts["tasks"]+=len(ts)
     write(out/(lid+".json"),{"id":lid,"title":lesson["title"],"screens":cards})
-    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"])})
+    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"])})
 assert counts["screens"]==660 and counts["tasks"]==1238
-assert counts["learnerText"]==531 and counts["pitchDrills"]==84,counts
-index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
+assert counts["learnerText"]==531 and counts["pitchDrills"]==84 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
+index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
 write(out/"index.json",index)
 subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)
 print("Method course assets:",counts,"lesson 002 interactive:",len(supported))
