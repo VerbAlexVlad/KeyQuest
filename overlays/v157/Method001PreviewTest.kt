@@ -248,4 +248,43 @@ class Method001PreviewTest {
             idle()
         }
     }
+
+    @Test fun pitchAndLoudnessExamplesAreDistinctAndAnswerRequiresPlayback(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val data=a.assets.open("method001/content.json").bufferedReader().use{JSONObject(it.readText())}
+                val audio=data.getJSONArray("audio")
+                fun events(id:String):List<JSONObject>{
+                    val sample=(0 until audio.length()).map{audio.getJSONObject(it)}.single{it.getString("id")==id}
+                    assertFalse(sample.getBoolean("assessmentInput"))
+                    val rows=sample.getJSONArray("events")
+                    return (0 until rows.length()).map{rows.getJSONObject(it)}
+                }
+                val pitch=events("pitch_demo")
+                assertTrue(pitch[0].getInt("midi")<pitch[1].getInt("midi"))
+                assertEquals(pitch[0].getInt("velocity"),pitch[1].getInt("velocity"))
+                val loud=events("same_pitch_loudness")
+                assertEquals(loud[0].getInt("midi"),loud[1].getInt("midi"))
+                assertTrue(loud[0].getInt("velocity")<loud[1].getInt("velocity"))
+                val cross=events("pitch_loudness")
+                assertTrue(cross[0].getInt("midi")>cross[1].getInt("midi"))
+                assertTrue(cross[0].getInt("velocity")<cross[1].getInt("velocity"))
+                val tasks=data.getJSONArray("tasks")
+                val idx=(0 until tasks.length()).first{tasks.getJSONObject(it).getString("id")=="001.05-T01"}
+                open(a,idx)
+                for(label in listOf("1. Низкий и высокий звук","2. Одна нота: тихо и громко","3. Высокий тихий и низкий громкий"))
+                    assertTrue(clickableLabel(a,label).isEnabled)
+                assertTrue(clickableLabel(a,"Начать сравнения").performClick())
+                assertTrue(labels(a).contains("Сравнение 1 из 3"))
+                assertTrue(clickableLabel(a,"Первый").performClick())
+                assertTrue(labels(a).contains("Сначала дослушай пример."))
+                assertTrue(labels(a).contains("Сравнение 1 из 3"))
+                assertFalse(labels(a).contains("Следующее сравнение"))
+                val web=walk(root(a)).filterIsInstance<android.webkit.WebView>().toList()
+                assertTrue(web.isNotEmpty())
+                assertTrue(web.all{!it.isShown})
+            }
+            idle()
+        }
+    }
 }
