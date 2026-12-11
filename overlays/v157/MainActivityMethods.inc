@@ -11,6 +11,7 @@
         val tasks=method001Objects(data.getJSONArray("tasks"))
         val prefs=method001Prefs()
         val done=tasks.count{prefs.getString("state_"+it.getString("id"),null)?.let{v->v!="not_checked"}==true}
+        add(c,method001Plain("Просмотрено или проверено: "+done+" из "+tasks.size+". Это не число освоенных заданий.",14f),4)
         bar(c,done,tasks.size)
         val cursor=prefs.getInt("cursor",0).coerceIn(0,tasks.lastIndex)
         button(c,"Начать / продолжить",true){method001Task(cursor)}
@@ -98,8 +99,12 @@
             activeContent.visibility=View.GONE
         }
         add(c,method001Plain("Задание "+(index+1)+" из "+tasks.size,13f),0)
+        var lessonExplanation:View?=null
+        var lessonArtwork:View?=null
         if(screen!=11){
-            add(c,method001Explanation(s.getString("proposedCopy"),screen,data),6)
+            val explanation=method001Explanation(s.getString("proposedCopy"),screen,data)
+            lessonExplanation=explanation
+            add(c,explanation,6)
             val web=object:android.webkit.WebView(this){
                 private var disposed=false
                 override fun onDetachedFromWindow(){
@@ -122,6 +127,7 @@
             val svg=assets.open("method001/"+s.getString("visual")).bufferedReader(Charsets.UTF_8).use{it.readText()}
             web.loadDataWithBaseURL(null,"<html><meta name='viewport' content='width=device-width, initial-scale=1'><body style='margin:0'>"+svg.replace("<svg ","<svg style='width:100%;height:auto' ")+"</body></html>","text/html","UTF-8",null)
             web.contentDescription=s.getString("title")
+            lessonArtwork=web
             add(c,web,6,172)
         }else add(c,method001Plain("Проверка без подсветки. Результат пробный; история прежних версий пока неполная."),6)
         add(c,activeContent,6)
@@ -152,13 +158,19 @@
         fun audioButton(title:String,ref:String)=button(activeContent,title){
             if(!active&&!finished)ensureAudio(c){method001Audio(data,ref)}
         }
-        fun midiPractice(expected:Int,phase:Int=0,target:List<Int> = emptyList(),hint:Boolean=false,after:((Boolean)->Unit)?=null){
+        fun midiPractice(expected:Int,phase:Int=0,target:List<Int> = emptyList(),hint:Boolean=false,readyToPlay:()->Boolean={true},after:((Boolean,String)->Unit)?=null){
             activeContent.removeAllViews()
             val practiceKeys=if(hint)Method001Keys(this,60,71,setOf(0,2,4)) else null
-            if(practiceKeys!=null)add(activeContent,practiceKeys,4,116)
+            val pattern=listOf(60,62,64,62,60)
+            if(practiceKeys!=null){
+                add(activeContent,method001Plain("Рисунок показывает одну группу клавиш. Начни с любой До и оставайся в этой группе.",14f),4)
+                add(activeContent,practiceKeys,4,116)
+                practiceKeys.marked=setOf(pattern.first())
+            }
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
             button(activeContent,"Начать игру",true){
-                if(!live()||finished)return@button
+                if(!live()||finished||active)return@button
+                if(!readyToPlay()){feedback.text="Сначала дослушай образец до конца.";return@button}
                 if(!midi.ready){feedback.text="MIDI не подключён. Можно продолжить теорию без проверки игры.";return@button}
                 stopLab();active=true
                 capture=ru.keyquest.core.Method001Logic.Capture(expected)
@@ -187,17 +199,25 @@
                         }
                         if(cap.invalid){
                             active=false;capture=null;feedback.text="Лишнее нажатие, неполное отпускание или педаль. Отпусти клавиши и начни снова."
+                        }else if(hint&&!ru.keyquest.core.Method001Logic.matchesPrefix(cap.snapshot(),pattern)){
+                            active=false;capture=null;cap.abort()
+                            practiceKeys?.marked=setOf(pattern.first())
+                            feedback.text="Нажата не та клавиша. Отпусти её и начни проход заново. Подсветка не продвинулась."
                         }else if(cap.complete){
                             val r=ru.keyquest.core.Method001Logic.evaluate(id,cap.snapshot(),phase,target)
                             active=false;capture=null
-                            if(after!=null)after(r.passed)
+                            val holdFeedback=if(r.passed&&id=="001.10-T01")when(ru.keyquest.core.Method001Logic.finalHoldLonger(cap.holdSnapshot())){
+                                true->"Последний звук действительно удержан дольше остальных."
+                                false->"Попробуй в следующий раз удержать последний звук дольше остальных. Порядок нот верный."
+                                null->"Длительность не удалось надёжно сравнить."
+                            }else ""
+                            if(after!=null)after(r.passed,holdFeedback)
                             else if(r.passed)save(if(screen==11)"practice_only" else "practice_ok",r.detail)
                             else feedback.text=r.detail
                         }else{
                             feedback.text="Отпущено клавиш: "+cap.count+" из "+expected
                             if(practiceKeys!=null){
-                                val pattern=listOf(60,62,64,62,60)
-                                practiceKeys.marked=setOf(pattern[cap.count.coerceAtMost(4)])
+                                practiceKeys.marked=setOf(pattern[cap.count.coerceAtMost(pattern.lastIndex)])
                             }
                         }
                     }
@@ -289,13 +309,35 @@
                 audioButton("Послушать мелодию","first_light")
                 var phase=0
                 fun runPhase(){
-                    val title=listOf("С подсказкой","По именам: До Ре Ми Ре До","После прослушивания, без карточек")[phase]
-                    midiPractice(5,hint=phase==0,after={pass->
-                        if(pass){phase++;if(phase==3)save("practice_ok","Три тренировочных прохода выполнены. Время удержания пока не оценивается.")else runPhase()}
-                        else feedback.text="Повтори этот проход. Полностью отпускай клавиши."
+                    val currentPhase=phase
+                    // The initial artwork contains the full answer; do not retain it in practice phases.
+                    lessonExplanation?.visibility=View.GONE
+                    lessonArtwork?.visibility=View.GONE
+                    var heard=false
+                    val title=listOf("Проход 1 из 3. С подсказкой","Проход 2 из 3. По именам: До Ре Ми Ре До","Проход 3 из 3. Послушай и повтори без карточек")[currentPhase]
+                    midiPractice(5,hint=currentPhase==0,readyToPlay={currentPhase!=2||heard},after={pass,holdFeedback->
+                        if(pass){
+                            phase++
+                            if(phase==3)save("practice_ok","Три тренировочных прохода выполнены. "+holdFeedback+" Длительность не влияет на зачёт.")
+                            else {
+                                runPhase()
+                                feedback.text="Порядок верный. "+holdFeedback
+                            }
+                        }else {
+                            heard=false
+                            feedback.text=if(currentPhase==2)"Повтори прослушивание и попробуй снова." else "Повтори этот проход. Полностью отпускай клавиши."
+                        }
                     })
                     add(activeContent,method001Plain(title),4)
-                    if(phase==2)audioButton("Прослушать образец","first_light")
+                    if(currentPhase==2)button(activeContent,"Прослушать образец",true){
+                        if(!active&&!finished&&live()){
+                            heard=false
+                            feedback.text="Слушай до конца."
+                            ensureAudio(c){method001Audio(data,"first_light"){
+                                if(live()&&!finished&&phase==currentPhase){heard=true;feedback.text="Теперь можно сыграть самостоятельно."}
+                            }}
+                        }
+                    }
                 }
                 button(activeContent,"Начать тренировку",true){runPhase()}
             }
