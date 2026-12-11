@@ -1,0 +1,1895 @@
+{
+  "version": "0.27.0",
+  "status": "author_draft_not_runtime",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "routeBlob": "5290e10d1a1383bb279501e00026e023b564e36c",
+  "summary": {
+    "lessons": 9,
+    "screens": 37,
+    "tasks": 63,
+    "scores": 31,
+    "checks": 753,
+    "fullRouteLessons": 153,
+    "fullRouteScreens": 660
+  },
+  "screens": [
+    {
+      "id": "024.01",
+      "title": "Три роли в одной музыке",
+      "line": 2007,
+      "lesson": "024",
+      "sourceLines": [
+        2007,
+        2011
+      ]
+    },
+    {
+      "id": "024.02",
+      "title": "Буква не всегда означает одну ноту",
+      "line": 2012,
+      "lesson": "024",
+      "sourceLines": [
+        2012,
+        2016
+      ]
+    },
+    {
+      "id": "024.03",
+      "title": "Вспоминаем аккорды перед игрой",
+      "line": 2017,
+      "lesson": "024",
+      "sourceLines": [
+        2017,
+        2021
+      ]
+    },
+    {
+      "id": "024.04",
+      "title": "Фон меняет настроение, а мелодия остаётся",
+      "line": 2022,
+      "lesson": "024",
+      "sourceLines": [
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "026A.01",
+      "title": "Две области клавиатуры",
+      "line": 2031,
+      "lesson": "026A",
+      "sourceLines": [
+        2031,
+        2035
+      ]
+    },
+    {
+      "id": "026A.02",
+      "title": "Полный состав аккорда",
+      "line": 2036,
+      "lesson": "026A",
+      "sourceLines": [
+        2036,
+        2040
+      ]
+    },
+    {
+      "id": "026A.03",
+      "title": "Подключаем ансамбль Casio (необязательно)",
+      "line": 2041,
+      "lesson": "026A",
+      "sourceLines": [
+        2041,
+        2045
+      ]
+    },
+    {
+      "id": "026A.04",
+      "title": "Почему приложение может ошибиться",
+      "line": 2046,
+      "lesson": "026A",
+      "sourceLines": [
+        2046,
+        2050
+      ]
+    },
+    {
+      "id": "026B.01",
+      "title": "Что скрывается за одной клавишей",
+      "line": 2055,
+      "lesson": "026B",
+      "sourceLines": [
+        2055,
+        2059
+      ]
+    },
+    {
+      "id": "026B.02",
+      "title": "Короткие команды в CASIO CHORD",
+      "line": 2060,
+      "lesson": "026B",
+      "sourceLines": [
+        2060,
+        2064
+      ]
+    },
+    {
+      "id": "026B.03",
+      "title": "Выбери способ работы",
+      "line": 2065,
+      "lesson": "026B",
+      "sourceLines": [
+        2065,
+        2069
+      ]
+    },
+    {
+      "id": "027.01",
+      "title": "Когда пора менять аккорд?",
+      "line": 2074,
+      "lesson": "027",
+      "sourceLines": [
+        2074,
+        2078
+      ]
+    },
+    {
+      "id": "027.02",
+      "title": "Переход без больших прыжков",
+      "line": 2079,
+      "lesson": "027",
+      "sourceLines": [
+        2079,
+        2083
+      ]
+    },
+    {
+      "id": "027.03",
+      "title": "Два аккорда за такт",
+      "line": 2084,
+      "lesson": "027",
+      "sourceLines": [
+        2084,
+        2088
+      ]
+    },
+    {
+      "id": "027.04",
+      "title": "Не теряем пульс при ошибке",
+      "line": 2089,
+      "lesson": "027",
+      "sourceLines": [
+        2089,
+        2093
+      ]
+    },
+    {
+      "id": "028A.01",
+      "title": "Где твой голос?",
+      "line": 2098,
+      "lesson": "028A",
+      "sourceLines": [
+        2098,
+        2102
+      ]
+    },
+    {
+      "id": "028A.02",
+      "title": "Приготовь фразу до начала",
+      "line": 2103,
+      "lesson": "028A",
+      "sourceLines": [
+        2103,
+        2107
+      ]
+    },
+    {
+      "id": "028A.03",
+      "title": "Один мотив, два рисунка",
+      "line": 2108,
+      "lesson": "028A",
+      "sourceLines": [
+        2108,
+        2112
+      ]
+    },
+    {
+      "id": "028A.04",
+      "title": "Самостоятельная мелодия с ансамблем",
+      "line": 2113,
+      "lesson": "028A",
+      "sourceLines": [
+        2113,
+        2117
+      ]
+    },
+    {
+      "id": "028B.01",
+      "title": "Сначала только один такт",
+      "line": 2122,
+      "lesson": "028B",
+      "sourceLines": [
+        2122,
+        2126
+      ]
+    },
+    {
+      "id": "028B.02",
+      "title": "Смена в нужный момент",
+      "line": 2127,
+      "lesson": "028B",
+      "sourceLines": [
+        2127,
+        2131
+      ]
+    },
+    {
+      "id": "028B.03",
+      "title": "Четыре такта настоящей игры",
+      "line": 2132,
+      "lesson": "028B",
+      "sourceLines": [
+        2132,
+        2136
+      ]
+    },
+    {
+      "id": "028B.04",
+      "title": "Новый короткий ансамбль",
+      "line": 2137,
+      "lesson": "028B",
+      "sourceLines": [
+        2137,
+        2141
+      ]
+    },
+    {
+      "id": "029A.01",
+      "title": "Вступление даёт приготовиться",
+      "line": 2146,
+      "lesson": "029A",
+      "sourceLines": [
+        2146,
+        2150
+      ]
+    },
+    {
+      "id": "029A.02",
+      "title": "Один стиль, два варианта",
+      "line": 2151,
+      "lesson": "029A",
+      "sourceLines": [
+        2151,
+        2155
+      ]
+    },
+    {
+      "id": "029A.03",
+      "title": "Переходная вставка",
+      "line": 2156,
+      "lesson": "029A",
+      "sourceLines": [
+        2156,
+        2160
+      ]
+    },
+    {
+      "id": "029A.04",
+      "title": "Окончание вместо резкого обрыва",
+      "line": 2161,
+      "lesson": "029A",
+      "sourceLines": [
+        2161,
+        2165
+      ]
+    },
+    {
+      "id": "029B.01",
+      "title": "Обычный старт и старт по аккорду",
+      "line": 2170,
+      "lesson": "029B",
+      "sourceLines": [
+        2170,
+        2174
+      ]
+    },
+    {
+      "id": "029B.02",
+      "title": "Вступление и смена варианта",
+      "line": 2175,
+      "lesson": "029B",
+      "sourceLines": [
+        2175,
+        2179
+      ]
+    },
+    {
+      "id": "029B.03",
+      "title": "Громкость, темп и остановка",
+      "line": 2180,
+      "lesson": "029B",
+      "sourceLines": [
+        2180,
+        2184
+      ]
+    },
+    {
+      "id": "029B.04",
+      "title": "Мини-репетиция управления",
+      "line": 2185,
+      "lesson": "029B",
+      "sourceLines": [
+        2185,
+        2189
+      ]
+    },
+    {
+      "id": "030.01",
+      "title": "Сначала план, потом игра",
+      "line": 2194,
+      "lesson": "030",
+      "sourceLines": [
+        2194,
+        2198
+      ]
+    },
+    {
+      "id": "030.02",
+      "title": "Репетируем партии отдельно",
+      "line": 2199,
+      "lesson": "030",
+      "sourceLines": [
+        2199,
+        2203
+      ]
+    },
+    {
+      "id": "030.03",
+      "title": "Проверка A: мелодия с новым фоном",
+      "line": 2204,
+      "lesson": "030",
+      "sourceLines": [
+        2204,
+        2208
+      ]
+    },
+    {
+      "id": "030.04",
+      "title": "Проверка B: аккорды и мелодия",
+      "line": 2209,
+      "lesson": "030",
+      "sourceLines": [
+        2209,
+        2213
+      ]
+    },
+    {
+      "id": "030.05",
+      "title": "Проверка C: управляю формой",
+      "line": 2214,
+      "lesson": "030",
+      "sourceLines": [
+        2214,
+        2218
+      ]
+    },
+    {
+      "id": "030.06",
+      "title": "Твой концерт и выводы",
+      "line": 2219,
+      "lesson": "030",
+      "sourceLines": [
+        2219,
+        2223
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "024.01-T01",
+      "screen": "024.01",
+      "mode": "audio_layers",
+      "criterion": "Отключение баса/ударных не меняет остальные ноты и темп",
+      "payload": {
+        "score": "024.01-RH",
+        "harmony": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "bass": [
+          48,
+          53,
+          55,
+          48
+        ],
+        "bpm": 60,
+        "studentMidi": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2007,
+        2011
+      ],
+      "feedback": "Включи и выключи одну дорожку. Следи, что остальные звуки и скорость остаются прежними."
+    },
+    {
+      "id": "024.01-T02",
+      "screen": "024.01",
+      "mode": "layer_quiz",
+      "criterion": "Верно назвать четыре роли и эффект отключения дорожки",
+      "payload": {},
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2007,
+        2011
+      ],
+      "feedback": "Барабаны помогают считать, бас даёт нижнюю опору, аккорды создают гармонию, мелодия ведёт музыкальную мысль."
+    },
+    {
+      "id": "024.02-T01",
+      "screen": "024.02",
+      "mode": "chord_symbol",
+      "criterion": "C/F/G/Am сопоставлены с классами высоты",
+      "payload": {
+        "sets": {
+          "C": [
+            0,
+            4,
+            7
+          ],
+          "F": [
+            0,
+            5,
+            9
+          ],
+          "G": [
+            2,
+            7,
+            11
+          ],
+          "Am": [
+            0,
+            4,
+            9
+          ]
+        }
+      },
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2012,
+        2016
+      ],
+      "feedback": "Буква над нотами обозначает аккорд. Вспомни его три разных звука, а маленькая m означает минор."
+    },
+    {
+      "id": "024.02-T02",
+      "screen": "024.02",
+      "mode": "free_chord",
+      "criterion": "Отличить одиночную C4 от трезвучия",
+      "payload": {
+        "sets": [
+          [
+            60,
+            64,
+            67
+          ],
+          [
+            60
+          ]
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2012,
+        2016
+      ],
+      "feedback": "Одна До — один звук. Для C нажми До, Ми и Соль вместе."
+    },
+    {
+      "id": "024.03-T01",
+      "screen": "024.03",
+      "mode": "free_chord_sequence",
+      "criterion": "Четыре полных набора, три разные высоты и полное отпускание между пробами",
+      "payload": {
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "Am"
+        ],
+        "examples": [
+          [
+            48,
+            52,
+            55
+          ],
+          [
+            48,
+            53,
+            57
+          ],
+          [
+            47,
+            50,
+            55
+          ],
+          [
+            48,
+            52,
+            57
+          ]
+        ],
+        "allowShownInversions": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2017,
+        2021
+      ],
+      "feedback": "Проверь состав очередного аккорда и полностью отпусти предыдущий набор перед новой пробой."
+    },
+    {
+      "id": "024.04-T01",
+      "screen": "024.04",
+      "mode": "audio_compare",
+      "criterion": "Гармония и темп неизменны при смене рисунка",
+      "payload": {
+        "score": "024.01-RH",
+        "styles": [
+          "A",
+          "B"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2022,
+        2026
+      ],
+      "feedback": "Прислушайся к басу и барабанам: рисунок изменился, но мелодия, гармония и темп остались прежними."
+    },
+    {
+      "id": "024.04-T02",
+      "screen": "024.04",
+      "mode": "free_chord_sequence",
+      "criterion": "C/F/G/C без метронома",
+      "payload": {
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "024",
+      "sourceLines": [
+        2022,
+        2026
+      ],
+      "feedback": "Вспомни четыре символа по порядку. Если один состав путается, повтори только этот аккорд без метронома."
+    },
+    {
+      "id": "026A.01-T01",
+      "screen": "026A.01",
+      "mode": "zone_quiz",
+      "criterion": "Левая зона управляет гармонией, правая мелодией в показанном режиме",
+      "payload": {
+        "wk240Split": "F3",
+        "notUniversal": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2031,
+        2035
+      ],
+      "feedback": "В показанном режиме левая зона задаёт гармонию, правая играет мелодию; граница зависит от настроек."
+    },
+    {
+      "id": "026A.01-T02",
+      "screen": "026A.01",
+      "mode": "midi_diagnostic",
+      "criterion": "Показ высот без вывода об аппаратном режиме",
+      "payload": {
+        "notes": [
+          60,
+          48
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2031,
+        2035
+      ],
+      "feedback": "Индикатор показывает полученные клавиши, а не подтверждает режим сопровождения инструмента."
+    },
+    {
+      "id": "026A.02-T01",
+      "screen": "026A.02",
+      "mode": "free_chord_sequence",
+      "criterion": "Точные высоты, затем полные удобные обращения",
+      "payload": {
+        "sets": [
+          [
+            48,
+            52,
+            55
+          ],
+          [
+            53,
+            57,
+            60
+          ],
+          [
+            55,
+            59,
+            62
+          ]
+        ],
+        "chords": [
+          "C",
+          "F",
+          "G"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2036,
+        2040
+      ],
+      "feedback": "Сначала собери три нужных имени в показанном расположении, затем попробуй удобное обращение."
+    },
+    {
+      "id": "026A.03-T01",
+      "screen": "026A.03",
+      "mode": "hardware_self_check",
+      "criterion": "Необязательная настройка F1 и наблюдение дисплея; затем остановка и отключение ACCOMP",
+      "payload": {
+        "model": "WK-240",
+        "sets": [
+          [
+            36,
+            40,
+            43
+          ],
+          [
+            41,
+            45,
+            48
+          ],
+          [
+            43,
+            47,
+            50
+          ],
+          [
+            36,
+            40,
+            43
+          ]
+        ],
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2041,
+        2045
+      ],
+      "feedback": "Сверь F1 на дисплее и послушай фон. После опыта останови ритм и отключи ACCOMP. Это самопроверка."
+    },
+    {
+      "id": "026A.04-T01",
+      "screen": "026A.04",
+      "mode": "routing_quiz",
+      "criterion": "Фон не считается игрой ученика",
+      "payload": {},
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2046,
+        2050
+      ],
+      "feedback": "Ноты внутреннего фона не являются твоими нажатиями. Для проверяемой игры нужны только события ученика."
+    },
+    {
+      "id": "026A.04-T02",
+      "screen": "026A.04",
+      "mode": "hardware_self_check",
+      "criterion": "Диагностика AcompOut OFF без автоматического зачёта",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2046,
+        2050
+      ],
+      "feedback": "Проверь отправку сопровождения и отключи аппаратный фон перед проверкой. Не считать одну настройку доказательством чистого MIDI."
+    },
+    {
+      "id": "026A.04-T03",
+      "screen": "026A.04",
+      "mode": "free_chord_sequence",
+      "criterion": "C/F/G в случайном порядке, все полные наборы",
+      "payload": {
+        "chords": [
+          "C",
+          "F",
+          "G"
+        ],
+        "shuffle": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "026A",
+      "sourceLines": [
+        2046,
+        2050
+      ],
+      "feedback": "Собери каждый полный набор C, F или G. Если звучит аппаратный фон, сначала верни обычный режим."
+    },
+    {
+      "id": "026B.01-T01",
+      "screen": "026B.01",
+      "mode": "audio_quiz",
+      "criterion": "Одна нажатая клавиша не доказывает трезвучие",
+      "payload": {
+        "answer": [
+          1,
+          3
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "026B",
+      "sourceLines": [
+        2055,
+        2059
+      ],
+      "feedback": "Одна клавиша может дать команду ансамблю, но пальцы не сыграли три звука трезвучия."
+    },
+    {
+      "id": "026B.01-T02",
+      "screen": "026B.01",
+      "mode": "free_chord",
+      "criterion": "Отличить C3 и C3/E3/G3",
+      "payload": {
+        "sets": [
+          [
+            48
+          ],
+          [
+            48,
+            52,
+            55
+          ]
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "026B",
+      "sourceLines": [
+        2055,
+        2059
+      ],
+      "feedback": "Сравни одиночную До с одновременными До, Ми и Соль. Это разные физические действия."
+    },
+    {
+      "id": "026B.02-T01",
+      "screen": "026B.02",
+      "mode": "command_simulator",
+      "criterion": "Четыре команды не равны реальным наборам нот",
+      "payload": {
+        "commands": [
+          {
+            "keys": [
+              36
+            ],
+            "symbol": "C"
+          },
+          {
+            "keys": [
+              36,
+              38
+            ],
+            "symbol": "Cm"
+          },
+          {
+            "keys": [
+              36,
+              38,
+              40
+            ],
+            "symbol": "C7"
+          },
+          {
+            "keys": [
+              36,
+              38,
+              40,
+              41
+            ],
+            "symbol": "Cm7"
+          }
+        ],
+        "creditDomain": "command_theory"
+      },
+      "assessmentEnabled": false,
+      "lesson": "026B",
+      "sourceLines": [
+        2060,
+        2064
+      ],
+      "feedback": "В симуляторе выбираем команду сопровождения. Правильная команда не подтверждает построение аккорда всеми пальцами."
+    },
+    {
+      "id": "026B.03-T01",
+      "screen": "026B.03",
+      "mode": "mode_quiz",
+      "criterion": "Четыре ситуации обычного аккорда и команды",
+      "payload": {},
+      "assessmentEnabled": false,
+      "lesson": "026B",
+      "sourceLines": [
+        2065,
+        2069
+      ],
+      "feedback": "Определи, нужно ли сыграть сами звуки аккорда или подать команду инструменту."
+    },
+    {
+      "id": "026B.03-T02",
+      "screen": "026B.03",
+      "mode": "hardware_self_check",
+      "criterion": "CC, сравнение C2 и C2+D2, возврат F1",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "026B",
+      "sourceLines": [
+        2065,
+        2069
+      ],
+      "feedback": "Послушай разницу C2 и C2+D2 в CC, затем верни F1. Результат отмечается вручную."
+    },
+    {
+      "id": "026B.03-T03",
+      "screen": "026B.03",
+      "mode": "free_chord_sequence",
+      "criterion": "Cm и C: три ноты обязательны",
+      "payload": {
+        "sets": [
+          [
+            48,
+            51,
+            55
+          ],
+          [
+            48,
+            52,
+            55
+          ]
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "026B",
+      "sourceLines": [
+        2065,
+        2069
+      ],
+      "feedback": "У C средний звук Ми, у Cm — Ми-бемоль. Нажми все три звука."
+    },
+    {
+      "id": "027.01-T01",
+      "screen": "027.01",
+      "mode": "audio_compare",
+      "criterion": "Смена на первой доле, а не на предыдущей четвёртой",
+      "payload": {},
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2074,
+        2078
+      ],
+      "feedback": "Новый аккорд нужен на первой доле нового такта, а не на четвёртой предыдущего."
+    },
+    {
+      "id": "027.01-T02",
+      "screen": "027.01",
+      "mode": "timed_rhythm",
+      "criterion": "Две атаки через четыре доли, остальные доли тишина",
+      "payload": {
+        "score": "027.01-R"
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2074,
+        2078
+      ],
+      "feedback": "Нажми на первой доле каждого такта, отпусти и продолжай считать до следующей первой доли."
+    },
+    {
+      "id": "027.02-T01",
+      "screen": "027.02",
+      "mode": "free_chord_sequence",
+      "criterion": "Удобные переходы",
+      "payload": {
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2079,
+        2083
+      ],
+      "feedback": "Найди общий звук и подготовь соседние клавиши, не растягивай руку через силу."
+    },
+    {
+      "id": "027.02-T02",
+      "screen": "027.02",
+      "mode": "timed_chords",
+      "criterion": "Все наборы и атаки, удержание 75–100%, отпускание",
+      "payload": {
+        "score": "027.02-LH",
+        "bpm": 45,
+        "holdRatio": [
+          0.75,
+          1
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2079,
+        2083
+      ],
+      "feedback": "Покажем неверные звуки, начало и отпускание каждого набора отдельно. Общие звуки здесь тоже нажимаются заново."
+    },
+    {
+      "id": "027.03-T01",
+      "screen": "027.03",
+      "mode": "timed_rhythm",
+      "criterion": "Атаки на 0/2/4/6 долях",
+      "payload": {
+        "score": "027.03-R",
+        "bpm": 45
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2084,
+        2088
+      ],
+      "feedback": "Считай раз-два-три-четыре: начало на раз и три, счёт не начинается заново."
+    },
+    {
+      "id": "027.03-T02",
+      "screen": "027.03",
+      "mode": "timed_chords",
+      "criterion": "Четыре набора и отпускание",
+      "payload": {
+        "score": "027.03-LH",
+        "bpm": 45
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2084,
+        2088
+      ],
+      "feedback": "Каждый аккорд занимает две доли; отпусти предыдущий набор к следующему началу."
+    },
+    {
+      "id": "027.04-T01",
+      "screen": "027.04",
+      "mode": "recovery_practice",
+      "criterion": "Намеренный пропуск второго такта только в тренировке",
+      "payload": {
+        "score": "027.04-practice",
+        "bpm": 50,
+        "skipBar": 2
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2089,
+        2093
+      ],
+      "feedback": "Пропусти указанный такт и вернись к следующей первой доле. Пропущенный аккорд не считается верным."
+    },
+    {
+      "id": "027.04-T02",
+      "screen": "027.04",
+      "mode": "timed_chords_control",
+      "criterion": "Все четыре набора/атаки, без лишних",
+      "payload": {
+        "score": "027.04-control"
+      },
+      "assessmentEnabled": false,
+      "lesson": "027",
+      "sourceLines": [
+        2089,
+        2093
+      ],
+      "feedback": "После полного прохода покажем пропущенные наборы и опоздания. Не пытайся догонять фон лишними атаками."
+    },
+    {
+      "id": "028A.01-T01",
+      "screen": "028A.01",
+      "mode": "audio_balance",
+      "criterion": "Комфортный баланс не оценивать по MIDI",
+      "payload": {
+        "score": "028A.01-RH",
+        "bpm": 55
+      },
+      "assessmentEnabled": false,
+      "lesson": "028A",
+      "sourceLines": [
+        2098,
+        2102
+      ],
+      "feedback": "Если мелодия теряется, убавь фон. Выбери удобный баланс на слух, не по числу MIDI."
+    },
+    {
+      "id": "028A.01-T02",
+      "screen": "028A.01",
+      "mode": "fragment_practice",
+      "criterion": "Первые два такта без фона",
+      "payload": {
+        "score": "028A.01-RH",
+        "bars": [
+          1,
+          2
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "028A",
+      "sourceLines": [
+        2098,
+        2102
+      ],
+      "feedback": "Сначала сыграй два такта без фона. Повтори только трудную группу высот или ритма."
+    },
+    {
+      "id": "028A.02-T01",
+      "screen": "028A.02",
+      "mode": "fragment_practice",
+      "criterion": "Два фрагмента, затем полная пьеса под фон без мелодии",
+      "payload": {
+        "score": "028A.01-RH",
+        "fragments": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "bpm": [
+          45,
+          55
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "028A",
+      "sourceLines": [
+        2103,
+        2107
+      ],
+      "feedback": "Разучи две части отдельно, затем соедини их без остановки. Фон не играет твою мелодию."
+    },
+    {
+      "id": "028A.03-T01",
+      "screen": "028A.03",
+      "mode": "style_practice",
+      "criterion": "Одинаковые события в двух стилях",
+      "payload": {
+        "score": "028A.03-RH",
+        "bpm": 50,
+        "styles": [
+          "A",
+          "B"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "028A",
+      "sourceLines": [
+        2108,
+        2112
+      ],
+      "feedback": "Сохрани те же ноты и время при другом рисунке барабанов; не повторяй каждый удар фона."
+    },
+    {
+      "id": "028A.04-T01",
+      "screen": "028A.04",
+      "mode": "melody_control",
+      "criterion": "Все высоты, ≥80% атак, паузы и удержания отдельно",
+      "payload": {
+        "score": "028A.04-A",
+        "reserve": "028A.04-B",
+        "harmony": [
+          "C",
+          "G",
+          "F",
+          "C"
+        ],
+        "bpm": [
+          45,
+          55
+        ],
+        "minTimedRatio": 0.8
+      },
+      "assessmentEnabled": false,
+      "lesson": "028A",
+      "sourceLines": [
+        2113,
+        2117
+      ],
+      "feedback": "После попытки покажем неверные высоты, атаки, паузы и удержания отдельно. Новый пример не прослушивается заранее."
+    },
+    {
+      "id": "028A.04-T02",
+      "screen": "028A.04",
+      "mode": "hardware_self_check",
+      "criterion": "Необязательная настройка AccompVol по слуху",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "028A",
+      "sourceLines": [
+        2113,
+        2117
+      ],
+      "feedback": "Настрой громкость сопровождения по слуху. Это добровольный опыт на инструменте."
+    },
+    {
+      "id": "028B.01-T01",
+      "screen": "028B.01",
+      "mode": "part_practice",
+      "criterion": "Четыре звука на первой доле, две дальнейшие атаки RH",
+      "payload": {
+        "studentParts": {
+          "RH": "028B.01-RH",
+          "LH": "028B.01-LH"
+        },
+        "backgroundExcluded": true,
+        "bpm": [
+          40,
+          45
+        ],
+        "coincidentTicks": [
+          0
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2122,
+        2126
+      ],
+      "feedback": "На первой доле начинаются четыре звука: три в нижней партии и один в верхней. Дальше нижние держатся."
+    },
+    {
+      "id": "028B.02-T01",
+      "screen": "028B.02",
+      "mode": "part_practice",
+      "criterion": "Общие начала тактов",
+      "payload": {
+        "studentParts": {
+          "RH": "028B.02-RH",
+          "LH": "028B.02-LH"
+        },
+        "backgroundExcluded": true,
+        "bpm": 40
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2127,
+        2131
+      ],
+      "feedback": "Подготовь смену заранее, но не нажимай новый аккорд до первой доли."
+    },
+    {
+      "id": "028B.02-T02",
+      "screen": "028B.02",
+      "mode": "boundary_practice",
+      "criterion": "Два полных такта 2/4",
+      "payload": {
+        "studentParts": {
+          "RH": "028B.02-boundary-RH",
+          "LH": "028B.02-boundary-LH"
+        },
+        "backgroundExcluded": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2127,
+        2131
+      ],
+      "feedback": "В каждом такте две доли. Сыграй переход между тактами без добавочного отсчёта."
+    },
+    {
+      "id": "028B.03-T01",
+      "screen": "028B.03",
+      "mode": "keyboard_map",
+      "criterion": "Предъявить B2/A3 до использования, без зачёта чтения басового стана",
+      "payload": {
+        "notes": [
+          47,
+          57
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2132,
+        2136
+      ],
+      "feedback": "Найди Си большой и Ля малой октавы по карте. Это знакомство с клавишами, не чтение басового стана."
+    },
+    {
+      "id": "028B.03-T02",
+      "screen": "028B.03",
+      "mode": "part_practice",
+      "criterion": "Четыре такта обеих партий",
+      "payload": {
+        "studentParts": {
+          "RH": "028B.03-RH",
+          "LH": "028B.03-LH"
+        },
+        "backgroundExcluded": true,
+        "bpm": [
+          40,
+          50
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2132,
+        2136
+      ],
+      "feedback": "Разбери каждую партию и соедини две пары тактов. Ошибки нижней и верхней покажем отдельно."
+    },
+    {
+      "id": "028B.03-T03",
+      "screen": "028B.03",
+      "mode": "adapted_bass",
+      "criterion": "Одиночный бас не подтверждает трезвучия",
+      "payload": {
+        "score": "028B.03-bass",
+        "notChordCredit": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2132,
+        2136
+      ],
+      "feedback": "Один бас помогает продолжить игру, но не заменяет проверку полного трезвучия."
+    },
+    {
+      "id": "028B.04-T01",
+      "screen": "028B.04",
+      "mode": "part_control",
+      "criterion": "Все высоты и наборы, ≥80% атак в каждой партии, ≥3/4 общих начал, без лишних",
+      "payload": {
+        "studentParts": {
+          "RH": "028B.04-RH",
+          "LH": "028B.04-LH"
+        },
+        "backgroundExcluded": true,
+        "bpm": [
+          40,
+          50
+        ],
+        "minTimedRatio": 0.8,
+        "minCoincident": 3,
+        "independentReservePending": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2137,
+        2141
+      ],
+      "feedback": "Смотри отдельно на состав аккордов, верхнюю мелодию и совпадение начал. Хорошая верхняя партия не компенсирует пропущенную нижнюю."
+    },
+    {
+      "id": "028B.04-T02",
+      "screen": "028B.04",
+      "mode": "hardware_self_check",
+      "criterion": "Аппаратный вариант только самопроверка",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "028B",
+      "sourceLines": [
+        2137,
+        2141
+      ],
+      "feedback": "Аппаратный вариант отметь по собственному наблюдению, отдельно от проверенной игры."
+    },
+    {
+      "id": "029A.01-T01",
+      "screen": "029A.01",
+      "mode": "entry_practice",
+      "criterion": "Отсчёт отдельно, два такта Intro без нот",
+      "payload": {
+        "score": "029A.01-RH",
+        "countInBars": 1,
+        "introBars": 2,
+        "bpm": 55
+      },
+      "assessmentEnabled": false,
+      "lesson": "029A",
+      "sourceLines": [
+        2146,
+        2150
+      ],
+      "feedback": "Сначала отсчёт, затем два такта вступления. Не играй мелодию раньше её записанного начала."
+    },
+    {
+      "id": "029A.02-T01",
+      "screen": "029A.02",
+      "mode": "audio_compare",
+      "criterion": "Три из трёх изменений рисунка",
+      "payload": {
+        "harmony": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ],
+        "count": 3,
+        "audioPending": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "029A",
+      "sourceLines": [
+        2151,
+        2155
+      ],
+      "feedback": "Слушай изменение рисунка, а не скорость: основной и новый варианты идут в одном темпе."
+    },
+    {
+      "id": "029A.03-T01",
+      "screen": "029A.03",
+      "mode": "form_simulator",
+      "criterion": "Запрос Fill в третьем такте A, замена четвёртого",
+      "payload": {
+        "form": [
+          {
+            "type": "A",
+            "bars": 4,
+            "fillBar": 4
+          },
+          {
+            "type": "B",
+            "bars": 4
+          }
+        ],
+        "requestBar": 3
+      },
+      "assessmentEnabled": false,
+      "lesson": "029A",
+      "sourceLines": [
+        2156,
+        2160
+      ],
+      "feedback": "Запроси вставку в третьем такте первой части; в учебной модели она заменит четвёртый."
+    },
+    {
+      "id": "029A.03-T02",
+      "screen": "029A.03",
+      "mode": "melody_practice",
+      "criterion": "Восемь тактов с автоматическим Fill, отдельная оценка кнопки",
+      "payload": {
+        "score": "029A.03-RH"
+      },
+      "assessmentEnabled": false,
+      "lesson": "029A",
+      "sourceLines": [
+        2156,
+        2160
+      ],
+      "feedback": "Продолжай мелодию через вставку. Момент нажатия кнопки и игра нот проверяются отдельно."
+    },
+    {
+      "id": "029A.04-T01",
+      "screen": "029A.04",
+      "mode": "form_builder",
+      "criterion": "12 тактов без отсчёта, Fill не прибавляет такт",
+      "payload": {
+        "form": [
+          {
+            "type": "Intro",
+            "bars": 2
+          },
+          {
+            "type": "A",
+            "bars": 4,
+            "fillBar": 4
+          },
+          {
+            "type": "B",
+            "bars": 4
+          },
+          {
+            "type": "Ending",
+            "bars": 2
+          }
+        ],
+        "endingRequestBar": 10
+      },
+      "assessmentEnabled": false,
+      "lesson": "029A",
+      "sourceLines": [
+        2161,
+        2165
+      ],
+      "feedback": "Сосчитай все 12 тактов без отсчёта. Вставка заменяет такт, а не добавляет новый."
+    },
+    {
+      "id": "029A.04-T02",
+      "screen": "029A.04",
+      "mode": "entry_practice",
+      "criterion": "Вступить после Intro; Ending слушать без дополнительных нот",
+      "payload": {
+        "introBars": 2,
+        "endingBars": 2,
+        "scoreRefPending": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "029A",
+      "sourceLines": [
+        2161,
+        2165
+      ],
+      "feedback": "Начинай после вступления, в окончании слушай, не добавляя своих нот."
+    },
+    {
+      "id": "029B.01-T01",
+      "screen": "029B.01",
+      "mode": "form_simulator",
+      "criterion": "Остановлен → ожидание → играет → остановлен",
+      "payload": {
+        "states": [
+          "stopped",
+          "armed",
+          "playing",
+          "stopped"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2170,
+        2174
+      ],
+      "feedback": "Проверь порядок состояний: остановлен, ждёт команды, играет, остановлен."
+    },
+    {
+      "id": "029B.01-T02",
+      "screen": "029B.01",
+      "mode": "hardware_self_check",
+      "criterion": "Синхронный старт и остановка по наблюдению",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2170,
+        2174
+      ],
+      "feedback": "На инструменте наблюдай индикатор и звук при синхронном старте. Отметь результат вручную."
+    },
+    {
+      "id": "029B.02-T01",
+      "screen": "029B.02",
+      "mode": "form_simulator",
+      "criterion": "Четыре перехода NORMAL/VARIATION",
+      "payload": {
+        "cases": [
+          [
+            "N",
+            "N",
+            "fillN"
+          ],
+          [
+            "V",
+            "V",
+            "fillV"
+          ],
+          [
+            "N",
+            "V",
+            "V"
+          ],
+          [
+            "V",
+            "N",
+            "N"
+          ]
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2175,
+        2179
+      ],
+      "feedback": "Проверь, какой рисунок выбран и куда ведёт следующая команда NORMAL или VARIATION."
+    },
+    {
+      "id": "029B.02-T02",
+      "screen": "029B.02",
+      "mode": "hardware_self_check",
+      "criterion": "Вступление и смена варианта по слуху",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2175,
+        2179
+      ],
+      "feedback": "Послушай вступление и смену варианта на инструменте; отметь, получилось ли, без автоматического зачёта."
+    },
+    {
+      "id": "029B.03-T01",
+      "screen": "029B.03",
+      "mode": "panel_quiz",
+      "criterion": "Темп, громкость фона и завершение различаются",
+      "payload": {
+        "answers": [
+          "TEMPO",
+          "AccompVol",
+          "SYNCHRO/ENDING"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2180,
+        2184
+      ],
+      "feedback": "TEMPO — скорость, AccompVol — уровень фона, ENDING — музыкальное завершение."
+    },
+    {
+      "id": "029B.03-T02",
+      "screen": "029B.03",
+      "mode": "hardware_self_check",
+      "criterion": "Настроить фон, закончить и вернуть обычную игру",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2180,
+        2184
+      ],
+      "feedback": "Убавь фон до удобного уровня, закончи и верни обычный режим. Оцени по слуху."
+    },
+    {
+      "id": "029B.04-T01",
+      "screen": "029B.04",
+      "mode": "form_simulator",
+      "criterion": "Шесть шагов управления в допустимом порядке",
+      "payload": {
+        "form": [
+          {
+            "type": "Intro",
+            "bars": 2
+          },
+          {
+            "type": "A",
+            "bars": 4,
+            "fillBar": 4
+          },
+          {
+            "type": "B",
+            "bars": 4
+          },
+          {
+            "type": "Ending",
+            "bars": 2
+          }
+        ],
+        "harmony": [
+          "C",
+          "G",
+          "C",
+          "F",
+          "G",
+          "C",
+          "C",
+          "F",
+          "G",
+          "C",
+          "C",
+          "C"
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2185,
+        2189
+      ],
+      "feedback": "Проверь порядок подготовки, старта, переходов и завершения. Симулятор не подтверждает управление реальной панелью."
+    },
+    {
+      "id": "029B.04-T02",
+      "screen": "029B.04",
+      "mode": "hardware_self_check",
+      "criterion": "Наблюдения без автоматической оценки",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "029B",
+      "sourceLines": [
+        2185,
+        2189
+      ],
+      "feedback": "Отметь, какие действия на своём инструменте получились. Без аппаратного режима это не препятствие для следующего урока."
+    },
+    {
+      "id": "030.01-T01",
+      "screen": "030.01",
+      "mode": "project_plan",
+      "criterion": "12 тактов, начало мелодии в третьем такте, отдельный отсчёт",
+      "payload": {
+        "form": [
+          {
+            "type": "Intro",
+            "bars": 2
+          },
+          {
+            "type": "A",
+            "bars": 4,
+            "fillBar": 4
+          },
+          {
+            "type": "B",
+            "bars": 4
+          },
+          {
+            "type": "Ending",
+            "bars": 2
+          }
+        ],
+        "countInBars": 1,
+        "bpm": [
+          40,
+          60
+        ]
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2194,
+        2198
+      ],
+      "feedback": "Отметь начало мелодии в третьем такте. Отсчёт не входит в двенадцать тактов пьесы."
+    },
+    {
+      "id": "030.02-T01",
+      "screen": "030.02",
+      "mode": "part_practice",
+      "criterion": "Партии отдельно и вместе, два C на границе A/B повторяются",
+      "payload": {
+        "studentParts": {
+          "RH": "030.02-RH",
+          "LH": "030.02-LH"
+        },
+        "backgroundExcluded": true,
+        "fragments": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "reattackTick": 7680
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2199,
+        2203
+      ],
+      "feedback": "Разучи мелодию и аккорды отдельно. На границе A/B две До без лиги требуют двух нажатий."
+    },
+    {
+      "id": "030.03-T01",
+      "screen": "030.03",
+      "mode": "melody_control",
+      "criterion": "Все высоты, ≥80% атак, тишина Intro/Ending",
+      "payload": {
+        "score": "030.03-A",
+        "reserve": "030.03-B",
+        "harmony": [
+          "C",
+          "G",
+          "F",
+          "C"
+        ],
+        "countInBars": 1,
+        "introBars": 2,
+        "endingBars": 2,
+        "bpm": [
+          45,
+          55
+        ],
+        "minTimedRatio": 0.8
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2204,
+        2208
+      ],
+      "feedback": "Проверим только твою мелодию, её вступление после Intro и отсутствие лишних нот в Ending."
+    },
+    {
+      "id": "030.04-T01",
+      "screen": "030.04",
+      "mode": "part_control",
+      "criterion": "Все высоты и наборы, ≥80% атак каждой партии, ≥3/4 совместных начал, без лишних",
+      "payload": {
+        "studentParts": {
+          "RH": "030.04-RH",
+          "LH": "030.04-LH"
+        },
+        "backgroundExcluded": true,
+        "reserveRH": "030.04-reserve-RH",
+        "bpm": [
+          40,
+          50
+        ],
+        "minTimedRatio": 0.8,
+        "minCoincident": 3
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2209,
+        2213
+      ],
+      "feedback": "Покажем результаты обеих партий и совпадение начал отдельно. Если трудно, повтори нужный переход."
+    },
+    {
+      "id": "030.05-T01",
+      "screen": "030.05",
+      "mode": "form_control",
+      "criterion": "Intro/A/Fill/B/Ending, вставка заменяет такт",
+      "payload": {
+        "form": [
+          {
+            "type": "Intro",
+            "bars": 2
+          },
+          {
+            "type": "A",
+            "bars": 4,
+            "fillBar": 4
+          },
+          {
+            "type": "B",
+            "bars": 4
+          },
+          {
+            "type": "Ending",
+            "bars": 2
+          }
+        ],
+        "endingRequestBar": 10,
+        "reserve": [
+          {
+            "type": "A",
+            "bars": 4
+          },
+          {
+            "type": "Ending",
+            "bars": 2
+          }
+        ],
+        "reserveEndingRequestBar": 4
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2214,
+        2218
+      ],
+      "feedback": "Проверь порядок Intro, A, Fill, B и Ending; Fill заменяет такт. Это проверка управления формой, не игры клавишами."
+    },
+    {
+      "id": "030.06-T01",
+      "screen": "030.06",
+      "mode": "project_record",
+      "criterion": "Запись по желанию; MIDI не аудиозапись Casio",
+      "payload": {
+        "credit": false
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2219,
+        2223
+      ],
+      "feedback": "Если сохранишь MIDI, услышишь его воспроизведение тембром приложения, а не запись звучания комнаты."
+    },
+    {
+      "id": "030.06-T02",
+      "screen": "030.06",
+      "mode": "block_summary",
+      "criterion": "Три независимых результата A/B/C, аппаратный вариант необязателен",
+      "payload": {
+        "required": [
+          "030.03-T01",
+          "030.04-T01",
+          "030.05-T01"
+        ],
+        "noAggregate": true
+      },
+      "assessmentEnabled": false,
+      "lesson": "030",
+      "sourceLines": [
+        2219,
+        2223
+      ],
+      "feedback": "Посмотри отдельные результаты A, B и C. Аппаратная ветвь добровольна; непроверенное не считается освоенным."
+    }
+  ],
+  "assessmentEnabled": false,
+  "editorialOverlay": {
+    "version": "0.29.0",
+    "sourceMapBlob": "668c15d1619f4831088b6a0ad27aab9d2da43a08",
+    "metadataPatchBlob": "caef958f489394a735c55e306d23e87c686fa52e",
+    "criteriaPatchBlob": null,
+    "assessmentEnabled": false,
+    "status": "generated_candidate_not_runtime"
+  }
+}
