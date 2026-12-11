@@ -16,7 +16,8 @@
     "referenceOnly": 57,
     "autoAliases": 448,
     "contextAliases": 305,
-    "literalCollisionsDemoted": 4
+    "literalCollisionsDemoted": 4,
+    "introDefinitions": 19
   },
   "terms": [
     {
@@ -32,7 +33,8 @@
       "autoAliases": [
         "звук*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "То, что мы слышим: например, шум дождя, голос человека или звучание инструмента."
     },
     {
       "id": "G002",
@@ -138,7 +140,8 @@
         "нотами",
         "нотах"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Имя музыкального звука или знак, которым его записывают. Например, у звука может быть имя До."
     },
     {
       "id": "G007",
@@ -183,7 +186,8 @@
       "autoAliases": [
         "синтезатор*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Электронный музыкальный инструмент. Нажимаешь его белые и чёрные кнопки, а он звучит как пианино, скрипка или другие инструменты."
     },
     {
       "id": "G010",
@@ -202,7 +206,8 @@
         "пианино",
         "роял*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Музыкальный инструмент с белыми и чёрными кнопками. В обычном пианино и рояле при нажатии молоточек ударяет по струне."
     },
     {
       "id": "G011",
@@ -740,7 +745,8 @@
         "четвертные",
         "четвертных"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "В наших первых упражнениях этот знак означает: нажми нужную клавишу и держи её один шаг счёта."
     },
     {
       "id": "G039",
@@ -1046,7 +1052,8 @@
         "долями",
         "долях"
       ],
-      "example": "Под метроном считай раз, два, три, четыре."
+      "example": "Под метроном считай раз, два, три, четыре.",
+      "introDefinition": "Один ровный шаг музыкального счёта. Например, считай «раз, два, три, четыре» через одинаковые промежутки времени."
     },
     {
       "id": "G054",
@@ -1106,7 +1113,8 @@
       "autoAliases": [
         "ритм*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Рисунок коротких и длинных звуков и промежутков тишины между ними."
     },
     {
       "id": "G058",
@@ -1155,7 +1163,8 @@
       ],
       "explicitAliases": [
         "BPM"
-      ]
+      ],
+      "introDefinition": "Сколько ровных ударов метронома приходится на минуту. 60 BPM — один удар в секунду."
     },
     {
       "id": "G060",
@@ -1236,7 +1245,8 @@
         "4/4",
         "6/8",
         "размер 6/8"
-      ]
+      ],
+      "introDefinition": "Две цифры в начале нотной записи. В размере 4/4 считаем в каждой группе четыре доли, каждая соответствует четвертной ноте. Затем начинаем считать снова."
     },
     {
       "id": "G063",
@@ -1656,7 +1666,8 @@
         "басов",
         "басами"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Низкий звук или ряд низких звуков, которые поддерживают мелодию."
     },
     {
       "id": "G084",
@@ -1977,7 +1988,8 @@
         "альтераци*",
         "знак* альтераци*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Изменение обычной высоты ноты с помощью специального знака. Например, диез повышает её на полутон, бемоль понижает."
     },
     {
       "id": "G102",
@@ -2011,7 +2023,8 @@
         "случайн* знак*",
         "встречн* знак*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Знаки перед отдельными нотами, которые изменяют обычную высоту этих нот. Например, диез и бемоль."
     },
     {
       "id": "G104",
@@ -2444,7 +2457,8 @@
       "autoAliases": [
         "квинт*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Расстояние между звуками, охватывающее пять имён нот, если считать оба края. Например, До–Ре–Ми–Фа–Соль: от До до Соль — квинта."
     },
     {
       "id": "G127",
@@ -4005,7 +4019,8 @@
       "autoAliases": [],
       "explicitAliases": [
         "RHYTHM"
-      ]
+      ],
+      "introDefinition": "Кнопка или режим выбора готового рисунка барабанов и других звуков, которые синтезатор может играть рядом с твоей мелодией."
     },
     {
       "id": "G216",
@@ -4380,7 +4395,8 @@
       "autoAliases": [
         "голосовед*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "То, как отдельные звуки переходят из одного аккорда в другой. Можно выбрать близкие клавиши, чтобы руке было удобнее."
     },
     {
       "id": "G238",
@@ -4469,7 +4485,8 @@
         "букв* H",
         "немецк* H"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "В KeyQuest и англоязычных обозначениях B означает Си. В некоторых немецких учебниках для Си используют H. Пока пользуйся правилами KeyQuest."
     },
     {
       "id": "G242",
@@ -4861,7 +4878,8 @@
         "отсчета",
         "отсчетом"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Ровные сигналы перед началом игры. Они помогают приготовить руки и вовремя начать, но ещё не являются частью музыки."
     },
     {
       "id": "G265",
@@ -5220,7 +5238,8 @@
         "зон* аккорд*",
         "аккордов* зон*"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Участок клавиатуры, в котором синтезатор по нажатиям узнаёт, какой аккорд нужно использовать для автоматического фона. Граница участка зависит от настройки."
     },
     {
       "id": "G287",
@@ -5322,7 +5341,8 @@
         "динамическ* вилк*",
         "вилк* крещендо"
       ],
-      "explicitAliases": []
+      "explicitAliases": [],
+      "introDefinition": "Две линии под нотами, которые расходятся или сходятся. Расходящиеся просят постепенно играть громче, сходящиеся — тише."
     },
     {
       "id": "G293",
@@ -5571,13 +5591,14 @@
     "stage": "automatic links only after actual explanation of mapped term; explicit teaching annotation allowed in introduction text",
     "reference": "unmapped vocabulary remains searchable reference; not automatically inserted into course text",
     "aliases": "longest phrase first, word boundaries, ё/е, explicit context for ambiguous aliases and notation",
-    "definitions": "plain text, no nested automatic links; search reference may contain future terms, no mastery granted"
+    "definitions": "Plain text; use introDefinition when present in learner-facing dialog, otherwise definition. Full definition remains available in standalone reference or intentionally expanded later, never as nested automatic links. No answer-revealing glossary during independent assessment."
   },
   "limits": [
     "263 legacy entries retained; only selected definitions rewritten, not all independently reviewed.",
     "IntroducedAt are conservative author candidates, not proven first occurrence in every screen; future terms may appear in previews or source text.",
     "Capitalized note names and ASCII notation need explicit context; case alone is insufficient for До at sentence start.",
-    "Android overlay unchanged; candidate data and matcher not wired into actual UI."
+    "Android overlay unchanged; candidate data and matcher not wired into actual UI.",
+    "Intro definitions are first-pass simplified wording for 19 lexical dependency warnings; full definitions retained. This is not a tested readability assessment of every definition."
   ],
   "assessmentEnabled": false
 }
