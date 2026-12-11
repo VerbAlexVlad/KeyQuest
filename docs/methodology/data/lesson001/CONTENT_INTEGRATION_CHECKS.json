@@ -1,0 +1,42 @@
+{
+  "version": "0.14.0",
+  "environment": "JS isolate static checks; no visual rendering, audio playback, Android or physical MIDI",
+  "passed": 28,
+  "total": 28,
+  "checks": [
+    "12 screens and 22 tasks",
+    "all task IDs unique",
+    "all quiz IDs unique and uniform answer field",
+    "all quiz refs resolve",
+    "every quiz question used",
+    "all audio refs resolve",
+    "all audio internal only",
+    "all ear answer keys correct",
+    "no early Latin note labels",
+    "two unique C search targets and ranges",
+    "all five group answers correct and visible",
+    "control five questions and four pitch motives",
+    "first melody exactly matches bank",
+    "no new physical fingering claims",
+    "known melody not independent",
+    "all 22 tasks disabled",
+    "explicit physical and theory separation",
+    "screen group quiz refs resolve",
+    "C search references resolve",
+    "five control refs resolve",
+    "20 world 2 screens covered",
+    "all world 2 IDs unique",
+    "all world 2 skills resolve",
+    "all 15 world 2 note refs used",
+    "all world 2 tasks disabled",
+    "011A control 7 attacks",
+    "011B control 6 attacks",
+    "013 primary four attacks and additional three"
+  ],
+  "notes": [
+    "Control answer field normalized in content package only; existing draft retains its original schema.",
+    "Need trusted renderer to enforce no answer exposure and shuffle mapping.",
+    "001.09-T03 is new guided finger-number quiz, not physical assessment.",
+    "001.07 fragments are new author proposals; actual rendering and hitbox tests pending."
+  ]
+}

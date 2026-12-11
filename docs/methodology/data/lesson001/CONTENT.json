@@ -1,7 +1,7 @@
 {
-  "schema": "0.7.0",
+  "schema": "0.14.0",
   "revision": "17.0",
-  "status": "editorial_preview_not_runtime",
+  "status": "author_content_draft_not_runtime",
   "policy": {
     "source": "CURRICULUM.md full text remains authoritative; short copy is proposed for phone UI",
     "showTechnicalFields": false,
@@ -114,7 +114,7 @@
         "cde_up",
         "cde_down"
       ],
-      "criterion": "Найти Ре и Ми; две последовательности; после двух успешных попыток убрать подсветку.",
+      "criterion": "Найти Ре и Ми; две последовательности; после двух успешных попыток убрать подсветку. Три вопроса на положение До, Ре, Ми.",
       "feedback": "Вспомни пару чёрных: Ре между ними, Ми справа.",
       "visual": "V08.svg",
       "sourceMode": "find_notes",
@@ -128,7 +128,7 @@
       "audioRefs": [
         "first_light"
       ],
-      "criterion": "Пять высот без таймера; пальцы и комфорт проверяешь сам.",
+      "criterion": "Пять высот без таймера; пальцы и комфорт проверяешь сам. Два экранных вопроса о номерах пальцев, не проверка физической техники.",
       "feedback": "Если неудобно, измени положение кисти. Не продолжай через боль.",
       "visual": "V09.svg",
       "sourceMode": "motor_practice",
@@ -142,7 +142,7 @@
       "audioRefs": [
         "first_light"
       ],
-      "criterion": "Три режима, точный порядок пяти звуков; длительность только для обратной связи.",
+      "criterion": "Три тренировочных режима; точный порядок пяти звуков, длительность только для обратной связи. Не независимый новый материал.",
       "feedback": "Разбери трудное место с именами, затем попробуй ещё раз.",
       "visual": "V10.svg",
       "sourceMode": "guided_to_unguided",
@@ -465,6 +465,26 @@
           "Ми"
         ],
         "correctIndex": 0
+      },
+      {
+        "id": "001.09-a",
+        "prompt": "Какой палец называют вторым?",
+        "choices": [
+          "Большой",
+          "Указательный",
+          "Средний"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "001.09-b",
+        "prompt": "Какой палец лежит на Ми в показанной позиции правой руки?",
+        "choices": [
+          "Первый",
+          "Третий",
+          "Пятый"
+        ],
+        "correctIndex": 1
       }
     ],
     "control": [
@@ -476,7 +496,7 @@
           "Звук обязательно становится громче",
           "Звук становится ниже"
         ],
-        "correct": 0
+        "correctIndex": 0
       },
       {
         "id": "q2",
@@ -486,7 +506,7 @@
           "Между ними",
           "Сразу справа"
         ],
-        "correct": 0
+        "correctIndex": 0
       },
       {
         "id": "q3",
@@ -496,7 +516,7 @@
           "Сразу слева",
           "Сразу справа"
         ],
-        "correct": 0
+        "correctIndex": 0
       },
       {
         "id": "q4",
@@ -506,7 +526,7 @@
           "Указательный",
           "Мизинец"
         ],
-        "correct": 0
+        "correctIndex": 0
       },
       {
         "id": "q5",
@@ -516,7 +536,7 @@
           "Нет, имена разные",
           "Да, и высота всегда одинаковая"
         ],
-        "correct": 0
+        "correctIndex": 0
       }
     ],
     "ear": [
@@ -550,7 +570,15 @@
         ],
         "answerVisible": false
       }
-    ]
+    ],
+    "presentationPolicy": {
+      "shuffleChoices": true,
+      "stableAnswerIdentity": "Resolve answer by original choice identity before shuffling; never compare display index with unshuffled index.",
+      "answerVisibility": "Only after response; no answer in accessibility text or pre-answer client payload.",
+      "firstAttemptImmutable": true,
+      "controlFeedback": "One question at a time; remediation separately.",
+      "approvalRequired": true
+    }
   },
   "controlCandidates": [
     {
@@ -662,7 +690,9 @@
           58
         ]
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "id": "001.06-k1",
+      "highlightBeforeAnswer": false
     },
     {
       "groupSize": 3,
@@ -681,7 +711,9 @@
           70
         ]
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "id": "001.06-k2",
+      "highlightBeforeAnswer": false
     },
     {
       "groupSize": 2,
@@ -700,7 +732,9 @@
           75
         ]
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "id": "001.06-k3",
+      "highlightBeforeAnswer": false
     },
     {
       "groupSize": 3,
@@ -719,7 +753,9 @@
           82
         ]
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "id": "001.06-k4",
+      "highlightBeforeAnswer": false
     },
     {
       "groupSize": 2,
@@ -738,7 +774,41 @@
           70
         ]
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "id": "001.06-k5",
+      "highlightBeforeAnswer": false
+    }
+  ],
+  "noteSearchQuestions": [
+    {
+      "id": "001.07-k1",
+      "prompt": "Найди До. Коснись белой клавиши слева от двух чёрных.",
+      "range": [
+        53,
+        69
+      ],
+      "target": 60,
+      "acceptedTargets": [
+        60
+      ],
+      "highlightBeforeAnswer": false,
+      "labelsBeforeAnswer": false,
+      "feedback": "Найди пару чёрных. Нужна белая слева, не между ними."
+    },
+    {
+      "id": "001.07-k2",
+      "prompt": "Найди До на другой части клавиатуры.",
+      "range": [
+        65,
+        83
+      ],
+      "target": 72,
+      "acceptedTargets": [
+        72
+      ],
+      "highlightBeforeAnswer": false,
+      "labelsBeforeAnswer": false,
+      "feedback": "Рисунок клавиш повторяется. До находится слева от двух чёрных."
     }
   ]
 }

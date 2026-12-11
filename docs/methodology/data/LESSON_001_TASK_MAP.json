@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "0.11.0",
+  "schemaVersion": "0.14.0",
   "status": "author_task_map_draft_not_runtime",
   "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
   "scope": "Manual decomposition of lesson 001 only; grouped skills retained from existing draft. Reconcile finer skills before enabling scoring.",
@@ -12,7 +12,14 @@
       "skillRefs": [],
       "assessmentEnabled": false,
       "scoreRef": "001.01-N001",
-      "audioRef": "first_light"
+      "audioRef": "first_light",
+      "payload": {
+        "audioRefs": [
+          "first_light"
+        ],
+        "completion": "listen_or_explicit_skip",
+        "noMastery": true
+      }
     },
     {
       "screen": "001.02",
@@ -20,7 +27,17 @@
       "mode": "self_check",
       "criterion": "Удобная посадка, нет боли; только самопроверка.",
       "skillRefs": [],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "selfCheck": [
+          "feet_supported",
+          "shoulders_relaxed",
+          "comfortable_reach",
+          "no_pain"
+        ],
+        "painAction": "stop_and_rest",
+        "noMastery": true
+      }
     },
     {
       "screen": "001.03",
@@ -30,7 +47,16 @@
       "skillRefs": [
         "keyboard_concept"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "quizRefs": [
+          "001.03-a",
+          "001.03-b"
+        ],
+        "audioRefs": [
+          "single_note"
+        ]
+      }
     },
     {
       "screen": "001.03",
@@ -39,7 +65,14 @@
       "criterion": "Три нажатия и отпускания любой клавиши; добровольно.",
       "skillRefs": [],
       "assessmentEnabled": false,
-      "noMastery": true
+      "noMastery": true,
+      "payload": {
+        "notePolicy": "any",
+        "completePressReleasePairs": 3,
+        "optional": true,
+        "allowSelfReportWithoutMIDI": true,
+        "noMastery": true
+      }
     },
     {
       "screen": "001.04",
@@ -47,7 +80,14 @@
       "mode": "device_diagnostic",
       "criterion": "Одна пара нажатие/отпускание с выбранного устройства и канала; не музыкальный результат.",
       "skillRefs": [],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "notePolicy": "any",
+        "completePressReleasePairs": 1,
+        "sameDeviceChannelPitch": true,
+        "normalizeZeroVelocity": true,
+        "noMastery": true
+      }
     },
     {
       "screen": "001.05",
@@ -62,7 +102,24 @@
         "ear_1",
         "ear_2",
         "ear_3"
-      ]
+      ],
+      "payload": {
+        "audioRefs": [
+          "pitch_demo",
+          "pitch_loudness",
+          "ear_1",
+          "ear_2",
+          "ear_3"
+        ],
+        "earRefs": [
+          "ear_1",
+          "ear_2",
+          "ear_3"
+        ],
+        "response": "first_or_second",
+        "hideKeyboardBeforeAnswer": true,
+        "role": "guided_practice"
+      }
     },
     {
       "screen": "001.05",
@@ -72,7 +129,16 @@
       "skillRefs": [
         "keyboard_concept"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "relativeDirections": [
+          "up",
+          "down"
+        ],
+        "pairs": 2,
+        "tempo": null,
+        "releaseBetween": true
+      }
     },
     {
       "screen": "001.06",
@@ -82,7 +148,17 @@
       "skillRefs": [
         "keyboard_concept"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "keyboardGroupRefs": [
+          "001.06-k1",
+          "001.06-k2",
+          "001.06-k3",
+          "001.06-k4",
+          "001.06-k5"
+        ],
+        "highlightBeforeAnswer": false
+      }
     },
     {
       "screen": "001.06",
@@ -92,7 +168,30 @@
       "skillRefs": [
         "keyboard_concept"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "groups": [
+          {
+            "pitchClasses": [
+              1,
+              3
+            ],
+            "order": "either_as_instruction",
+            "distinctOctaves": 2
+          },
+          {
+            "pitchClasses": [
+              6,
+              8,
+              10
+            ],
+            "order": "ascending",
+            "distinctOctaves": 1
+          }
+        ],
+        "oneOctavePerGroup": true,
+        "tempo": null
+      }
     },
     {
       "screen": "001.07",
@@ -102,7 +201,17 @@
       "skillRefs": [
         "find_cde"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "pitchClass": 0,
+        "firstCount": 1,
+        "distinctAscendingCount": 3,
+        "adaptedMinCount": 2,
+        "rangeLimitedBelow": 2,
+        "audioRefs": [
+          "three_c"
+        ]
+      }
     },
     {
       "screen": "001.07",
@@ -112,7 +221,14 @@
       "skillRefs": [
         "find_cde"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "noteSearchRefs": [
+          "001.07-k1",
+          "001.07-k2"
+        ],
+        "noHint": true
+      }
     },
     {
       "screen": "001.07",
@@ -122,7 +238,13 @@
       "skillRefs": [
         "find_cde"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "pitchClass": 0,
+        "anyOctave": true,
+        "noHint": true,
+        "tempo": null
+      }
     },
     {
       "screen": "001.08",
@@ -136,7 +258,31 @@
       "audioRefs": [
         "cde_up",
         "cde_down"
-      ]
+      ],
+      "payload": {
+        "singlePitchClasses": [
+          2,
+          4
+        ],
+        "sequences": [
+          [
+            60,
+            62,
+            64
+          ],
+          [
+            64,
+            62,
+            60
+          ]
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "audioRefs": [
+          "cde_up",
+          "cde_down"
+        ],
+        "hideHighlightAfterSuccessfulAttempts": 2
+      }
     },
     {
       "screen": "001.08",
@@ -146,7 +292,14 @@
       "skillRefs": [
         "find_cde"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "quizRefs": [
+          "001.08-a",
+          "001.08-b",
+          "001.08-c"
+        ]
+      }
     },
     {
       "screen": "001.09",
@@ -156,7 +309,24 @@
       "skillRefs": [
         "find_cde"
       ],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ]
+        ],
+        "audioRefs": [
+          "first_light"
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "tempo": null,
+        "physicalFingerAssessment": false
+      }
     },
     {
       "screen": "001.09",
@@ -164,7 +334,30 @@
       "mode": "self_check",
       "criterion": "Удобство кисти и собственная проверка пальцев; не MIDI.",
       "skillRefs": [],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "selfCheck": [
+          "comfortable_wrist",
+          "no_pain",
+          "suggested_fingers"
+        ],
+        "physicalFingerAssessment": false
+      }
+    },
+    {
+      "id": "001.09-T03",
+      "screen": "001.09",
+      "mode": "guided_quiz",
+      "criterion": "Два вопроса: указательный палец №2, Ми в показанной позиции — палец №3. Не оценивать реальные пальцы по MIDI.",
+      "skillRefs": [],
+      "assessmentEnabled": false,
+      "payload": {
+        "quizRefs": [
+          "001.09-a",
+          "001.09-b"
+        ],
+        "physicalFingerAssessment": false
+      }
     },
     {
       "screen": "001.10",
@@ -176,7 +369,30 @@
       ],
       "assessmentEnabled": false,
       "scoreRef": "001.01-N001",
-      "audioRef": "first_light"
+      "audioRef": "first_light",
+      "payload": {
+        "audioRefs": [
+          "first_light"
+        ],
+        "sequences": [
+          [
+            60,
+            62,
+            64,
+            62,
+            60
+          ]
+        ],
+        "phases": [
+          "highlight",
+          "names_only",
+          "listen_then_play"
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "holdFeedbackOnly": true,
+        "knownMaterial": true,
+        "tempo": null
+      }
     },
     {
       "screen": "001.11",
@@ -187,7 +403,21 @@
         "keyboard_concept"
       ],
       "assessmentEnabled": false,
-      "source": "LESSON_001_DRAFT.json"
+      "source": "LESSON_001_DRAFT.json",
+      "payload": {
+        "quizRefs": [
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5"
+        ],
+        "minCorrect": 4,
+        "total": 5,
+        "correctMissed": true,
+        "remediationFullRetryMin": 5,
+        "firstAttemptImmutable": true
+      }
     },
     {
       "screen": "001.11",
@@ -198,7 +428,15 @@
         "find_cde"
       ],
       "assessmentEnabled": false,
-      "family": "find-two-distinct-c"
+      "family": "find-two-distinct-c",
+      "payload": {
+        "pitchClass": 0,
+        "distinctCount": 2,
+        "family": "find-two-distinct-c",
+        "mode": "retention",
+        "rangeLimitedBelow": 2,
+        "noHint": true
+      }
     },
     {
       "screen": "001.11",
@@ -216,7 +454,21 @@
         "001.11-D",
         "001.11-E"
       ],
-      "approval": "pending"
+      "approval": "pending",
+      "payload": {
+        "candidateRefs": [
+          "001.11-A",
+          "001.11-B",
+          "001.11-C",
+          "001.11-D",
+          "001.11-E"
+        ],
+        "octavePolicy": "whole_sequence_shift",
+        "noHint": true,
+        "tempo": null,
+        "approval": "pending",
+        "familyExposureRequired": true
+      }
     },
     {
       "screen": "001.12",
@@ -224,7 +476,13 @@
       "mode": "summary",
       "criterion": "Показать отдельно результат теории и реальной игры; без MIDI — практика не проверена.",
       "skillRefs": [],
-      "assessmentEnabled": false
+      "assessmentEnabled": false,
+      "payload": {
+        "separateTheoryAndPhysical": true,
+        "allowTheoryRoute": true,
+        "practiceStatusWithoutMIDI": "not_verified",
+        "noFixedPass": true
+      }
     }
   ],
   "policy": "Lesson route and individual skills are distinct. All task criteria are provisional; no independent variant approved."
