@@ -73,6 +73,25 @@ object Method001Logic {
         val limited=states.count{it=="range_limited"}
         return Tally(completed,review,limited,states.size-completed-review-limited)
     }
+    /** Tracks successful SoundPool stream creation and scheduled stops, not physical audibility. */
+    class DemoPlayback(private val expected:Int) {
+        init { require(expected>0) }
+        private val started=mutableSetOf<Int>()
+        private val ended=mutableSetOf<Int>()
+        var failed=false; private set
+        val complete get()=!failed&&started.size==expected&&ended.size==expected
+        fun start(index:Int,stream:Int):Boolean{
+            if(failed)return false
+            if(index !in 0 until expected||stream==0||!started.add(index)){
+                failed=true;return false
+            }
+            return true
+        }
+        fun end(index:Int){
+            if(index !in started||!ended.add(index))failed=true
+        }
+        fun abort(){failed=true}
+    }
     /** One active note, paired by channel and pitch. Abort rather than infer missing releases. */
     class Capture(private val expected:Int) {
         init { require(expected>0) }
