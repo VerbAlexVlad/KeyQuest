@@ -1,0 +1,301 @@
+{
+  "schema": "keyquest.method001.acceptance-audit.v1",
+  "revision": "0.29.5",
+  "sourceCommit": "f8912bfadca8643a3357b5b9c7c4bdc16a8e1d75",
+  "ciRun": 48780350176,
+  "scope": "Static source-to-task-map review, not Android execution or independent pedagogy approval. Present means principal route appears implemented, not accepted.",
+  "counts": {
+    "routes": 22,
+    "present": 5,
+    "partial": 17,
+    "p0": 9,
+    "p1": 13
+  },
+  "sourceBlobs": {
+    "ui": "f95ec46a320ae08935c5d3704dfc378e4ce4b549",
+    "logic": "66552074efa470db2e7cbf5e0ab0445e20e466b6",
+    "content": "3e651eaaa434f43f3a8d40241e476c46e89a19f7",
+    "taskMap": "ac88bc6abdc3353e07c8e875bff25db7ce149ca1",
+    "reserves": "03a74e152b9e3e8d25b52e55ec75033f15d3c433"
+  },
+  "tasks": [
+    {
+      "id": "001.01-T01",
+      "mode": "demo",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Audio first_light and viewed on end; generic next saves not_checked, no explicit demo skip.",
+      "acceptance": "Listen fully or explicitly skip; no skill credit; leaving mid-audio cannot mark viewed.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.02-T01",
+      "mode": "self_check",
+      "status": "present",
+      "priority": "P1",
+      "evidence": "Four self-check prompts, pain/adjustment feedback; no MIDI requirement.",
+      "acceptance": "Check affirmative and discomfort paths, no claim of posture sensing.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.03-T01",
+      "mode": "guided_quiz",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Two questions resolved by original choice index; single_note exists in content but not played here.",
+      "acceptance": "Play example, explain tactile key vs audible sound; check correct/wrong choices and post-answer correction.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.03-T02",
+      "mode": "optional_physical_practice",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Three press-release pairs; skip not_checked; no explicit non-MIDI self-report choice.",
+      "acceptance": "Verify repeated same key, different keys, optional self-report separated from verified play.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.04-T01",
+      "mode": "device_diagnostic",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "One pair and channel/pitch matching; Capture does not carry device ID; diagnostic reported practice_ok.",
+      "acceptance": "Verify selected input/device binding, loss/reconnect, zero velocity; record diagnostic separately from musical skill.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.05-T01",
+      "mode": "guided_listening",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Three ear questions wait for playback; generic page shows V05 keyboard art; audio.note receives pitch only, velocity ignored, demo buttons absent.",
+      "acceptance": "Hide keyboard illustration for answer phase, play pitch_demo and pitch_loudness separately, honor relative velocity, reveal and replay after answer.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.05-T02",
+      "mode": "physical_practice",
+      "status": "present",
+      "priority": "P1",
+      "evidence": "Four notes require ascending then descending, unequal; free tempo.",
+      "acceptance": "Play two directions on WK-240; equal notes and reversed directions rejected; verify feedback.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.06-T01",
+      "mode": "guided_quiz",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Five item bank, highlighted choices; aggregate result only.",
+      "acceptance": "Ensure five choices, group counts accurate, feedback for each wrong group after choice.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.06-T02",
+      "mode": "physical_practice",
+      "status": "present",
+      "priority": "P1",
+      "evidence": "Seven released notes; two distinct pairs and ascending triple; octave grouping enforced.",
+      "acceptance": "Verify correct pairs, repeated pair, incomplete group, descending triple; no premature note names.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.07-T01",
+      "mode": "physical_practice",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Three ascending C or manually selected two; first single-C stage missing and range not verified.",
+      "acceptance": "First single C, then three; two only with known range limit; one is limitation, not failure; hardware test.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.07-T02",
+      "mode": "guided_quiz",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Two on-screen keyboard searches; no highlighting of correct answer after response.",
+      "acceptance": "Verify different fragments, touch bounds, correct post-choice key; no pre-answer solution.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.07-T03",
+      "mode": "physical_practice",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "One C any octave, but V07 remains visible as guided illustration.",
+      "acceptance": "Decide guided search vs unassisted check; hide marked C if intended no visual hint; verify no premature answer.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.08-T01",
+      "mode": "physical_practice",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Independent samePhrase calls permit different octave shifts in up/down sequences; existing positive fixture explicitly uses 60-62-64 then 76-74-72. Audio and two-success hint withdrawal absent.",
+      "acceptance": "Require one shared shift across both sequences (and decide separate single note range explicitly), add samples and two-pass hint transition. Cross-octave fixture must fail.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.08-T02",
+      "mode": "guided_quiz",
+      "status": "present",
+      "priority": "P1",
+      "evidence": "Three question IDs and stable shuffled choice identity.",
+      "acceptance": "Verify correct/wrong paths and answer explanation.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.09-T01",
+      "mode": "physical_practice",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Highlight starts at fixed 60 and advances on count regardless of correctness; evaluator permits whole octave shift.",
+      "acceptance": "Bind displayed and accepted octave or make relative display explicit; don't advance after wrong pitch; retry safely after release.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.09-T02",
+      "mode": "self_check",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Comfort and pain response; no explicit check of suggested fingers.",
+      "acceptance": "Ask learner to verify finger positions; do not infer from MIDI.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.09-T03",
+      "mode": "guided_quiz",
+      "status": "present",
+      "priority": "P1",
+      "evidence": "Two finger numbering questions; no physical finger inference.",
+      "acceptance": "Verify scoring by original choice ID, corrective explanation.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.10-T01",
+      "mode": "rehearsal",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Three phases and exact pitch order; V10 shows sequence and key labels throughout, phase2 audio optional, Capture has no timestamps, no hold feedback.",
+      "acceptance": "Separate highlight/names/listen-only surfaces; phase3 must complete playback before input, hide sequence, provide last-note duration feedback without strict credit.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-T01",
+      "mode": "theory_control_candidate",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Five-question reserve, shuffled answers, all-correct required for correct status; no 4/5 + correction, exhausted bank falls back to first.",
+      "acceptance": "Immutable first attempt incl. score and identities; explicit correction, full retry as remediation, no false fresh result.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-T02",
+      "mode": "retention_control_candidate",
+      "status": "partial",
+      "priority": "P1",
+      "evidence": "Two distinct C enforced; control screen hides lesson visuals; no range-limited status.",
+      "acceptance": "Verify two distinct C, same C rejection, one available C as range limitation; classify as retention.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.11-T03",
+      "mode": "independent_control_candidate",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Four names, common shift; seen ID flags written before show, fallback to first on exhaustion; no family or historical proof, generic retry feedback.",
+      "acceptance": "Integrate reserve-exposure eligibility/family rules; unknown or exhausted history practice only; show exact error after attempt; no independent credit until approval.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    },
+    {
+      "id": "001.12-T01",
+      "mode": "summary",
+      "status": "partial",
+      "priority": "P0",
+      "evidence": "Counts correct and practice statuses; physical list includes optional practice and diagnostic, and V12 remains placeholder; no explicit not_verified when zero attempts.",
+      "acceptance": "Separate theory, diagnostic, optional and musical practice, self-report, needs_review/not_checked; show actual counts/status in graphic or replace graphic, no global pass.",
+      "android": "pending",
+      "physical": "pending_if_applicable",
+      "assessmentEnabled": false
+    }
+  ],
+  "crossCutting": [
+    {
+      "id": "A01",
+      "priority": "P0",
+      "evidence": "Intro done counts needs_review, viewed, diagnostic, etc. as non-not_checked; must label as attempted/reviewed rather than mastered; no old progress writes."
+    },
+    {
+      "id": "A02",
+      "priority": "P0",
+      "evidence": "save() preserves first string but not full attempt evidence; not_checked cannot overwrite previous state, failure can overwrite practice_ok; define history vs latest vs best."
+    },
+    {
+      "id": "A03",
+      "priority": "P0",
+      "evidence": "method001 local prefs excluded from backup; restore/reinstall, process death and pageGeneration must be tested. No import to old course until migration approved."
+    },
+    {
+      "id": "A04",
+      "priority": "P1",
+      "evidence": "Glossary is exact nine-term allowlist, not full 303-term dictionary; inflected Russian terms missing; check first definitions, no early symbols or assessment links."
+    },
+    {
+      "id": "A05",
+      "priority": "P0",
+      "evidence": "No signed isolated APK or instrument test verified; do not install production update or grant mastery until acceptance."
+    }
+  ],
+  "testPolicy": "Keep CI 48780350176 on fixed commit; no new Android changes in this audit. Fix P0 in isolated branch after diagnosis, add regression tests before migration. P0/P1 priority is proposed, not user approval.",
+  "hardwareCases": [
+    "Connect WK-240 USB MIDI; no input means not_checked, not failure.",
+    "Repeat one note with release; channel mismatch, overlapping press, disconnect mid-hold, zero-velocity note-off.",
+    "Play correct and deliberately wrong sequences, octave shift, same C vs distinct C; unplug/reconnect and retry.",
+    "Listen to loud/quiet samples and test final melody with no visible answer.",
+    "Restart app mid-task and after task; verify local state and unchanged legacy progress; rotate and navigate back.",
+    "Test all 22 routes on real device; check landscape/portrait and readability."
+  ]
+}
