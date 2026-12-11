@@ -704,7 +704,7 @@
                     if(i==0){
                         val labels=if(id=="002.01-T01")setOf(0,2,4) else setOf(0,2,4,5,7,9,11)
                         val keys=Method001Keys(this,60,83,labels);keys.marked=target.toSet();add(body,keys,4,120)
-                        add(body,method001Plain(target.joinToString(" · "){methodCourseName(it)}),18f),4)
+                        add(body,method001Plain(target.joinToString(" · "){methodCourseName(it)},18f),4)
                     }else add(body,method001Plain("Те же имена, но выше. Слушай без подписей."),4)
                     var heard=false
                     var advanced=false

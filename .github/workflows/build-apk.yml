@@ -400,7 +400,22 @@ jobs:
           if [[ -f ../course-audit/38-repertoire-compatibility.tsv ]]; then
             cp ../course-audit/38-repertoire-compatibility.tsv app/src/main/assets/repertoire-compatibility.tsv
           fi
-          gradle :app:assembleDebug --stacktrace --console=plain 2>&1 | tee -a ../build.log
+          if ! gradle :app:assembleDebug --stacktrace --console=plain 2>&1 | tee -a ../build.log; then
+            python3 - <<'PY'
+          from pathlib import Path
+          import re
+          log=Path("../build.log").read_text(encoding="utf-8",errors="replace")
+          for path,line,col in dict.fromkeys(re.findall(r"file://([^\n:]+\.kt):(\d+):(\d+)",log)):
+              p=Path(path)
+              if not p.is_file(): continue
+              lines=p.read_text(encoding="utf-8").splitlines()
+              n=int(line)
+              print(f"Compiler source context: {p.name}:{n}:{col}")
+              for i in range(max(0,n-3),min(len(lines),n+2)):
+                  print(f"{i+1}: {lines[i]}")
+          PY
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         if: always() && hashFiles('course-audit/*.tsv') != ''
         with:
