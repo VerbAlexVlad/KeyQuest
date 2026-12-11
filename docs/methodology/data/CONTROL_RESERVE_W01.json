@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": "0.1.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "bankBlob": "27b8983b89d96ff23737e630ad20ee1c98d13d75",
+  "skillMapBlob": "af0bd9e69b87bbce803d6ad3297b1db66dcdec6b",
+  "status": "candidate_reserves_not_runtime",
+  "summary": {
+    "variants": 23,
+    "lessons": 9,
+    "sourceMatches": 2,
+    "internalDuplicates": 0
+  },
+  "entries": [
+    {
+      "id": "002.06-R01",
+      "lesson": "002",
+      "screen": "002.06",
+      "sourceLine": 324,
+      "type": "name_requests",
+      "variant": "reserve_1",
+      "payload": {
+        "cards": [
+          "F",
+          "C",
+          "A",
+          "E",
+          "B",
+          "G",
+          "D",
+          "E"
+        ],
+        "display": "russian_names",
+        "pitchClasses": [
+          5,
+          0,
+          9,
+          4,
+          11,
+          7,
+          2,
+          4
+        ],
+        "octavePolicy": "any"
+      },
+      "criteria": {
+        "minCorrect": 7,
+        "total": 8,
+        "firstAttemptRecorded": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "002.06-R02",
+      "lesson": "002",
+      "screen": "002.06",
+      "sourceLine": 324,
+      "type": "name_requests",
+      "variant": "reserve_2",
+      "payload": {
+        "cards": [
+          "B",
+          "D",
+          "F",
+          "A",
+          "C",
+          "G",
+          "E",
+          "C"
+        ],
+        "display": "russian_names",
+        "pitchClasses": [
+          11,
+          2,
+          5,
+          9,
+          0,
+          7,
+          4,
+          0
+        ],
+        "octavePolicy": "any"
+      },
+      "criteria": {
+        "minCorrect": 7,
+        "total": 8,
+        "firstAttemptRecorded": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "002.06-R03",
+      "lesson": "002",
+      "screen": "002.06",
+      "sourceLine": 324,
+      "type": "name_requests",
+      "variant": "reserve_3",
+      "payload": {
+        "cards": [
+          "E",
+          "A",
+          "D",
+          "G",
+          "C",
+          "B",
+          "F",
+          "G"
+        ],
+        "display": "russian_names",
+        "pitchClasses": [
+          4,
+          9,
+          2,
+          7,
+          0,
+          11,
+          5,
+          7
+        ],
+        "octavePolicy": "any"
+      },
+      "criteria": {
+        "minCorrect": 7,
+        "total": 8,
+        "firstAttemptRecorded": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "003.06-R01",
+      "lesson": "003",
+      "screen": "003.06",
+      "sourceLine": 358,
+      "type": "sequence",
+      "variant": "reserve_letters_1",
+      "payload": {
+        "pitches": [
+          "G4",
+          "E4",
+          "F4",
+          "G4"
+        ],
+        "notes": [
+          67,
+          64,
+          65,
+          67
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "letters_only",
+      "transposePolicy": "single_octave_shift_candidate",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "003.06-R02",
+      "lesson": "003",
+      "screen": "003.06",
+      "sourceLine": 358,
+      "type": "sequence",
+      "variant": "reserve_boundary_1",
+      "payload": {
+        "pitches": [
+          "B3",
+          "C4",
+          "B3",
+          "D4"
+        ],
+        "notes": [
+          59,
+          60,
+          59,
+          62
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "ascendingBC": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "letters_only",
+      "transposePolicy": "single_octave_shift_candidate",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "003.06-R03",
+      "lesson": "003",
+      "screen": "003.06",
+      "sourceLine": 358,
+      "type": "sequence",
+      "variant": "reserve_letters_2",
+      "payload": {
+        "pitches": [
+          "E4",
+          "G4",
+          "F4",
+          "E4"
+        ],
+        "notes": [
+          64,
+          67,
+          65,
+          64
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "letters_only",
+      "transposePolicy": "single_octave_shift_candidate",
+      "exactMatchStatus": "source_match_review_required"
+    },
+    {
+      "id": "003.06-R04",
+      "lesson": "003",
+      "screen": "003.06",
+      "sourceLine": 358,
+      "type": "sequence",
+      "variant": "reserve_boundary_2",
+      "payload": {
+        "pitches": [
+          "A3",
+          "B3",
+          "C4",
+          "D4"
+        ],
+        "notes": [
+          57,
+          59,
+          60,
+          62
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "ascendingBC": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "letters_only",
+      "transposePolicy": "single_octave_shift_candidate",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "004.06-R01",
+      "lesson": "004",
+      "screen": "004.06",
+      "sourceLine": 390,
+      "type": "sequence",
+      "variant": "reserve_exact_1",
+      "payload": {
+        "pitches": [
+          "F3",
+          "B4",
+          "D5",
+          "G4"
+        ],
+        "notes": [
+          53,
+          71,
+          74,
+          67
+        ]
+      },
+      "criteria": {
+        "correct": 4,
+        "total": 4
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "transposePolicy": "none",
+      "display": "russian_and_spn",
+      "task": "final_exact_pitch_requests",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "004.06-R02",
+      "lesson": "004",
+      "screen": "004.06",
+      "sourceLine": 390,
+      "type": "sequence",
+      "variant": "reserve_exact_2",
+      "payload": {
+        "pitches": [
+          "B3",
+          "E4",
+          "F5",
+          "A4"
+        ],
+        "notes": [
+          59,
+          64,
+          77,
+          69
+        ]
+      },
+      "criteria": {
+        "correct": 4,
+        "total": 4
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "transposePolicy": "none",
+      "display": "russian_and_spn",
+      "task": "final_exact_pitch_requests",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "005.06-R01",
+      "lesson": "005",
+      "screen": "005.06",
+      "sourceLine": 422,
+      "type": "sequence",
+      "variant": "reserve_position_1",
+      "payload": {
+        "pitches": [
+          "C4",
+          "F4",
+          "E4",
+          "G4",
+          "D4",
+          "C4"
+        ],
+        "notes": [
+          60,
+          65,
+          64,
+          67,
+          62,
+          60
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "note_names",
+      "physicalFingerAssessment": false,
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "005.06-R02",
+      "lesson": "005",
+      "screen": "005.06",
+      "sourceLine": 422,
+      "type": "sequence",
+      "variant": "reserve_position_2",
+      "payload": {
+        "pitches": [
+          "D4",
+          "F4",
+          "G4",
+          "E4",
+          "D4",
+          "C4"
+        ],
+        "notes": [
+          62,
+          65,
+          67,
+          64,
+          62,
+          60
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "note_names",
+      "physicalFingerAssessment": false,
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "006.06-R01",
+      "lesson": "006",
+      "screen": "006.06",
+      "sourceLine": 456,
+      "type": "timed_sequence",
+      "variant": "reserve_pulse_1",
+      "payload": {
+        "raw": "F4 q D4 q G4 q C4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "exactPitchCount": 4,
+        "attacksInTolerance": 4,
+        "total": 4
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "meter": null,
+      "tempo": {
+        "range": [
+          40,
+          60
+        ],
+        "unit": "quarter"
+      },
+      "display": "pulse_cells_not_staff",
+      "durationAssessment": false,
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "006.06-R02",
+      "lesson": "006",
+      "screen": "006.06",
+      "sourceLine": 456,
+      "type": "timed_sequence",
+      "variant": "reserve_pulse_2",
+      "payload": {
+        "raw": "E4 q G4 q D4 q F4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              67
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              65
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "exactPitchCount": 4,
+        "attacksInTolerance": 4,
+        "total": 4
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "meter": null,
+      "tempo": {
+        "range": [
+          40,
+          60
+        ],
+        "unit": "quarter"
+      },
+      "display": "pulse_cells_not_staff",
+      "durationAssessment": false,
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "007.05-R01",
+      "lesson": "007",
+      "screen": "007.05",
+      "sourceLine": 483,
+      "type": "staff_locations",
+      "variant": "reserve_map_1",
+      "payload": {
+        "locations": [
+          [
+            "line",
+            2
+          ],
+          [
+            "space",
+            4
+          ],
+          [
+            "ledgerBelow",
+            1
+          ],
+          [
+            "line",
+            5
+          ],
+          [
+            "space",
+            2
+          ],
+          [
+            "line",
+            1
+          ],
+          [
+            "space",
+            1
+          ],
+          [
+            "line",
+            4
+          ],
+          [
+            "space",
+            3
+          ],
+          [
+            "line",
+            3
+          ]
+        ],
+        "clef": null,
+        "pitchNames": false
+      },
+      "criteria": {
+        "minCorrect": 8,
+        "total": 10,
+        "coverage": [
+          "line",
+          "space",
+          "ledgerBelow"
+        ]
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "007.05-R02",
+      "lesson": "007",
+      "screen": "007.05",
+      "sourceLine": 483,
+      "type": "staff_locations",
+      "variant": "reserve_map_2",
+      "payload": {
+        "locations": [
+          [
+            "space",
+            2
+          ],
+          [
+            "line",
+            3
+          ],
+          [
+            "line",
+            5
+          ],
+          [
+            "space",
+            1
+          ],
+          [
+            "line",
+            1
+          ],
+          [
+            "ledgerBelow",
+            1
+          ],
+          [
+            "space",
+            4
+          ],
+          [
+            "line",
+            2
+          ],
+          [
+            "line",
+            4
+          ],
+          [
+            "space",
+            3
+          ]
+        ],
+        "clef": null,
+        "pitchNames": false
+      },
+      "criteria": {
+        "minCorrect": 8,
+        "total": 10,
+        "coverage": [
+          "line",
+          "space",
+          "ledgerBelow"
+        ]
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "008.06-R01",
+      "lesson": "008",
+      "screen": "008.06",
+      "sourceLine": 515,
+      "type": "sequence",
+      "variant": "reserve_height_map_1",
+      "payload": {
+        "pitches": [
+          "E4",
+          "C4",
+          "D4",
+          "E4",
+          "C4"
+        ],
+        "notes": [
+          64,
+          60,
+          62,
+          64,
+          60
+        ]
+      },
+      "criteria": {
+        "correct": 5,
+        "total": 5,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "treble_pitch_map_no_duration",
+      "transposePolicy": "none",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "008.06-R02",
+      "lesson": "008",
+      "screen": "008.06",
+      "sourceLine": 515,
+      "type": "sequence",
+      "variant": "reserve_height_map_2",
+      "payload": {
+        "pitches": [
+          "C4",
+          "E4",
+          "C4",
+          "D4",
+          "E4"
+        ],
+        "notes": [
+          60,
+          64,
+          60,
+          62,
+          64
+        ]
+      },
+      "criteria": {
+        "correct": 5,
+        "total": 5,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "treble_pitch_map_no_duration",
+      "transposePolicy": "none",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "009.07-R01",
+      "lesson": "009",
+      "screen": "009.07",
+      "sourceLine": 552,
+      "type": "timed_sequence",
+      "variant": "reserve_duration_1",
+      "payload": {
+        "raw": "D4 h C4 q E4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "allPitches": true,
+        "allAttacks": true,
+        "halfNoteHold": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "meter": null,
+      "display": "duration_exercise",
+      "tempo": null,
+      "tempoPolicy": "selected_calibrated_quarter",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "009.07-R02",
+      "lesson": "009",
+      "screen": "009.07",
+      "sourceLine": 552,
+      "type": "timed_sequence",
+      "variant": "reserve_duration_2",
+      "payload": {
+        "raw": "D4 q E4 h C4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          }
+        ],
+        "totalTicks": 1920,
+        "barTicks": [
+          1920
+        ],
+        "meter": null
+      },
+      "criteria": {
+        "allPitches": true,
+        "allAttacks": true,
+        "halfNoteHold": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "meter": null,
+      "display": "duration_exercise",
+      "tempo": null,
+      "tempoPolicy": "selected_calibrated_quarter",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R01",
+      "lesson": "010",
+      "screen": "010.06",
+      "sourceLine": 584,
+      "type": "timed_sequence",
+      "variant": "reserve_reading_1",
+      "payload": {
+        "raw": "D4 h C4 q E4 q | D4 q C4 q E4 h",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 960,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1440,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 2400,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          }
+        ],
+        "totalTicks": 3840,
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "criteria": {
+        "allPitches": true,
+        "attacksInTolerance": 5,
+        "totalAttacks": 6,
+        "noExtra": true,
+        "bothHalfNotes": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "meter": [
+        4,
+        4
+      ],
+      "tempo": {
+        "range": [
+          40,
+          60
+        ],
+        "unit": "quarter"
+      },
+      "display": "treble_staff_without_names",
+      "audioBeforeAttempt": false,
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R02",
+      "lesson": "010",
+      "screen": "010.06",
+      "sourceLine": 584,
+      "type": "timed_sequence",
+      "variant": "reserve_reading_2",
+      "payload": {
+        "raw": "D4 q E4 q C4 h | E4 h C4 q D4 q",
+        "ppq": 480,
+        "attacks": [
+          {
+            "at": 0,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          },
+          {
+            "at": 480,
+            "duration": 480,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 960,
+            "duration": 960,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 1920,
+            "duration": 960,
+            "midi": [
+              64
+            ]
+          },
+          {
+            "at": 2880,
+            "duration": 480,
+            "midi": [
+              60
+            ]
+          },
+          {
+            "at": 3360,
+            "duration": 480,
+            "midi": [
+              62
+            ]
+          }
+        ],
+        "totalTicks": 3840,
+        "barTicks": [
+          1920,
+          1920
+        ],
+        "meter": [
+          4,
+          4
+        ]
+      },
+      "criteria": {
+        "allPitches": true,
+        "attacksInTolerance": 5,
+        "totalAttacks": 6,
+        "noExtra": true,
+        "bothHalfNotes": true
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "meter": [
+        4,
+        4
+      ],
+      "tempo": {
+        "range": [
+          40,
+          60
+        ],
+        "unit": "quarter"
+      },
+      "display": "treble_staff_without_names",
+      "audioBeforeAttempt": false,
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R03",
+      "lesson": "010",
+      "screen": "010.06",
+      "sourceLine": 584,
+      "type": "sequence",
+      "variant": "reserve_echo_1",
+      "payload": {
+        "pitches": [
+          "E4",
+          "D4",
+          "C4",
+          "E4"
+        ],
+        "notes": [
+          64,
+          62,
+          60,
+          64
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "first_pitch_only",
+      "audioBeforeAttempt": true,
+      "task": "ear_echo",
+      "exactMatchStatus": "no_exact_match_in_checked_scope"
+    },
+    {
+      "id": "010.06-R04",
+      "lesson": "010",
+      "screen": "010.06",
+      "sourceLine": 584,
+      "type": "sequence",
+      "variant": "reserve_echo_2",
+      "payload": {
+        "pitches": [
+          "D4",
+          "C4",
+          "D4",
+          "E4"
+        ],
+        "notes": [
+          62,
+          60,
+          62,
+          64
+        ]
+      },
+      "criteria": {
+        "exactOrder": true,
+        "tempo": null
+      },
+      "origin": "new_author_candidate",
+      "assessmentStatus": "not_runtime_review_required",
+      "display": "first_pitch_only",
+      "audioBeforeAttempt": true,
+      "task": "ear_echo",
+      "exactMatchStatus": "source_match_review_required"
+    }
+  ],
+  "checks": [
+    {
+      "id": "002.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "002.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "002.06-R03",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "003.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "003.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "003.06-R03",
+      "exactSourceMatch": true,
+      "internalDuplicate": false
+    },
+    {
+      "id": "003.06-R04",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "004.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "004.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "005.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "005.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "006.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "006.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "007.05-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "007.05-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "008.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "008.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "009.07-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "009.07-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "010.06-R01",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "010.06-R02",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "010.06-R03",
+      "exactSourceMatch": false,
+      "internalDuplicate": false
+    },
+    {
+      "id": "010.06-R04",
+      "exactSourceMatch": true,
+      "internalDuplicate": false
+    }
+  ],
+  "policy": [
+    "Retain original criteria and difficulty; new variants are author proposals.",
+    "Select unused eligible variants, track exposure per skill and content version. If exhausted, mark practice rather than independent control.",
+    "Exact checks cover literal first-world pitch sequences and all extracted timed fragments, not all prose, transpositions, submotifs or pedagogical equivalence.",
+    "007 checks spatial positions, never exact pitches without clef.",
+    "006 has no student-visible time signature, 009 no invented meter; 003 no student-visible octave digits."
+  ]
+}
