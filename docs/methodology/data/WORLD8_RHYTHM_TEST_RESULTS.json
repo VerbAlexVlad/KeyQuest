@@ -1,0 +1,900 @@
+{
+  "version": "0.22.1",
+  "sourceBlobs": {
+    "profiles": "eb39dadf0572561112604d56132cf4cc93d44e81",
+    "tasks": "45a380e714b171d1a75f056111420c4ce36f5fb0",
+    "capture": "9ae0c381d29b34851bd2572361ba01c69500b3a1"
+  },
+  "execution": "JS runtime, same source functions as committed module",
+  "summary": {
+    "synthetic": 46,
+    "taskProfiles": 94,
+    "bankProfiles": 76,
+    "total": 216,
+    "passed": 216
+  },
+  "checks": {
+    "synthetic": [
+      {
+        "name": "sixteenth_critical_despite_7_of_8",
+        "pass": true
+      },
+      {
+        "name": "triplet_critical_despite_11_of_13",
+        "pass": true
+      },
+      {
+        "name": "triplet_following_beat_required",
+        "pass": true
+      },
+      {
+        "name": "dotted_pair_critical",
+        "pass": true
+      },
+      {
+        "name": "sixteenth_pause_first_attack",
+        "pass": true
+      },
+      {
+        "name": "sixteenth_pause_held_note",
+        "pass": true
+      },
+      {
+        "name": "cross_bar_tie_one_attack",
+        "pass": true
+      },
+      {
+        "name": "tie_early_release_before_boundary",
+        "pass": true
+      },
+      {
+        "name": "tie_short_after_boundary",
+        "pass": true
+      },
+      {
+        "name": "tie_reattack_rejected",
+        "pass": true
+      },
+      {
+        "name": "both_guard_ties_critical",
+        "pass": true
+      },
+      {
+        "name": "guard_noncritical_late_may_pass",
+        "pass": true
+      },
+      {
+        "name": "compound_pulse_720",
+        "pass": true
+      },
+      {
+        "name": "compound_eighth_at_40_is_500ms",
+        "pass": true
+      },
+      {
+        "name": "compound_big_beat_critical",
+        "pass": true
+      },
+      {
+        "name": "compound_not_quarter_tempo",
+        "pass": true
+      },
+      {
+        "name": "up_shared_c4_time_local",
+        "pass": true
+      },
+      {
+        "name": "down_shared_c4_time_local",
+        "pass": true
+      },
+      {
+        "name": "pair_order_independent",
+        "pass": true
+      },
+      {
+        "name": "one_unsynced_pair_allowed",
+        "pass": true
+      },
+      {
+        "name": "two_unsynced_pairs_fail",
+        "pass": true
+      },
+      {
+        "name": "pair_timing_separate",
+        "pass": true
+      },
+      {
+        "name": "bass_all_attacks_required",
+        "pass": true
+      },
+      {
+        "name": "bass_missing_not_compensated",
+        "pass": true
+      },
+      {
+        "name": "extra_note_rejected",
+        "pass": true
+      },
+      {
+        "name": "wrong_pitch_rejected",
+        "pass": true
+      },
+      {
+        "name": "no_internal_credit",
+        "pass": true
+      },
+      {
+        "name": "old_attempt_ignored",
+        "pass": true
+      },
+      {
+        "name": "pedal_state_not_assumed",
+        "pass": true
+      },
+      {
+        "name": "pedal_on_aborts",
+        "pass": true
+      },
+      {
+        "name": "disconnect_aborts",
+        "pass": true
+      },
+      {
+        "name": "missing_calibration",
+        "pass": true
+      },
+      {
+        "name": "unstable_clock",
+        "pass": true
+      },
+      {
+        "name": "count_in_6_8_two_pulses",
+        "pass": true
+      },
+      {
+        "name": "count_in_activity_aborts",
+        "pass": true
+      },
+      {
+        "name": "capture_truncated",
+        "pass": true
+      },
+      {
+        "name": "range_transpose_all_parts",
+        "pass": true
+      },
+      {
+        "name": "range_missing_low_key_rejected",
+        "pass": true
+      },
+      {
+        "name": "same_key_concurrent_rejected",
+        "pass": true
+      },
+      {
+        "name": "no_award_or_hand_inference",
+        "pass": true
+      },
+      {
+        "name": "reserve_not_same_as_full",
+        "pass": true
+      },
+      {
+        "name": "range_original_c2_midi36",
+        "pass": true
+      },
+      {
+        "name": "dotted_shift_inside_tolerance",
+        "pass": true
+      },
+      {
+        "name": "rest_shift_inside_timing_tolerance",
+        "pass": true
+      },
+      {
+        "name": "tempo_outside_task_range",
+        "pass": true
+      },
+      {
+        "name": "zero_velocity_release",
+        "pass": true
+      }
+    ],
+    "taskProfiles": [
+      {
+        "name": "071.2-T01/071.2-N001",
+        "pass": true
+      },
+      {
+        "name": "071.2-T01/071.2-N002",
+        "pass": true
+      },
+      {
+        "name": "071.3-T01/071.3-N001",
+        "pass": true
+      },
+      {
+        "name": "071.3-T01/071.3-N002",
+        "pass": true
+      },
+      {
+        "name": "071.4-T01/071.4-N001",
+        "pass": true
+      },
+      {
+        "name": "071.4-T01/071.4-N002",
+        "pass": true
+      },
+      {
+        "name": "072A.2-T02/072A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "072A.3-T02/072A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "072A.4-T01/072A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "072B.2-T02/072B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "072B.3-T02/072B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "072B.4-T01/072B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.2-T02/073A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.3-T02/073A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.4-T01/073A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.5-T01/073A.5-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.5-T01/073A.5-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "073A.5-T01/073A.5-N002",
+        "pass": true
+      },
+      {
+        "name": "073A.5-T01/073A.5-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.1-T01/073B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "073B.1-T01/073B.1-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.1-T01/073B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "073B.1-T01/073B.1-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.2-T02/073B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "073B.2-T02/073B.2-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.2-T02/073B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "073B.2-T02/073B.2-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.1-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.1-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.2-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "073B.4-T01/073B.2-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "074.2-T01/074.2-T01",
+        "pass": true
+      },
+      {
+        "name": "074.3-T01/074.3-T01",
+        "pass": true
+      },
+      {
+        "name": "074.4-T01/074.4-T01",
+        "pass": true
+      },
+      {
+        "name": "074.4-T01/074.4-T02",
+        "pass": true
+      },
+      {
+        "name": "074.5-T01/074.4-T01",
+        "pass": true
+      },
+      {
+        "name": "074.5-T01/074.4-T02",
+        "pass": true
+      },
+      {
+        "name": "075.2-T01/075.2-N001",
+        "pass": true
+      },
+      {
+        "name": "075.3-T01/075.3-N001",
+        "pass": true
+      },
+      {
+        "name": "075.4-T01/075.4-N001",
+        "pass": true
+      },
+      {
+        "name": "076.2-T01/076.2-N001",
+        "pass": true
+      },
+      {
+        "name": "076.2-T01/076.2-N002",
+        "pass": true
+      },
+      {
+        "name": "076.3-T01/076.3-N001",
+        "pass": true
+      },
+      {
+        "name": "076.3-T01/076.3-N002",
+        "pass": true
+      },
+      {
+        "name": "076.4-T01/076.4-N001",
+        "pass": true
+      },
+      {
+        "name": "076.4-T01/076.4-N002",
+        "pass": true
+      },
+      {
+        "name": "076.5-T01/076.5-N001",
+        "pass": true
+      },
+      {
+        "name": "076.5-T01/076.5-N002",
+        "pass": true
+      },
+      {
+        "name": "077A.2-T01/077A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "077A.3-T01/077A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "077A.4-T02/077A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "077A.4-T02/077A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "077B.1-T01/077B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.2-T01/077B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.3-T01/077B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.4-T02/077B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "078A.2-T01/078A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "078A.3-T01/078A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "078A.4-T01/078A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.1-T01/078B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.2-T01/078B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.2-T01/078B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.3-T01/078B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.4-T01/078B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.4-T01/078B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "079A.2-T01/079A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "079A.3-T01/079A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "079A.4-T01/079A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.3-T01/079B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.4-T01/079B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.4-T01/079B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "079B.4-T02/079B.4-T01",
+        "pass": true
+      },
+      {
+        "name": "079B.5-T01/079B.5-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.5-T02/079B.5-T01",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.1-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.1-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.2-N001-reverse",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "080.2-T01/073B.2-N002-reverse",
+        "pass": true
+      },
+      {
+        "name": "080.2-T02/074.4-T01",
+        "pass": true
+      },
+      {
+        "name": "080.2-T02/074.4-T02",
+        "pass": true
+      },
+      {
+        "name": "080.3-T01/080.3-N001",
+        "pass": true
+      },
+      {
+        "name": "080.3-T02/080.3-N002",
+        "pass": true
+      },
+      {
+        "name": "080.3-T02/080.3-N003",
+        "pass": true
+      },
+      {
+        "name": "080.4-T01/080.4-N001",
+        "pass": true
+      },
+      {
+        "name": "080.4-T01/080.4-N002",
+        "pass": true
+      },
+      {
+        "name": "080.4-T02/080.4-optional-bass",
+        "pass": true
+      }
+    ],
+    "bankProfiles": [
+      {
+        "name": "071.2-N001",
+        "pass": true
+      },
+      {
+        "name": "071.2-N002",
+        "pass": true
+      },
+      {
+        "name": "071.3-N001",
+        "pass": true
+      },
+      {
+        "name": "071.3-N002",
+        "pass": true
+      },
+      {
+        "name": "071.4-N001",
+        "pass": true
+      },
+      {
+        "name": "071.4-N002",
+        "pass": true
+      },
+      {
+        "name": "072A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "072A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "072A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "072B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "072B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "072B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.5-N001",
+        "pass": true
+      },
+      {
+        "name": "073A.5-N002",
+        "pass": true
+      },
+      {
+        "name": "073B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "073B.1-N002",
+        "pass": true
+      },
+      {
+        "name": "073B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "073B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "074.2-N001",
+        "pass": true
+      },
+      {
+        "name": "074.2-N002",
+        "pass": true
+      },
+      {
+        "name": "074.3-N001",
+        "pass": true
+      },
+      {
+        "name": "074.3-N002",
+        "pass": true
+      },
+      {
+        "name": "074.4-N001",
+        "pass": true
+      },
+      {
+        "name": "074.4-N002",
+        "pass": true
+      },
+      {
+        "name": "074.4-N003",
+        "pass": true
+      },
+      {
+        "name": "074.4-N004",
+        "pass": true
+      },
+      {
+        "name": "075.2-N001",
+        "pass": true
+      },
+      {
+        "name": "075.3-N001",
+        "pass": true
+      },
+      {
+        "name": "075.4-N001",
+        "pass": true
+      },
+      {
+        "name": "076.2-N001",
+        "pass": true
+      },
+      {
+        "name": "076.2-N002",
+        "pass": true
+      },
+      {
+        "name": "076.3-N001",
+        "pass": true
+      },
+      {
+        "name": "076.3-N002",
+        "pass": true
+      },
+      {
+        "name": "076.4-N001",
+        "pass": true
+      },
+      {
+        "name": "076.4-N002",
+        "pass": true
+      },
+      {
+        "name": "076.5-N001",
+        "pass": true
+      },
+      {
+        "name": "076.5-N002",
+        "pass": true
+      },
+      {
+        "name": "077A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "077A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "077A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "077A.4-N002",
+        "pass": true
+      },
+      {
+        "name": "077B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "077B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "078A.1-N001",
+        "pass": true
+      },
+      {
+        "name": "078A.1-N002",
+        "pass": true
+      },
+      {
+        "name": "078A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "078A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "078A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "078B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "079A.2-N001",
+        "pass": true
+      },
+      {
+        "name": "079A.3-N001",
+        "pass": true
+      },
+      {
+        "name": "079A.4-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.1-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.2-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.2-N002",
+        "pass": true
+      },
+      {
+        "name": "079B.3-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.4-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.4-N002",
+        "pass": true
+      },
+      {
+        "name": "079B.5-N001",
+        "pass": true
+      },
+      {
+        "name": "079B.5-N002",
+        "pass": true
+      },
+      {
+        "name": "080.3-N001",
+        "pass": true
+      },
+      {
+        "name": "080.3-N002",
+        "pass": true
+      },
+      {
+        "name": "080.3-N003",
+        "pass": true
+      },
+      {
+        "name": "080.4-N001",
+        "pass": true
+      },
+      {
+        "name": "080.4-N002",
+        "pass": true
+      },
+      {
+        "name": "080.4-N003",
+        "pass": true
+      }
+    ]
+  },
+  "limitations": [
+    "Все профили исследовательские, не дают зачёт. JS runtime использовал сохранённые функции и загруженный capture мира 7; Node CLI отдельно не запускался. Реальный инструмент, Android, аудио и APK не проверены.",
+    "Такт 6/8 имеет 1440 ticks, пульс 720; 3/4 — 1440 и 480. Отсчёт один полный такт (в 6/8 две большие доли). Привязка времени к доверенной калибровке; ранние атаки до нулевой точки пока прерывают попытку.",
+    "Окно сопоставления .6 пульса и .49 ближайшего одноимённого звука, оценка min(.2 пульса,250ms,.4 ближайшего интервала партии); предел джиттера 30ms и половина локального окна. Эти значения кандидатные, не утверждённые нормативы.",
+    "Обычное удержание 65–120%, связка 80–120% и физическое удержание на пересекаемой доле. 80% для связки — предложение; no pedal. Паузы проверяются по физическому удержанию внутри ядра, а не акустическому хвосту; допуск min(80ms,.1 pulse,.2 rest).",
+    "Все высоты/число атак обязательны, критические позиции отдельны. Для 080.3-N002 явно добавлена проверка группы шестнадцатых; не считать этот резерв эквивалентом полного контроля. 6/8 обязательны только записанные атаки на больших долях, не выдуманные атаки внутри длинной ноты.",
+    "Парное совпадение min(150ms,.15 pulse); 7/8 для гамм с указанным критерием, остальные пары строго как кандидат. MIDI не видит руки/пальцы, только соответствие нот партии по времени. Одновременная одинаковая физическая высота в разных партиях отклоняется.",
+    "Открытые темпы для синтетики 45 BPM. Для упражнений без указанного порога выбрано ceil(.8*N), для баса обязательны все атаки. Критерии остановки на гаммовых переходах и физический комфорт не реализованы автоматически; свободные карточки, слух и независимые резервы вне этого модуля.",
+    "Транспозиция диапазона 074.2/075.3 требует явных подтверждённых границ устройства; транспозиция связок не поддерживается данным помощником. Не автоматическая смена регистра. Доверенный адаптер необходим для исключения эха и внутреннего аудио.",
+    "Первый прогон: четыре ошибочных ожидания тестов (190ms и -100ms внутри допустимого окна, нижняя граница C2 MIDI36 вместо ошибочно принятой более низкой). Исправлены сценарии, добавлены положительные проверки исходных допусков и точного MIDI36; сам алгоритм допусков не расширен."
+  ],
+  "assessmentEnabled": false
+}
