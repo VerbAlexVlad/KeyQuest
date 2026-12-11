@@ -38,6 +38,30 @@ object Method001Logic {
         }
         return Result(pass,if(pass)"Последовательность выполнена. Это результат пробной практики, не зачёт курса." else "Проверь порядок и полностью отпускай каждую клавишу.")
     }
+    /** Local candidate selection: absence from local history never proves independent freshness. */
+    fun unseenCandidate(ids:List<String>,shown:Set<String>):String? =
+        ids.firstOrNull{it.isNotBlank()&&it !in shown}
+    data class TheoryReview(val correct:Int,val missed:List<Int>,val next:String)
+    /** Five initial answers are retained; remediation is not independent evidence. */
+    fun theoryReview(expected:List<Int>,actual:List<Int>,fullRetry:Boolean=false):TheoryReview?{
+        if(expected.size!=5||actual.size!=5||expected.any{it<0}||actual.any{it<0})return null
+        val missed=expected.indices.filter{expected[it]!=actual[it]}
+        val correct=5-missed.size
+        val next=when{
+            correct==5->"complete"
+            correct==4&&!fullRetry->"correct_missed"
+            else->"review_full"
+        }
+        return TheoryReview(correct,missed,next)
+    }
+    fun firstPhraseMismatch(actual:List<Int>,target:List<Int>):Int?{
+        if(target.isEmpty()||!valid(actual)||!valid(target))return null
+        if(actual.isEmpty())return 0
+        val shift=actual.first()-target.first()
+        if(shift%12!=0)return 0
+        return (0 until minOf(actual.size,target.size)).firstOrNull{actual[it]!=target[it]+shift}
+            ?:if(actual.size!=target.size)minOf(actual.size,target.size)else null
+    }
     data class Tally(val completed:Int,val review:Int,val limited:Int,val unchecked:Int)
     fun tally(states:List<String>,success:Set<String>):Tally{
         val completed=states.count{it in success}
