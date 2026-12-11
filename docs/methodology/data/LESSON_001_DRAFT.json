@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "0.1.0",
+  "schemaVersion": "0.2.0",
   "curriculumRevision": "17.0",
   "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
-  "status": "draft_explicit_overlay_not_app_content",
+  "status": "draft_with_reference_tests_not_app_content",
   "ppq": 480,
   "lesson": "001",
   "policy": {
@@ -19,11 +19,18 @@
       "fingerNumbersFrom": "001.09",
       "latin": false,
       "octaveIndices": false,
-      "midiNumbers": false
+      "midiNumbers": false,
+      "exception001_03": "До as example of name only, not a keyboard label or knowledge test"
     },
     "midiMissing": "not_verified",
     "timingAssessment": "disabled_for_musical_mastery",
-    "deviceDisconnect": "abort_without_penalty"
+    "deviceDisconnect": "abort_without_penalty",
+    "completion": {
+      "theory": "separate",
+      "physicalPractice": "not_verified_until_completed",
+      "fingerTechnique": "self_check_only",
+      "optionalMIDI": "does_not_gate_theory"
+    }
   },
   "screens": [
     {
@@ -97,7 +104,42 @@
       "audioQuiz": {
         "count": 3,
         "hideKeyboardUntilAnswer": true,
-        "compare": "pitch_not_velocity"
+        "compare": "pitch_not_velocity",
+        "items": [
+          {
+            "pitches": [
+              48,
+              72
+            ],
+            "velocity": [
+              64,
+              64
+            ],
+            "correctIndex": 1
+          },
+          {
+            "pitches": [
+              72,
+              48
+            ],
+            "velocity": [
+              42,
+              78
+            ],
+            "correctIndex": 0
+          },
+          {
+            "pitches": [
+              55,
+              67
+            ],
+            "velocity": [
+              64,
+              64
+            ],
+            "correctIndex": 1
+          }
+        ]
       },
       "demoPitches": [
         [
@@ -148,7 +190,8 @@
         ],
         "findAscendingDistinct": 3,
         "minForRepeatConcept": 2,
-        "shortRange": "mark_limit"
+        "shortRange": "mark_limit",
+        "rangePolicy": "Use actual confirmed playable MIDI range; 2 available C notes require both; 1 available C is range_limited, not mastery."
       },
       "control": {
         "screenFindCount": 2,
@@ -249,7 +292,61 @@
       "quiz": {
         "count": 5,
         "minCorrect": 4,
-        "correctErrorsAfterwards": true
+        "correctErrorsAfterwards": true,
+        "items": [
+          {
+            "id": "q1",
+            "prompt": "Что происходит с высотой звука, когда мы идём по клавиатуре вправо?",
+            "choices": [
+              "Звук становится выше",
+              "Звук обязательно становится громче",
+              "Звук становится ниже"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "q2",
+            "prompt": "Где находится До около двух чёрных клавиш?",
+            "choices": [
+              "Сразу слева",
+              "Между ними",
+              "Сразу справа"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "q3",
+            "prompt": "Где находится Ре около двух чёрных клавиш?",
+            "choices": [
+              "Между ними",
+              "Сразу слева",
+              "Сразу справа"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "q4",
+            "prompt": "Какой палец правой руки называют первым?",
+            "choices": [
+              "Большой",
+              "Указательный",
+              "Мизинец"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "q5",
+            "prompt": "У двух клавиш До в разных местах клавиатуры одинаковое имя?",
+            "choices": [
+              "Да, но высота разная",
+              "Нет, имена разные",
+              "Да, и высота всегда одинаковая"
+            ],
+            "correct": 0
+          }
+        ],
+        "shuffleChoices": true,
+        "firstAttemptRecorded": true
       },
       "midi": [
         {
@@ -268,17 +365,105 @@
           "transposePolicy": "one_shared_octave_shift",
           "timeLimit": null,
           "exactOrder": true,
-          "hideHighlight": true
+          "hideHighlight": true,
+          "presentation": "russian_note_names_only_no_target_highlighting",
+          "variants": [
+            {
+              "id": "001.11-A",
+              "origin": "methodology_17.0",
+              "names": [
+                "До",
+                "Ми",
+                "Ре",
+                "До"
+              ],
+              "notes": [
+                60,
+                64,
+                62,
+                60
+              ]
+            },
+            {
+              "id": "001.11-B",
+              "origin": "new_original_candidate",
+              "names": [
+                "Ре",
+                "До",
+                "Ми",
+                "Ре"
+              ],
+              "notes": [
+                62,
+                60,
+                64,
+                62
+              ]
+            },
+            {
+              "id": "001.11-C",
+              "origin": "new_original_candidate",
+              "names": [
+                "Ми",
+                "До",
+                "Ре",
+                "Ми"
+              ],
+              "notes": [
+                64,
+                60,
+                62,
+                64
+              ]
+            },
+            {
+              "id": "001.11-D",
+              "origin": "new_original_candidate",
+              "names": [
+                "До",
+                "Ре",
+                "До",
+                "Ми"
+              ],
+              "notes": [
+                60,
+                62,
+                60,
+                64
+              ]
+            },
+            {
+              "id": "001.11-E",
+              "origin": "new_original_candidate",
+              "names": [
+                "Ре",
+                "Ми",
+                "До",
+                "Ре"
+              ],
+              "notes": [
+                62,
+                64,
+                60,
+                62
+              ]
+            }
+          ]
         }
       ],
-      "repeat": "alternate_after_review_required",
-      "note": "Alternative independent four-note motive not authored yet."
+      "repeat": "unused_variant_after_review; when exhausted mark rehearsal not independent",
+      "note": "Variant A from curriculum; B–E are new proposed originals, not yet pedagogically approved. Names visible, no staff/letters/octave labels. Not a listening test."
     },
     {
       "id": "001.12",
       "mode": "summary_and_repeat",
       "sourceLine": 289,
-      "assessment": null
+      "assessment": null,
+      "messages": {
+        "full": "Ты закончил первое занятие и сыграл первую мелодию.",
+        "theoryOnly": "Теория завершена; практическая проверка ожидает подключения.",
+        "practicePending": "Объяснения пройдены. Осталось повторить упражнения на инструменте."
+      }
     }
   ],
   "dynamicExamples": [
