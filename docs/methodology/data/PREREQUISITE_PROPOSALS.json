@@ -1,0 +1,1874 @@
+{
+  "schemaVersion": "0.2.0",
+  "curriculumBlob": "658b265e45d64dae7d25e9e0c0bf134864102f0a",
+  "baseGraphBlob": "769055ce50aa93c5c8ad58ec914dc5ade8e65f0d",
+  "status": "candidate_skill_dependencies_not_unlock_graph",
+  "summary": {
+    "lessons": 153,
+    "sourceEdges": 262,
+    "proposedEdges": 208,
+    "previouslyUnspecified": 76,
+    "cycles": 0,
+    "forwardEdges": 0
+  },
+  "proposals": [
+    {
+      "id": "001",
+      "title": "Знакомство с инструментом: первый музыкальный звук",
+      "sourceLine": 215,
+      "proposedPrerequisites": [],
+      "status": "entry_no_prerequisite"
+    },
+    {
+      "id": "003",
+      "title": "Буквы: До — это C",
+      "sourceLine": 329,
+      "proposedPrerequisites": [
+        "002"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "004",
+      "title": "Октавы: почему До бывает C4 и C5",
+      "sourceLine": 361,
+      "proposedPrerequisites": [
+        "002",
+        "003"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "005",
+      "title": "Пять пальцев и пять соседних клавиш",
+      "sourceLine": 393,
+      "proposedPrerequisites": [
+        "001",
+        "002",
+        "004"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "006",
+      "title": "Пульс, скорость и метроном",
+      "sourceLine": 427,
+      "proposedPrerequisites": [
+        "001"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "007",
+      "title": "Нотный стан: как звук становится знаком",
+      "sourceLine": 459,
+      "proposedPrerequisites": [
+        "004"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "008",
+      "title": "Скрипичный ключ и первые три ноты",
+      "sourceLine": 486,
+      "proposedPrerequisites": [
+        "007",
+        "004"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "009",
+      "title": "Сколько длится нота: четверть, половинная, целая",
+      "sourceLine": 518,
+      "proposedPrerequisites": [
+        "006",
+        "008"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "010",
+      "title": "Первый мини-концерт: читаем и играем",
+      "sourceLine": 555,
+      "proposedPrerequisites": [
+        "008",
+        "009"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "011A",
+      "title": "Читаем Фа и Соль",
+      "sourceLine": 591,
+      "proposedPrerequisites": [
+        "008",
+        "009",
+        "010"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "011B",
+      "title": "Верхняя часть первой октавы: Ля, Си, До",
+      "sourceLine": 618,
+      "proposedPrerequisites": [
+        "011A",
+        "004"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "012",
+      "title": "Размер 4/4: доли, сильное место и тактовая черта",
+      "sourceLine": 645,
+      "proposedPrerequisites": [
+        "006",
+        "009",
+        "010"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "013",
+      "title": "Паузы: тишина тоже длится",
+      "sourceLine": 672,
+      "proposedPrerequisites": [
+        "009",
+        "012"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "014",
+      "title": "Размер 2/4: шаги марша",
+      "sourceLine": 699,
+      "proposedPrerequisites": [
+        "012",
+        "013"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "015",
+      "title": "Размер 3/4: танцевальное кружение",
+      "sourceLine": 721,
+      "proposedPrerequisites": [
+        "014",
+        "009"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "016",
+      "title": "Восьмые: два звука за одну долю",
+      "sourceLine": 748,
+      "proposedPrerequisites": [
+        "009",
+        "012"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "017",
+      "title": "Восьмая пауза и игра между ударами",
+      "sourceLine": 780,
+      "proposedPrerequisites": [
+        "013",
+        "016"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "018A",
+      "title": "Половинная с точкой: три доли",
+      "sourceLine": 807,
+      "proposedPrerequisites": [
+        "009",
+        "015"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "018B",
+      "title": "Четверть с точкой: полторы доли",
+      "sourceLine": 829,
+      "proposedPrerequisites": [
+        "016",
+        "018A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "019A",
+      "title": "Соединительная лига: удерживаем один звук",
+      "sourceLine": 851,
+      "proposedPrerequisites": [
+        "009",
+        "012"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "019B",
+      "title": "Реприза: повторяем записанный участок",
+      "sourceLine": 873,
+      "proposedPrerequisites": [
+        "012",
+        "014"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "019C",
+      "title": "Затакт: начинаем до первого «раз»",
+      "sourceLine": 890,
+      "proposedPrerequisites": [
+        "014",
+        "015",
+        "016"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "020",
+      "title": "Страж языка музыки: читаем незнакомую музыку",
+      "sourceLine": 907,
+      "proposedPrerequisites": [
+        "011B",
+        "012",
+        "013",
+        "014",
+        "015",
+        "016",
+        "017",
+        "018A",
+        "018B",
+        "019A",
+        "019B",
+        "019C"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "041A",
+      "title": "Полутон: самый маленький шаг",
+      "sourceLine": 1304,
+      "proposedPrerequisites": [
+        "002",
+        "004",
+        "038"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "041B",
+      "title": "Тон и двенадцать маленьких шагов",
+      "sourceLine": 1328,
+      "proposedPrerequisites": [
+        "041A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "042",
+      "title": "Диез: знак повышения",
+      "sourceLine": 1352,
+      "proposedPrerequisites": [
+        "041A",
+        "041B",
+        "008"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "043",
+      "title": "Бемоль: знак понижения и два имени",
+      "sourceLine": 1376,
+      "proposedPrerequisites": [
+        "041A",
+        "042"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "044",
+      "title": "Бекар и срок действия знака",
+      "sourceLine": 1400,
+      "proposedPrerequisites": [
+        "042",
+        "043",
+        "019A",
+        "012"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "045A",
+      "title": "Тоника и музыкальный дом",
+      "sourceLine": 1424,
+      "proposedPrerequisites": [
+        "002",
+        "006"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "045B",
+      "title": "Гамма До мажор и ступени",
+      "sourceLine": 1448,
+      "proposedPrerequisites": [
+        "045A",
+        "041B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "046",
+      "title": "Соль мажор: один знак у ключа",
+      "sourceLine": 1472,
+      "proposedPrerequisites": [
+        "045B",
+        "042",
+        "044",
+        "011B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "047",
+      "title": "Фа мажор: один бемоль у ключа",
+      "sourceLine": 1496,
+      "proposedPrerequisites": [
+        "045B",
+        "043",
+        "044",
+        "011B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "048",
+      "title": "Натуральный ля минор и родственные гаммы",
+      "sourceLine": 1520,
+      "proposedPrerequisites": [
+        "045A",
+        "045B",
+        "011B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "049",
+      "title": "Транспозиция: та же мелодия в другом месте",
+      "sourceLine": 1544,
+      "proposedPrerequisites": [
+        "041B",
+        "045B",
+        "046",
+        "047"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "050",
+      "title": "Страж чёрных клавиш: музыка со знаками",
+      "sourceLine": 1568,
+      "proposedPrerequisites": [
+        "042",
+        "043",
+        "044",
+        "046",
+        "047",
+        "048",
+        "049"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "051",
+      "title": "Интервал: два способа измерить расстояние",
+      "sourceLine": 1602,
+      "proposedPrerequisites": [
+        "041A",
+        "041B",
+        "002"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "052A",
+      "title": "Секунды: соседние имена",
+      "sourceLine": 1626,
+      "proposedPrerequisites": [
+        "051",
+        "041B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "052B",
+      "title": "Терции: один звук между крайними",
+      "sourceLine": 1650,
+      "proposedPrerequisites": [
+        "051",
+        "052A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "053",
+      "title": "Чистые интервалы: прима, кварта, квинта и октава",
+      "sourceLine": 1674,
+      "proposedPrerequisites": [
+        "051",
+        "052A",
+        "052B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "054A",
+      "title": "Сексты и септимы",
+      "sourceLine": 1698,
+      "proposedPrerequisites": [
+        "053",
+        "051"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "054B",
+      "title": "Тритон и обращения интервалов",
+      "sourceLine": 1717,
+      "proposedPrerequisites": [
+        "054A",
+        "053"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "055A",
+      "title": "Первый аккорд: мажорное трезвучие",
+      "sourceLine": 1741,
+      "proposedPrerequisites": [
+        "052B",
+        "053",
+        "045B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "055B",
+      "title": "Минорное трезвучие и другие виды",
+      "sourceLine": 1765,
+      "proposedPrerequisites": [
+        "055A",
+        "052B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "056A",
+      "title": "Устойчивые ступени и разрешение",
+      "sourceLine": 1789,
+      "proposedPrerequisites": [
+        "045B",
+        "048"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "056B",
+      "title": "Три главных аккорда: T, S, D",
+      "sourceLine": 1813,
+      "proposedPrerequisites": [
+        "055A",
+        "056A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "057A",
+      "title": "Обращения трезвучий",
+      "sourceLine": 1837,
+      "proposedPrerequisites": [
+        "055A",
+        "055B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "057B",
+      "title": "Плавная смена аккордов",
+      "sourceLine": 1861,
+      "proposedPrerequisites": [
+        "057A",
+        "056B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "058",
+      "title": "Септаккорд G7: напряжение и разрешение",
+      "sourceLine": 1885,
+      "proposedPrerequisites": [
+        "055A",
+        "054A",
+        "056B",
+        "057A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "059A",
+      "title": "Разложенный аккорд: играем по очереди",
+      "sourceLine": 1909,
+      "proposedPrerequisites": [
+        "055A",
+        "055B",
+        "009"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "059B",
+      "title": "Сопровождение левой рукой",
+      "sourceLine": 1933,
+      "proposedPrerequisites": [
+        "059A",
+        "039",
+        "037"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "060",
+      "title": "Страж аккордов: подбираем сопровождение",
+      "sourceLine": 1957,
+      "proposedPrerequisites": [
+        "056B",
+        "057B",
+        "058",
+        "059B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "061A",
+      "title": "Тихо и громко: первые знаки динамики",
+      "sourceLine": 2234,
+      "proposedPrerequisites": [
+        "006",
+        "010",
+        "021"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "061B",
+      "title": "От очень тихого к очень громкому: оттенки и баланс рук",
+      "sourceLine": 2264,
+      "proposedPrerequisites": [
+        "061A",
+        "040"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "062",
+      "title": "Crescendo и diminuendo: звук приближается и удаляется",
+      "sourceLine": 2286,
+      "proposedPrerequisites": [
+        "061A",
+        "061B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "063",
+      "title": "Legato: звуки передают друг другу эстафету",
+      "sourceLine": 2306,
+      "proposedPrerequisites": [
+        "005",
+        "009",
+        "019A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "064",
+      "title": "Staccato: у звука появляется воздух",
+      "sourceLine": 2328,
+      "proposedPrerequisites": [
+        "009",
+        "063"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "065",
+      "title": "Акцент: выдели именно эту ноту",
+      "sourceLine": 2348,
+      "proposedPrerequisites": [
+        "061A",
+        "006",
+        "012"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "066",
+      "title": "Фраза: музыкальное предложение",
+      "sourceLine": 2368,
+      "proposedPrerequisites": [
+        "010",
+        "045A",
+        "019A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "067",
+      "title": "Педаль сустейна: отпустил клавишу, а звук остался",
+      "sourceLine": 2388,
+      "proposedPrerequisites": [
+        "009",
+        "023"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "068A",
+      "title": "Педаль меняется вместе с аккордами",
+      "sourceLine": 2410,
+      "proposedPrerequisites": [
+        "067",
+        "057B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "068B",
+      "title": "Запаздывающая педаль: соединяем гармонии мягче",
+      "sourceLine": 2430,
+      "proposedPrerequisites": [
+        "068A",
+        "057B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "069",
+      "title": "Одна пьеса — два характера",
+      "sourceLine": 2450,
+      "proposedPrerequisites": [
+        "061A",
+        "062",
+        "063",
+        "064",
+        "065",
+        "066"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "070",
+      "title": "Страж выразительности: маленькое выступление",
+      "sourceLine": 2470,
+      "proposedPrerequisites": [
+        "069",
+        "068A",
+        "068B",
+        "061B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "082",
+      "title": "Эхо: две и три ноты без подсказки",
+      "sourceLine": 2820,
+      "proposedPrerequisites": [
+        "081",
+        "008"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "092",
+      "title": "Читаем музыкальные слова, а не буквы",
+      "sourceLine": 3113,
+      "proposedPrerequisites": [
+        "091",
+        "051",
+        "019A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "093",
+      "title": "Смотрим на ноту вперёд и продолжаем после ошибки",
+      "sourceLine": 3132,
+      "proposedPrerequisites": [
+        "091",
+        "092",
+        "006"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "094",
+      "title": "Читаем сложный ритм до игры мелодии",
+      "sourceLine": 3151,
+      "proposedPrerequisites": [
+        "091",
+        "077B",
+        "078B",
+        "079B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "095A",
+      "title": "Читаем аккорды как вертикальные фигуры",
+      "sourceLine": 3170,
+      "proposedPrerequisites": [
+        "091",
+        "055A",
+        "057A"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "095B",
+      "title": "Читаем одновременно верхний и нижний станы",
+      "sourceLine": 3189,
+      "proposedPrerequisites": [
+        "095A",
+        "040",
+        "037"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "096A",
+      "title": "Высокие ноты и добавочные линии сверху",
+      "sourceLine": 3208,
+      "proposedPrerequisites": [
+        "011B",
+        "008",
+        "091"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "096B",
+      "title": "Низкие ноты и добавочные линии снизу",
+      "sourceLine": 3227,
+      "proposedPrerequisites": [
+        "032A",
+        "032B",
+        "091"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "097",
+      "title": "Квинтовый круг: карта ключевых знаков",
+      "sourceLine": 3246,
+      "proposedPrerequisites": [
+        "045B",
+        "046",
+        "047",
+        "048"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "098A",
+      "title": "Ре мажор: два диеза",
+      "sourceLine": 3265,
+      "proposedPrerequisites": [
+        "097",
+        "046",
+        "044"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "098B",
+      "title": "Си-бемоль мажор: два бемоля",
+      "sourceLine": 3284,
+      "proposedPrerequisites": [
+        "097",
+        "047",
+        "044"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "099A",
+      "title": "Гармонический минор: сильнее тянемся домой",
+      "sourceLine": 3303,
+      "proposedPrerequisites": [
+        "048",
+        "044",
+        "045B"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    },
+    {
+      "id": "099B",
+      "title": "Мелодический минор: сглаживаем подъём",
+      "sourceLine": 3322,
+      "proposedPrerequisites": [
+        "099A",
+        "048"
+      ],
+      "status": "author_proposal_not_source_requirement"
+    }
+  ],
+  "proposedEdges": [
+    {
+      "from": "002",
+      "to": "003",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "002",
+      "to": "004",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "003",
+      "to": "004",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "001",
+      "to": "005",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "002",
+      "to": "005",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "004",
+      "to": "005",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "001",
+      "to": "006",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "004",
+      "to": "007",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "007",
+      "to": "008",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "004",
+      "to": "008",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "006",
+      "to": "009",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "008",
+      "to": "009",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "008",
+      "to": "010",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "010",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "008",
+      "to": "011A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "011A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "010",
+      "to": "011A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "011A",
+      "to": "011B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "004",
+      "to": "011B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "006",
+      "to": "012",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "012",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "010",
+      "to": "012",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "013",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "013",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "014",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "013",
+      "to": "014",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "014",
+      "to": "015",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "015",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "016",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "016",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "013",
+      "to": "017",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "016",
+      "to": "017",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "018A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "015",
+      "to": "018A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "016",
+      "to": "018B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "018A",
+      "to": "018B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "019A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "019A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "019B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "014",
+      "to": "019B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "014",
+      "to": "019C",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "015",
+      "to": "019C",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "016",
+      "to": "019C",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "011B",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "013",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "014",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "015",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "016",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "017",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "018A",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "018B",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019A",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019B",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019C",
+      "to": "020",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "002",
+      "to": "041A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "004",
+      "to": "041A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "038",
+      "to": "041A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041A",
+      "to": "041B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041A",
+      "to": "042",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041B",
+      "to": "042",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "008",
+      "to": "042",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041A",
+      "to": "043",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "042",
+      "to": "043",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "042",
+      "to": "044",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "043",
+      "to": "044",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019A",
+      "to": "044",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "044",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "002",
+      "to": "045A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "006",
+      "to": "045A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045A",
+      "to": "045B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041B",
+      "to": "045B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "046",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "042",
+      "to": "046",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "044",
+      "to": "046",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "011B",
+      "to": "046",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "047",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "043",
+      "to": "047",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "044",
+      "to": "047",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "011B",
+      "to": "047",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045A",
+      "to": "048",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "048",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "011B",
+      "to": "048",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041B",
+      "to": "049",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "049",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "046",
+      "to": "049",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "047",
+      "to": "049",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "042",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "043",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "044",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "046",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "047",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "048",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "049",
+      "to": "050",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041A",
+      "to": "051",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041B",
+      "to": "051",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "002",
+      "to": "051",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "051",
+      "to": "052A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "041B",
+      "to": "052A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "051",
+      "to": "052B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "052A",
+      "to": "052B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "051",
+      "to": "053",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "052A",
+      "to": "053",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "052B",
+      "to": "053",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "053",
+      "to": "054A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "051",
+      "to": "054A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "054A",
+      "to": "054B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "053",
+      "to": "054B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "052B",
+      "to": "055A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "053",
+      "to": "055A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "055A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055A",
+      "to": "055B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "052B",
+      "to": "055B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "056A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "048",
+      "to": "056A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055A",
+      "to": "056B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "056A",
+      "to": "056B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055A",
+      "to": "057A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055B",
+      "to": "057A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "057A",
+      "to": "057B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "056B",
+      "to": "057B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055A",
+      "to": "058",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "054A",
+      "to": "058",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "056B",
+      "to": "058",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "057A",
+      "to": "058",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055A",
+      "to": "059A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055B",
+      "to": "059A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "059A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "059A",
+      "to": "059B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "039",
+      "to": "059B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "037",
+      "to": "059B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "056B",
+      "to": "060",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "057B",
+      "to": "060",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "058",
+      "to": "060",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "059B",
+      "to": "060",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "006",
+      "to": "061A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "010",
+      "to": "061A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "021",
+      "to": "061A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "061A",
+      "to": "061B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "040",
+      "to": "061B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "061A",
+      "to": "062",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "061B",
+      "to": "062",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "005",
+      "to": "063",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "063",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019A",
+      "to": "063",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "064",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "063",
+      "to": "064",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "061A",
+      "to": "065",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "006",
+      "to": "065",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "012",
+      "to": "065",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "010",
+      "to": "066",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045A",
+      "to": "066",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019A",
+      "to": "066",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "009",
+      "to": "067",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "023",
+      "to": "067",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "067",
+      "to": "068A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "057B",
+      "to": "068A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "068A",
+      "to": "068B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "057B",
+      "to": "068B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "061A",
+      "to": "069",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "062",
+      "to": "069",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "063",
+      "to": "069",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "064",
+      "to": "069",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "065",
+      "to": "069",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "066",
+      "to": "069",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "069",
+      "to": "070",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "068A",
+      "to": "070",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "068B",
+      "to": "070",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "061B",
+      "to": "070",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "081",
+      "to": "082",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "008",
+      "to": "082",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "091",
+      "to": "092",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "051",
+      "to": "092",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "019A",
+      "to": "092",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "091",
+      "to": "093",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "092",
+      "to": "093",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "006",
+      "to": "093",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "091",
+      "to": "094",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "077B",
+      "to": "094",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "078B",
+      "to": "094",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "079B",
+      "to": "094",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "091",
+      "to": "095A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "055A",
+      "to": "095A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "057A",
+      "to": "095A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "095A",
+      "to": "095B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "040",
+      "to": "095B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "037",
+      "to": "095B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "011B",
+      "to": "096A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "008",
+      "to": "096A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "091",
+      "to": "096A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "032A",
+      "to": "096B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "032B",
+      "to": "096B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "091",
+      "to": "096B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "097",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "046",
+      "to": "097",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "047",
+      "to": "097",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "048",
+      "to": "097",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "097",
+      "to": "098A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "046",
+      "to": "098A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "044",
+      "to": "098A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "097",
+      "to": "098B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "047",
+      "to": "098B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "044",
+      "to": "098B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "048",
+      "to": "099A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "044",
+      "to": "099A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "045B",
+      "to": "099A",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "099A",
+      "to": "099B",
+      "kind": "author_proposal"
+    },
+    {
+      "from": "048",
+      "to": "099B",
+      "kind": "author_proposal"
+    }
+  ],
+  "policy": "These are author proposals derived from lesson topics and route, not explicit source requirements. Lesson-level links must be decomposed into skills and mode-specific conditions; do not gate physical practice, hardware fallback, or theory on this alone."
+}
