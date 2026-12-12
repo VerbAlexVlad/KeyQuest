@@ -209,6 +209,12 @@
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
                 add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
+            }else if(t.optString("adapter") in setOf("staff_drill","rhythm_builder","manual_review")){
+                val type=t.getString("adapter")
+                val state=methodCoursePrefs().getString("state_"+t.getString("id"),null)
+                val label=when(type){"staff_drill"->"Нотный стан";"rhythm_builder"->"Конструктор длительностей";else->"Самопроверка и заметка"}
+                val suffix=if(type=="manual_review"){if(state=="self_report")" · заметка сохранена" else ""}else if(ru.keyquest.core.MethodCourseLogic.trainingPassed(state))" · выполнено" else ""
+                button(c,(i+1).toString()+". "+label+suffix){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter")=="pedal_drill"){
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pedal_drill_ok"
                 button(c,(i+1).toString()+". Педаль сустейна"+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
@@ -243,7 +249,7 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
-        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")){methodCourseScreen(lesson,screenIndex);return}
+        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review")){methodCourseScreen(lesson,screenIndex);return}
         val p=t.getJSONObject("payload")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
@@ -947,6 +953,143 @@
             }
             render()
         }
+        fun manualReview(){
+            val prefs=methodCoursePrefs()
+            val key="manual_note_"+id
+            val previous=try{org.json.JSONObject(prefs.getString(key,"{}")?:"{}")}catch(_:Exception){org.json.JSONObject()}
+            add(body,method001Plain(p.getString("title"),20f),4)
+            add(body,method001Plain("Отмечай только то, что действительно сделал. Можно сохранить частичную заметку, без оценки навыка и звёзд.",14f),4)
+            val items=p.getJSONArray("items")
+            val checks=mutableListOf<android.widget.CheckBox>()
+            for(i in 0 until items.length()){
+                val cb=android.widget.CheckBox(this)
+                cb.text=items.getString(i)
+                cb.setTextColor(0xffe6eaf2.toInt())
+                cb.isChecked=previous.optJSONArray("checked")?.optBoolean(i,false)==true
+                checks.add(cb);add(body,cb,4)
+            }
+            add(body,method001Plain(p.getString("prompt"),15f),4)
+            val note=android.widget.EditText(this)
+            note.setTextColor(0xffe6eaf2.toInt());note.setHintTextColor(0xffacb7c8.toInt())
+            note.hint="Твоя заметка";note.minLines=3
+            note.filters=arrayOf(android.text.InputFilter.LengthFilter(1500))
+            note.setText(previous.optString("note",""));add(body,note,4)
+            button(body,"Сохранить заметку",true){
+                if(!live())return@button
+                val value=org.json.JSONObject().put("checked",org.json.JSONArray(checks.map{it.isChecked})).put("note",note.text.toString())
+                if(!prefs.edit().putString(key,value.toString()).commit()){info.text="Не удалось сохранить заметку.";return@button}
+                finish("self_report","Заметка сохранена. Навык не проверен автоматически.")
+            }
+        }
+        fun staffDrill(){
+            val positions=method001Ints(p.getJSONArray("positions"))
+            val kind=p.getString("kind")
+            val clef=p.getString("clef")
+            val notes=p.optJSONArray("notes")?.let{method001Ints(it)}?:emptyList()
+            var i=0
+            fun render(){
+                body.removeAllViews()
+                if(i==positions.size){finish(if(kind=="midi")"staff_midi_ok" else "staff_entry_ok",if(kind=="midi")"Все показанные высоты сыграны. Темп и длительности не оценивались." else "Все позиции нотного стана найдены.");return}
+                val target=positions[i]
+                val placement=kind!="midi"
+                var marked:Int?=if(placement)null else target
+                var correct=false
+                add(body,method001Plain("Нотный стан · "+(i+1)+" из "+positions.size,18f),4)
+                val clefName=when(clef){"bass"->"Басовый ключ · нижняя линия Соль большой октавы (G2)";"treble"->"Скрипичный ключ · нижняя линия Ми первой октавы (E4)";else->"Без ключа · считаем линии снизу"}
+                add(body,method001Plain(clefName,14f),4)
+                val prompt=when(kind){"location"->p.getJSONArray("prompts").getString(i);"place"->"Поставь "+methodCourseName(notes[i])+" · октава "+(notes[i]/12-1);else->"Сыграй показанную ноту на синтезаторе без подсказки клавиатуры."}
+                add(body,method001Plain(prompt,18f),4)
+                val staff=object:android.view.View(this@MainActivity){
+                    val pen=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
+                    fun step()=height/24f
+                    fun y(pos:Int)=height*.75f-pos*step()
+                    override fun onDraw(canvas:android.graphics.Canvas){
+                        val w=width.toFloat()
+                        canvas.drawColor(0xfff5f2eb.toInt())
+                        pen.color=0xff152036.toInt();pen.strokeWidth=2f
+                        for(l in 0..4){
+                            canvas.drawLine(18f,y(l*2),w-18f,y(l*2),pen)
+                            if(clef=="none"){pen.textSize=step();canvas.drawText((l+1).toString(),4f,y(l*2)-3f,pen)}
+                        }
+                        if(clef!="none"){pen.textSize=step()*2f;canvas.drawText(if(clef=="bass")"F" else "G",22f,y(4),pen)}
+                        marked?.let{pos->
+                            val x=w*.55f
+                            pen.color=if(correct)0xff25815b.toInt() else 0xff152036.toInt()
+                            var ledger=-2;while(ledger>=pos){canvas.drawLine(x-step(),y(ledger),x+step(),y(ledger),pen);ledger-=2}
+                            ledger=10;while(ledger<=pos){canvas.drawLine(x-step(),y(ledger),x+step(),y(ledger),pen);ledger+=2}
+                            val yy=y(pos)
+                            canvas.drawOval(x-step()*.8f,yy-step()*.48f,x+step()*.8f,yy+step()*.48f,pen)
+                        }
+                    }
+                    override fun onTouchEvent(event:android.view.MotionEvent):Boolean{
+                        if(!placement)return false
+                        if(event.action==android.view.MotionEvent.ACTION_UP&&live()&&!correct){
+                            val pos=kotlin.math.round((y(0)-event.y)/step()).toInt()
+                            if(pos in -6..14){
+                                marked=pos;correct=pos==target
+                                info.text=if(correct)"Верно. Нажми «Дальше»." else "Проверь место головки: линии считаются снизу. Попробуй ещё раз."
+                                invalidate();performClick()
+                            }
+                        }
+                        return true
+                    }
+                    override fun performClick():Boolean{super.performClick();return true}
+                }
+                add(body,staff,6,300)
+                if(placement){
+                    add(body,method001Plain("Коснись линии, промежутка или места добавочной линии.",14f),4)
+                    if(kind=="place")button(body,"Послушать поставленную ноту"){
+                        if(correct)play(listOf(notes[i])){info.text="Верно."}else info.text="Сначала найди правильную позицию."
+                    }
+                    button(body,"Дальше",true){if(correct){i++;render()}else info.text="Сначала поставь головку верно."}
+                }else{
+                    button(body,"Играть",true){
+                        receive(1){actual->
+                            if(actual.singleOrNull()==notes[i]){i++;info.text="Верно.";render()}
+                            else info.text="Не та высота. Обрати внимание на ключ и октаву."
+                        }
+                    }
+                }
+            }
+            render()
+        }
+        fun rhythmBuilder(){
+            val required=p.getJSONArray("required")
+            val patterns=List(required.length()){method001Ints(required.getJSONArray(it))}
+            val extra=p.getJSONArray("extra")
+            val extras=List(extra.length()){method001Ints(extra.getJSONArray(it))}
+            val values=mutableListOf<Int>()
+            var position=0
+            val names=mapOf(1 to "Четверть",2 to "Половинная",4 to "Целая")
+            fun render(){
+                body.removeAllViews()
+                if(position==patterns.size+1){finish("rhythm_builder_ok","Все четыре дорожки собраны. Это проверка длительностей, не игры на MIDI.");return}
+                val allowed=if(position<patterns.size)listOf(patterns[position])else extras
+                add(body,method001Plain("Ритмическая мозаика "+(position+1)+"/"+(patterns.size+1),18f),4)
+                add(body,method001Plain(if(position<patterns.size)"Собери: "+patterns[position].joinToString(" + "){names.getValue(it)} else "Собери ещё один вариант из четырёх долей.",16f),4)
+                val row=android.widget.LinearLayout(this);row.orientation=android.widget.LinearLayout.HORIZONTAL
+                for(n in values){
+                    val cell=method001Plain(n.toString()+" дол.",14f)
+                    cell.setBackgroundColor(0xff314c68.toInt())
+                    row.addView(cell,android.widget.LinearLayout.LayoutParams(0,dp(44),n.toFloat()))
+                }
+                if(values.sum()<4){val empty=method001Plain("Свободно "+(4-values.sum()),14f);row.addView(empty,android.widget.LinearLayout.LayoutParams(0,dp(44),(4-values.sum()).toFloat()))}
+                add(body,row,6)
+                for((n,name) in names)button(body,name+" · "+n){if(values.sum()+n<=4){values.add(n);render()}else info.text="Не помещается в четыре доли."}
+                button(body,"Убрать последнюю"){if(values.isNotEmpty()){values.removeAt(values.lastIndex);render()}}
+                button(body,"Послушать дорожку"){
+                    if(values.sum()!=4){info.text="Сначала заполни четыре доли.";return@button}
+                    val events=org.json.JSONArray();var tick=0
+                    for(n in values){events.put(org.json.JSONObject().put("midi",60).put("atMs",tick*1000).put("durationMs",n*1000-30).put("velocity",70));tick+=n}
+                    audioEvents(events,30){info.text="Пример завершён."}
+                }
+                button(body,"Проверить",true){
+                    if(ru.keyquest.core.MethodCourseLogic.rhythmPatternAllowed(values,allowed)){position++;values.clear();info.text="Верно.";render()}
+                    else info.text="Проверь порядок и сумму длительностей."
+                }
+            }
+            render()
+        }
         fun audioExample(){
             val frames=method001Objects(p.getJSONArray("frames"))
             var i=0;var request=0L
@@ -1048,7 +1191,7 @@
                 Triple("Какая белая клавиша находится слева от тройки чёрных?",listOf("Фа","Соль","Си"),0),
                 Triple("Какое имя идёт после Си?",listOf("До","Ре","Ля"),0),
                 Triple("В каких двух парах нет чёрной клавиши между белыми?",listOf("Ми–Фа и Си–До","До–Ре и Ре–Ми","Фа–Соль и Соль–Ля"),0)))
-            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill","pedal_drill"->timedDrill();else->finish("not_checked","Этот тип задания ещё не подключён.")}
+            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill","pedal_drill"->timedDrill();"staff_drill"->staffDrill();"rhythm_builder"->rhythmBuilder();"manual_review"->manualReview();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
         button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}

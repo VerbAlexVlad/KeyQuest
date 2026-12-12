@@ -33,6 +33,8 @@ coverage=collections.Counter()
 bulk_by_adapter=collections.Counter()
 bulk_by_block=collections.Counter()
 bulk_adapt=runpy.run_path("overlays/v158/bulk_catalog.py")["make_bulk"](data,load)
+study_adapt=runpy.run_path("overlays/v158/study_catalog.py")["make_study"]()
+study_by_adapter=collections.Counter()
 supported={
 "002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02",
 "002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02"}
@@ -201,6 +203,12 @@ for lesson in route:
                     counts[count_key]+=1
                     bulk_by_adapter[adapter]+=1
                     bulk_by_block[lesson["block"]]+=1
+            if not ready and not entry.get("adapter"):
+                study=study_adapt(t)
+                if study:
+                    entry["adapter"],entry["payload"],entry["bulkScope"]=study
+                    counts[entry["adapter"]]+=1
+                    study_by_adapter[entry["adapter"]]+=1
             adapter=entry.get("adapter","")
             if lid=="001":
                 state="dedicated_first_lesson"
@@ -209,7 +217,7 @@ for lesson in route:
                 state="native"
                 reason="Специальный интерфейс урока 002."
             elif adapter:
-                state="exposure" if adapter=="audio_example" else "diagnostic" if adapter=="velocity_calibration" else "partial_training"
+                state="manual_support" if adapter=="manual_review" else "exposure" if adapter=="audio_example" else "diagnostic" if adapter=="velocity_calibration" else "partial_training"
                 reason=entry.get("bulkScope","Специализированная учебная тренировка; не самостоятельный зачёт.")
             elif re.search(r"control|reserve|candidate|assessment",t["mode"]):
                 state="independent_control_pending"
@@ -237,6 +245,8 @@ for lesson in route:
             adapter=entry.get("adapter")
             kind=None
             if adapter in ("pitch_drill","timed_drill","chord_drill","echo_drill","velocity_drill","articulation_drill","pedal_drill"): kind="midi"
+            elif adapter=="staff_drill": kind="midi" if entry["payload"]["kind"]=="midi" else "theory"
+            elif adapter=="rhythm_builder": kind="theory"
             elif adapter in ("ear_drill","dictation_drill"): kind="ear"
             elif adapter=="theory_drill": kind="theory"
             elif entry["ready"]:
@@ -245,12 +255,12 @@ for lesson in route:
                 elif entry["id"] in ("002.03-T01","002.04-T01","002.06-T02"): kind="theory"
             if lid!="001" and kind:
                 guardian_candidates[lesson["block"]].append({"lesson":lid,"screen":si,"task":ti,"id":entry["id"],"kind":kind,"title":screen["title"]})
-    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")}})
+    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill","staff_drill","rhythm_builder")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review")}})
 assert counts["velocity_drill"]==5 and counts["velocity_calibration"]==1 and counts["articulation_drill"]==2 and counts["pedal_drill"]==2,counts
 assert counts["screens"]==660 and counts["tasks"]==1238
 assert counts["learnerText"]==531 and counts["pitchDrills"]>=88 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
 index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
-for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill"):
+for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review"):
     assert counts[k]>0,(k,counts)
     index[k]=counts[k]
 guardians=[]
@@ -269,9 +279,11 @@ index["guardians"]=guardians
 assert len(audit_rows)==1238 and len({r["task"] for r in audit_rows})==1238
 assert sum(coverage.values())==1238
 assert sum(bulk_by_adapter.values())>=40,bulk_by_adapter
-connected=sum(coverage[k] for k in ("dedicated_first_lesson","native","partial_training","exposure","diagnostic"))
-assert connected==367+sum(bulk_by_adapter.values()),(connected,bulk_by_adapter)
-index["coverage"]={"total":1238,"connected":connected,"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values()),"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
+connected=sum(coverage[k] for k in ("dedicated_first_lesson","native","partial_training","exposure","diagnostic","manual_support"))
+assert sum(bulk_by_adapter.values())==133,bulk_by_adapter
+assert study_by_adapter["staff_drill"]>=5 and study_by_adapter["rhythm_builder"]==1 and study_by_adapter["manual_review"]>=30,study_by_adapter
+assert connected==500+sum(study_by_adapter.values()),(connected,study_by_adapter)
+index["coverage"]={"total":1238,"connected":connected,"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values()),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)
 with (audit/"methodcourse-task-coverage.tsv").open("w",encoding="utf-8-sig",newline="") as f:

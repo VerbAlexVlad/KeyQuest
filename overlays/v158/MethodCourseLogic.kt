@@ -10,8 +10,8 @@ object MethodCourseLogic {
     fun progress(states:Iterable<String?>):Progress {
         var result=Progress()
         for(state in states) result+=when(state){
-            "practice_ok","practice_only","pitch_drill_ok","timed_drill_ok","chord_drill_ok","echo_drill_ok","velocity_drill_ok","articulation_drill_ok","pedal_drill_ok"->Progress(midi=1)
-            "correct","quiz_ok","theory_drill_ok","ear_drill_ok","dictation_drill_ok"->Progress(theory=1)
+            "practice_ok","practice_only","pitch_drill_ok","timed_drill_ok","chord_drill_ok","echo_drill_ok","velocity_drill_ok","articulation_drill_ok","pedal_drill_ok","staff_midi_ok"->Progress(midi=1)
+            "correct","quiz_ok","theory_drill_ok","ear_drill_ok","dictation_drill_ok","staff_entry_ok","rhythm_builder_ok"->Progress(theory=1)
             "viewed","listened","audio_example_ok"->Progress(listening=1)
             "needs_review"->Progress(review=1)
             "self_report","range_limited","diagnostic_ok"->Progress(other=1)
@@ -42,6 +42,8 @@ object MethodCourseLogic {
         if(i<0||ordered[i].second.available==0)return null
         return ordered.take(i).firstOrNull{it.second.available>0&&!it.second.completed}?.first
     }
+    fun rhythmPatternAllowed(values:List<Int>,allowed:List<List<Int>>):Boolean =
+        values.isNotEmpty()&&values.all{it in listOf(1,2,4)}&&values.sum()==4&&values in allowed
     fun guardianResultKey(guardian:String,task:String):String="guardian_"+guardian+"__"+task
     fun guardianReady(ids:List<String>,states:Map<String,String?>):Boolean =
         ids.isNotEmpty()&&ids.distinct().all{trainingPassed(states[it])}

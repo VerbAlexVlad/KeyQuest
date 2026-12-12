@@ -61,7 +61,7 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         val intro=card()
         add(intro,method001Plain("Твой курс · "+data.getInt("lessons")+" занятия",20f),4)
         val coverage=data.getJSONObject("coverage")
-        add(intro,method001Plain("Подключено полностью или частично "+coverage.getInt("connected")+" из "+coverage.getInt("total")+" заданий. Это готовность учебных материалов, не твой личный прогресс.",14f),4)
+        add(intro,method001Plain("Подключено полностью или частично "+coverage.getInt("connected")+" из "+coverage.getInt("total")+" заданий, в том числе "+coverage.getInt("manualSupport")+" экранов самопроверки. Это готовность учебных материалов, не твой личный прогресс.",14f),4)
         add(intro,method001Plain("Начни с первого урока. Часть упражнений пока доступна только как учебный материал; самостоятельный зачёт ещё не подключён.",14f),4)
         val allLessons=method001Objects(data.getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}
         val firstTaskIds=method001Objects(method001Data().getJSONArray("tasks")).map{it.getString("id")}
@@ -147,7 +147,7 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 }
                 ordinal++
                 val id=l.getString("id")
-                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill").sumOf{l.optInt(it)}
+                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review").sumOf{l.optInt(it)}
                 val suffix=if(id=="001"||id=="002"||n>0)"" else " · материалы"
                 val row=android.widget.LinearLayout(this@MainActivity).apply{
                     orientation=android.widget.LinearLayout.HORIZONTAL
@@ -428,5 +428,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.34-methodcourse-primary"').replace("versionCode = 162","versionCode = 178"),encoding="utf-8")
-print("4.0.34: bulk runtime audit and nested free-score measure fix.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.35-methodcourse-primary"').replace("versionCode = 162","versionCode = 179"),encoding="utf-8")
+print("4.0.35: staff placement, MIDI note reading, rhythm builder and saved manual reviews.")

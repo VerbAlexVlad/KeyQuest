@@ -50,10 +50,10 @@ class MethodCourseAssetsTest {
                             bulkAdded++
                             assertTrue(t.getString("bulkScope").isNotBlank())
                             assertFalse(t.getString("mode").contains("control"))
-                            assertTrue(t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","echo_drill","audio_example"))
+                            assertTrue(t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","echo_drill","audio_example","staff_drill","rhythm_builder","manual_review"))
                             assertFalse(id=="001")
                         }
-                        if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill"))actualScored.add(t.getString("id"))
+                        if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill","staff_drill","rhythm_builder"))actualScored.add(t.getString("id"))
                         if(t.getBoolean("ready")){assertTrue(id=="002");ready++}
                         else if(t.optString("adapter")=="pitch_drill"){
                             val p=t.getJSONObject("payload")
@@ -87,6 +87,22 @@ class MethodCourseAssetsTest {
                                     }}
                                 "echo_drill"->assertTrue(p.getJSONArray("patterns").length()>0)
                                 "dictation_drill","audio_example"->assertTrue(p.getJSONArray("frames").length()>0)
+                            }
+                            earCounts[type]=(earCounts[type]?:0)+1
+                        }else if(t.optString("adapter") in setOf("staff_drill","rhythm_builder","manual_review")){
+                            val type=t.getString("adapter");val payload=t.getJSONObject("payload")
+                            if(type=="manual_review"){
+                                assertTrue(payload.getJSONArray("items").length()>0)
+                                assertFalse(t.getString("id") in expectedScored)
+                            }else if(type=="staff_drill"){
+                                val positions=payload.getJSONArray("positions")
+                                assertTrue(positions.length()>0)
+                                assertTrue(payload.getString("clef") in setOf("none","treble","bass"))
+                                for(z in 0 until positions.length())assertTrue(positions.getInt(z) in -6..14)
+                                if(payload.getString("kind")!="location")assertEquals(positions.length(),payload.getJSONArray("notes").length())
+                            }else{
+                                assertTrue(payload.getJSONArray("required").length()>0)
+                                assertTrue(payload.getJSONArray("extra").length()>0)
                             }
                             earCounts[type]=(earCounts[type]?:0)+1
                         }else if(t.optString("adapter")=="pedal_drill"){
@@ -148,7 +164,7 @@ class MethodCourseAssetsTest {
                 assertTrue(kinds.add(item.getString("kind")))
                 val actual=read(item.getString("lesson")).getJSONArray("screens").getJSONObject(item.getInt("screen")).getJSONArray("tasks").getJSONObject(item.getInt("task"))
                 assertEquals(actual.getString("id"),item.getString("id"))
-                assertTrue(actual.getBoolean("ready")||actual.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","echo_drill","ear_drill","dictation_drill","theory_drill","velocity_drill","articulation_drill","pedal_drill"))
+                assertTrue(actual.getBoolean("ready")||actual.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","echo_drill","ear_drill","dictation_drill","theory_drill","velocity_drill","articulation_drill","pedal_drill","staff_drill","rhythm_builder"))
             }
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
@@ -158,7 +174,9 @@ class MethodCourseAssetsTest {
         assertEquals(connected,coverage.getInt("connected"))
         assertEquals(1238-connected,coverage.getInt("pending"))
         assertEquals(bulkAdded,coverage.getInt("bulkAdded"))
-        assertTrue(bulkAdded>=40)
+        assertTrue(coverage.getInt("studyAdded")>=36)
+        assertTrue(coverage.getInt("manualSupport")>=30)
+        assertEquals(133,coverage.getInt("previousBulkAdded"))
         assertEquals(367+bulkAdded,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
@@ -168,7 +186,7 @@ class MethodCourseAssetsTest {
         for(i in 0 until guardians.length())assertTrue("Every guardian now has practice: "+guardians.getJSONObject(i).getString("id"),guardians.getJSONObject(i).getJSONArray("tasks").length()>0)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
         assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
-        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
+        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
         assertEquals(idx.getInt("glossaryLinks"),links);assertTrue(links>0)
         assertEquals(303,read("glossary").getJSONArray("terms").length())
     }
