@@ -193,7 +193,7 @@
                 button(c,(i+1).toString()+". Самостоятельная проверка · пробная"){methodCourseTask(id,index,i)}
             }else if(t.has("workshop")){
                 val w=t.getJSONObject("workshop")
-                val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";else->"Проверка теории"}
+                val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";else->"Проверка теории"}
                 button(c,(i+1).toString()+". "+label+if(w.optBoolean("control"))" · пробная" else ""){methodCourseTask(id,index,i)}
             }else if(t.getBoolean("ready")){
                 val mode=t.getString("mode")

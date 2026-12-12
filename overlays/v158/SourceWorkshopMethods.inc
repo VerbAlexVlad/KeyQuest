@@ -94,6 +94,78 @@
             val bar=org.json.JSONObject().put("events",org.json.JSONArray().put(ev))
             showStaff(org.json.JSONObject().put("clef",clef).put("bars",org.json.JSONArray().put(bar)))
         }
+        fun aural(){
+            val all=method001Objects(w.getJSONArray("cards"))
+            val choose=w.optBoolean("chooseOne");val handler=android.os.Handler(android.os.Looper.getMainLooper())
+            fun series(items:List<org.json.JSONObject>){
+                val answers=mutableListOf<Boolean>();val playCounts=mutableListOf<Int>()
+                fun render(){
+                    if(!live())return
+                    body.removeAllViews()
+                    if(answers.size==items.size){
+                        val components=items.map{it.optString("component")}
+                        val required=method001ObjectsForProgress(w.getJSONArray("requiredComponents"))
+                        val ok=logic.earControlPassed(components,answers,if(choose)1 else w.getInt("minimum"),w.optInt("minByClass"))&&required.all{k->items.indices.any{components[it]==k&&answers[it]}}
+                        finish("Верных: "+answers.count{it}+"/"+items.size+" · прослушивания: "+playCounts.joinToString(", ")+if(ok)". Пробные условия выполнены." else ". Нужна повторная тренировка.");return
+                    }
+                    val step=answers.size;val item=items[step];val isMidi=item.has("notes")
+                    var plays=0;var heard=false;var pending=false;var active=false
+                    val limit=item.optInt("limit",if(control)2 else 5)
+                    fun current()=live()&&answers.size==step
+                    fun respond(ok:Boolean){if(current()){stopLab();active=false;answers.add(ok);playCounts.add(plays);info.text="";render()}}
+                    add(body,method001Plain("Пример "+(step+1)+"/"+items.size,16f),4)
+                    add(body,method001Plain(item.getString("prompt"),18f),4)
+                    if(isMidi&&!item.isNull("first")){
+                        val n=item.getInt("first");val lo=(n/12)*12;val keys=Method001Keys(this,lo,lo+11);keys.marked=setOf(n)
+                        add(body,method001Plain("Исходная клавиша: "+noteName(n),14f),4);add(body,keys,4,100)
+                    }
+                    button(body,"Послушать",true){
+                        if(!current()||active||pending)return@button
+                        if(plays>=limit){info.text="Лимит прослушиваний исчерпан.";return@button}
+                        plays++;pending=true;heard=false
+                        info.text="Слушай до конца. "+plays+"/"+limit
+                        val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","source-aural").put("events",item.getJSONArray("events"))))
+                        ensureAudio(c){if(current()&&pending)method001Audio(sample,"source-aural",onError={if(current())finish("Воспроизведение прервано. Не оценено.")}){
+                            val delay=item.optLong("tail",0)+item.optLong("silence",0)
+                            if(delay>0)info.text="Сохрани услышанное в памяти."
+                            handler.postDelayed({if(current()&&pending){pending=false;heard=true;info.text="Теперь ответь."}},delay)
+                        }}
+                    }
+                    if(!isMidi){
+                        val opts=item.getJSONArray("choices")
+                        for(k in (0 until opts.length()).shuffled())button(body,opts.getString(k)){if(current()&&heard&&!pending)respond(k==item.getInt("correct"))else if(current())info.text="Сначала дослушай пример."}
+                    }else{
+                        val ns=method001Ints(item.getJSONArray("notes"));val chord=item.optBoolean("chord")
+                        val cap=ru.keyquest.core.MethodTiming.Capture()
+                        fun monitor(){if(current()&&active){if(!midi.ready||!hasWindowFocus()){cap.abort();finish("Связь или окно потеряны. Не оценено.")}else handler.postDelayed({monitor()},100)}}
+                        button(body,"Начать ответ на MIDI"){
+                            if(!current()||active)return@button
+                            if(!heard||pending){info.text="Сначала дослушай пример.";return@button}
+                            if(!midi.ready){info.text="Подключи инструмент по MIDI.";return@button}
+                            stopLab();active=true;info.text="Сыграй ответ, затем отпусти клавиши."
+                            pilotInput={event->
+                                if(current()&&active&&midi.ready&&hasWindowFocus()){
+                                    val now=System.nanoTime()/1_000_000L
+                                    when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
+                                    if(cap.invalid)respond(false)
+                                }
+                            };monitor()
+                        }
+                        button(body,"Зафиксировать ответ"){
+                            if(current()&&active&&cap.complete){
+                                val p=cap.snapshot()
+                                respond(if(chord)timing.chord(ns,p,true,180)else p.map{it.pitch}==ns&&p.zipWithNext().all{(a,b)->a.off<=b.on})
+                            }else if(current())info.text="Закончи ответ и отпусти клавиши."
+                        }
+                    }
+                    button(body,"Пропустить"){if(current()&&heard&&!pending&&!active)respond(false)}
+                };render()
+            }
+            if(choose){
+                add(body,method001Plain("Выбери вариант перед прослушиванием.",16f),4)
+                for(i in all.indices)button(body,"Вариант "+(i+1)){series(listOf(all[i]))}
+            }else series(all.shuffled())
+        }
         fun quiz(){
             val items=method001Objects(w.getJSONArray("items")).shuffled();var i=0;var correct=0
             fun render(){
@@ -272,6 +344,6 @@
         }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
-        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();else->scores()}
+        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();else->scores()}
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }
