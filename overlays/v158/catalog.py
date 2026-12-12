@@ -286,7 +286,10 @@ assert counts["screens"]==660 and counts["tasks"]==1238
 assert counts["learnerText"]==531 and counts["pitchDrills"]>=88 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
 index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
 for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio"):
-    assert counts[k]>0,(k,counts)
+    if k=="creative_portfolio":
+        assert counts[k]==0,(k,counts) # migrated to the linked project studio below
+    else:
+        assert counts[k]>0,(k,counts)
     index[k]=counts[k]
 guardians=[]
 for b in index["blocks"]:
@@ -315,6 +318,8 @@ connected+=coverage["control_preview"]
 assert sum(workshop_counts.values())==coverage["workshop_control"]+coverage["workshop_practice"]
 assert sum(workshop_counts.values())>=50,workshop_counts
 connected+=sum(workshop_counts.values())
+assert connected==1238,(connected,workshop_counts)
+assert workshop_counts["studio"]==14,workshop_counts
 index["coverage"]={"total":1238,"connected":connected,"controlPreview":coverage["control_preview"],"workshopAdded":sum(workshop_counts.values()),"workshopByKind":dict(workshop_counts),"workshopControl":coverage["workshop_control"],"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)

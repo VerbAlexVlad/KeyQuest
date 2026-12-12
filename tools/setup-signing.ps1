@@ -1,4 +1,5 @@
 # Run on a trusted Windows PC, not in GitHub Actions.
+param([string]$Branch = 'method001-0294')
 $ErrorActionPreference = 'Stop'
 $repo = 'VerbAlexVlad/KeyQuest'
 $gh = (Get-Command gh -ErrorAction Stop).Source
@@ -47,7 +48,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Cannot pin certificate fingerprint.' }
     Write-Host "Permanent certificate: $fingerprint"
     Write-Host "Keep an encrypted offline backup of both files in $dir. Never commit or share the private key or password."
-    & $gh workflow run build-apk.yml --repo $repo --ref main
+    & $gh workflow run build-apk.yml --repo $repo --ref $Branch
     if ($LASTEXITCODE -ne 0) { throw 'Signing is configured; start Build KEY QUEST APK manually from GitHub Actions.' }
     Write-Host 'Signing configured. Build requested.'
 } finally {
