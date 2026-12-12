@@ -102,4 +102,36 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+
+    @Test fun editorCommandsSelectButtonsAndEnterTextWithoutTouch(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val host=a.findViewById<ViewGroup>(android.R.id.content)
+                val parent=LinearLayout(a).apply{orientation=LinearLayout.VERTICAL}
+                val panel=LinearLayout(a).apply{orientation=LinearLayout.VERTICAL}
+                host.addView(parent);parent.addView(panel)
+                try{
+                    var selected=""
+                    for(label in listOf("Один","Два")){
+                        val b=android.widget.Button(a).apply{text=label;setOnClickListener{selected=label}}
+                        panel.addView(b)
+                    }
+                    val field=android.widget.EditText(a).apply{hint="Комментарий";setText("")}
+                    panel.addView(field)
+                    val shortcut=android.widget.Button(a).apply{text="Ввести ноту с MIDI";setOnClickListener{selected="pitch"}}
+                    panel.addView(shortcut)
+                    val info=android.widget.TextView(a);parent.addView(info)
+                    val method=MainActivity::class.java.declaredMethods.single{it.name=="methodHandsPanel"}.apply{isAccessible=true}
+                    val idle:()->Boolean={true};val retry:()->Unit={};val finished:()->Boolean={false}
+                    method.invoke(a,panel,info,idle,retry,finished,true)
+                    @Suppress("UNCHECKED_CAST")
+                    val action=MainActivity::class.java.getDeclaredField("methodHandsAction").apply{isAccessible=true}.get(a) as (Int)->Unit
+                    action(62);action(64);assertEquals("Два",selected)
+                    action(62);action(64);action(64);action(69)
+                    assertEquals("а",field.text.toString())
+                    action(61);assertEquals("pitch",selected)
+                }finally{host.removeView(parent)}
+            }
+        }
+    }
 }

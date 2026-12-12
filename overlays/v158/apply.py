@@ -431,5 +431,5 @@ runpy.run_path(str(src/"handsfree.py"))
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.70-methodcourse-primary"').replace("versionCode = 162","versionCode = 214"),encoding="utf-8")
-print("4.0.70: MIDI guardian continuation, record stop with pedal, workshop review routing.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.71-methodcourse-primary"').replace("versionCode = 162","versionCode = 215"),encoding="utf-8")
+print("4.0.71: compact MIDI editors, direct pitch shortcut, keyboard scrolling and UI regression.")

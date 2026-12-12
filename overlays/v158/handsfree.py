@@ -117,6 +117,8 @@ once('''                    }
                     if(!methodCourseUiFixture&&midi.ready)c.postDelayed({if(live()&&!finished&&listen.isAttachedToWindow&&midi.ready)listen.performClick()},200)
                 }
                 add(activeContent,method001Plain("Три примера:''')
+once('                    if(!midi.ready){\n                        current?.abort();active=false;capture=null','                    if(!midi.ready||!hasWindowFocus()){\n                        current?.abort();active=false;capture=null')
+once('if(live()&&active&&!finished&&midi.ready){','if(live()&&active&&!finished&&midi.ready&&hasWindowFocus()){')
 # Keep audio note capture disabled during app playback; duration follows the
 # already validated source events, with a small release guard.
 s=prefix+s+"\n"+tail

@@ -14,9 +14,11 @@
         methodHandsGeneration=pageGeneration
         methodHandsIdle=idle;methodHandsAction=action
         methodHandsTapGate.reset()
+        methodHandsEntry=null
     }
     private fun methodHandsMidi(event:MidiEvent):Boolean{
-        if(methodCourseUiFixture||methodHandsGeneration!=pageGeneration||!midi.ready||!hasWindowFocus())return false
+        if(methodCourseUiFixture||methodHandsGeneration!=pageGeneration)return false
+        if(!midi.ready||!hasWindowFocus()){methodHandsTapGate.reset();methodHandsEntry=null;return false}
         val available=methodHandsIdle?.invoke()==true
         val audioBlocked=available&&methodHandsAudioBusy()
         val result=when(event){
@@ -138,6 +140,8 @@
         }
         var cursor=0
         var lastMenu=emptyList<String>()
+        var showTouchControls=false
+        val compact=java.util.WeakHashMap<android.widget.TextView,Pair<android.widget.LinearLayout.LayoutParams,android.widget.LinearLayout.LayoutParams>>()
         var field:android.widget.EditText?=null
         var letter=0
         val alphabet="абвгдеёжзийклмнопрстуфхцчшщъыьэюяabcdefghijklmnopqrstuvwxyz0123456789.,!?-".toList()
@@ -151,6 +155,39 @@
             val labels=all.map{title(it)}
             if(labels!=lastMenu){cursor=cursor.coerceIn(0,(all.size-1).coerceAtLeast(0));lastMenu=labels}
             return all
+        }
+        fun compactControls(buttons:List<android.widget.TextView>){
+            if(!editor)return
+            val hide=midi.ready&&!showTouchControls
+            for(v in buttons){
+                if(v is android.widget.EditText||v is android.widget.CheckBox)continue
+                val parent=v.parent as? android.widget.LinearLayout?:continue
+                if(parent.orientation!=android.widget.LinearLayout.VERTICAL)continue
+                val lp=v.layoutParams as? android.widget.LinearLayout.LayoutParams?:continue
+                val before=compact[v]
+                if(hide){
+                    if(before==null||lp!==before.second){
+                        val tiny=android.widget.LinearLayout.LayoutParams(lp.width,0)
+                        compact[v]=lp to tiny
+                        v.layoutParams=tiny
+                    }
+                }else if(before!=null){
+                    if(lp===before.second)v.layoutParams=before.first
+                    compact.remove(v)
+                }
+            }
+        }
+        if(editor){
+            val parent=panel.parent as android.widget.LinearLayout
+            var toggle:android.widget.TextView?=null
+            val control=methodHandsHint(parent,"Показать экранные кнопки"){
+                showTouchControls=!showTouchControls
+                toggle?.text=if(showTouchControls)"Скрыть экранные кнопки" else "Показать экранные кнопки"
+                compactControls(menu())
+            }
+            toggle=control
+            parent.removeView(control)
+            parent.addView(control,parent.indexOfChild(panel).coerceAtLeast(0))
         }
         fun activate(v:android.widget.TextView){
             if(v is android.widget.EditText){field=v;letter=0}
@@ -189,6 +226,8 @@
         fun refresh(){
             if(gen!=pageGeneration||!hint.isAttachedToWindow)return
             val buttons=if(editor)menu()else options()
+            if(editor)compactControls(buttons)
+            if(!midi.ready){methodHandsTapGate.reset();methodHandsEntry=null}
             if(field?.isAttachedToWindow==false)field=null
             val label=when{
                 !midi.ready->"MIDI отключён · используй экран или подключи синтезатор"
@@ -197,7 +236,7 @@
                 methodHandsEntry!=null&&methodHandsEntryGeneration==gen->"Сыграй нужную ноту и отпусти клавишу"
                 field!=null->"Текст: "+field!!.text.toString().takeLast(70)+"\nБуква: "+alphabet[letter]+"\nДо/Ре — выбрать букву · Ми — добавить\nФа — стереть · Соль — пробел · Ля — готово · Си — сменить алфавит"
                 finished()->"Нажми любую клавишу, чтобы продолжить или повторить"
-                editor&&buttons.isNotEmpty()->"Команда "+(cursor+1)+"/"+buttons.size+": "+title(buttons[cursor])+"\nДо — назад · Ре — вперёд · Ми — выполнить"
+                editor&&buttons.isNotEmpty()->"Команда "+(cursor+1)+"/"+buttons.size+": "+title(buttons[cursor])+"\nДо — назад · Ре — вперёд · Ми — выполнить"+(if(buttons.any{it.text.toString()=="Ввести ноту с MIDI"})"\nЧёрная — ввод ноты" else "")+"\nЛя/Си — прокрутка вверх/вниз"+(if(feedback.text.isNotBlank())"\n"+feedback.text.toString().take(180) else "")
                 !editor&&buttons.size>7->"Команда "+(cursor.coerceAtMost(buttons.lastIndex)+1)+"/"+buttons.size+": "+title(buttons[cursor.coerceAtMost(buttons.lastIndex)])+"\nДо — назад · Ре — вперёд · Ми — выполнить"
                 buttons.size==1->"Любая клавиша · "+buttons[0].text
                 buttons.size==2->"Белая клавиша: "+buttons[0].text+"\nЧёрная клавиша: "+buttons[1].text
@@ -218,6 +257,8 @@
                         0->cursor=ru.keyquest.core.MethodCourseLogic.menuMove(cursor,buttons.size,-1)
                         2->cursor=ru.keyquest.core.MethodCourseLogic.menuMove(cursor,buttons.size,1)
                         4->activate(buttons[cursor])
+                        1,3,6,8,10->if(editor)buttons.firstOrNull{v->v.text.toString()=="Ввести ноту с MIDI"}?.let{activate(it)}
+                        9,11->if(editor)(this@MainActivity.body.parent as? android.widget.ScrollView)?.let{scroll->scroll.smoothScrollBy(0,((scroll.height*.65f).toInt())*(if(it%12==9)-1 else 1))}
                     }
                 }
             }else{
