@@ -1,6 +1,7 @@
 fun auditMethodCourse(ok:(Boolean,String)->Unit){
     val m=ru.keyquest.core.MethodCourseLogic
     ok(m.menuMove(0,12,-1)==11&&m.menuMove(11,12,1)==0&&m.menuMove(0,0,1)==0,"editor menu wraps safely")
+    ok(m.newMidiDevices(emptySet(),setOf(7))==setOf(7)&&m.newMidiDevices(setOf(7),setOf(7)).isEmpty()&&m.newMidiDevices(setOf(7),setOf(7,8))==setOf(8),"MIDI attach detection without duplicate prompt")
     val navTap=ru.keyquest.core.MethodCourseLogic.NavigationTap()
     ok(navTap.down(0,60,true).consume&&navTap.up(0,60,true).fire==60,"navigation consumes full key tap")
     ok(!navTap.down(0,60,false).consume&&!navTap.up(0,60,false).consume,"musical input not consumed")

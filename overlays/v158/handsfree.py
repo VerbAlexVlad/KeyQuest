@@ -72,18 +72,18 @@ s=s[:pos]+'''        }
             methodHandsTheory(c,lessonExplanation as? android.widget.TextView,lessonArtwork,activeContent,"001:"+sid){
                 renderExercise()
                 methodHandsPanel(activeContent,feedback,{!active&&!autoAdvance},{method001Task(index)},{finished&&!autoAdvance})
-                if(midi.ready){
-                    // For a direct exercise the same release that ended theory
-                    // can start the next operation, but cannot become a note in it.
-                    val initial=methodHandsButtons(activeContent)
-                    val start=initial.firstOrNull{it.text.toString() in setOf("Начать игру","Послушать","Начать тренировку","Начать сравнения")}
-                    if(start!=null)c.postDelayed({if(live()&&!finished&&!active&&midi.ready&&start.isAttachedToWindow)start.performClick()},150)
-                }
-                val next=methodHandsHint(c,"После правильного выполнения переход автоматический. Без MIDI можно коснуться здесь."){
+                // Wait for explicit learner action, even after the last theory page.
+                val next=methodHandsHint(c,"Продолжить / повторить"){
                     if(finished&&method001TaskDone(task))advance()
                     else if(finished)method001Task(index)
                 }
                 next.tag="method-hands-touch-fallback"
+                fun fallback(){
+                    if(!live()||!next.isAttachedToWindow)return
+                    next.visibility=if(finished&&!midi.ready)View.VISIBLE else View.GONE
+                    next.postDelayed({fallback()},250)
+                }
+                next.post{fallback()}
             }
         }
     }'''
@@ -106,15 +106,44 @@ once('''                    add(activeContent,Method001Keys(this,range[0],range[
 once('''                renderExercise()
                 methodHandsPanel(activeContent,feedback,{!active&&!autoAdvance},{method001Task(index)},{finished&&!autoAdvance})''','''                methodHandsPanel(activeContent,feedback,{!active&&!autoAdvance},{method001Task(index)},{finished&&!autoAdvance})
                 renderExercise()''')
+# Optional audio is a separate choice before the exercise. Playback never completes it.
+once('''                button(activeContent,"Послушать",true){ensureAudio(c){method001Audio(data,"first_light"){save("viewed","Образец прослушан. Играть будем позже.")}}}''','''                if(methodCourseUiFixture){
+                    button(activeContent,"Послушать",true){ensureAudio(c){method001Audio(data,"first_light"){save("viewed","Образец прослушан. Играть будем позже.")}}}
+                }else{
+                    var heard=false
+                    add(activeContent,method001Plain("Послушай короткую мелодию. Можно повторять сколько угодно, а продолжить — когда будешь готов.",16f),4)
+                    button(activeContent,"Послушать",true){
+                        if(live()&&!finished&&!methodHandsAudioBusy())ensureAudio(c){method001Audio(data,"first_light",onError={feedback.text="Не удалось проиграть. Повтори."}){heard=true;feedback.text="Пример закончился. Можно послушать ещё раз или продолжить."}}
+                    }
+                    button(activeContent,"Продолжить обучение"){
+                        if(live()&&!finished&&!methodHandsAudioBusy())save("viewed",if(heard)"Образец прослушан." else "Ознакомление завершено, звуковой пример пропущен.")
+                    }
+                }''')
+once('''                quiz(List(refs.length()){i->bank.first{it.getString("id")==refs.getString(i)}})
+                if(id=="001.03-T01")button(c,"Послушать пример звука"){
+                    if(live()&&!finished)ensureAudio(c){method001Audio(data,"single_note")}
+                }''','''                val questions=List(refs.length()){i->bank.first{it.getString("id")==refs.getString(i)}}
+                if(id=="001.03-T01"&&!methodCourseUiFixture){
+                    add(activeContent,method001Plain("Послушай, как звучит одна нота. Затем переходи к вопросу, когда будешь готов.",16f),4)
+                    button(activeContent,"Послушать пример звука",true){
+                        if(live()&&!finished&&!methodHandsAudioBusy())ensureAudio(c){method001Audio(data,"single_note",onError={feedback.text="Не удалось проиграть. Повтори."}){feedback.text="Пример закончился. Можно повторить или продолжить."}}
+                    }
+                    button(activeContent,"Продолжить обучение"){
+                        if(live()&&!finished&&!methodHandsAudioBusy()){feedback.text="";quiz(questions)}
+                    }
+                }else{
+                    quiz(questions)
+                    if(id=="001.03-T01")button(c,"Послушать пример звука"){if(live()&&!finished)ensureAudio(c){method001Audio(data,"single_note")}}
+                }''')
 # Automatic ear playback and advance between comparisons; retain explicit
 # replay controls for touch and retry without replacing the assessment.
 once('                    button(activeContent,"Послушать два звука",true){','                    val listen=button(activeContent,"Послушать два звука",true){')
 once('                        button(activeContent,"Следующее сравнение",true){if(live()&&!finished&&answers.size==questionIndex+1){stopLab();feedback.text="";ear()}}','''                        val nextComparison=button(activeContent,"Следующее сравнение",true){if(live()&&!finished&&answers.size==questionIndex+1){stopLab();feedback.text="";ear()}}
-                        if(!methodCourseUiFixture&&midi.ready)c.postDelayed({if(live()&&!finished&&nextComparison.isAttachedToWindow&&midi.ready)nextComparison.performClick()},650)''')
+                        // Wait for explicit next-comparison command.''')
 once('''                    }
                 }
                 add(activeContent,method001Plain("Три примера:''','''                    }
-                    if(!methodCourseUiFixture&&midi.ready)c.postDelayed({if(live()&&!finished&&listen.isAttachedToWindow&&midi.ready)listen.performClick()},200)
+                    // Wait for explicit listening command.
                 }
                 add(activeContent,method001Plain("Три примера:''')
 once('                    if(!midi.ready){\n                        current?.abort();active=false;capture=null','                    if(!midi.ready||!hasWindowFocus()){\n                        current?.abort();active=false;capture=null')

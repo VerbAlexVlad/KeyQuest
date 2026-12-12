@@ -50,6 +50,7 @@ object MethodCourseLogic {
             return TapResult(true,fire)
         }
     }
+    fun newMidiDevices(seen:Set<Int>,current:Set<Int>):Set<Int> = current-seen
     fun menuMove(current:Int,count:Int,delta:Int):Int{
         if(count<=0)return 0
         return Math.floorMod(current.coerceIn(0,count-1)+delta,count)

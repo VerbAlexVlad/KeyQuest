@@ -43,6 +43,40 @@
         }
         add(parent,hint,4);return hint
     }
+    private fun methodAnswerKey(black:Boolean,label:String=""):android.graphics.drawable.Drawable{
+        val mark=object:android.graphics.drawable.Drawable(){
+            val pen=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
+            override fun draw(canvas:android.graphics.Canvas){
+                val r=android.graphics.RectF(bounds)
+                r.inset(dp(1).toFloat(),dp(1).toFloat())
+                val rad=dp(4).toFloat()
+                pen.style=android.graphics.Paint.Style.FILL
+                pen.color=if(black)0xff101724.toInt() else 0xfffaf7ed.toInt()
+                canvas.drawRoundRect(r,rad,rad,pen)
+                pen.style=android.graphics.Paint.Style.STROKE
+                pen.strokeWidth=dp(1).toFloat()
+                pen.color=if(black)0xffa4b9d1.toInt() else 0xffa9afbd.toInt()
+                canvas.drawRoundRect(r,rad,rad,pen)
+                pen.style=android.graphics.Paint.Style.FILL
+                pen.color=if(black)0xff43536c.toInt() else 0xffd5d9dd.toInt()
+                canvas.drawRoundRect(android.graphics.RectF(r.left+dp(3),r.bottom-dp(6),r.right-dp(3),r.bottom-dp(3)),dp(1).toFloat(),dp(1).toFloat(),pen)
+                if(label.isNotBlank()){
+                    pen.color=if(black)0xfff5f2eb.toInt() else 0xff182438.toInt()
+                    pen.textAlign=android.graphics.Paint.Align.CENTER
+                    pen.textSize=dp(10).toFloat()
+                    pen.typeface=android.graphics.Typeface.DEFAULT_BOLD
+                    canvas.drawText(label,r.centerX(),r.centerY()-(pen.ascent()+pen.descent())/2,pen)
+                }
+            }
+            override fun setAlpha(alpha:Int){pen.alpha=alpha}
+            override fun setColorFilter(filter:android.graphics.ColorFilter?){pen.colorFilter=filter}
+            override fun getOpacity()=android.graphics.PixelFormat.TRANSLUCENT
+            override fun getIntrinsicWidth()=dp(32)
+            override fun getIntrinsicHeight()=dp(44)
+        }
+        mark.setBounds(0,0,dp(32),dp(44))
+        return mark
+    }
     private fun methodHandsTop(parent:android.widget.LinearLayout,label:String,back:()->Unit){
         val crumb=method001Plain("‹ Миры / "+label,14f).apply{
             setTextColor(gold);setPadding(0,dp(6),0,dp(8))
@@ -60,6 +94,7 @@
         var reading=true
         var hint:android.widget.TextView?=null
         exercise.visibility=View.GONE
+        explanation?.visibility=View.GONE
         art?.visibility=View.GONE
         fun openExercise(){
             if(!reading||generation!=pageGeneration)return
@@ -76,7 +111,8 @@
             art?.visibility=if(showArt)View.VISIBLE else View.GONE
             val total=pages.size+if(art!=null)1 else 0
             hint?.text=if(page+1<total)"Теория "+(page+1)+"/"+total+" · нажми любую клавишу"
-                else "Нажми любую клавишу, чтобы начать задание"
+                else "Нажми любую клавишу, чтобы продолжить"
+            (body.parent as? android.widget.ScrollView)?.scrollTo(0,0)
         }
         fun advance(){
             if(!built||!reading||generation!=pageGeneration)return
@@ -207,9 +243,45 @@
                 11->{letter=if(letter<33)33 else if(letter<59)59 else 0}
             }
         }
+        val originalDrawables=java.util.WeakHashMap<android.widget.TextView,Array<android.graphics.drawable.Drawable?>>()
+        val originalDescriptions=java.util.WeakHashMap<android.widget.TextView,CharSequence?>()
+        val originalPadding=java.util.WeakHashMap<android.widget.TextView,Int>()
+        val decorated=java.util.WeakHashMap<android.widget.TextView,String>()
+        fun decorateAnswers(buttons:List<android.widget.TextView>,enabled:Boolean){
+            val labels=listOf("До","Ре","Ми","Фа","Соль","Ля","Си")
+            val wanted=if(!editor&&enabled&&buttons.size in 2..7)buttons else emptyList()
+            for(v in decorated.keys.toList()){
+                if(v !in wanted){
+                    originalDrawables.remove(v)?.let{v.setCompoundDrawables(it[0],it[1],it[2],it[3])}
+                    v.contentDescription=originalDescriptions.remove(v)
+                    originalPadding.remove(v)?.let{v.compoundDrawablePadding=it}
+                    decorated.remove(v)
+                }
+            }
+            for((i,v) in wanted.withIndex()){
+                val black=wanted.size==2&&i==1
+                val label=if(wanted.size==2)"" else labels[i]
+                val instruction=if(wanted.size==2)if(black)"Любая чёрная клавиша" else "Любая белая клавиша" else "Клавиша "+label
+                val key=instruction+":"+v.text
+                if(decorated[v]==key)continue
+                if(!decorated.containsKey(v)){
+                    originalDrawables[v]=v.compoundDrawables.map{it}.toTypedArray()
+                    originalDescriptions[v]=v.contentDescription
+                    originalPadding[v]=v.compoundDrawablePadding
+                }
+                val prior=originalDrawables[v]
+                v.setCompoundDrawables(methodAnswerKey(black,label),prior?.get(1),prior?.get(2),prior?.get(3))
+                v.compoundDrawablePadding=dp(12)
+                v.contentDescription=instruction+": "+v.text
+                decorated[v]=key
+            }
+        }
         val played=java.util.WeakHashMap<android.widget.TextView,Boolean>()
         fun options():List<android.widget.TextView>{
             val buttons=methodHandsButtons(panel)
+            val continueExample=buttons.firstOrNull{it.text.toString()=="Продолжить обучение"}
+            val optionalExample=buttons.firstOrNull{it.text.toString() in setOf("Послушать пример","Послушать пример звука","Послушать")}
+            if(continueExample!=null&&optionalExample!=null)return listOf(optionalExample,continueExample)
             val starts=buttons.filter{it.text.toString() in setOf("Начать игру","Начать с отсчётом","Начать","Играть","Повторить на MIDI","Начать ответ на MIDI","Начать тренировку","Начать сравнения","Начать пробную проверку","Повторить знакомый вариант","Начать новую попытку","Следующее сравнение","Дальше","Продолжить","Исправить ответ","Повторить все пять вопросов","Повторить фразы","Проверить педаль")}
             val sample=buttons.firstOrNull{it.text.toString() in setOf("Прослушать образец","Послушать","Послушать два звука","Послушать диктант")}
             val message=feedback.text.toString()
@@ -229,6 +301,7 @@
             if(editor)compactControls(buttons)
             if(!midi.ready){methodHandsTapGate.reset();methodHandsEntry=null}
             if(field?.isAttachedToWindow==false)field=null
+            decorateAnswers(buttons,midi.ready&&idle()&&!finished()&&!methodHandsAudioBusy())
             val label=when{
                 !midi.ready->"MIDI отключён · используй экран или подключи синтезатор"
                 methodHandsAudioBusy()->"Слушай пример до конца"
@@ -239,8 +312,8 @@
                 editor&&buttons.isNotEmpty()->"Команда "+(cursor+1)+"/"+buttons.size+": "+title(buttons[cursor])+"\nДо — назад · Ре — вперёд · Ми — выполнить"+(if(buttons.any{it.text.toString()=="Ввести ноту с MIDI"})"\nЧёрная — ввод ноты" else "")+"\nЛя/Си — прокрутка вверх/вниз"+(if(feedback.text.isNotBlank())"\n"+feedback.text.toString().take(180) else "")
                 !editor&&buttons.size>7->"Команда "+(cursor.coerceAtMost(buttons.lastIndex)+1)+"/"+buttons.size+": "+title(buttons[cursor.coerceAtMost(buttons.lastIndex)])+"\nДо — назад · Ре — вперёд · Ми — выполнить"
                 buttons.size==1->"Любая клавиша · "+buttons[0].text
-                buttons.size==2->"Белая клавиша: "+buttons[0].text+"\nЧёрная клавиша: "+buttons[1].text
-                buttons.size in 3..7->buttons.mapIndexed{i,v->listOf("До","Ре","Ми","Фа","Соль","Ля","Си")[i]+": "+v.text}.joinToString("\n")
+                buttons.size==2->"Выбери ответ клавишей указанного цвета"
+                buttons.size in 3..7->"Нажми клавишу, указанную рядом с ответом"
                 else->"Для этого действия используй экран"
             }
             if(hint.text.toString()!=label)hint.text=label

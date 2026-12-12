@@ -452,9 +452,11 @@
                 fun confirm(){
                     if(methodStagePrefs().edit().putBoolean("manual_"+tid,true).commit())methodCourseScreen(id,index)
                 }
-                button(reviewPanel,"Условия выполнены"){confirm()}
-                button(reviewPanel,"Повторить задание"){methodCourseTask(id,index,pending)}
-                methodHandsHint(c,"Белая клавиша — условия выполнены. Чёрная — повторить."){}
+                val yes=button(reviewPanel,"Условия выполнены"){confirm()}
+                val repeat=button(reviewPanel,"Повторить задание"){methodCourseTask(id,index,pending)}
+                yes.setCompoundDrawables(methodAnswerKey(false),null,null,null);yes.compoundDrawablePadding=dp(12)
+                repeat.setCompoundDrawables(methodAnswerKey(true),null,null,null);repeat.compoundDrawablePadding=dp(12)
+                methodHandsHint(c,"Выбери ответ клавишей указанного цвета"){}
                 methodHandsInstall({true}){note->if(ru.keyquest.core.MethodCourseLogic.navigationChoice(note,2)==0)confirm()else methodCourseTask(id,index,pending)}
             }else{
                 val hint=methodHandsHint(c,"Нажми любую клавишу, чтобы продолжить обучение"){
@@ -465,10 +467,7 @@
                     }
                 }
                 methodHandsInstall({true}){hint.performClick()}
-                if(midi.ready){
-                    val gen=pageGeneration
-                    hint.postDelayed({if(gen==pageGeneration&&midi.ready&&hasWindowFocus())hint.performClick()},300)
-                }
+                // The next task opens only on an explicit key/touch after reading.
             }
         }
     }
