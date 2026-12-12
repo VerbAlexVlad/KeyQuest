@@ -216,8 +216,20 @@ def make_workshop(data,load):
     import runpy
     extra_theory=runpy.run_path("overlays/v158/workshop_theory.py")["make_theory"]()
     extra_ear=runpy.run_path("overlays/v158/workshop_ear.py")["make_ear"](data,load)
+    project=load(data/"WORLD12_CONCERT_PROFILES.json")
+    for r in project["repertoireScores"]:
+        bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
+    project_versions=[]
+    for v in project["versions"]:
+        f=group_frame({"id":v["id"],"parts":v["parts"],"studentParts":v["studentParts"]},{"key":v["key"],"meter":v["meter"]},True)
+        if not f:continue
+        titles={"A-full":"Дорога домой · две руки","A-single-bass":"Дорога домой · упрощённый бас","B-melody":"Танец фонарей · мелодия без сопровождения","D-solo":"Ода к радости · мелодия","D-bass":"Ода к радости · с басом"}
+        project_versions.append({"id":v["id"],"title":titles[v["id"]],"frame":f,"bpm":v.get("suggestedBpm",[45,60])[0],"scoreVersion":v["scoreVersion"],"range":v["range"]})
+    project_modes={"111.2-T01":"select","111.3-T01":"trial","111.4-T01":"plan","111.4-T02":"trial","112.2-T02":"section","112.4-T02":"section","113.1-T02":"section","113.2-T03":"parts","113.4-T02":"section","113.5-T01":"section","114.3-T01":"section","114.4-T01":"section","114.5-T01":"section","114.5-T02":"plan","116.4-T02":"section","116.5-T01":"section","117.2-T01":"bookmark","117.3-T01":"take","117.4-T02":"take","119.4-T01":"report","120A.1-T01":"plan","120A.2-T01":"take","120A.3-T01":"report","120A.4-T01":"report","120B.5-T02":"next"}
     def adapt(t):
         if t.get("assessmentEnabled") is not False or t["id"].startswith("001."):return None
+        if t["id"] in project_modes and project_versions:
+            return {"kind":"project","versions":project_versions,"phase":project_modes[t["id"]],"control":False,"scope":"Концертная мастерская: выбор редакции, работа по тактам и локальные MIDI-отчёты. Не итоговая аттестация. Вариант B пока без фонового сопровождения; свободная пьеса C доступна в творческой мастерской."}
         if t["id"] in theory:
             items=theory[t["id"]]
             minimum=t.get("payload",{}).get("minCorrect",len(items))
@@ -227,7 +239,11 @@ def make_workshop(data,load):
         if v:return v
         v=cards(t)
         if v:return v
-        v=extra_ear(t)
+        try:
+            v=extra_ear(t)
+        except (KeyError,TypeError,ValueError,IndexError) as e:
+            print("AURAL_PAYLOAD_PENDING",t["id"],repr(e))
+            v=None
         if v:return v
         return score(t)
     return adapt

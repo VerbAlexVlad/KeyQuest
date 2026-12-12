@@ -31,7 +31,9 @@ def make_ear(data,load):
             if type(d) not in (int,float) or not 0<d<=4:return None
             if not rest:ev.append({"midi":n,"atMs":round(cursor*unit),"durationMs":max(1,round(d*unit)-20),"velocity":70})
             cursor+=d
-        return ev,round(cursor*unit)
+        offset=round(2*unit)
+        clicks=[{"midi":84,"atMs":round(i*unit),"durationMs":70,"velocity":45} for i in range(2+math.ceil(cursor))]
+        return clicks+[dict(e,atMs=e["atMs"]+offset) for e in ev],round((cursor+2)*unit)
     def choice(ev,opts,right,prompt,tail=0,component=""):
         if not ev or right not in opts or len(opts)!=len(set(opts)):return None
         return {"events":ev,"choices":opts,"correct":opts.index(right),"prompt":prompt,"tail":tail,"component":component}

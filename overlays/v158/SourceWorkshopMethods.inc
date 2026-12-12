@@ -233,10 +233,9 @@
             }
             render()
         }
-        fun scores(){
-            val frames=method001Objects(w.getJSONArray("frames"))
+        fun scores(frames:List<org.json.JSONObject> = method001Objects(w.getJSONArray("frames")),initialTempo:Int=w.optInt("bpm",50),projectKey:String?=null){
             val demoOnly=w.optBoolean("demoOnly");val choose=w.optBoolean("chooseOne")
-            val reports=mutableListOf<String>();var position=0;var tempo=w.getInt("bpm")
+            val reports=mutableListOf<String>();var position=0;var tempo=initialTempo
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
             fun show(index:Int){
                 if(!live())return
@@ -322,6 +321,13 @@
                                 val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+" · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses+" · лишние "+r.extra+" · пропущенные "+r.missing
                                 val line="Фрагмент "+(index+1)+", "+tempo+" BPM: "+report
                                 reports.add(line);info.text=line
+                                if(projectKey!=null&&r.valid){
+                                    val key="project_takes_"+projectKey
+                                    val old=try{org.json.JSONArray(prefs.getString(key,"[]")?:"[]")}catch(_:Exception){org.json.JSONArray()}
+                                    val item=org.json.JSONObject().put("task",id).put("ref",ref).put("bpm",tempo).put("report",line).put("time",System.currentTimeMillis()).put("pitch",r.pitches).put("expected",r.expected).put("timed",r.attacks).put("holds",r.holds).put("extra",r.extra).put("rests",r.pauses).put("restGood",r.goodPauses)
+                                    val updated=org.json.JSONArray();for(j in maxOf(0,old.length()-49) until old.length())updated.put(old.get(j));updated.put(item)
+                                    if(!prefs.edit().putString(key,updated.toString()).commit())info.text=line+"\nНе удалось сохранить дубль."
+                                }
                                 if(control){next()}else{beat.text="Попытка завершена. Можно повторить или продолжить."}
                                 return
                             }
@@ -342,8 +348,94 @@
                 }
             }else show(0)
         }
+        fun project(){
+            val versions=method001Objects(w.getJSONArray("versions"))
+            val phase=w.getString("phase")
+            fun open(v:org.json.JSONObject){
+                body.removeAllViews()
+                val key=v.getString("id");val version=v.getString("scoreVersion")
+                val frame=v.getJSONObject("frame");val bar=frame.getInt("barTicks");val bars=frame.getInt("totalTicks")/bar
+                val range=v.getJSONArray("range");val tempoKey="project_tempo_"+key
+                var tempo=prefs.getInt(tempoKey,v.getInt("bpm")).coerceIn(30,100)
+                add(body,method001Plain(v.getString("title"),22f),4)
+                add(body,method001Plain("Редакция "+version+" · "+bars+" тактов · диапазон "+noteName(range.getInt(0))+" – "+noteName(range.getInt(1)),14f),4)
+                if(phase=="select"){
+                    for(s in method001Objects(frame.getJSONArray("staves")))showStaff(s)
+                    button(body,"Выбрать эту редакцию",true){
+                        if(prefs.edit().putString("project_selected",key).commit())finish("Выбрана редакция: "+v.getString("title"))else info.text="Выбор не сохранён."
+                    }
+                    return
+                }
+                if(phase=="plan"||phase=="next"||phase=="bookmark"){
+                    val tempoLabel=method001Plain("Темп: "+tempo+" BPM",16f);add(body,tempoLabel,4)
+                    button(body,"Медленнее"){tempo=(tempo-5).coerceAtLeast(30);tempoLabel.text="Темп: "+tempo+" BPM"}
+                    button(body,"Быстрее"){tempo=(tempo+5).coerceAtMost(100);tempoLabel.text="Темп: "+tempo+" BPM"}
+                    val field=android.widget.EditText(this)
+                    field.setTextColor(0xffe6eaf2.toInt());field.setHintTextColor(0xffaeb9ca.toInt())
+                    val planKey="project_plan_"+key+"_"+phase
+                    field.hint=if(phase=="bookmark")"Такты, с которых могу начать (например 1, 3, 5)" else "Цель, трудные такты, удобный режим и план следующего занятия"
+                    field.setText(prefs.getString(planKey,""));field.minLines=3;add(body,field,4)
+                    button(body,"Сохранить план",true){
+                        val plan=field.text.toString().trim()
+                        if(plan.isBlank()){info.text="Заполни план.";return@button}
+                        if(prefs.edit().putInt(tempoKey,tempo).putString(planKey,plan).commit())finish("Сохранён личный план · "+tempo+" BPM.\n"+plan)else info.text="Не удалось сохранить."
+                    }
+                    return
+                }
+                if(phase=="report"){
+                    val arr=try{org.json.JSONArray(prefs.getString("project_takes_"+key,"[]")?:"[]")}catch(_:Exception){org.json.JSONArray()}
+                    val takes=method001Objects(arr)
+                    val full=takes.filter{it.optString("ref")==frame.getString("ref")}
+                    add(body,method001Plain("Сохранённые попытки этой редакции: "+takes.size+" · целиком: "+full.size,18f),4)
+                    if(takes.isEmpty())add(body,method001Plain("Сначала выполни MIDI-репетицию или концертный дубль.",15f),4)
+                    for(take in takes.takeLast(8).reversed())add(body,method001Plain(take.getString("task")+" · "+take.getString("report"),14f),4)
+                    val last=full.lastOrNull()
+                    if(last!=null){
+                        val e=last.getInt("expected")
+                        val p=e>0&&last.getInt("pitch")*10L>=e*9L&&last.getInt("timed")*5L>=e*4L&&last.getInt("holds")*5L>=e*4L&&last.getInt("extra")*10L<=e&&last.getInt("restGood")==last.getInt("rests")
+                        add(body,method001Plain(if(p)"Последний полный дубль соответствует суммарным пробным ориентирам." else "Последнему полному дублю нужна дальнейшая работа.",16f),4)
+                        add(body,method001Plain("Отдельная оценка каждой руки, финала, выразительности и вступления с фоном пока не подтверждена. Итоговый зачёт не выдаётся.",14f),4)
+                    }
+                    button(body,"К полной репетиции"){scores(listOf(frame),tempo,key)}
+                    return
+                }
+                fun fragment(a:Int,b:Int,part:String?=null):org.json.JSONObject{
+                    val from=(a-1)*bar;val to=b*bar
+                    val result=org.json.JSONObject(frame.toString())
+                    val all=method001Objects(frame.getJSONArray("notes")).filter{it.getInt("at")>=from&&it.getInt("at")+it.getInt("duration")<=to&&(part==null||it.optString("part")==part)}
+                    val ns=org.json.JSONArray()
+                    for(n in all)ns.put(org.json.JSONObject(n.toString()).put("at",n.getInt("at")-from))
+                    val staves=org.json.JSONArray()
+                    for(s in method001Objects(frame.getJSONArray("staves")).filter{part==null||it.optString("part")==part}){
+                        val bb=org.json.JSONArray();val source=s.getJSONArray("bars")
+                        for(i in a-1 until b)bb.put(source.getJSONObject(i))
+                        staves.put(org.json.JSONObject(s.toString()).put("bars",bb))
+                    }
+                    return result.put("ref",key+"_"+a+"-"+b+"_"+(part?:"all")).put("totalTicks",to-from).put("notes",ns).put("demo",ns).put("background",org.json.JSONArray()).put("staves",staves)
+                }
+                if(phase=="trial"){button(body,"Первые два такта",true){scores(listOf(fragment(1,minOf(2,bars))),tempo,key)}}
+                else if(phase=="take"){button(body,"Сыграть целиком",true){scores(listOf(frame),tempo,key)}}
+                else{
+                    button(body,"Сыграть целиком",true){scores(listOf(frame),tempo,key)}
+                    for(i in 1..bars)button(body,"Такт "+i){scores(listOf(fragment(i,i)),tempo,key)}
+                    for(i in 1 until bars)button(body,"Связка тактов "+i+"–"+(i+1)){scores(listOf(fragment(i,i+1)),tempo,key)}
+                    if(phase=="parts")for(part in method001ObjectsForProgress(frame.optJSONArray("studentParts")?:org.json.JSONArray())){
+                        button(body,if(part=="RH")"Правая партия отдельно" else "Левая партия отдельно"){scores(listOf(fragment(1,bars,part)),tempo,key)}
+                    }
+                }
+            }
+            if(phase=="select"){
+                for(v in versions)button(body,v.getString("title")){open(v)}
+            }else{
+                val selected=prefs.getString("project_selected",null)
+                val v=versions.firstOrNull{it.getString("id")==selected}
+                if(v==null){add(body,method001Plain("Сначала выбери редакцию концертной пьесы.",16f),4)
+                    for(item in versions)button(body,item.getString("title")){if(prefs.edit().putString("project_selected",item.getString("id")).commit())open(item)}
+                }else open(v)
+            }
+        }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
-        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();else->scores()}
+        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();else->scores()}
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }

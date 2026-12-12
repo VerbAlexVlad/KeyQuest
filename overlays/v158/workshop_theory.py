@@ -5,7 +5,7 @@ def make_theory():
     def series(*items):return list(items)
     def intervals(pairs,answers):
         opts=["Малая секунда","Большая секунда","Малая терция","Большая терция","Чистая кварта","Чистая квинта","Малая секста","Большая секста","Малая септима","Большая септима","Чистая октава"]
-        return [q("Назови интервал "+p+".",opts[a],*[opts[i] for i in sorted(set([max(0,a-1),min(len(opts)-1,a+1),(a+2)%len(opts)]) if i!=a)]) for p,a in zip(pairs,answers)]
+        return [q("Назови интервал "+p+".",opts[a],*[opts[i] for i in sorted(set([max(0,a-1),min(len(opts)-1,a+1),(a+2)%len(opts)])) if i!=a]) for p,a in zip(pairs,answers)]
     T={
       "003.01-T03":series(q("Какое русское имя у C?","До","Си","Соль")),
       "003.02-T01":series(q("Как по-русски C?","До","Ре","Ми"),q("Как по-русски D?","Ре","Ми","До"),q("Как по-русски E?","Ми","До","Ре")),

@@ -54,6 +54,7 @@ class MethodCourseAssetsTest {
                                 "cards"->{val cs=w.getJSONArray("cards");assertTrue(w.getInt("minimum") in 1..cs.length());for(k in 0 until cs.length())assertTrue(cs.getJSONObject(k).getJSONArray("notes").length()>0)}
                                 "quiz"->{val qs=w.getJSONArray("items");assertTrue(w.getInt("minimum") in 1..qs.length());for(k in 0 until qs.length()){val q=qs.getJSONObject(k);assertTrue(q.getInt("correct") in 0 until q.getJSONArray("choices").length())}}
                                 "aural"->{val cs=w.getJSONArray("cards");assertTrue(w.getInt("minimum") in 1..cs.length());for(k in 0 until cs.length()){val card=cs.getJSONObject(k);assertTrue(card.getJSONArray("events").length()>0);if(card.has("notes"))assertTrue(card.getJSONArray("notes").length()>0)else assertTrue(card.getInt("correct") in 0 until card.getJSONArray("choices").length())}}
+                                "project"->{val vs=w.getJSONArray("versions");assertTrue(vs.length()>0);for(k in 0 until vs.length()){val v=vs.getJSONObject(k);assertTrue(v.getString("scoreVersion").isNotBlank());assertTrue(v.getJSONObject("frame").getJSONArray("notes").length()>0)}}
                                 else->fail("Unknown workshop")
                             }
                         }
