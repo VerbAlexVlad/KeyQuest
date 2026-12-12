@@ -328,6 +328,7 @@ write(audit/"methodcourse-control-inventory.json",{"total":len(control_rows),"pr
 print("FULL COURSE COVERAGE:",json.dumps(index["coverage"],ensure_ascii=False))
 print("WORKSHOP TASKS:",json.dumps([r["task"] for r in audit_rows if r["status"].startswith("workshop_")]))
 print("PENDING BY MODE:",json.dumps(collections.Counter(r["mode"] for r in audit_rows if r["status"].endswith("_pending")),ensure_ascii=False))
+print("PENDING TASKS:",json.dumps([(r["task"],r["mode"]) for r in audit_rows if r["status"].endswith("_pending")],ensure_ascii=False))
 write(out/"index.json",index)
 print("Guardian rehearsal inventory:", [(g["id"],len(g["tasks"])) for g in guardians])
 subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)

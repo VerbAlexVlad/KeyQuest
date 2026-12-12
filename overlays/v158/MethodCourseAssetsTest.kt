@@ -55,6 +55,10 @@ class MethodCourseAssetsTest {
                                 "quiz"->{val qs=w.getJSONArray("items");assertTrue(w.getInt("minimum") in 1..qs.length());for(k in 0 until qs.length()){val q=qs.getJSONObject(k);assertTrue(q.getInt("correct") in 0 until q.getJSONArray("choices").length())}}
                                 "aural"->{val cs=w.getJSONArray("cards");assertTrue(w.getInt("minimum") in 1..cs.length());for(k in 0 until cs.length()){val card=cs.getJSONObject(k);assertTrue(card.getJSONArray("events").length()>0);if(card.has("notes"))assertTrue(card.getJSONArray("notes").length()>0)else assertTrue(card.getInt("correct") in 0 until card.getJSONArray("choices").length())}}
                                 "project"->{val vs=w.getJSONArray("versions");assertTrue(vs.length()>0);for(k in 0 until vs.length()){val v=vs.getJSONObject(k);assertTrue(v.getString("scoreVersion").isNotBlank());assertTrue(v.getJSONObject("frame").getJSONArray("notes").length()>0)}}
+                                "builder"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("options").length()>0);assertTrue(f.has("target")||f.has("total"))}}
+                                "checklist"->assertTrue(w.getJSONArray("items").length()>0)
+                                "diagnostic"->assertTrue(w.getJSONArray("notes").length()>0)
+                                "form"->assertTrue(w.getJSONArray("bars").length()>0)
                                 else->fail("Unknown workshop")
                             }
                         }

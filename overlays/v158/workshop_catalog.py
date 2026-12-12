@@ -114,8 +114,9 @@ def make_workshop(data,load):
             ends[n["pitch"]]=n["at"]+n["duration"]
         return dict(first,ref=g["id"],notes=sorted(notes,key=lambda n:(n["at"],n["pitch"])),background=back,demo=demo,staves=[s for f in fs for s in f["staves"]],studentParts=students)
     def score(t):
-        p=t.get("payload") or {};mode=t["mode"];control=mode in control_modes;demo=mode in demo_modes
-        if not (control or demo or mode in timed_modes):return None
+        p=t.get("payload") or {};mode=t["mode"];control=mode in control_modes or mode in ("echo_timed_control","ear_timed_control","timed_chords_control","part_control","melody_control","rhythm_control");demo=mode in demo_modes;echo=mode in ("echo_timed","echo_timed_control","ear_timed_control")
+        if not (control or demo or echo or mode in timed_modes or mode in ("part_reading_optional","boundary_practice","entry_practice","phrase_practice")):return None
+        if echo and (p.get("studentScorePlaybackPending") or p.get("responseStage") or t["id"]=="120B.3-T02"):return None
         # These are hidden answers, transformation tasks, or require special hardware.
         if any(p.get(k) for k in ("variantPairs","hideAnswer","revealOnly","fragmentRefsOnly","playOrder","dynamicPatternFrom","holdCommon","externalRefs","derivedLH","intentionalSkipTicks","skipTick","noAccuracyCredit","voices","velocityPairs","velocityCurves","dynamics","pedalB","styles","drumRefs","harmony","bassByRef","optionalBass","internalBackground","backgroundNote","backgroundNotes","playPromptInternally")) or p.get("pedal") not in (None,"off"):return None
         if demo and any(p.get(k) for k in ("answer","answers","contrast","velocity","holdRatios","soundDecayIllustrative","accentTicks","accentTicksByRef","equalEighthDuration")):return None
@@ -135,7 +136,7 @@ def make_workshop(data,load):
         if demo:
             for f in fs:f["demo"]=f.get("demo",f["notes"])
         # Timing diagnostics are scoped to performed pitch/time/hold/rest only.
-        return {"kind":"score","frames":fs,"control":control,"demoOnly":demo,"chooseOne":bool(p.get("chooseOne") or mode=="reading_control"),"bpm":bpm(p),"scope":"Нотная схема и MIDI: высоты, атаки, удержания и паузы. Не оценка пальцев, выразительности, аппаратных настроек или независимого освоения."}
+        return {"kind":"score","frames":fs,"control":control,"demoOnly":demo,"echo":echo,"maxPlays":p.get("maxFullPlays",2) if echo else 0,"chooseOne":bool(p.get("chooseOne") or mode=="reading_control"),"bpm":bpm(p),"scope":"Нотная схема и MIDI: высоты, атаки, удержания и паузы. Не оценка пальцев, выразительности, аппаратных настроек или независимого освоения."}
     def card_prompt(notes,clef=None,prompt=None,chord=False,classes=False,required=None):
         d={"notes":notes,"prompt":prompt or "Сыграй ноту, изображённую на стане.","chord":chord,"classes":classes}
         if clef:d["clef"]=clef
@@ -216,6 +217,7 @@ def make_workshop(data,load):
     import runpy
     extra_theory=runpy.run_path("overlays/v158/workshop_theory.py")["make_theory"]()
     extra_ear=runpy.run_path("overlays/v158/workshop_ear.py")["make_ear"](data,load)
+    extra=runpy.run_path("overlays/v158/workshop_extra.py")["make_extra"](data,load)
     project=load(data/"WORLD12_CONCERT_PROFILES.json")
     for r in project["repertoireScores"]:
         bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
@@ -245,5 +247,7 @@ def make_workshop(data,load):
             print("AURAL_PAYLOAD_PENDING",t["id"],repr(e))
             v=None
         if v:return v
-        return score(t)
+        v=score(t)
+        if v:return v
+        return extra(t)
     return adapt
