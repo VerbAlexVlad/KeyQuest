@@ -513,6 +513,97 @@ helper=r'''
 s=question_replace(s,"    private fun method001Plain(value:String,sp:Float=16f)",helper+"\n    private fun method001Plain(value:String,sp:Float=16f)")
 p.write_text(s,encoding="utf-8")
 
+
+# 4.0.75: separate stimulus actions from answers, preserving button labels,
+# callbacks, and recursive MIDI discovery. Run after question hierarchy patch.
+a=s.index("    private fun method001Task(index:Int){")
+b=s.index("\n    private fun ",a+10)
+part=s[a:b]
+part=question_replace(part,
+    'add(activeContent,methodQuestionTitle(q.getString("prompt")),10)\n                    var heard=false',
+    'val questionPanel=methodQuestionBlock(activeContent,q.getString("prompt"))\n                    var heard=false')
+part=question_replace(part,'val listen=button(activeContent,"Послушать два звука",true){',
+    'val listen=button(questionPanel,"Послушать два звука",true){')
+part=question_replace(part,'for(i in 0..1)button(activeContent,q.getJSONArray("choices").getString(i)){',
+    'val answerPanel=methodAnswerBlock(activeContent)\n                    for(i in 0..1)button(answerPanel,q.getJSONArray("choices").getString(i)){')
+# Ordinary quizzes and control questions have a question block without audio.
+part=question_replace(part,
+    'add(activeContent,methodQuestionTitle(q.getString("prompt")),10)\n                val choices=q.getJSONArray("choices")',
+    'methodQuestionBlock(activeContent,q.getString("prompt"))\n                val answerPanel=methodAnswerBlock(activeContent)\n                val choices=q.getJSONArray("choices")',2)
+part=question_replace(part,'for(original in order)button(activeContent,choices.getString(original)){',
+    'for(original in order)button(answerPanel,choices.getString(original)){')
+part=question_replace(part,'for(original in (0 until choices.length()).toList().shuffled())button(activeContent,choices.getString(original)){',
+    'for(original in (0 until choices.length()).toList().shuffled())button(answerPanel,choices.getString(original)){')
+s=s[:a]+part+s[b:]
+a=s.index("    private fun methodCourseRunTask(")
+b=s.index("\n    private fun ",a+10)
+part=s[a:b]
+part=question_replace(part,'add(body,methodQuestionTitle(prompt),10)\n            var answered=false\n            for(i in choices.indices.shuffled())button(body,choices[i]){',
+    'methodQuestionBlock(body,prompt)\n            val answerPanel=methodAnswerBlock(body)\n            var answered=false\n            for(i in choices.indices.shuffled())button(answerPanel,choices[i]){')
+part=question_replace(part,'add(body,methodQuestionTitle(item.getString("prompt")),10)\n                button(body,"Послушать",true){',
+    'val questionPanel=methodQuestionBlock(body,item.getString("prompt"))\n                button(questionPanel,"Послушать",true){')
+part=question_replace(part,'for(k in (0 until a.length()).shuffled())button(body,a.getString(k)){',
+    'val answerPanel=methodAnswerBlock(body)\n                for(k in (0 until a.length()).shuffled())button(answerPanel,a.getString(k)){')
+s=s[:a]+part+s[b:]
+# Source-workshop and control-preview multiple choice.
+s=question_replace(s,
+    'add(body,methodQuestionTitle(item.getString("prompt")),10)\n                for(k in (0 until options.length()).shuffled())button(body,options.getString(k)){',
+    'methodQuestionBlock(body,item.getString("prompt"))\n                val answerPanel=methodAnswerBlock(body)\n                for(k in (0 until options.length()).shuffled())button(answerPanel,options.getString(k)){')
+s=question_replace(s,
+    'add(body,methodQuestionTitle(item.getString("prompt")),10)\n                for(i in (0 until choices.length()).shuffled()){\n                    button(body,choices.getString(i)){',
+    'methodQuestionBlock(body,item.getString("prompt"))\n                val answerPanel=methodAnswerBlock(body)\n                for(i in (0 until choices.length()).shuffled()){\n                    button(answerPanel,choices.getString(i)){')
+s=question_replace(s,
+    'add(questionBody,method001Plain(q.getString("prompt"),18f),4)\n                    for(k in (0 until opts.length()).shuffled())button(questionBody,opts.getString(k)){',
+    'methodQuestionCounter(questionBody,"Вопрос",j+1,qs.size)\n                    methodQuestionBlock(questionBody,q.getString("prompt"))\n                    val answerPanel=methodAnswerBlock(questionBody)\n                    for(k in (0 until opts.length()).shuffled())button(answerPanel,opts.getString(k)){')
+s=question_replace(s,
+    'add(body,method001Plain(item.getString("prompt"),20f),4)\n                    for(k in (0 until opts.length()).shuffled())button(body,opts.getString(k)){',
+    'methodQuestionCounter(body,"Вопрос",i+1,questions.size)\n                    methodQuestionBlock(body,item.getString("prompt"))\n                    val answerPanel=methodAnswerBlock(body)\n                    for(k in (0 until opts.length()).shuffled())button(answerPanel,opts.getString(k)){')
+helper=r'''
+    private fun methodQuestionBlock(parent:android.widget.LinearLayout,prompt:String):android.widget.LinearLayout{
+        val panel=android.widget.LinearLayout(this).apply{
+            orientation=android.widget.LinearLayout.VERTICAL
+            tag="method-question-block"
+            setPadding(dp(10),dp(10),dp(10),dp(10))
+            background=android.graphics.drawable.GradientDrawable().apply{
+                setColor(0xff25354e.toInt())
+                setStroke(dp(1),0xff43536c.toInt())
+                cornerRadius=dp(14).toFloat()
+            }
+        }
+        val label=method001Plain("ВОПРОС",11f).apply{
+            setTextColor(0xffb5c5db.toInt())
+            letterSpacing=.08f
+            setPadding(dp(4),0,dp(4),0)
+        }
+        add(panel,label,0)
+        val question=methodQuestionTitle(prompt).apply{setPadding(dp(4),dp(6),dp(4),dp(6))}
+        add(panel,question,4)
+        add(parent,panel,6)
+        return panel
+    }
+    private fun methodAnswerBlock(parent:android.widget.LinearLayout):android.widget.LinearLayout{
+        val panel=android.widget.LinearLayout(this).apply{
+            orientation=android.widget.LinearLayout.VERTICAL
+            tag="method-answer-block"
+            setPadding(0,dp(12),0,0)
+        }
+        val line=android.view.View(this).apply{setBackgroundColor(0xff52647c.toInt())}
+        panel.addView(line,android.widget.LinearLayout.LayoutParams(-1,dp(1)))
+        val label=method001Plain("ВЫБЕРИ ОТВЕТ",13f).apply{
+            setTextColor(0xffe6c58c.toInt())
+            typeface=android.graphics.Typeface.DEFAULT_BOLD
+            letterSpacing=.06f
+            setPadding(dp(2),dp(10),dp(2),dp(4))
+            if(android.os.Build.VERSION.SDK_INT>=28)isAccessibilityHeading=true
+        }
+        add(panel,label,4)
+        add(parent,panel,8)
+        return panel
+    }
+'''
+s=question_replace(s,"    private fun methodTaskLabel(value:String)",helper+"\n    private fun methodTaskLabel(value:String)")
+p.write_text(s,encoding="utf-8")
+
 # Instrumentation checks the actual first-lesson comparison screen, not a mock.
 (tests/"MethodQuestionHierarchyTest.kt").write_text(r'''package ru.keyquest.app
 
@@ -559,6 +650,19 @@ class MethodQuestionHierarchyTest {
                 assertEquals(1,progress.progress)
                 assertEquals(data.getJSONObject("quiz").getJSONArray("ear").length(),progress.max)
                 assertTrue(all.indexOf(task)<all.indexOf(count) && all.indexOf(count)<all.indexOf(question))
+                val questionPanel=all.first{it.tag=="method-question-block"} as android.widget.LinearLayout
+                val answerPanel=all.first{it.tag=="method-answer-block"} as android.widget.LinearLayout
+                assertSame(questionPanel,question.parent)
+                assertSame(questionPanel.parent,answerPanel.parent)
+                val questionButtons=walk(questionPanel).filterIsInstance<TextView>().filter{it.isClickable}.toList()
+                val answerButtons=walk(answerPanel).filterIsInstance<TextView>().filter{it.isClickable}.toList()
+                assertEquals(listOf("Послушать два звука"),questionButtons.map{it.text.toString()})
+                assertEquals(2,answerButtons.size)
+                assertTrue(walk(answerPanel).filterIsInstance<TextView>().any{it.text.toString()=="ВЫБЕРИ ОТВЕТ"&&!it.isClickable})
+                val discovered=MainActivity::class.java.getDeclaredMethod("methodHandsButtons",android.widget.LinearLayout::class.java).apply{isAccessible=true}
+                    .invoke(a,questionPanel.parent as android.widget.LinearLayout) as List<*>
+                assertTrue(discovered.containsAll(questionButtons+answerButtons))
+                assertTrue(discovered.indexOf(questionButtons.first())<discovered.indexOf(answerButtons.first()))
             }
         }
     }
@@ -567,5 +671,5 @@ class MethodQuestionHierarchyTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.74-methodcourse-primary"').replace("versionCode = 162","versionCode = 218"),encoding="utf-8")
-print("4.0.74: question hierarchy, progress and comparison UI regression.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.75-methodcourse-primary"').replace("versionCode = 162","versionCode = 219"),encoding="utf-8")
+print("4.0.75: separated question actions and answer controls with MIDI discovery regression.")
