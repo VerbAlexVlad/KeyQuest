@@ -19,7 +19,7 @@ def make_adapters(data, load):
                 parts[p["id"]]=p
     # Earliest plain monophonic duration examples have no separate timeline profile.
     for p in load(data/"NOTE_BANK.json")["bank"]:
-        if p["id"].startswith(("009.","010.")) and p.get("mode")=="timed" and not p.get("issues"):
+        if (p["id"].startswith(("009.","010.")) or p["id"] in ("112.3-N001","113.2-N003","114.1-N001","114.2-N001","114.2-N004")) and p.get("mode")=="timed" and not p.get("issues"):
             scores.setdefault(p["id"],p)
     def frame(ref,p,attacks=None):
         attacks=p.get("attacks",p.get("groups",[])) if attacks is None else attacks
@@ -51,6 +51,17 @@ def make_adapters(data, load):
         return frame(ref,p,aa)
     def chords(t):
         p=t.get("payload") or {}
+        # Explicit ensemble rehearsals: the shown voicing is one training example.
+        # Do not claim hardware accompaniment, chord recognition or inversion credit.
+        if t["id"] in ("024.02-T02","024.03-T01","024.04-T02","026A.02-T01","026A.04-T03","026B.01-T02","026B.03-T03","027.02-T01") and t["mode"] in ("free_chord","free_chord_sequence"):
+            voicings={"C":[48,52,55],"F":[53,57,60],"G":[55,59,62],"Am":[57,60,64]}
+            seq=p.get("sets",p.get("examples"))
+            if seq is None:
+                names=p.get("chords",[])
+                if not names or not all(n in voicings for n in names):return None
+                seq=[voicings[n] for n in names]
+            if not isinstance(seq,list) or not seq or not all(isinstance(a,list) and 1<=len(a)<=8 and len(set(a))==len(a) and all(type(n) is int and 36<=n<=96 for n in a) for a in seq):return None
+            return {"sets":seq,"syncMs":180,"ensembleExample":True,"allowSingle":True}
         if t["mode"] not in ("chord","chord_optional","physical_practice","chord_practice","pair_practice"):return None
         if p.get("scoreRefs") or p.get("partGroupRefs") or p.get("backgroundParts") or p.get("internalBackground") or p.get("bpm") or p.get("bpmRange") or p.get("alternatives"):return None
         seq=p.get("sets",p.get("pairs"))

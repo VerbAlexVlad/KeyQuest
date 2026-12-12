@@ -396,13 +396,14 @@
             var current:ru.keyquest.core.MethodTiming.Capture?=null
             fun render(){
                 body.removeAllViews()
-                if(position==sets.length()){finish("chord_drill_ok","Все группы нажаты вместе и отпущены. Физическая рука и пальцы не оцениваются.");return}
+                if(position==sets.length()){finish("chord_drill_ok",if(p.optBoolean("ensembleExample"))"Все показанные группы сыграны. Автоаккомпанемент, распознавание аккордов инструментом и самостоятельный выбор обращения не проверены." else "Все группы нажаты вместе и отпущены. Физическая рука и пальцы не оцениваются.");return}
                 val target=method001Ints(sets.getJSONArray(position))
                 val lo=(target.minOrNull()!!/12)*12;val hi=minOf(127,(target.maxOrNull()!!/12)*12+11)
                 val keys=Method001Keys(this,lo,hi,setOf(0,2,4,5,7,9,11));keys.marked=target.toSet()
                 add(body,method001Plain("Группа "+(position+1)+" из "+sets.length()),4)
                 add(body,keys,6,130)
-                add(body,method001Plain("Нажми выделенные клавиши вместе, затем отпусти все. Не используй педаль. Если неудобно, не растягивай руку."),6)
+                if(p.optBoolean("ensembleExample"))add(body,method001Plain("Выключи автоаккомпанемент. Это пример расположения звуков, а не проверка режима синтезатора.",14f),4)
+                add(body,method001Plain(if(target.size==1)"Нажми выделенную клавишу и отпусти её." else "Нажми выделенные клавиши вместе, затем отпусти все. Не используй педаль. Если неудобно, не растягивай руку."),6)
                 button(body,"Начать игру",true){
                     if(!live()||current!=null)return@button
                     if(!midi.ready){info.text="Подключи синтезатор по MIDI.";return@button}
@@ -427,7 +428,7 @@
                             }
                             if(cap.invalid)fail("Лишнее нажатие, педаль или неверное отпускание. Повтори.")
                             else if(cap.complete&&cap.snapshot().isNotEmpty()){
-                                val ok=ru.keyquest.core.MethodTiming.chord(target,cap.snapshot(),true,p.getLong("syncMs"))
+                                val ok=ru.keyquest.core.MethodTiming.chord(target,cap.snapshot(),true,p.getLong("syncMs"),p.optBoolean("allowSingle"))
                                 current=null
                                 if(ok){position++;info.text="Верно.";render()}
                                 else info.text="Нужно нажать все выделенные клавиши вместе, не по очереди, и отпустить."

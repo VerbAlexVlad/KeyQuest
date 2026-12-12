@@ -67,8 +67,8 @@ object MethodTiming {
         }
         return Report(notes.size,pitch,attack,hold,extra,missing,gaps.size,good,true)
     }
-    fun chord(target:List<Int>,actual:List<Played>,closed:Boolean,sync:Long=180L):Boolean{
-        if(!closed||sync !in 1..500||target.size !in 2..8||target.toSet().size!=target.size||target.any{it !in 0..127}||actual.size!=target.size||actual.map{it.pitch}.sorted()!=target.sorted()||actual.any{it.off<=it.on})return false
+    fun chord(target:List<Int>,actual:List<Played>,closed:Boolean,sync:Long=180L,allowSingle:Boolean=false):Boolean{
+        if(!closed||sync !in 1..500||target.size !in (if(allowSingle)1 else 2)..8||target.toSet().size!=target.size||target.any{it !in 0..127}||actual.size!=target.size||actual.map{it.pitch}.sorted()!=target.sorted()||actual.any{it.off<=it.on})return false
         val latest=actual.maxOf{it.on};val earliest=actual.minOf{it.on}
         return latest-earliest<=sync&&actual.minOf{it.off}>latest
     }

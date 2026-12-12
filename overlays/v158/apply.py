@@ -426,5 +426,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.28-methodcourse-primary"').replace("versionCode = 162","versionCode = 172"),encoding="utf-8")
-print("4.0.28: 13 guardian rehearsal nodes, separate results, no independent credit.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.29-methodcourse-primary"').replace("versionCode = 162","versionCode = 173"),encoding="utf-8")
+print("4.0.29: ensemble MIDI, expression fundamentals and concert preparation exercises.")

@@ -37,6 +37,11 @@ assert supported<=tasks.keys()
 pitch_keys=set("sequences notes pitchClasses tempo octavePolicy display repetitions scoreRefs assessmentEnabled free noFingeringScore noReadingCredit releaseBetweenRepeated releaseBeforeTransfer noStretch noMastery tasteScored rejectSimultaneous handEvidence partGroupRefs pedal fingers hands spelling physicalToneAssessment".split())
 def pitch_drill(t):
     p=t.get("payload") or {}
+    # Four explicitly authored free keyboard patterns, including repeated notes.
+    if t["id"] in ("063.3-T01","064.3-T01","111.1-T02","114.2-T01") and t["mode"]=="free_practice":
+        seq=p.get("notes",p.get("sequence"))
+        if p.get("scoreRefs") or not isinstance(seq,list) or not seq or not all(type(n) is int and 36<=n<=96 for n in seq):return None
+        return {"patterns":[{"notes":seq}],"policy":"exact","noStretch":False}
     if t["id"].startswith("002.") or t["mode"] not in ("physical_practice","midi_practice","sequence","free_sequence"): return None
     if set(p)-pitch_keys or p.get("tempo") is not None or p.get("free") is False or p.get("scoreRefs") or p.get("partGroupRefs") or p.get("pedal") not in (None,"off"): return None
     seq=p.get("sequences")
@@ -131,7 +136,7 @@ for lesson in route:
                 guardian_candidates[lesson["block"]].append({"lesson":lid,"screen":si,"task":ti,"id":entry["id"],"kind":kind,"title":screen["title"]})
     blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")}})
 assert counts["screens"]==660 and counts["tasks"]==1238
-assert counts["learnerText"]==531 and counts["pitchDrills"]==84 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
+assert counts["learnerText"]==531 and counts["pitchDrills"]==88 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
 index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
 for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example"):
     assert counts[k]>0,(k,counts)

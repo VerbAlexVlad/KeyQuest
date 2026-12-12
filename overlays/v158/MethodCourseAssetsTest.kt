@@ -111,7 +111,11 @@ class MethodCourseAssetsTest {
             }
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
-        assertEquals(531,texts);assertEquals(12,ready);assertEquals(84,drills)
+        assertEquals(531,texts);assertEquals(12,ready);assertEquals(88,drills)
+        assertTrue("Ensemble training exists",read("024").getJSONArray("screens").toString().contains("ensembleExample"))
+        assertTrue("Expression training exists",read("063").getJSONArray("screens").toString().contains("pitch_drill"))
+        assertTrue("Concert timing training exists",read("112").getJSONArray("screens").toString().contains("timed_drill"))
+        for(i in 0 until guardians.length())assertTrue("Every guardian now has practice: "+guardians.getJSONObject(i).getString("id"),guardians.getJSONObject(i).getJSONArray("tasks").length()>0)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
         assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
         for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
