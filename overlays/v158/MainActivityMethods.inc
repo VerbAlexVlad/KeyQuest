@@ -2,6 +2,13 @@
         assets.open("methodcourse/"+file+".json").bufferedReader(Charsets.UTF_8).use{org.json.JSONObject(it.readText())}
     private fun methodCoursePrefs()=getSharedPreferences("methodcourse_preview_v1",MODE_PRIVATE)
     private fun methodCourseNavigationPrefs()=getSharedPreferences("methodcourse_navigation_v1",MODE_PRIVATE)
+    private fun method001ObjectsForProgress(a:org.json.JSONArray):List<String> = List(a.length()){a.getString(it)}
+    private fun methodCourseProgress(id:String,taskIds:List<String>):ru.keyquest.core.MethodCourseLogic.Progress {
+        val prefs=if(id=="001")method001Prefs() else methodCoursePrefs()
+        return ru.keyquest.core.MethodCourseLogic.progress(taskIds.distinct().map{prefs.getString("state_"+it,null)})
+    }
+    private fun methodCourseProgressText(p:ru.keyquest.core.MethodCourseLogic.Progress):String =
+        "Тренировки: MIDI "+p.midi+" · теория и слух "+p.theory+" · ознакомление "+p.listening+" · повторить "+p.review
     private fun methodCourseRememberLesson(id:String){
         methodCourseNavigationPrefs().edit().putString("last_lesson",id).apply()
     }
@@ -62,6 +69,8 @@
         routedPage({methodCourseLesson(id)},false,"methodCourseLesson",l.getString("title"),"Новый курс")
         val c=card()
         val screens=method001Objects(l.getJSONArray("screens"))
+        val taskIds=screens.flatMap{method001Objects(it.getJSONArray("tasks"))}.map{it.getString("id")}
+        add(c,method001Plain(methodCourseProgressText(methodCourseProgress(id,taskIds)),14f),4)
         if(screens.isNotEmpty()){
             val cursor=methodCourseNavigationPrefs().getInt("screen_"+id,0).coerceIn(0,screens.lastIndex)
             button(c,"Продолжить с экрана "+(cursor+1),true){methodCourseScreen(id,cursor)}.tag="method-resume-screen"

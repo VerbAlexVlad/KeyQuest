@@ -2,6 +2,23 @@ package ru.keyquest.core
 
 /** Training-only evaluation. No course credit or independence claims. */
 object MethodCourseLogic {
+    data class Progress(val midi:Int=0,val theory:Int=0,val listening:Int=0,val review:Int=0,val other:Int=0){
+        val successful:Int get()=midi+theory
+        val recorded:Int get()=successful+listening+review+other
+        operator fun plus(b:Progress)=Progress(midi+b.midi,theory+b.theory,listening+b.listening,review+b.review,other+b.other)
+    }
+    fun progress(states:Iterable<String?>):Progress {
+        var result=Progress()
+        for(state in states) result+=when(state){
+            "practice_ok","practice_only","pitch_drill_ok","timed_drill_ok","chord_drill_ok","echo_drill_ok"->Progress(midi=1)
+            "correct","quiz_ok","theory_drill_ok","ear_drill_ok","dictation_drill_ok"->Progress(theory=1)
+            "viewed","listened","audio_example_ok"->Progress(listening=1)
+            "needs_review"->Progress(review=1)
+            "self_report","range_limited","diagnostic_ok"->Progress(other=1)
+            else->Progress()
+        }
+        return result
+    }
     fun phrase(actual:List<Int>,target:List<Int>,policy:String):Boolean {
         if(actual.isEmpty()||actual.size!=target.size||
             !Method001Logic.valid(actual)||!Method001Logic.valid(target))return false

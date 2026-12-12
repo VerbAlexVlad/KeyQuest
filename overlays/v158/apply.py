@@ -62,6 +62,15 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         add(intro,method001Plain("Твой курс · "+data.getInt("lessons")+" занятия",20f),4)
         add(intro,method001Plain("Начни с первого урока. Часть упражнений пока доступна только как учебный материал; самостоятельный зачёт ещё не подключён.",14f),4)
         val allLessons=method001Objects(data.getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}
+        val firstTaskIds=method001Objects(method001Data().getJSONArray("tasks")).map{it.getString("id")}
+        val progressByLesson=allLessons.associate{lesson->
+            val id=lesson.getString("id")
+            val ids=if(id=="001")firstTaskIds else method001ObjectsForProgress(lesson.getJSONArray("taskIds"))
+            id to methodCourseProgress(id,ids)
+        }
+        val totalProgress=progressByLesson.values.fold(ru.keyquest.core.MethodCourseLogic.Progress()){a,b->a+b}
+        add(intro,method001Plain(methodCourseProgressText(totalProgress),14f),4)
+        add(intro,method001Plain("Это результаты тренировок, а не зачёт курса или звёзды.",13f),4)
         val savedId=methodCourseNavigationPrefs().getString("last_lesson","001")
         val resume=allLessons.firstOrNull{it.getString("id")==savedId}?:allLessons.first()
         val resumeId=resume.getString("id")
@@ -126,7 +135,9 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 row.addView(left,android.widget.LinearLayout.LayoutParams(0,-2,1f))
                 row.addView(right,android.widget.LinearLayout.LayoutParams(0,-2,1f))
                 val target=if(ordinal%2==1)left else right
-                val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix){
+                val lessonProgress=progressByLesson.getValue(id)
+                val resultSuffix=if(lessonProgress.successful>0)" · тренировок "+lessonProgress.successful else ""
+                val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix+resultSuffix){
                     if(id=="001")method001Intro() else methodCourseLesson(id)
                 }
                 item.tag="method-lesson-"+id
@@ -311,5 +322,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.24-methodcourse-primary"').replace("versionCode = 162","versionCode = 168"),encoding="utf-8")
-print("4.0.24: last visited lesson and screen; split instrumentation and pruned distribution.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.25-methodcourse-primary"').replace("versionCode = 162","versionCode = 169"),encoding="utf-8")
+print("4.0.25: training result summaries; executable instrumentation script.")

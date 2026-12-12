@@ -1,5 +1,12 @@
 fun auditMethodCourse(ok:(Boolean,String)->Unit){
     val m=ru.keyquest.core.MethodCourseLogic
+    val summary=m.progress(listOf("practice_ok","timed_drill_ok","correct","ear_drill_ok","listened","needs_review","self_report","not_checked",null,"unknown","diagnostic_ok","range_limited"))
+    ok(summary.midi==2&&summary.theory==2&&summary.listening==1&&summary.review==1&&summary.other==3,"course progress separate result categories")
+    ok(summary.successful==4&&summary.recorded==9,"course progress excludes unverified states")
+    ok(m.progress(listOf("viewed","audio_example_ok")).successful==0,"course exposure is not success")
+    ok(m.progress(listOf("needs_review","not_checked","range_limited")).successful==0,"course failure and limited range not success")
+    ok(m.progress(emptyList()).recorded==0,"course empty progress")
+    ok(m.progress(listOf("correct"))+m.progress(listOf("pitch_drill_ok"))==ru.keyquest.core.MethodCourseLogic.Progress(midi=1,theory=1),"course aggregate progress")
     ok(m.phrase(listOf(72,74,76),listOf(60,62,64),"octave_shift"),"course octave")
     ok(!m.phrase(listOf(60,74,64),listOf(60,62,64),"octave_shift"),"course mixed octave")
     ok(m.phrase(listOf(77,55,69,83),listOf(5,7,9,11),"pitch_class"),"course note classes")
