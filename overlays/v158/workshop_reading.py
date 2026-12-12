@@ -72,9 +72,21 @@ def make_reading(bank,source,group_frame,groups):
         if tid=="017.05-T02":
             fs=[]
             for i,r in enumerate(refs):
-                f=source(r,{"meter":p["meters"][i]},True)
+                repeats=p.get("repeatCellByRef",{}).get(r,1)
+                if repeats>1:
+                    s=bank.get(r)
+                    if not s or s.get("issues"):return None
+                    bar=[]
+                    for _ in range(repeats):
+                        for b in s["measures"]:
+                            for n in b:
+                                if len(n["names"])>1:return None
+                                bar.append((n["names"][0] if n["names"] else "R",n["duration"]))
+                    f=synthetic(r+"-complete",[bar],p["meters"][i])
+                    if f:f["instruction"]="Повтори ритмическую ячейку "+str(repeats)+" раза в одном такте."
+                else:f=source(r,{"meter":p["meters"][i]},True)
                 if not f:return None
-                fs.append(duplicate(f,p.get("repeatCellByRef",{}).get(r,1)))
+                fs.append(f)
             return score(fs,50,True)
         if tid in ("073B.4-T01","080.2-T01"):
             fs=[]
