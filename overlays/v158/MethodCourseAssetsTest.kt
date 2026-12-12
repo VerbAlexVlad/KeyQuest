@@ -16,7 +16,7 @@ class MethodCourseAssetsTest {
         val blocks=idx.getJSONArray("blocks")
         val ids=mutableSetOf<String>();val screens=mutableSetOf<String>();val tasks=mutableSetOf<String>()
         var ready=0;var drills=0;var timed=0;var chords=0;var texts=0;var links=0
-        var bulkAdded=0;var connected=0;var previews=0
+        var bulkAdded=0;var connected=0;var previews=0;var workshops=0
         val earCounts=mutableMapOf<String,Int>()
         for(b in 0 until blocks.length()){
             val ls=blocks.getJSONObject(b).getJSONArray("lessons")
@@ -45,7 +45,17 @@ class MethodCourseAssetsTest {
                     val ts=s.getJSONArray("tasks")
                     for(j in 0 until ts.length()){
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
-                        if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview"))connected++
+                        if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview")||t.has("workshop"))connected++
+                        if(t.has("workshop")){
+                            workshops++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertFalse(t.has("controlPreview"));assertFalse(t.getString("id") in expectedScored)
+                            val w=t.getJSONObject("workshop");assertTrue(w.getString("scope").isNotBlank())
+                            when(w.getString("kind")){
+                                "score"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("staves").length()>0);assertTrue(f.getInt("totalTicks")>0);if(!w.optBoolean("demoOnly"))assertTrue(f.getJSONArray("notes").length()>0)}}
+                                "cards"->{val cs=w.getJSONArray("cards");assertTrue(w.getInt("minimum") in 1..cs.length());for(k in 0 until cs.length())assertTrue(cs.getJSONObject(k).getJSONArray("notes").length()>0)}
+                                "quiz"->{val qs=w.getJSONArray("items");assertTrue(w.getInt("minimum") in 1..qs.length());for(k in 0 until qs.length()){val q=qs.getJSONObject(k);assertTrue(q.getInt("correct") in 0 until q.getJSONArray("choices").length())}}
+                                else->fail("Unknown workshop")
+                            }
+                        }
                         if(t.has("controlPreview")){
                             previews++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertTrue(t.getString("mode").contains("control"));assertFalse(t.getString("id") in expectedScored)
                             val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi","timed","ear_choice","ear_midi","ear_dictation"));assertTrue(p.getJSONArray("variants").length() in (if(p.getString("kind").startsWith("ear_"))1..1 else 2..4))
@@ -205,8 +215,8 @@ class MethodCourseAssetsTest {
         assertEquals(133,coverage.getInt("previousBulkAdded"))
         assertEquals(20,coverage.getInt("creativeAdded"))
         assertEquals(36,previews);assertEquals(previews,coverage.getInt("controlPreview"))
-        assertEquals(610,connected)
-        assertEquals(367+bulkAdded+previews,connected)
+        assertEquals(610+workshops,connected);assertEquals(workshops,coverage.getInt("workshopAdded"));assertTrue(workshops>=50)
+        assertEquals(367+bulkAdded+previews+workshops,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
         assertTrue("Ensemble training exists",read("024").getJSONArray("screens").toString().contains("ensembleExample"))

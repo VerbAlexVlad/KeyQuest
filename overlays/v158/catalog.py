@@ -38,6 +38,8 @@ study_adapt=runpy.run_path("overlays/v158/study_catalog.py")["make_study"]()
 study_by_adapter=collections.Counter()
 creative_adapt=runpy.run_path("overlays/v158/creative_catalog.py")["make_creative"]()
 creative_by_adapter=collections.Counter()
+workshop_adapt=runpy.run_path("overlays/v158/workshop_catalog.py")["make_workshop"](data,load)
+workshop_counts=collections.Counter()
 supported={
 "002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02",
 "002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02"}
@@ -221,6 +223,11 @@ for lesson in route:
             if t["id"] in control_previews:
                 assert not ready and not entry.get("adapter"),t["id"]
                 entry["controlPreview"]=control_previews[t["id"]]
+            if not ready and not entry.get("adapter") and not entry.get("controlPreview") and lid!="001":
+                work=workshop_adapt(t)
+                if work:
+                    entry["workshop"]=work
+                    workshop_counts[work["kind"]]+=1
             adapter=entry.get("adapter","")
             if lid=="001":
                 state="dedicated_first_lesson"
@@ -234,6 +241,9 @@ for lesson in route:
             elif entry.get("controlPreview"):
                 state="control_preview"
                 reason="Локальный пробный контроль без подсказок в попытке; без подтверждения независимости и зачёта."
+            elif entry.get("workshop"):
+                state="workshop_control" if entry["workshop"].get("control") else "workshop_practice"
+                reason=entry["workshop"]["scope"]
             elif re.search(r"control|reserve|candidate|assessment",t["mode"]):
                 state="independent_control_pending"
                 reason="Нужен отдельный проверенный критерий и независимый банк заданий."
@@ -302,7 +312,10 @@ assert creative_by_adapter["creative_editor"]==8 and creative_by_adapter["creati
 assert connected==554+sum(creative_by_adapter.values()),(connected,creative_by_adapter)
 assert coverage["control_preview"]==len(control_previews)==36
 connected+=coverage["control_preview"]
-index["coverage"]={"total":1238,"connected":connected,"controlPreview":coverage["control_preview"],"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
+assert sum(workshop_counts.values())==coverage["workshop_control"]+coverage["workshop_practice"]
+assert sum(workshop_counts.values())>=50,workshop_counts
+connected+=sum(workshop_counts.values())
+index["coverage"]={"total":1238,"connected":connected,"controlPreview":coverage["control_preview"],"workshopAdded":sum(workshop_counts.values()),"workshopByKind":dict(workshop_counts),"workshopControl":coverage["workshop_control"],"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)
 with (audit/"methodcourse-task-coverage.tsv").open("w",encoding="utf-8-sig",newline="") as f:
@@ -313,6 +326,8 @@ write(audit/"methodcourse-coverage-summary.json",index["coverage"])
 control_rows=[dict(r,reserveCandidates=len(control_reserves.get(r["task"],[]))) for r in audit_rows if re.search(r"control|reserve|candidate|assessment",r["mode"])]
 write(audit/"methodcourse-control-inventory.json",{"total":len(control_rows),"preview":len(control_previews),"tasks":control_rows})
 print("FULL COURSE COVERAGE:",json.dumps(index["coverage"],ensure_ascii=False))
+print("WORKSHOP TASKS:",json.dumps([r["task"] for r in audit_rows if r["status"].startswith("workshop_")]))
+print("PENDING BY MODE:",json.dumps(collections.Counter(r["mode"] for r in audit_rows if r["status"].endswith("_pending")),ensure_ascii=False))
 write(out/"index.json",index)
 print("Guardian rehearsal inventory:", [(g["id"],len(g["tasks"])) for g in guardians])
 subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)

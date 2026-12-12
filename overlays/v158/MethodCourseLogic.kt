@@ -95,6 +95,11 @@ object MethodCourseLogic {
         val missing=required-components.indices.filter{answers[it]}.map{components[it]}.toSet()
         return ControlQuizResult(correct,missing,correct>=minimum&&missing.isEmpty())
     }
+    fun chordClasses(expected:List<Int>,actual:List<Int>,bassClass:Int?):Boolean{
+        if(expected.size !in 2..8||actual.size!=expected.size||expected.any{it !in 0..127}||actual.any{it !in 0..127}||actual.toSet().size!=actual.size)return false
+        if(expected.map{it%12}.sorted()!=actual.map{it%12}.sorted())return false
+        return bassClass==null||bassClass in 0..11&&actual.minOrNull()!!%12==bassClass
+    }
     fun earControlPassed(classes:List<String>,answers:List<Boolean>,minimum:Int,minByClass:Int):Boolean{
         if(classes.isEmpty()||classes.size!=answers.size||minimum !in 1..classes.size||minByClass<0)return false
         if(answers.count{it}<minimum)return false
