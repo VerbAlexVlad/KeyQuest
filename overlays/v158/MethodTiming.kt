@@ -143,6 +143,40 @@ object MethodTiming {
         }
         return Articulation(true,good,expected,required)
     }
+    data class MixedArticulation(val aligned:Boolean,val legato:Int,val staccato:Int,val ordinaryHolds:Int,val ordinaryExpected:Int)
+    fun mixedArticulation(notes:List<Note>,actual:List<Played>,pulse:Long,legato:List<Int>,staccato:List<Int>):MixedArticulation{
+        val n=notes.sortedBy{it.at};val a=actual.sortedBy{it.on}
+        val ordinary=n.indices.filter{it !in legato&&it !in staccato}
+        val fail=MixedArticulation(false,0,0,0,ordinary.size)
+        if(n.isEmpty()||n.size!=a.size||pulse !in 100..6000||legato.any{it !in 0 until n.lastIndex}||staccato.any{it !in n.indices}||legato.any{it in staccato}||
+            n.zipWithNext().any{(x,y)->x.at>=y.at}||n.indices.any{i->n[i].pitch!=a[i].pitch||abs(n[i].at-a[i].on)>minOf(250L,pulse/5)||a[i].off<=a[i].on})return fail
+        val lg=legato.count{i->abs(a[i+1].on-a[i].off)<=minOf(150L,(pulse*.12).roundToLong())}
+        val st=staccato.count{i->val d=a[i].off-a[i].on;d>=n[i].duration*.25&&d<=n[i].duration*.65&&(i==a.lastIndex||a[i].off<a[i+1].on)}
+        val h=ordinary.count{i->val d=a[i].off-a[i].on;d>=n[i].duration*.65&&d<=n[i].duration*1.20}
+        return MixedArticulation(true,lg,st,h,ordinary.size)
+    }
+    fun pedalAfter(notes:List<Note>,actual:List<Played>,changes:List<PedalChange>,pulse:Long,total:Long,closed:Boolean):Boolean{
+        if(!closed||pulse !in 100..6000||notes.isEmpty()||actual.size!=notes.size)return false
+        val groups=notes.groupBy{it.at}.toSortedMap().values.toList()
+        if(changes.size!=groups.size*2||changes.indices.any{changes[it].down!=(it%2==0)}||changes.zipWithNext().any{(a,b)->a.at>=b.at})return false
+        val matched=mutableListOf<List<Played>>();val remaining=actual.toMutableList()
+        for(g in groups){
+            val current=mutableListOf<Played>()
+            for(n in g){
+                val i=remaining.indices.filter{remaining[it].pitch==n.pitch&&abs(remaining[it].on-n.at)<=minOf(250L,pulse/5)}.minByOrNull{abs(remaining[it].on-n.at)}?:return false
+                current.add(remaining.removeAt(i))
+            }
+            matched.add(current)
+        }
+        val firstOn=matched[0].maxOf{it.on}
+        if(changes[0].at-firstOn !in (pulse*.02).roundToLong()..(pulse*.5).roundToLong()||matched[0].minOf{it.off}<=changes[0].at)return false
+        for(i in 1 until matched.size){
+            val g=matched[i];val lastOn=g.maxOf{it.on};val off=changes[i*2-1].at;val on=changes[i*2].at
+            if(off-lastOn !in (pulse*.02).roundToLong()..(pulse*.25).roundToLong()||on-off !in (pulse*.05).roundToLong()..(pulse*.3).roundToLong()||g.minOf{it.off}<=on)return false
+            if(matched[i-1].maxOf{it.off}>g.minOf{it.on})return false
+        }
+        return abs(changes.last().at-(total-pulse/4))<=pulse/5
+    }
     /** Relative MIDI attack velocity. Not measured acoustic loudness. */
     fun median(values:List<Int>):Double {
         require(values.isNotEmpty())

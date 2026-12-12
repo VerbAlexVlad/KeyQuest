@@ -256,6 +256,14 @@
                 val back=f.optJSONArray("background")?.let{method001Objects(it)}?:emptyList()
                 val demo=f.optJSONArray("demo")?.let{method001Objects(it)}?:raw+back
                 var active=false;var pending=false;var heard=false;var attempt=0;var plays=0
+                val exp=f.optJSONObject("expression")?:org.json.JSONObject()
+                val pedalMode=exp.optString("pedal")
+                val pedalRequired=exp.optBoolean("calibratePedal")
+                val velocityRequired=exp.optBoolean("calibrate")
+                var span:Double?=null
+                var pedalReady=false
+                var calibrating=false
+                var calibratedChannel:Int?=null
                 val label=method001Plain("Темп: "+tempo+" BPM",16f)
                 val meter=f.getJSONArray("meter")
                 add(body,method001Plain("Фрагмент "+(index+1)+"/"+frames.size+if(f.optBoolean("unmetered"))"" else " · "+meter.getInt(0)+"/"+meter.getInt(1),18f),4)
@@ -265,6 +273,77 @@
                     for(s in method001Objects(f.getJSONArray("staves")))showStaff(s)
                 }
                 add(body,label,4)
+                fun expInts(k:String)=exp.optJSONArray(k)?.let{method001Ints(it)}?:emptyList()
+                val legato=expInts("legato");val staccato=expInts("staccato");val accents=expInts("accents")
+                val trends=exp.optJSONArray("trends")?.let{method001Objects(it)}?:emptyList()
+                val dynamics=exp.optJSONArray("dynamics")?.let{method001ObjectsForProgress(it)}?:emptyList()
+                if(legato.isNotEmpty())add(body,method001Plain("Легато: "+legato.joinToString(", "){(it+1).toString()+"→"+(it+2)},14f),4)
+                if(staccato.isNotEmpty())add(body,method001Plain("Стаккато: звуки "+staccato.joinToString(", "){(it+1).toString()},14f),4)
+                if(accents.isNotEmpty())add(body,method001Plain("Акценты: звуки "+accents.joinToString(", "){(it+1).toString()},14f),4)
+                if(dynamics.isNotEmpty())add(body,method001Plain("Динамика по тактам: "+dynamics.joinToString(" · "),15f),4)
+                for(g in trends)add(body,method001Plain((if(g.getInt("direction")==1)"Усиление" else "Ослабление")+": звуки "+(g.getInt("start")+1)+"–"+(g.getInt("end")+1),14f),4)
+                if(exp.optBoolean("balance"))add(body,method001Plain("Мелодия верхней партии должна выделяться над басом.",14f),4)
+                if(pedalRequired){
+                    add(body,method001Plain(if(pedalMode=="after")"После новой атаки отпусти педаль и снова нажми, пока новый аккорд удерживается. Отпусти педаль перед концом." else "Педаль по заданному плану; клавиши отпускай независимо.",15f),4)
+                    val plan=exp.optJSONArray("pedalPlan")?.let{method001Objects(it)}?:emptyList()
+                    if(plan.isNotEmpty())add(body,method001Plain(plan.joinToString(" · "){(if(it.getBoolean("down"))"Нажать " else "Отпустить ")+(1+it.getInt("tick")/480.0)},14f),4)
+                    button(body,"Проверить реальную педаль: три цикла"){
+                        if(active||pending||calibrating||!live())return@button
+                        if(!midi.ready){info.text="Подключи инструмент по MIDI.";return@button}
+                        stopLab();calibrating=true;pedalReady=false
+                        var down=false;var held=false;var released=false;var count=0;var invalid=false
+                        val started=System.nanoTime()/1_000_000L
+                        info.text="Нажми педаль, нажми и отпусти До первой октавы, затем отпусти педаль."
+                        pilotInput={event->
+                            if(live()&&calibrating&&midi.ready&&hasWindowFocus()){
+                                fun off(n:Int){if(n==60&&held){held=false;released=down}else invalid=true}
+                                when(event){
+                                    is MidiEvent.NoteOn->if(event.velocity==0)off(event.note)else if(event.note==60&&down&&!held){held=true;released=false}else invalid=true
+                                    is MidiEvent.NoteOff->off(event.note)
+                                    is MidiEvent.Control->if(event.number==64){
+                                        val next=event.value>=64
+                                        if(!down&&next){released=false;held=false}
+                                        if(down&&!next){if(released&&!held)count++ else invalid=true}
+                                        down=next
+                                    }
+                                }
+                                if(invalid||count>=3){calibrating=false;pedalReady=!invalid;stopLab();info.text=if(pedalReady)"Три цикла подтверждены." else "Последовательность не подтверждена. Повтори."}
+                                else info.text="Полных циклов: "+count+"/3"
+                            }
+                        }
+                        fun monitorCal(){if(calibrating&&live()){if(!midi.ready||!hasWindowFocus()||System.nanoTime()/1_000_000L-started>60000L){calibrating=false;pedalReady=false;stopLab();info.text="Проверка прервана."}else handler.postDelayed({monitorCal()},100)}}
+                        monitorCal()
+                    }
+                }
+                if(velocityRequired){
+                    val calLabels=listOf("Мягко","Увереннее","Снова мягко","Снова увереннее")
+                    val series=mutableListOf<List<Int>>()
+                    val cal=button(body,"Калибровка динамики: 4 группы по 4 До"){
+                        if(active||pending||calibrating||!live())return@button
+                        if(!midi.ready){info.text="Подключи инструмент по MIDI.";return@button}
+                        if(span!=null){span=null;series.clear();calibratedChannel=null}
+                        if(series.size>=4){series.clear();calibratedChannel=null}
+                        stopLab();calibrating=true
+                        val capture=ru.keyquest.core.MethodTiming.VelocityCapture(List(4){60},calibratedChannel)
+                        val started=System.nanoTime()/1_000_000L
+                        info.text=calLabels[series.size]+": сыграй четыре отдельных До, полностью отпуская клавишу."
+                        pilotInput={event->
+                            if(live()&&calibrating&&midi.ready&&hasWindowFocus()){
+                                val now=System.nanoTime()/1_000_000L
+                                when(event){is MidiEvent.NoteOn->capture.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->capture.off(event.note,event.channel,now);is MidiEvent.Control->capture.control(event.number)}
+                                if(capture.invalid){calibrating=false;capture.abort();series.clear();span=null;calibratedChannel=null;stopLab();info.text="Начни диагностику заново."}
+                                else if(capture.complete){
+                                    series.add(capture.values());calibratedChannel=capture.channel;calibrating=false;stopLab()
+                                    if(series.size==4){span=timing.velocitySpan(series);info.text=if(span!=null)"Чувствительность подтверждена. Можно играть." else "Различие не подтверждено. Проверь Touch; не нажимай с чрезмерным усилием."}
+                                    else info.text="Группа записана. Нажми кнопку калибровки для следующей."
+                                }
+                            }
+                        }
+                        fun monitorCal(){if(calibrating&&live()){if(!midi.ready||!hasWindowFocus()||System.nanoTime()/1_000_000L-started>60000L){capture.abort();calibrating=false;series.clear();span=null;stopLab();info.text="Проверка прервана."}else handler.postDelayed({monitorCal()},100)}}
+                        monitorCal()
+                    }
+                    cal.tag="source-velocity-calibration"
+                }
                 fun ms(t:Int)=kotlin.math.round(t.toDouble()*60000.0/(tempo*pulseTicks)).toLong()
                 fun model()=raw.map{n->val a=n.getInt("at");ru.keyquest.core.MethodTiming.Note(n.getInt("pitch"),ms(a),ms(a+n.getInt("duration"))-ms(a))}
                 fun audioEvents(items:List<org.json.JSONObject>):org.json.JSONArray{
@@ -279,7 +358,7 @@
                     button(body,"Быстрее"){if(!pending&&!active){tempo=(tempo+5).coerceAtMost(100);label.text="Темп: "+tempo+" BPM"}}
                 }
                 if(!control||echo)button(body,"Послушать пример",true){
-                    if(!live()||active||pending)return@button
+                    if(!live()||active||pending||calibrating)return@button
                     if(echo&&plays>=w.optInt("maxPlays",2)){info.text="Лимит прослушиваний исчерпан.";return@button}
                     plays++;heard=false
                     val events=audioEvents(demo)
@@ -297,7 +376,9 @@
                 }
                 val beat=method001Plain("Приготовься",18f);add(body,beat,6)
                 val start=button(body,"Играть с отсчётом",true){
-                    if(!live()||pending||active)return@button
+                    if(!live()||pending||active||calibrating)return@button
+                    if(velocityRequired&&span==null){info.text="Сначала закончи калибровку динамики.";return@button}
+                    if(pedalRequired&&!pedalReady){info.text="Сначала проверь педаль.";return@button}
                     if(echo&&!heard){info.text="Сначала дослушай пример.";return@button}
                     if(control&&prefs.contains("shown_"+id+"_"+ref)){info.text="Этот вариант уже предъявлялся. Повтори материал в учебном режиме.";return@button}
                     if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
@@ -308,7 +389,9 @@
                         pending=false
                         if(!midi.ready||!hasWindowFocus()){finish("Попытка прервана, не оценена.");return@ensureAudio}
                         stopLab();active=true;val token=labToken
-                        val cap=ru.keyquest.core.MethodTiming.Capture()
+                        val cap=ru.keyquest.core.MethodTiming.Capture(pedalRequired)
+                        val pedals=ru.keyquest.core.MethodTiming.PedalCapture()
+                        val velocities=mutableListOf<Triple<Int,Long,Int>>()
                         val notes=model();val pulse=ms(pulseTicks);val total=ms(totalTicks)
                         val origin=System.nanoTime()/1_000_000L+250L+countIn*pulse
                         fun fail(message:String){if(live()&&active){active=false;cap.abort();stopLab();finish(message)}}
@@ -323,8 +406,15 @@
                         pilotInput={event->
                             if(live()&&active&&midi.ready&&hasWindowFocus()){
                                 val now=System.nanoTime()/1_000_000L-origin
-                                when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
-                                if(cap.invalid)fail("Некорректные MIDI-события. Попытка не оценена.")
+                                when(event){
+                                    is MidiEvent.NoteOn->{
+                                        if(velocityRequired&&calibratedChannel!=event.channel){fail("MIDI-канал изменился. Повтори калибровку.")}
+                                        else {cap.on(event.note,event.channel,event.velocity,now);if(event.velocity>0)velocities.add(Triple(event.note,now,event.velocity))}
+                                    }
+                                    is MidiEvent.NoteOff->cap.off(event.note,event.channel,now)
+                                    is MidiEvent.Control->{cap.control(event.number);if(pedalRequired&&event.number==64)pedals.event(event.value,now)}
+                                }
+                                if(cap.invalid||pedals.invalid)fail("Некорректные MIDI-события. Попытка не оценена.")
                             }
                         }
                         fun monitor(){
@@ -335,7 +425,56 @@
                                 active=false;stopLab()
                                 val r=timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
                                 val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
-                                val line="Фрагмент "+(index+1)+", "+tempo+" BPM: "+report
+                                val extraReport=mutableListOf<String>()
+                                if(r.valid&&(legato.isNotEmpty()||staccato.isNotEmpty())){
+                                    val a=timing.mixedArticulation(notes,cap.snapshot(),pulse,legato,staccato)
+                                    extraReport.add(if(!a.aligned)"Штрихи: не оценены (высоты или атаки не совпали)." else "Легато "+a.legato+"/"+legato.size+" · стаккато "+a.staccato+"/"+staccato.size+" · обычные удержания "+a.ordinaryHolds+"/"+a.ordinaryExpected)
+                                }
+                                if(r.valid&&velocityRequired){
+                                    val remaining=velocities.toMutableList()
+                                    val mapped=notes.map{n->
+                                        val i=remaining.indices.filter{remaining[it].first==n.pitch&&kotlin.math.abs(remaining[it].second-n.at)<=minOf(250L,pulse/5)}.minByOrNull{kotlin.math.abs(remaining[it].second-n.at)}
+                                        if(i==null)null else remaining.removeAt(i).third
+                                    }
+                                    val s=span
+                                    if(s==null||mapped.any{it==null}||remaining.isNotEmpty())extraReport.add("Динамика не оценена: атаки не совпали.")
+                                    else{
+                                        val vs=mapped.filterNotNull()
+                                        extraReport.add("Velocity: "+vs.joinToString(", "))
+                                        if(exp.optBoolean("balance")){
+                                            val rh=raw.indices.filter{raw[it].optString("part")=="RH"}.map{vs[it]}
+                                            val lh=raw.indices.filter{raw[it].optString("part")=="LH"}.map{vs[it]}
+                                            val ok=rh.isNotEmpty()&&lh.isNotEmpty()&&timing.median(rh)-timing.median(lh)>=maxOf(5.0,kotlin.math.ceil(s*.25))
+                                            extraReport.add(if(ok)"Мелодия выделена по velocity." else "Контраст партий требует работы.")
+                                        }
+                                        for(i in accents){
+                                            val start=i/4*4
+                                            if(start+4<=vs.size)extraReport.add("Акцент "+(i+1)+": "+if(timing.velocityAccent(vs.subList(start,start+4),i-start,s))"есть" else "нужен контраст")
+                                        }
+                                        for(g in trends){
+                                            val a=g.getInt("start");val b=g.getInt("end")
+                                            if(a>=0&&b<vs.size&&b-a==3)extraReport.add("Динамическая вилка "+(a+1)+"–"+(b+1)+": "+if(timing.velocityTrend(vs.subList(a,b+1),g.getInt("direction"),s))"есть" else "повтори")
+                                        }
+                                        val rank=mapOf("p" to 0,"mp" to 1,"mf" to 2,"f" to 3,"ff" to 4)
+                                        for(i in 0 until dynamics.lastIndex){
+                                            val a=rank[dynamics[i]];val b=rank[dynamics[i+1]]
+                                            if(a==null||b==null||a==b)continue
+                                            val groupA=raw.indices.filter{raw[it].getInt("at")/f.getInt("barTicks")==i&&it !in accents}.map{vs[it]}
+                                            val groupB=raw.indices.filter{raw[it].getInt("at")/f.getInt("barTicks")==i+1&&it !in accents}.map{vs[it]}
+                                            val good=timing.velocityContrast(listOf(groupA,groupB),listOf(if(b>a)1 else -1),s,.3,5)
+                                            extraReport.add("Контраст тактов "+(i+1)+" и "+(i+2)+": "+if(good)"есть" else "повтори")
+                                        }
+                                    }
+                                }
+                                if(pedalRequired){
+                                    val changes=pedals.snapshot()
+                                    val plan=exp.optJSONArray("pedalPlan")?.let{method001Objects(it)}?:emptyList()
+                                    val expected=plan.map{ru.keyquest.core.MethodTiming.PedalChange(ms(it.getInt("tick")),it.getBoolean("down"))}
+                                    val ok=if(pedalMode=="after")timing.pedalAfter(notes,cap.snapshot(),changes,pulse,total,pedals.complete&&cap.complete)
+                                    else timing.pedalMatches(expected,changes,pulse,pedals.complete)&&if(pedalMode=="before")timing.pedalBeforeAttacks(cap.snapshot(),changes) else cap.snapshot().all{n->changes.lastOrNull{it.at<=n.off}?.down==true}
+                                    extraReport.add("CC64: "+if(ok)"план соблюдён" else "повтори моменты педали")
+                                }
+                                val line="Фрагмент "+(index+1)+", "+tempo+" BPM: "+report+if(extraReport.isEmpty())"" else "\n"+extraReport.joinToString("\n")
                                 reports.add(line);info.text=line
                                 if(projectKey!=null&&r.valid){
                                     val key="project_takes_"+projectKey
@@ -354,7 +493,7 @@
                 }
                 start.tag="source-workshop-midi"
                 if(!control)button(body,"Следующий фрагмент"){if(!active&&!pending&&reports.any{it.startsWith("Фрагмент "+(index+1)+",")})next() else info.text="Сначала сыграй фрагмент."}
-                button(body,"Отменить"){if(active||pending){attempt++;pending=false;active=false;stopLab();finish("Попытка отменена, не оценена.")}}
+                button(body,"Отменить"){if(active||pending||calibrating){attempt++;pending=false;active=false;calibrating=false;stopLab();finish("Попытка отменена, не оценена.")}}
             }
             if(choose){
                 add(body,method001Plain("Выбери вариант до просмотра записи.",17f),4)

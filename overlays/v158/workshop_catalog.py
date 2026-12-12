@@ -222,6 +222,7 @@ def make_workshop(data,load):
     extra_ear=runpy.run_path("overlays/v158/workshop_ear.py")["make_ear"](data,load)
     extra=runpy.run_path("overlays/v158/workshop_extra.py")["make_extra"](data,load)
     finish_adapt=runpy.run_path("overlays/v158/workshop_finish.py")["make_finish"](bank)
+    expression_adapt=runpy.run_path("overlays/v158/workshop_expression.py")["make_expression"](data,load,source,group_frame)
     project=load(data/"WORLD12_CONCERT_PROFILES.json")
     for r in project["repertoireScores"]:
         bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
@@ -250,6 +251,8 @@ def make_workshop(data,load):
         except (KeyError,TypeError,ValueError,IndexError) as e:
             print("AURAL_PAYLOAD_PENDING",t["id"],repr(e))
             v=None
+        if v:return v
+        v=expression_adapt(t)
         if v:return v
         v=score(t)
         if v:return v
