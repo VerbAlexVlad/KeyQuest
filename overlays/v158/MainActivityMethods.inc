@@ -152,6 +152,37 @@
         val screens=method001Objects(l.getJSONArray("screens"))
         val taskIds=screens.flatMap{method001Objects(it.getJSONArray("tasks"))}.map{it.getString("id")}
         add(c,method001Plain(methodCourseProgressText(methodCourseProgress(id,taskIds)),14f),4)
+        val workshopPrefs=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
+        val trainingPrefs=methodCoursePrefs()
+        val followUps=screens.flatMapIndexed{si,s->method001Objects(s.getJSONArray("tasks")).mapIndexedNotNull{ti,t->
+            val tid=t.getString("id")
+            val recall=t.optBoolean("recallPractice")
+            val score=t.has("supplement")
+            if(recall||score)Triple(si,ti,t)else null
+        }}
+        val followDone=followUps.count{(_,_,t)->val tid=t.getString("id");if(t.optBoolean("recallPractice"))trainingPrefs.getString("recall_"+tid,null)=="pitch_drill_ok" else workshopPrefs.getString("supplement_state_"+tid,null)=="passed"}
+        if(followUps.isNotEmpty()){
+            add(c,method001Plain("Дополнительная практика: "+followDone+"/"+followUps.size+" · без подсветки и по нотам.",14f),4)
+            val pending=followUps.firstOrNull{(_,_,t)->
+                val tid=t.getString("id")
+                val recall=t.optBoolean("recallPractice")
+                ru.keyquest.core.MethodCourseLogic.trainingPassed(trainingPrefs.getString("state_"+tid,null))&&
+                    if(recall)trainingPrefs.getString("recall_"+tid,null)!="pitch_drill_ok" else workshopPrefs.getString("supplement_state_"+tid,null)!="passed"
+            }
+            if(pending!=null)button(c,"Следующая самостоятельная тренировка",true){
+                val(si,ti,t)=pending
+                methodCourseScreen(id,si);methodCourseRunTask(id,si,ti,null,t.has("supplement"),t.optBoolean("recallPractice"))
+            }.tag="method-next-followup"
+        }
+        val controls=screens.flatMap{method001Objects(it.getJSONArray("tasks"))}.filter{it.has("controlPreview")||it.optJSONObject("workshop")?.optBoolean("control")==true}
+        if(controls.isNotEmpty()){
+            val cp=getSharedPreferences("methodcourse_control_preview_v1",MODE_PRIVATE)
+            val recorded=controls.count{t->
+                if(t.has("controlPreview"))method001Objects(t.getJSONObject("controlPreview").getJSONArray("variants")).any{cp.contains("result_"+it.getString("id"))}
+                else workshopPrefs.getString("first_control_"+t.getString("id"),null)=="recorded"
+            }
+            add(c,method001Plain("Контроль: локальные отчёты "+recorded+"/"+controls.size+". Это не итоговый зачёт.",14f),4)
+        }
         val scoredIds=methodCourseScoredIds(id)
         val rating=methodCourseTrainingRating(id,scoredIds)
         add(c,method001Plain(methodCourseStarText(rating),16f),4)
@@ -190,12 +221,20 @@
         val tasks=method001Objects(s.getJSONArray("tasks"))
         for((i,t) in tasks.withIndex()){
             if(t.has("controlPreview")){
-                button(c,(i+1).toString()+". Самостоятельная проверка · пробная"){methodCourseTask(id,index,i)}
+                val p=getSharedPreferences("methodcourse_control_preview_v1",MODE_PRIVATE)
+                val variants=method001Objects(t.getJSONObject("controlPreview").getJSONArray("variants"))
+                val done=variants.count{p.contains("result_"+it.getString("id"))}
+                val shown=variants.count{p.contains("shown_"+it.getString("id"))}
+                button(c,(i+1).toString()+". Самостоятельная проверка · "+done+" отчётов · "+(variants.size-shown)+" новых"){methodCourseTask(id,index,i)}
             }else if(t.has("workshop")){
                 val w=t.getJSONObject("workshop")
                 val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";"project"->"Концертная мастерская";"builder"->"Музыкальный конструктор";"checklist"->"Самопроверка";"diagnostic"->"MIDI-диагностика";"form"->"Симулятор формы";"listen"->"Слушай и сравнивай";"reading"->"Чтение нот";"pulseTap"->"Пульс и касания";"rhythmDictation"->"Ритмический диктант";"freeMidi"->"Свободная MIDI-практика";"summary"->"Отчёт по заданиям";"studio"->"Творческая мастерская";else->"Проверка теории"}
-                val hasReport=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE).contains("report_"+t.getString("id"))
-                button(c,(i+1).toString()+". "+label+(if(w.optBoolean("control"))" · пробная" else "")+(if(hasReport)" · есть отчёт" else "")){methodCourseTask(id,index,i)}
+                val wp=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
+                val taskId=t.getString("id")
+                val hasReport=wp.contains("report_"+taskId)
+                val outcome=wp.getString("first_control_outcome_"+taskId,null)
+                val suffix=if(w.optBoolean("control")&&outcome!=null)" · первый: "+ru.keyquest.core.MethodCourseLogic.localOutcomeLabel(outcome) else if(hasReport)" · есть отчёт" else ""
+                button(c,(i+1).toString()+". "+label+(if(w.optBoolean("control"))" · пробная" else "")+suffix){methodCourseTask(id,index,i)}
             }else if(t.getBoolean("ready")){
                 val mode=t.getString("mode")
                 val label=when{
@@ -242,7 +281,8 @@
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
             }else add(c,method001Plain("Задание "+(i+1)+" · интерактивная часть ещё не подключена",14f),4)
             if(t.has("supplement")){
-                button(c,"По нотам · дополнительная практика "+(i+1)){methodCourseRunTask(id,index,i,null,true)}
+                val state=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE).getString("supplement_state_"+t.getString("id"),null)
+                button(c,"По нотам · дополнительная практика "+(i+1)+(if(state==null)"" else " · "+ru.keyquest.core.MethodCourseLogic.localOutcomeLabel(state))){methodCourseRunTask(id,index,i,null,true)}
             }
             if(t.optBoolean("recallPractice")&&methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pitch_drill_ok"){
                 val recalled=methodCoursePrefs().getString("recall_"+t.getString("id"),null)=="pitch_drill_ok"

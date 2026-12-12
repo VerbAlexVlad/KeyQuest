@@ -152,6 +152,19 @@ object MethodCourseLogic {
     }
     fun mayRecordFirstControl(state:String?,firstAttempt:Boolean):Boolean=firstAttempt&&state=="started"
     fun previewAttemptResult(passed:Boolean?):String=when(passed){true->"passed";false->"review";null->"not_evaluated"}
+    fun localOutcome(correct:Int,total:Int,minimum:Int):String=
+        if(total<=0||correct !in 0..total||minimum !in 1..total)"not_evaluated" else previewAttemptResult(correct>=minimum)
+    fun strictScoreOutcome(valid:Boolean,expected:Int,pitches:Int,attacks:Int,holds:Int,extra:Int,missing:Int,pauses:Int,goodPauses:Int):String{
+        if(!valid||expected<=0||pitches !in 0..expected||attacks !in 0..expected||holds !in 0..expected||extra<0||missing<0||pauses<0||goodPauses !in 0..pauses)return "not_evaluated"
+        return previewAttemptResult(pitches==expected&&attacks==expected&&holds==expected&&extra==0&&missing==0&&goodPauses==pauses)
+    }
+    fun followUpOutcome(expected:Int,frames:Map<Int,String>):String{
+        if(expected<=0||frames.keys!=(0 until expected).toSet()||frames.values.any{it !in setOf("passed","review")})return "not_evaluated"
+        return previewAttemptResult(frames.values.all{it=="passed"})
+    }
+    fun localOutcomeLabel(value:String?):String=when(value){
+        "passed"->"условия выполнены";"review"->"повторить";"not_evaluated"->"не оценено";"report_only"->"отчёт без итоговой оценки";else->"нет оценки"
+    }
     fun nextControlVariant(ids:List<String>,shown:Set<String>):String? =
         ids.firstOrNull{it.isNotBlank()&&it !in shown}
     fun distinctRegister(first:List<Int>,second:List<Int>):Boolean =

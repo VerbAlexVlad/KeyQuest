@@ -1,5 +1,17 @@
 fun auditMethodCourse(ok:(Boolean,String)->Unit){
     val m=ru.keyquest.core.MethodCourseLogic
+    ok(m.localOutcome(3,4,3)=="passed"&&m.localOutcome(2,4,3)=="review","local explicit thresholds")
+    ok(m.localOutcome(0,0,0)=="not_evaluated"&&m.localOutcome(5,4,3)=="not_evaluated","local invalid scores")
+    ok(m.strictScoreOutcome(true,4,4,4,4,0,0,1,1)=="passed","notation exact all dimensions")
+    ok(m.strictScoreOutcome(true,4,4,3,4,0,0,1,1)=="review","notation attacks")
+    ok(m.strictScoreOutcome(true,4,4,4,3,0,0,1,1)=="review","notation holds")
+    ok(m.strictScoreOutcome(true,4,4,4,4,1,0,1,1)=="review","notation extra note")
+    ok(m.strictScoreOutcome(true,4,4,4,4,0,0,1,0)=="review","notation pause")
+    ok(m.strictScoreOutcome(false,4,4,4,4,0,0,1,1)=="not_evaluated","notation interruption")
+    ok(m.followUpOutcome(2,mapOf(0 to "passed",1 to "passed"))=="passed","followup all frames")
+    ok(m.followUpOutcome(2,mapOf(0 to "passed",1 to "review"))=="review","followup failed frame")
+    ok(m.followUpOutcome(2,mapOf(0 to "passed"))=="not_evaluated","followup incomplete frame")
+    ok(m.followUpOutcome(2,mapOf(0 to "passed",2 to "passed"))=="not_evaluated","followup wrong frame")
     ok(m.firstControlHistory(null,false)=="unseen","first control empty history")
     ok(m.firstControlHistory(null,true)=="legacy","first control prior data not new")
     ok(m.firstControlHistory("started",false)=="incomplete","first control interrupted remains exposed")
