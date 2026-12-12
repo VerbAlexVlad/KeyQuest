@@ -60,6 +60,7 @@ class MethodCourseAssetsTest {
                                 "diagnostic"->assertTrue(w.getJSONArray("notes").length()>0)
                                 "form"->assertTrue(w.getJSONArray("bars").length()>0)
                                 "listen"->{val ts=w.getJSONArray("tracks");assertTrue(ts.length()>0);for(k in 0 until ts.length())assertTrue(ts.getJSONObject(k).getJSONArray("events").length()>0);assertTrue(w.has("questions"))}
+                                "reading"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("staves").length()>0);assertTrue(f.getJSONArray("questions").length()>0)}}
                                 else->fail("Unknown workshop")
                             }
                         }

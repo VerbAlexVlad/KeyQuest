@@ -20,9 +20,9 @@
         fun showStaff(stave:org.json.JSONObject){
             val bass=stave.getString("clef")=="bass";val bars=method001Objects(stave.getJSONArray("bars"))
             val sig=stave.optJSONObject("keySigns")
-            val signature=if(sig==null)"" else sig.keys().asSequence().joinToString(" "){it+sig.getString(it)}
+            val signs=if(sig==null)emptyList() else (if(sig.keys().asSequence().any{sig.getString(it)=="#"})listOf("F","C","G","D","A","E","B")else listOf("B","E","A","D","G","C","F")).filter{sig.has(it)}
             val part=when(stave.optString("part")){"RH"->"Правая партия · ";"LH"->"Левая партия · ";else->""}
-            add(body,method001Plain(part+(if(bass)"Басовый ключ" else "Скрипичный ключ")+if(signature.isBlank())"" else " · знаки: "+signature,15f),4)
+            add(body,method001Plain(part+(if(bass)"Басовый ключ" else "Скрипичный ключ"),15f),4)
             for((barIndex,bar) in bars.withIndex()){
                 val events=method001Objects(bar.getJSONArray("events"))
                 val view=object:android.view.View(this@MainActivity){
@@ -33,17 +33,26 @@
                         val heads=events.flatMap{method001Objects(it.getJSONArray("heads"))}
                         val low=minOf(-4,heads.minOfOrNull{it.getInt("position")}?:0)
                         val high=maxOf(12,heads.maxOfOrNull{it.getInt("position")}?:8)
-                        val step=minOf(h/(high-low+9f),ww/(events.size.coerceAtLeast(1)*7f+10f))
+                        val step=minOf(h/(high-low+9f),ww/(events.size.coerceAtLeast(1)*7f+10f+signs.size*2f))
                         val bottom=h*.5f+(high+low)*step/2
                         fun y(p:Int)=bottom-p*step
-                        val left=step*6;val right=ww-step*1.5f
+                        val meter=stave.optJSONArray("meter");val left=maxOf(ww*.22f,step*(6+signs.size*2+if(meter!=null)3 else 0));val right=ww-step*1.5f
                         pen.color=0xff252525.toInt();pen.strokeWidth=1.5f;pen.style=android.graphics.Paint.Style.FILL
                         for(l in 0..4)canvas.drawLine(step,y(l*2),right,y(l*2),pen)
                         pen.textSize=step*7
                         canvas.drawText(if(bass)"𝄢" else "𝄞",step*.7f,y(2),pen)
+                        val sharpPos=if(bass)listOf(6,3,7,4,1,5,2)else listOf(8,5,9,6,3,7,4)
+                        val flatPos=if(bass)listOf(2,5,1,4,0,3,6)else listOf(4,7,3,6,2,5,1)
+                        for((j,name) in signs.withIndex()){
+                            val sharp=sig?.getString(name)=="#";pen.textSize=step*2.7f
+                            canvas.drawText(if(sharp)"♯" else "♭",step*(4.7f+2*j),y((if(sharp)sharpPos else flatPos)[j])+step*.8f,pen)
+                        }
+                        if(meter!=null){pen.textSize=step*3.1f;val mx=step*(5.2f+signs.size*2);canvas.drawText(meter.getInt(0).toString(),mx,y(5),pen);canvas.drawText(meter.getInt(1).toString(),mx,y(1),pen)}
                         val spacing=(right-left)/events.size.coerceAtLeast(1)
+                        val startTick=events.firstOrNull()?.optInt("at")?:0;val barTicks=bar.optInt("ticks",0)
+                        fun eventX(i:Int):Float=if(barTicks>0)left+step+(right-left-3*step)*(events[i].getInt("at")-startTick)/barTicks.toFloat() else left+(i+.5f)*spacing
                         for((i,ev) in events.withIndex()){
-                            val x=left+(i+.5f)*spacing
+                            val x=eventX(i)
                             val ns=method001Objects(ev.getJSONArray("heads"));val d=ev.getInt("ticks")
                             val notation=ev.optString("notation")
                             if(ns.isEmpty()){
@@ -78,7 +87,7 @@
                             if(d==160){pen.textSize=step*1.6f;canvas.drawText("3",x-step*.3f,y(high)+step,pen)}
                             if(ev.optBoolean("tie")){
                                 val yy=y(ns.first().getInt("position"))+step*1.3f
-                                val path=android.graphics.Path();path.moveTo(if(i==0)left else x-spacing,yy);path.quadTo(x-spacing/2,yy+step*2,x,yy);pen.style=android.graphics.Paint.Style.STROKE;canvas.drawPath(path,pen);pen.style=android.graphics.Paint.Style.FILL
+                                val path=android.graphics.Path();val prev=if(i==0)left-step else eventX(i-1);path.moveTo(prev,yy);path.quadTo((prev+x)/2,yy+step*2,x,yy);pen.style=android.graphics.Paint.Style.STROKE;canvas.drawPath(path,pen);pen.style=android.graphics.Paint.Style.FILL
                             }
                         }
                         canvas.drawLine(right,y(0),right,y(8),pen)
@@ -242,6 +251,7 @@
             render()
         }
         fun scores(frames:List<org.json.JSONObject> = method001Objects(w.getJSONArray("frames")),initialTempo:Int=w.optInt("bpm",50),projectKey:String?=null){
+            val sets=w.optJSONArray("choiceSets")
             val demoOnly=w.optBoolean("demoOnly");val choose=w.optBoolean("chooseOne");val echo=w.optBoolean("echo")
             val reports=mutableListOf<String>();var position=0;var tempo=initialTempo
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
@@ -272,6 +282,7 @@
                     if(control)add(body,method001Plain("Без предварительного звучания. Результат — отдельная диагностика, не зачёт.",14f),4)
                     for(s in method001Objects(f.getJSONArray("staves")))showStaff(s)
                 }
+                if(f.has("instruction"))add(body,method001Plain(f.getString("instruction"),17f),4)
                 add(body,label,4)
                 fun expInts(k:String)=exp.optJSONArray(k)?.let{method001Ints(it)}?:emptyList()
                 val legato=expInts("legato");val staccato=expInts("staccato");val accents=expInts("accents")
@@ -361,7 +372,11 @@
                     if(!live()||active||pending||calibrating)return@button
                     if(echo&&plays>=w.optInt("maxPlays",2)){info.text="Лимит прослушиваний исчерпан.";return@button}
                     plays++;heard=false
-                    val events=audioEvents(demo)
+                    var events=audioEvents(demo)
+                    if(f.optBoolean("demoCountIn")){
+                        val withCount=org.json.JSONArray();for(i in 0 until countIn)withCount.put(org.json.JSONObject().put("midi",84).put("atMs",ms(i*pulseTicks)).put("durationMs",65).put("velocity",65))
+                        for(i in 0 until events.length()){val ev=events.getJSONObject(i);withCount.put(org.json.JSONObject(ev.toString()).put("atMs",ev.getLong("atMs")+ms(countIn*pulseTicks)))};events=withCount
+                    }
                     if(events.length()==0||demo.any{ms(it.getInt("at"))>60000||ms(it.getInt("duration"))>10000}){info.text="Этот пример слишком длинный для встроенного проигрывателя.";return@button}
                     pending=true
                     val request=++attempt
@@ -426,6 +441,12 @@
                                 val r=timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
                                 val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
                                 val extraReport=mutableListOf<String>()
+                                if(f.optBoolean("pairReport")&&r.valid){
+                                    val actual=cap.snapshot();val paired=notes.groupBy{it.at}.values.filter{it.size>=2}
+                                    val matched=paired.count{g->val found=g.map{n->actual.filter{it.pitch==n.pitch&&kotlin.math.abs(it.on-n.at)<=minOf(250L,pulse/5)}.minByOrNull{kotlin.math.abs(it.on-n.at)}};found.all{it!=null}&&found.filterNotNull().let{it.maxOf{n->n.on}-it.minOf{n->n.on}<=180L}}
+                                    extraReport.add("Совместные атаки "+matched+"/"+paired.size)
+                                    for(part in listOf("RH","LH")){val ns=raw.indices.filter{raw[it].optString("part")==part}.map{notes[it]};if(ns.isNotEmpty()){val hit=ns.count{n->actual.any{it.pitch==n.pitch&&kotlin.math.abs(it.on-n.at)<=minOf(250L,pulse/5)}};extraReport.add(part+": атаки "+hit+"/"+ns.size)}}
+                                }
                                 if(r.valid&&(legato.isNotEmpty()||staccato.isNotEmpty())){
                                     val a=timing.mixedArticulation(notes,cap.snapshot(),pulse,legato,staccato)
                                     extraReport.add(if(!a.aligned)"Штрихи: не оценены (высоты или атаки не совпали)." else "Легато "+a.legato+"/"+legato.size+" · стаккато "+a.staccato+"/"+staccato.size+" · обычные удержания "+a.ordinaryHolds+"/"+a.ordinaryExpected)
@@ -495,13 +516,42 @@
                 if(!control)button(body,"Следующий фрагмент"){if(!active&&!pending&&reports.any{it.startsWith("Фрагмент "+(index+1)+",")})next() else info.text="Сначала сыграй фрагмент."}
                 button(body,"Отменить"){if(active||pending||calibrating){attempt++;pending=false;active=false;calibrating=false;stopLab();finish("Попытка отменена, не оценена.")}}
             }
-            if(choose){
+            if(sets!=null&&sets.length()>0&&frames.size==8){
+                add(body,method001Plain("Выбери тональность. Обе руки отдельно, вверх и вниз.",17f),4)
+                for(i in 0 until sets.length())button(body,if(i==0)"Соль мажор" else "Фа мажор"){
+                    val selected=method001Ints(sets.getJSONArray(i)).map{frames[it]}
+                    val selectedCopy=selected.map{org.json.JSONObject(it.toString())}
+                    scores(selectedCopy,initialTempo,projectKey)
+                }
+            }else if(choose){
                 add(body,method001Plain("Выбери вариант до просмотра записи.",17f),4)
                 for(i in frames.indices){
                     val ref=frames[i].getString("ref")
                     if(!control||!prefs.contains("shown_"+id+"_"+ref))button(body,"Вариант "+(i+1)){show(i)}
                 }
             }else show(0)
+        }
+        fun reading(){
+            val frames=method001Objects(w.getJSONArray("frames"));var index=0;var correct=0;var total=0
+            fun show(){
+                if(!live())return
+                body.removeAllViews()
+                if(index>=frames.size){finish("Чтение записи: "+correct+"/"+total+" верных ответов.");return}
+                val f=frames[index];val qs=method001Objects(f.getJSONArray("questions"));var j=0
+                add(body,method001Plain("Вариант "+(index+1)+"/"+frames.size,15f),4)
+                for(s in method001Objects(f.getJSONArray("staves")))s.put("meter",f.getJSONArray("meter"))
+                for(s in method001Objects(f.getJSONArray("staves")))showStaff(s)
+                val questionBody=col();add(body,questionBody,4)
+                fun render(){
+                    questionBody.removeAllViews()
+                    if(j>=qs.size){index++;show();return}
+                    val step=j;val q=qs[j];val opts=q.getJSONArray("choices")
+                    add(questionBody,method001Plain(q.getString("prompt"),18f),4)
+                    for(k in (0 until opts.length()).shuffled())button(questionBody,opts.getString(k)){
+                        if(live()&&j==step){total++;if(k==q.getInt("correct"))correct++;j++;render()}
+                    }
+                };render()
+            };show()
         }
         fun listening(){
             val tracks=method001Objects(w.getJSONArray("tracks"))
@@ -718,6 +768,6 @@
         }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
-        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();else->scores()}
+        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();else->scores()}
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }
