@@ -328,13 +328,15 @@
         methodCourseNavigationPrefs().edit().putString("last_lesson",id).putInt("screen_"+id,index).apply()
         routedPage({methodCourseScreen(id,index)},false,"methodCourseScreen",s.getString("title"),"Экран "+(index+1)+" из "+screens.size)
         val c=card()
+        methodHandsTop(c,l.getString("title")+" / Этап "+(index+1)){methodCourseLesson(id)}
         val copy=s.getString("text")
-        if(copy.isNotBlank())add(c,methodCourseExplanation(s),8)
-        else add(c,method001Plain("На этом экране нет отдельного объяснения. Открой задания ниже.",15f),8)
-        if(id=="002"&&index in 0..3){
+        val explanation=if(copy.isNotBlank())methodCourseExplanation(s) else method001Plain("На этом этапе нет отдельного объяснения.",15f)
+        add(c,explanation,8)
+        val art=if(id=="002"&&index in 0..3){
             val labels=if(index==0)setOf(0,2,4) else setOf(0,2,4,5,7,9,11)
-            add(c,Method001Keys(this,60,83,labels),4,120)
-        }
+            Method001Keys(this,60,83,labels).also{add(c,it,4,120)}
+        }else null
+        val stagePanel=col();add(c,stagePanel,4)
         val tasks=method001Objects(s.getJSONArray("tasks"))
         for((i,t) in tasks.withIndex()){
             if(t.has("controlPreview")){
@@ -342,7 +344,7 @@
                 val variants=method001Objects(t.getJSONObject("controlPreview").getJSONArray("variants"))
                 val done=variants.count{p.contains("result_"+it.getString("id"))}
                 val shown=variants.count{p.contains("shown_"+it.getString("id"))}
-                button(c,(i+1).toString()+". Самостоятельная проверка · "+done+" отчётов · "+(variants.size-shown)+" новых"){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". Самостоятельная проверка · "+done+" отчётов · "+(variants.size-shown)+" новых"){methodCourseTask(id,index,i)}
             }else if(t.has("workshop")){
                 val w=t.getJSONObject("workshop")
                 val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";"project"->"Концертная мастерская";"builder"->"Музыкальный конструктор";"checklist"->"Самопроверка";"diagnostic"->"MIDI-диагностика";"form"->"Симулятор формы";"listen"->"Слушай и сравнивай";"reading"->"Чтение нот";"pulseTap"->"Пульс и касания";"rhythmDictation"->"Ритмический диктант";"freeMidi"->"Свободная MIDI-практика";"summary"->"Отчёт по заданиям";"studio"->"Творческая мастерская";else->"Проверка теории"}
@@ -351,7 +353,7 @@
                 val hasReport=wp.contains("report_"+taskId)
                 val outcome=wp.getString("first_control_outcome_"+taskId,null)
                 val suffix=if(w.optBoolean("control")&&outcome!=null)" · первый: "+ru.keyquest.core.MethodCourseLogic.localOutcomeLabel(outcome) else if(hasReport)" · есть отчёт" else ""
-                button(c,(i+1).toString()+". "+label+(if(w.optBoolean("control"))" · пробная" else "")+suffix){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". "+label+(if(w.optBoolean("control"))" · пробная" else "")+suffix){methodCourseTask(id,index,i)}
             }else if(t.getBoolean("ready")){
                 val mode=t.getString("mode")
                 val label=when{
@@ -361,54 +363,54 @@
                     else->"Проверить себя"
                 }
                 val state=methodCoursePrefs().getString("state_"+t.getString("id"),null)
-                button(c,(i+1).toString()+". "+label+when(state){"practice_ok","quiz_ok","listened"->" · выполнено";"needs_review"->" · повторить";else->""}){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". "+label+when(state){"practice_ok","quiz_ok","listened"->" · выполнено";"needs_review"->" · повторить";else->""}){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter")=="pitch_drill"){
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pitch_drill_ok"
-                button(c,(i+1).toString()+". Тренировка высоты"+if(done)" · выполнена" else ""){methodCourseTask(id,index,i)}
-                add(c,method001Plain("Дополнительная практика; не полная проверка исходного задания.",13f),3)
+                button(stagePanel,(i+1).toString()+". Тренировка высоты"+if(done)" · выполнена" else ""){methodCourseTask(id,index,i)}
+                add(stagePanel,method001Plain("Дополнительная практика; не полная проверка исходного задания.",13f),3)
             }else if(t.optString("adapter") in setOf("timed_drill","chord_drill")){
                 val timed=t.getString("adapter")=="timed_drill"
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)==(if(timed)"timed_drill_ok" else "chord_drill_ok")
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
-                button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
-                add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
+                button(stagePanel,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
+                add(stagePanel,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
             }else if(t.optString("adapter") in setOf("creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){
                 val label=when(t.getString("adapter")){"creative_editor"->"Музыкальный редактор";"creative_play"->"Сыграть свою мелодию";"creative_record"->"Запись MIDI";"creative_compare"->"Сравнить дубли";"creative_quantize"->"Предпросмотр квантования";else->"Мои работы"}
-                button(c,(i+1).toString()+". "+label){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". "+label){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter") in setOf("staff_drill","rhythm_builder","manual_review")){
                 val type=t.getString("adapter")
                 val state=methodCoursePrefs().getString("state_"+t.getString("id"),null)
                 val label=when(type){"staff_drill"->"Нотный стан";"rhythm_builder"->"Конструктор длительностей";else->"Самопроверка и заметка"}
                 val suffix=if(type=="manual_review"){if(state=="self_report")" · заметка сохранена" else ""}else if(ru.keyquest.core.MethodCourseLogic.trainingPassed(state))" · выполнено" else ""
-                button(c,(i+1).toString()+". "+label+suffix){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". "+label+suffix){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter")=="pedal_drill"){
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pedal_drill_ok"
-                button(c,(i+1).toString()+". Педаль сустейна"+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". Педаль сустейна"+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter")=="articulation_drill"){
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)=="articulation_drill_ok"
-                button(c,(i+1).toString()+". "+(if(t.getJSONObject("payload").getString("kind")=="legato")"Легато" else "Стаккато")+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". "+(if(t.getJSONObject("payload").getString("kind")=="legato")"Легато" else "Стаккато")+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter") in setOf("velocity_drill","velocity_calibration")){
                 val type=t.getString("adapter")
                 val label=if(type=="velocity_drill")"Динамика на синтезаторе" else "Проверка чувствительности клавиш"
-                button(c,(i+1).toString()+". "+label){methodCourseTask(id,index,i)}
+                button(stagePanel,(i+1).toString()+". "+label){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter") in setOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){
                 val type=t.getString("adapter")
                 val label=when(type){"theory_drill"->"Теория";"ear_drill"->"Слух";"echo_drill"->"Повтори на синтезаторе";"audio_example"->"Послушать пример";else->"Музыкальный диктант"}
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)==type+"_ok"
-                button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
-            }else add(c,method001Plain("Задание "+(i+1)+" · интерактивная часть ещё не подключена",14f),4)
+                button(stagePanel,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
+            }else add(stagePanel,method001Plain("Задание "+(i+1)+" · интерактивная часть ещё не подключена",14f),4)
             if(t.has("supplement")){
                 val state=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE).getString("supplement_state_"+t.getString("id"),null)
-                button(c,"По нотам · дополнительная практика "+(i+1)+(if(state==null)"" else " · "+ru.keyquest.core.MethodCourseLogic.localOutcomeLabel(state))){methodCourseRunTask(id,index,i,null,true)}
+                button(stagePanel,"По нотам · дополнительная практика "+(i+1)+(if(state==null)"" else " · "+ru.keyquest.core.MethodCourseLogic.localOutcomeLabel(state))){methodCourseRunTask(id,index,i,null,true)}
             }
             if(t.optBoolean("recallPractice")&&methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pitch_drill_ok"){
                 val recalled=methodCoursePrefs().getString("recall_"+t.getString("id"),null)=="pitch_drill_ok"
-                button(c,"Без подсветки · упражнение "+(i+1)+(if(recalled)" · выполнено" else "")){methodCourseRunTask(id,index,i,null,false,true)}
+                button(stagePanel,"Без подсветки · упражнение "+(i+1)+(if(recalled)" · выполнено" else "")){methodCourseRunTask(id,index,i,null,false,true)}
             }
         }
         for(t in tasks.filter{!methodTaskEvidence(it)&&methodManualReviewAvailable(it)}){
             val tid=t.getString("id")
-            button(c,"Самопроверка задания "+(tasks.indexOf(t)+1)){
+            button(stagePanel,"Самопроверка задания "+(tasks.indexOf(t)+1)){
                 val wp=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
                 android.app.AlertDialog.Builder(this).setTitle("Проверь результат")
                     .setMessage((wp.getString("report_"+tid,"")?:"")+"\n\nПодтверди только если выполнил исходные условия. Это личная самопроверка, а не автоматический зачёт.")
@@ -417,16 +419,31 @@
             }
         }
         val incomplete=tasks.indices.filter{!methodTaskEvidence(tasks[it])}
-        add(c,method001Plain(if(incomplete.isEmpty())"Все обязательные задания этапа выполнены или проверены самостоятельно." else "Осталось выполнить задания: "+incomplete.joinToString(", "){(it+1).toString()}+".",14f),4)
-        button(c,if(index+1<screens.size)"Завершить этап и продолжить" else "Завершить уровень",true){
+        add(stagePanel,method001Plain(if(incomplete.isEmpty())"Все обязательные задания этапа выполнены или проверены самостоятельно." else "Осталось выполнить задания: "+incomplete.joinToString(", "){(it+1).toString()}+".",14f),4)
+        button(stagePanel,if(index+1<screens.size)"Завершить этап и продолжить" else "Завершить уровень",true){
             if(!methodCourseUiFixture&&tasks.any{!methodTaskEvidence(it)}){
                 android.app.AlertDialog.Builder(this).setTitle("Этап ещё не пройден").setMessage("Сначала выполни все задания этого этапа.").setPositiveButton("Понятно",null).show()
             }else if(methodMarkStage(id,index,screens.size)){
                 if(index+1<screens.size)methodCourseScreen(id,index+1)else methodCourseIntro()
             }
         }.tag="method-complete-stage"
-        if(index>0)button(c,"Предыдущий экран"){methodCourseScreen(id,index-1)}
-        button(c,"К списку экранов"){methodCourseLesson(id)}
+        if(methodCourseUiFixture){
+            if(index>0)button(stagePanel,"Предыдущий экран"){methodCourseScreen(id,index-1)}
+            button(stagePanel,"К списку экранов"){methodCourseLesson(id)}
+        }else methodHandsTheory(c,explanation,art,stagePanel,id+":"+index){
+            val hint=methodHandsHint(c,"Нажми любую клавишу, чтобы продолжить обучение"){
+                val next=tasks.indexOfFirst{!methodTaskEvidence(it)}
+                if(next>=0)methodCourseTask(id,index,next)
+                else if(methodMarkStage(id,index,screens.size)){
+                    if(index+1<screens.size)methodCourseScreen(id,index+1)else methodCourseIntro()
+                }
+            }
+            methodHandsInstall({true}){hint.performClick()}
+            if(midi.ready){
+                val gen=pageGeneration
+                hint.postDelayed({if(gen==pageGeneration&&midi.ready&&hasWindowFocus())hint.performClick()},300)
+            }
+        }
     }
     private fun methodCourseTask(lesson:String,screenIndex:Int,taskIndex:Int){
         methodCourseRunTask(lesson,screenIndex,taskIndex,null)
@@ -455,6 +472,7 @@
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,false,pitchRecall)},false,"methodCourseTask",screen.getString("title"),if(pitchRecall)"Без подсветки · учебная практика" else if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
+        if(!methodCourseUiFixture)methodHandsTop(c,screen.getString("title")){if(guardian==null)methodCourseLesson(lesson)else methodGuardian(guardian)}
         if(t.has("bulkScope"))add(c,method001Plain(t.getString("bulkScope"),13f),4)
         add(c,body,6);add(c,info,8)
         var finished=false;var capture:ru.keyquest.core.Method001Logic.Capture?=null
@@ -478,6 +496,7 @@
                 }
                 if(t.has("supplement"))button(body,"Сыграть по нотному стану"){methodCourseRunTask(lesson,screenIndex,taskIndex,null,true)}
                 if(!pitchRecall&&t.optBoolean("recallPractice")&&state=="pitch_drill_ok")button(body,"Повторить без подсветки и аудио",true){methodCourseRunTask(lesson,screenIndex,taskIndex,null,false,true)}
+                if(!pitchRecall&&methodTaskEvidence(t)&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
             }
         }
         fun play(notes:List<Int>,done:()->Unit){
@@ -1426,5 +1445,10 @@
             else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill","pedal_drill"->timedDrill();"staff_drill"->staffDrill();"rhythm_builder"->rhythmBuilder();"manual_review"->manualReview();"creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio"->creativeWorkshop();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
-        button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}
+        if(methodCourseUiFixture||!midi.ready)button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}
+        // For simple adapters all musical capture is owned by receive(); do
+        // not intercept specialized timed/velocity/studio state machines.
+        val safeAdapter=t.optString("adapter") in setOf("pitch_drill","theory_drill","ear_drill","echo_drill","audio_example")||
+            id in setOf("002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02","002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02")
+        if(!methodCourseUiFixture&&safeAdapter)methodHandsPanel(body,info,{capture==null},{methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished&&!methodTaskEvidence(t)})
     }

@@ -31,6 +31,44 @@ object MethodCourseLogic {
     }
     fun trainingPassed(state:String?):Boolean=progress(listOf(state)).successful==1
     fun stageEvidence(state:String?):Boolean=trainingPassed(state)||state in setOf("viewed","listened","audio_example_ok","self_report","range_limited","diagnostic_ok","creative_saved","creative_play_ok","creative_recorded","creative_compared")
+    data class TapResult(val consume:Boolean,val fire:Int?=null)
+    class NavigationTap{
+        private val held=mutableSetOf<Pair<Int,Int>>()
+        private var invalid=false
+        fun reset(){held.clear();invalid=false}
+        fun down(channel:Int,note:Int,enabled:Boolean):TapResult{
+            val key=channel to note
+            if(!enabled&&held.isEmpty())return TapResult(false)
+            if(held.isNotEmpty())invalid=true
+            if(!held.add(key))invalid=true
+            return TapResult(true)
+        }
+        fun up(channel:Int,note:Int,enabled:Boolean):TapResult{
+            if(!held.remove(channel to note))return TapResult(false)
+            val fire=if(held.isEmpty()&&!invalid&&enabled)note else null
+            if(held.isEmpty())invalid=false
+            return TapResult(true,fire)
+        }
+    }
+    fun navigationChoice(note:Int,count:Int):Int{
+        if(note !in 0..127||count !in 1..7)return -1
+        if(count==1)return 0
+        val white=listOf(0,2,4,5,7,9,11)
+        if(count==2)return if(note%12 in white)0 else 1
+        return white.indexOf(note%12).takeIf{it in 0 until count}?:-1
+    }
+    fun pageLines(bottoms:List<Int>,budget:Int):List<Pair<Int,Int>>{
+        if(bottoms.isEmpty())return emptyList()
+        val out=mutableListOf<Pair<Int,Int>>()
+        var start=0
+        while(start<bottoms.size){
+            val base=if(start==0)0 else bottoms[start-1]
+            var end=start+1
+            while(end<bottoms.size&&bottoms[end]-base<=budget)end++
+            out.add(start to end);start=end
+        }
+        return out
+    }
     fun sequenceBlocker(target:String,ordered:List<String>,done:Set<String>):String?{
         val i=ordered.indexOf(target)
         if(i<0)return ordered.firstOrNull()?:target

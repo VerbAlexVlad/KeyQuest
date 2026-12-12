@@ -1,0 +1,167 @@
+    // Hands-free navigation is a separate input consumer. A navigation tap
+    // consumes both edges; the next physical key can be musical input.
+    private var methodHandsGeneration=-1
+    private var methodHandsIdle:(()->Boolean)?=null
+    private var methodHandsAction:((Int)->Unit)?=null
+    private val methodHandsTapGate=ru.keyquest.core.MethodCourseLogic.NavigationTap()
+    private var methodHandsAudioGeneration=-1
+    private var methodHandsAudioUntil=0L
+    private val methodHandsRead=mutableSetOf<String>()
+    private fun methodHandsAudioBusy()=methodHandsAudioGeneration==pageGeneration&&android.os.SystemClock.elapsedRealtime()<methodHandsAudioUntil
+    private fun methodHandsInstall(idle:()->Boolean,action:(Int)->Unit){
+        methodHandsGeneration=pageGeneration
+        methodHandsIdle=idle;methodHandsAction=action
+        methodHandsTapGate.reset()
+    }
+    private fun methodHandsMidi(event:MidiEvent):Boolean{
+        if(methodCourseUiFixture||methodHandsGeneration!=pageGeneration||!midi.ready||!hasWindowFocus())return false
+        val available=methodHandsIdle?.invoke()==true
+        val result=when(event){
+            is MidiEvent.NoteOn->if(event.velocity>0)methodHandsTapGate.down(event.channel,event.note,available&&!methodHandsAudioBusy())
+                else methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
+            is MidiEvent.NoteOff->methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
+            is MidiEvent.Control->{if(event.number in listOf(120,123))methodHandsTapGate.reset();return available||methodHandsAudioBusy()}
+        }
+        if(result.fire!=null&&available&&!methodHandsAudioBusy())methodHandsAction?.invoke(result.fire!!)
+        return result.consume||available||methodHandsAudioBusy()
+    }
+    private fun methodHandsHint(parent:android.widget.LinearLayout,label:String,action:()->Unit):android.widget.TextView{
+        val hint=method001Plain(label,14f).apply{
+            setTextColor(gold);gravity=android.view.Gravity.CENTER
+            setPadding(dp(6),dp(10),dp(6),dp(10))
+            isClickable=true;isFocusable=true
+            setOnClickListener{action()}
+        }
+        add(parent,hint,4);return hint
+    }
+    private fun methodHandsTop(parent:android.widget.LinearLayout,label:String,back:()->Unit){
+        val crumb=method001Plain("‹ Миры / "+label,14f).apply{
+            setTextColor(gold);setPadding(0,dp(6),0,dp(8))
+            isClickable=true;isFocusable=true;setOnClickListener{back()}
+        }
+        parent.addView(crumb,0,android.widget.LinearLayout.LayoutParams(-1,-2))
+    }
+    private fun methodHandsTheory(parent:android.widget.LinearLayout,explanation:android.widget.TextView?,art:View?,exercise:android.widget.LinearLayout,readKey:String,ready:()->Unit){
+        if(methodCourseUiFixture)return
+        val generation=pageGeneration
+        val original=explanation?.text
+        val pages=mutableListOf<CharSequence>()
+        var page=0
+        var built=false
+        var reading=true
+        var hint:android.widget.TextView?=null
+        exercise.visibility=View.GONE
+        art?.visibility=View.GONE
+        fun openExercise(){
+            if(!reading||generation!=pageGeneration)return
+            reading=false;methodHandsRead.add(readKey)
+            explanation?.visibility=View.GONE;art?.visibility=View.GONE
+            hint?.visibility=View.GONE;exercise.visibility=View.VISIBLE
+            ready()
+        }
+        fun render(){
+            if(!built||!reading||generation!=pageGeneration)return
+            val showArt=page==pages.size&&art!=null
+            explanation?.visibility=if(page<pages.size)View.VISIBLE else View.GONE
+            if(page<pages.size)explanation?.text=pages[page]
+            art?.visibility=if(showArt)View.VISIBLE else View.GONE
+            val total=pages.size+if(art!=null)1 else 0
+            hint?.text=if(page+1<total)"Теория "+(page+1)+"/"+total+" · нажми любую клавишу"
+                else "Нажми любую клавишу, чтобы начать задание"
+        }
+        fun advance(){
+            if(!built||!reading||generation!=pageGeneration)return
+            val count=pages.size+if(art!=null)1 else 0
+            if(page+1>=count)openExercise()else{page++;render()}
+        }
+        hint=methodHandsHint(parent,"Подготовка теории…"){advance()}
+        methodHandsInstall({reading}){advance()}
+        parent.post{
+            if(generation!=pageGeneration)return@post
+            if(readKey in methodHandsRead){openExercise();return@post}
+            if(original!=null&&original.isNotBlank()&&explanation!=null){
+                val width=(parent.width-parent.paddingLeft-parent.paddingRight).coerceAtLeast(dp(120))
+                val scrollHeight=(body.parent as? android.widget.ScrollView)?.height?:resources.displayMetrics.heightPixels
+                // Leave room for title, breadcrumb, progress and the MIDI hint.
+                val budget=(scrollHeight*.40f).toInt().coerceAtLeast(dp(80))
+                val layout=android.text.StaticLayout.Builder.obtain(original,0,original.length,explanation.paint,width)
+                    .setLineSpacing(explanation.lineSpacingExtra,explanation.lineSpacingMultiplier)
+                    .setIncludePad(true).build()
+                for((a,b) in ru.keyquest.core.MethodCourseLogic.pageLines(List(layout.lineCount){layout.getLineBottom(it)},budget)){
+                    val start=layout.getLineStart(a)
+                    val end=layout.getLineEnd(b-1)
+                    if(end>start)pages.add(original.subSequence(start,end))
+                }
+            }
+            built=true
+            if(pages.isEmpty()&&art==null)openExercise()else render()
+        }
+    }
+    private fun methodHandsButtons(panel:android.widget.LinearLayout):List<android.widget.TextView>{
+        // Only direct, actionable controls in the task panel. Diagnostics,
+        // destructive/skip and navigation actions are never selected by a note.
+        return (0 until panel.childCount).mapNotNull{panel.getChildAt(it) as? android.widget.TextView}
+            .filter{it.visibility==View.VISIBLE&&it.isEnabled&&it.isClickable}
+            .filterNot{v->val t=v.text.toString();t in setOf("Подключение MIDI","Пропустить игру","Отменить попытку","К экрану","К стражу","К списку экранов")||t.startsWith("Вернуться к ")||t.startsWith("На инструменте только")}
+    }
+    private fun methodHandsPanel(panel:android.widget.LinearLayout,feedback:android.widget.TextView,idle:()->Boolean,onRetry:()->Unit,finished:()->Boolean){
+        val gen=pageGeneration
+        val hint=methodHandsHint(panel.parent as android.widget.LinearLayout,"Управление с синтезатора"){}
+        fun options():List<android.widget.TextView>{
+            val buttons=methodHandsButtons(panel)
+            val starts=buttons.filter{it.text.toString() in setOf("Начать игру","Начать с отсчётом","Начать","Играть","Повторить на MIDI","Начать тренировку","Начать сравнения","Начать пробную проверку","Повторить знакомый вариант","Начать новую попытку","Следующее сравнение","Дальше","Продолжить","Исправить ответ","Повторить все пять вопросов")}
+            val answers=buttons.filterNot{it in starts||it.text.toString().startsWith("Послушать")||it.text.toString().startsWith("Прослушать")||it.text.toString().matches(Regex("[123]\\. .*звук.*"))}
+            if(starts.isNotEmpty()){
+                // Listening before a required echo or comparison is explicit.
+                val sample=buttons.firstOrNull{it.text.toString() in setOf("Прослушать образец","Послушать","Послушать два звука")}
+                if(sample!=null&&feedback.text.toString().let{it.contains("Сначала дослушай")||it.isBlank()||it.contains("Повтори прослушивание")})return listOf(sample)
+                return starts.take(1)
+            }
+            if(answers.isNotEmpty())return answers
+            return buttons
+        }
+        fun refresh(){
+            if(gen!=pageGeneration||!hint.isAttachedToWindow)return
+            val buttons=options()
+            val label=when{
+                !midi.ready->"MIDI отключён · используй экран или подключи синтезатор"
+                methodHandsAudioBusy()->"Слушай пример до конца"
+                finished()->"Нажми любую клавишу, чтобы повторить"
+                !idle()->"Играй на синтезаторе"
+                buttons.size==1->"Любая клавиша · "+buttons[0].text
+                buttons.size==2->"Белая клавиша: "+buttons[0].text+"\nЧёрная клавиша: "+buttons[1].text
+                buttons.size in 3..7->buttons.mapIndexed{i,v->listOf("До","Ре","Ми","Фа","Соль","Ля","Си")[i]+": "+v.text}.joinToString("\n")
+                else->"Для этого действия используй экран"
+            }
+            if(hint.text.toString()!=label)hint.text=label
+            hint.postDelayed({refresh()},250)
+        }
+        methodHandsInstall(idle){
+            if(finished()){onRetry();return@methodHandsInstall}
+            val buttons=options()
+            val option=ru.keyquest.core.MethodCourseLogic.navigationChoice(it,buttons.size)
+            if(option>=0)buttons[option].performClick()
+        }
+        hint.setOnClickListener{if(idle()&&!methodHandsAudioBusy()){if(finished())onRetry()else options().singleOrNull()?.performClick()}}
+        hint.post{refresh()}
+    }
+    private fun methodHandsAdvanceCourse(lesson:String,screenIndex:Int){
+        if(methodCourseUiFixture||!midi.ready)return
+        val generation=pageGeneration
+        body.postDelayed({
+            if(generation!=pageGeneration||!midi.ready||!hasWindowFocus())return@postDelayed
+            val screens=method001Objects(methodCourseData(lesson).getJSONArray("screens"))
+            if(screenIndex !in screens.indices)return@postDelayed
+            val tasks=method001Objects(screens[screenIndex].getJSONArray("tasks"))
+            val next=tasks.indexOfFirst{!methodTaskEvidence(it)}
+            if(next>=0)methodCourseRunTask(lesson,screenIndex,next,null)
+            else if(methodMarkStage(lesson,screenIndex,screens.size)){
+                if(screenIndex+1<screens.size)methodCourseScreen(lesson,screenIndex+1)
+                else{
+                    val route=methodRouteTokens()
+                    val following=route.getOrNull(route.indexOf(lesson)+1)
+                    if(following!=null)methodOpenRoute(following)else methodCourseIntro()
+                }
+            }
+        },850)
+    }

@@ -427,8 +427,9 @@ class MethodPrimaryCourseTest {
 }
 ''',encoding="utf-8")
 runpy.run_path(str(src/"ribbon_order.py"))
+runpy.run_path(str(src/"handsfree.py"))
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.63-methodcourse-primary"').replace("versionCode = 162","versionCode = 207"),encoding="utf-8")
-print("4.0.63: original royal ribbon, two-column stages, strict ordered progression.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.64-methodcourse-primary"').replace("versionCode = 162","versionCode = 208"),encoding="utf-8")
+print("4.0.64: hands-free reading, first-lesson navigation, common stage progression and safe simple adapters.")
