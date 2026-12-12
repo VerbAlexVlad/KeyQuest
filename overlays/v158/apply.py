@@ -431,5 +431,5 @@ runpy.run_path(str(src/"handsfree.py"))
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.67-methodcourse-primary"').replace("versionCode = 162","versionCode = 211"),encoding="utf-8")
-print("4.0.67: align navigation and playback generations with Long Android page generation.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.68-methodcourse-primary"').replace("versionCode = 162","versionCode = 212"),encoding="utf-8")
+print("4.0.68: hands-free manual review choice without reopening the same workshop.")

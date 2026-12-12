@@ -431,17 +431,35 @@
             if(index>0)button(stagePanel,"Предыдущий экран"){methodCourseScreen(id,index-1)}
             button(stagePanel,"К списку экранов"){methodCourseLesson(id)}
         }else methodHandsTheory(c,explanation,art,stagePanel,id+":"+index){
-            val hint=methodHandsHint(c,"Нажми любую клавишу, чтобы продолжить обучение"){
-                val next=tasks.indexOfFirst{!methodTaskEvidence(it)}
-                if(next>=0)methodCourseTask(id,index,next)
-                else if(methodMarkStage(id,index,screens.size)){
-                    if(index+1<screens.size)methodCourseScreen(id,index+1)else methodCourseIntro()
+            val pending=tasks.indexOfFirst{!methodTaskEvidence(it)}
+            if(pending>=0&&methodManualReviewAvailable(tasks[pending])){
+                val t=tasks[pending];val tid=t.getString("id")
+                val wp=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
+                stagePanel.visibility=View.GONE
+                val reviewPanel=col();add(c,reviewPanel,6)
+                add(reviewPanel,method001Plain("Самопроверка задания "+(pending+1),18f),4)
+                add(reviewPanel,method001Plain(wp.getString("report_"+tid,"")?:"",15f),4)
+                add(reviewPanel,method001Plain("Подтверди только если выполнил исходные условия. Это личная самопроверка, а не автоматический зачёт.",14f),4)
+                fun confirm(){
+                    if(methodStagePrefs().edit().putBoolean("manual_"+tid,true).commit())methodCourseScreen(id,index)
                 }
-            }
-            methodHandsInstall({true}){hint.performClick()}
-            if(midi.ready){
-                val gen=pageGeneration
-                hint.postDelayed({if(gen==pageGeneration&&midi.ready&&hasWindowFocus())hint.performClick()},300)
+                button(reviewPanel,"Условия выполнены"){confirm()}
+                button(reviewPanel,"Повторить задание"){methodCourseTask(id,index,pending)}
+                methodHandsHint(c,"Белая клавиша — условия выполнены. Чёрная — повторить."){}
+                methodHandsInstall({true}){note->if(ru.keyquest.core.MethodCourseLogic.navigationChoice(note,2)==0)confirm()else methodCourseTask(id,index,pending)}
+            }else{
+                val hint=methodHandsHint(c,"Нажми любую клавишу, чтобы продолжить обучение"){
+                    val next=tasks.indexOfFirst{!methodTaskEvidence(it)}
+                    if(next>=0)methodCourseTask(id,index,next)
+                    else if(methodMarkStage(id,index,screens.size)){
+                        if(index+1<screens.size)methodCourseScreen(id,index+1)else methodCourseIntro()
+                    }
+                }
+                methodHandsInstall({true}){hint.performClick()}
+                if(midi.ready){
+                    val gen=pageGeneration
+                    hint.postDelayed({if(gen==pageGeneration&&midi.ready&&hasWindowFocus())hint.performClick()},300)
+                }
             }
         }
     }

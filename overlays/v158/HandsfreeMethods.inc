@@ -159,7 +159,10 @@
             if(screenIndex !in screens.indices)return@postDelayed
             val tasks=method001Objects(screens[screenIndex].getJSONArray("tasks"))
             val next=tasks.indexOfFirst{!methodTaskEvidence(it)}
-            if(next>=0)methodCourseRunTask(lesson,screenIndex,next,null)
+            if(next>=0){
+                if(methodManualReviewAvailable(tasks[next]))methodCourseScreen(lesson,screenIndex)
+                else methodCourseRunTask(lesson,screenIndex,next,null)
+            }
             else if(methodMarkStage(lesson,screenIndex,screens.size)){
                 if(screenIndex+1<screens.size)methodCourseScreen(lesson,screenIndex+1)
                 else{
