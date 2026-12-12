@@ -1,5 +1,12 @@
 fun auditMethodCourse(ok:(Boolean,String)->Unit){
     val m=ru.keyquest.core.MethodCourseLogic
+    ok(m.sequenceBlocker("1",listOf("1","2","3"),emptySet())==null,"first route open")
+    ok(m.sequenceBlocker("3",listOf("1","2","3"),setOf("2"))=="1","cannot jump over missing first")
+    ok(m.sequenceBlocker("3",listOf("1","2","3"),setOf("1"))=="2","cannot jump over missing second")
+    ok(m.sequenceBlocker("3",listOf("1","2","3"),setOf("1","2"))==null,"sequence opens after prior completion")
+    ok(m.sequenceBlocker("next",listOf("lesson","g:lesson","next"),setOf("lesson"))=="g:lesson","guardian blocks next world")
+    ok(!m.stageEvidence(null)&&!m.stageEvidence("not_checked")&&!m.stageEvidence("needs_review"),"no skipping or wrong-answer completion")
+    ok(m.stageEvidence("pitch_drill_ok")&&m.stageEvidence("viewed")&&m.stageEvidence("self_report"),"valid training and explicit manual evidence")
     ok(m.localOutcome(3,4,3)=="passed"&&m.localOutcome(2,4,3)=="review","local explicit thresholds")
     ok(m.localOutcome(0,0,0)=="not_evaluated"&&m.localOutcome(5,4,3)=="not_evaluated","local invalid scores")
     ok(m.strictScoreOutcome(true,4,4,4,4,0,0,1,1)=="passed","notation exact all dimensions")

@@ -22,23 +22,140 @@
         ru.keyquest.core.MethodCourseLogic.trainingRating(ids,methodCourseTrainingStates(lesson,ids))
     private fun methodCourseStarText(r:ru.keyquest.core.MethodCourseLogic.TrainingRating):String=
         if(r.available==0)"Тренировки ещё не подключены" else "★".repeat(r.stars)+"☆".repeat(3-r.stars)+" · "+r.passed+"/"+r.available+" тренировок"
-    private fun methodCourseSequential()=getSharedPreferences("methodcourse_settings_v1",MODE_PRIVATE).getBoolean("sequential_training",false)
-    private fun methodCourseRequireAccess(lesson:String):Boolean {
-        if(!methodCourseSequential()||lesson=="001")return true
-        val entries=method001Objects(methodCourseData("index").getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}
-        val order=entries.map{entry->
-            val id=entry.getString("id")
-            val ids=if(id=="001")methodCourseScoredIds(id) else method001ObjectsForProgress(entry.getJSONArray("scoredTrainingIds"))
-            id to methodCourseTrainingRating(id,ids)
+    // The production route has no free-mode switch. This private fixture is only
+    // set by instrumentation tests which exercise isolated historic task UIs.
+    private var methodCourseUiFixture=false
+    private fun methodStagePrefs()=getSharedPreferences("methodcourse_stage_order_v1",MODE_PRIVATE)
+    private fun methodRouteTokens():List<String> = method001Objects(methodCourseData("index").getJSONArray("blocks")).flatMap{block->
+        method001Objects(block.getJSONArray("lessons")).flatMap{l->
+            val id=l.getString("id")
+            if(l.optBoolean("guardian"))listOf(id,"g:"+id) else listOf(id)
         }
-        val blocker=ru.keyquest.core.MethodCourseLogic.trainingBlocker(lesson,order)?:return true
-        val name=entries.first{it.getString("id")==blocker}.getString("title")
-        android.app.AlertDialog.Builder(this).setTitle("Сначала изучи")
-            .setMessage(name+". Выполни доступные оцениваемые тренировки этого занятия. Это порядок тренировок, а не полный зачёт курса.")
-            .setPositiveButton("К занятию"){_,_->if(blocker=="001")method001Intro() else methodCourseLesson(blocker)}
+    }
+    private fun methodRouteDone(token:String):Boolean{
+        if(!token.startsWith("g:"))return methodStagePrefs().getBoolean("lesson_"+token,false)
+        val id=token.removePrefix("g:")
+        val tasks=methodGuardianData(id)?.let{method001Objects(it.getJSONArray("tasks"))}?:return false
+        val ids=tasks.map{it.getString("id")}
+        return ru.keyquest.core.MethodCourseLogic.guardianReady(ids,ids.associateWith{methodGuardianState(id,it)})
+    }
+    private fun methodRouteBlocker(token:String):String?{
+        if(methodCourseUiFixture)return null
+        val route=methodRouteTokens()
+        return ru.keyquest.core.MethodCourseLogic.sequenceBlocker(token,route,route.filter{methodRouteDone(it)}.toSet())
+    }
+    private fun methodRouteTitle(token:String):String{
+        val id=token.removePrefix("g:")
+        val l=method001Objects(methodCourseData("index").getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}.firstOrNull{it.getString("id")==id}
+        return if(token.startsWith("g:"))"Страж мира" else l?.optString("title")?:id
+    }
+    private fun methodOpenRoute(token:String){
+        if(!methodRequireRoute(token))return
+        if(token.startsWith("g:"))methodGuardian(token.removePrefix("g:"))
+        else if(token=="001")method001Intro() else methodCourseLesson(token)
+    }
+    private fun methodRequireRoute(token:String):Boolean{
+        val blocker=methodRouteBlocker(token)?:return true
+        android.app.AlertDialog.Builder(this).setTitle("Сначала пройди предыдущий уровень")
+            .setMessage(methodRouteTitle(blocker)+". Уровни открываются строго по порядку.")
+            .setPositiveButton("К открытому уровню"){_,_->methodOpenRoute(blocker)}
             .setNegativeButton("Закрыть",null).show()
         return false
     }
+    private fun methodStageDone(id:String,index:Int)=methodStagePrefs().getBoolean("stage_"+id+"_"+index,false)
+    private fun methodStageBlocker(id:String,index:Int):Int{
+        if(methodCourseUiFixture)return -1
+        return (0 until index).firstOrNull{!methodStageDone(id,it)}?:-1
+    }
+    private fun methodRequireStage(id:String,index:Int):Boolean{
+        if(!methodRequireRoute(id))return false
+        val missing=methodStageBlocker(id,index)
+        if(missing<0)return true
+        android.app.AlertDialog.Builder(this).setTitle("Этап закрыт")
+            .setMessage("Сначала заверши этап "+(missing+1)+".")
+            .setPositiveButton("К этапу "+(missing+1)){_,_->if(id=="001")method001OpenStage(missing) else methodCourseScreen(id,missing)}
+            .setNegativeButton("Закрыть",null).show()
+        return false
+    }
+    private fun methodMarkStage(id:String,index:Int,total:Int):Boolean{
+        if(index !in 0 until total||!methodRequireStage(id,index))return false
+        if(methodCourseUiFixture)return true
+        val edit=methodStagePrefs().edit().putBoolean("stage_"+id+"_"+index,true)
+        if((0 until total).all{it==index||methodStageDone(id,it)})edit.putBoolean("lesson_"+id,true)
+        return edit.commit()
+    }
+    private fun methodStageTile(parent:android.widget.LinearLayout,number:Int,title:String,done:Boolean,open:Boolean,tagValue:String,action:()->Unit){
+        val row=if(parent.childCount>0&&number%2==0)parent.getChildAt(parent.childCount-1) as? android.widget.LinearLayout else null
+        val line=row?:android.widget.LinearLayout(this).apply{
+            orientation=android.widget.LinearLayout.HORIZONTAL
+            parent.addView(this,android.widget.LinearLayout.LayoutParams(-1,-2))
+        }
+        // Keep equal columns even when the last row has one tile.
+        if(row!=null&&line.childCount==2)line.removeViewAt(1)
+        val tile=android.widget.LinearLayout(this).apply{
+            orientation=android.widget.LinearLayout.VERTICAL
+            gravity=android.view.Gravity.CENTER
+            minimumHeight=dp(106)
+            setPadding(dp(9),dp(9),dp(9),dp(9))
+            background=android.graphics.drawable.GradientDrawable(android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM,
+                if(done||open)intArrayOf(0xff344762.toInt(),0xff152439.toInt()) else intArrayOf(0xff29384f.toInt(),0xff121c2d.toInt())).apply{
+                cornerRadius=dp(15).toFloat();setStroke(dp(1),if(done||open)gold else 0xff668bb8.toInt())
+            }
+            tag=tagValue
+            contentDescription="Этап "+number+" · "+title+" · "+(if(done)"пройден" else if(open)"доступен" else "закрыт")
+            isClickable=true;isFocusable=true
+            addView(text(number.toString(),18,if(open||done)gold else muted,true).apply{gravity=android.view.Gravity.CENTER},android.widget.LinearLayout.LayoutParams(-1,-2))
+            addView(text(title,14,white,true).apply{gravity=android.view.Gravity.CENTER},android.widget.LinearLayout.LayoutParams(-1,-2))
+            addView(text(if(done)"✓ Пройден" else if(open)"▶ Открыть" else "🔒 Закрыт",12,if(open||done)gold else muted,true).apply{gravity=android.view.Gravity.CENTER},android.widget.LinearLayout.LayoutParams(-1,-2))
+            setOnClickListener{action()}
+        }
+        line.addView(tile,android.widget.LinearLayout.LayoutParams(0,-2,1f).apply{setMargins(dp(4),dp(4),dp(4),dp(4))})
+        if(number%2==1)line.addView(View(this),android.widget.LinearLayout.LayoutParams(0,1,1f).apply{setMargins(dp(4),0,dp(4),0)})
+    }
+    private fun method001TaskDone(t:org.json.JSONObject):Boolean{
+        val state=method001Prefs().getString("state_"+t.getString("id"),null)
+        // Optional try-out can be skipped explicitly; never count that as MIDI success.
+        return if(t.getString("mode")=="optional_physical_practice")state!=null
+        else ru.keyquest.core.MethodCourseLogic.stageEvidence(state)
+    }
+    private fun method001OpenStage(index:Int){
+        val data=method001Data()
+        val screens=method001Objects(data.getJSONArray("screens"))
+        if(index !in screens.indices||!methodRequireStage("001",index))return
+        val tasks=method001Objects(data.getJSONArray("tasks"))
+        val indices=tasks.indices.filter{tasks[it].getString("screen")==screens[index].getString("id")}
+        if(indices.isNotEmpty())method001Task(indices.firstOrNull{!method001TaskDone(tasks[it])}?:indices.first())
+    }
+    private fun methodTaskEvidence(t:org.json.JSONObject):Boolean{
+        val id=t.getString("id")
+        val wp=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
+        val cp=getSharedPreferences("methodcourse_control_preview_v1",MODE_PRIVATE)
+        if(t.has("controlPreview")){
+            val variants=method001Objects(t.getJSONObject("controlPreview").getJSONArray("variants"))
+            return variants.any{cp.getString("result_"+it.getString("id"),null)=="passed"}||
+                cp.getString("rehearsal_pass_"+id,null)=="passed"
+        }
+        if(t.has("workshop")){
+            val w=t.getJSONObject("workshop")
+            if(w.optBoolean("control")){
+                val reserves=w.optJSONArray("quizReserves")?.let{method001Objects(it)}?:emptyList()
+                if(reserves.any{wp.getString("quiz_reserve_result_"+it.getString("id"),null)=="passed"})return true
+                if(wp.getString("first_control_outcome_"+id,null)=="passed"||wp.getString("last_control_outcome_"+id,null)=="passed")return true
+            }
+            val outcome=wp.getString("stage_workshop_outcome_"+id,null)
+            return outcome=="passed"||((outcome==null||outcome=="report_only")&&wp.contains("report_"+id)&&methodStagePrefs().getBoolean("manual_"+id,false))
+        }
+        return ru.keyquest.core.MethodCourseLogic.stageEvidence(methodCoursePrefs().getString("state_"+id,null))
+    }
+    private fun methodManualReviewAvailable(t:org.json.JSONObject):Boolean{
+        if(!t.has("workshop"))return false
+        val wp=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
+        val id=t.getString("id")
+        val outcome=wp.getString("stage_workshop_outcome_"+id,null)
+        return wp.contains("report_"+id)&&(outcome==null||outcome=="report_only")
+    }
+    private fun methodCourseSequential()=!methodCourseUiFixture
+    private fun methodCourseRequireAccess(lesson:String)=methodRequireRoute(lesson)
     private fun methodGuardianPrefs()=getSharedPreferences("methodcourse_guardians_v1",MODE_PRIVATE)
     private fun methodGuardianData(id:String):org.json.JSONObject? =
         method001Objects(methodCourseData("index").getJSONArray("guardians")).firstOrNull{it.getString("id")==id}
@@ -46,7 +163,7 @@
         methodGuardianPrefs().getString(ru.keyquest.core.MethodCourseLogic.guardianResultKey(guardian,task),null)
     private fun methodGuardian(id:String){
         val g=methodGuardianData(id)?:return
-        if(!methodCourseRequireAccess(id))return
+        if(!methodRequireRoute("g:"+id))return
         methodCourseRememberLesson(id)
         routedPage({methodGuardian(id)},false,"methodGuardian","Страж мира",g.getString("block"))
         val c=card()
@@ -61,13 +178,16 @@
         val status=method001Plain(if(tasks.isEmpty())"Интерактивная репетиция ещё не подключена." else if(ready)"Репетиции выполнены. Итоговый контроль ещё не подключён." else "Выполни каждую тренировку на этом экране.",14f)
         status.tag="method-guardian-status"
         add(c,status,4)
+        val grid=col();add(c,grid,4)
         for((i,task) in tasks.withIndex()){
             val taskId=task.getString("id")
             val kind=when(task.getString("kind")){"midi"->"MIDI";"ear"->"Слух и диктант";else->"Теория"}
             val done=ru.keyquest.core.MethodCourseLogic.trainingPassed(states[taskId])
-            button(c,kind+" · "+task.getString("title")+if(done)" · выполнено" else ""){
-                methodCourseRunTask(task.getString("lesson"),task.getInt("screen"),task.getInt("task"),id)
-            }.tag="method-guardian-task-"+i
+            val open=ids.take(i).all{ru.keyquest.core.MethodCourseLogic.trainingPassed(states[it])}
+            methodStageTile(grid,i+1,kind+" · "+task.getString("title"),done,open,"method-guardian-task-"+i){
+                if(open||methodCourseUiFixture)methodCourseRunTask(task.getString("lesson"),task.getInt("screen"),task.getInt("task"),id)
+                else android.app.AlertDialog.Builder(this).setTitle("Этап закрыт").setMessage("Сначала заверши предыдущую тренировку Стража.").setPositiveButton("Закрыть",null).show()
+            }
         }
         button(c,"Итоговое занятие",true){methodCourseLesson(id)}.tag="method-guardian-lesson"
         button(c,"Все миры"){methodCourseIntro()}
@@ -166,12 +286,12 @@
             val pending=followUps.firstOrNull{(_,_,t)->
                 val tid=t.getString("id")
                 val recall=t.optBoolean("recallPractice")
-                ru.keyquest.core.MethodCourseLogic.trainingPassed(trainingPrefs.getString("state_"+tid,null))&&
+                methodStageBlocker(id,followUps.first{it.third==t}.first)<0&&ru.keyquest.core.MethodCourseLogic.trainingPassed(trainingPrefs.getString("state_"+tid,null))&&
                     if(recall)trainingPrefs.getString("recall_"+tid,null)!="pitch_drill_ok" else workshopPrefs.getString("supplement_state_"+tid,null)!="passed"
             }
             if(pending!=null)button(c,"Следующая самостоятельная тренировка",true){
                 val(si,ti,t)=pending
-                methodCourseScreen(id,si);methodCourseRunTask(id,si,ti,null,t.has("supplement"),t.optBoolean("recallPractice"))
+                if(methodRequireStage(id,si)){methodCourseScreen(id,si);methodCourseRunTask(id,si,ti,null,t.has("supplement"),t.optBoolean("recallPractice"))}
             }.tag="method-next-followup"
         }
         val controls=screens.flatMap{method001Objects(it.getJSONArray("tasks"))}.filter{it.has("controlPreview")||it.optJSONObject("workshop")?.optBoolean("control")==true}
@@ -187,26 +307,23 @@
         val rating=methodCourseTrainingRating(id,scoredIds)
         add(c,method001Plain(methodCourseStarText(rating),16f),4)
         add(c,method001Plain("Звёзды относятся только к доступным тренировкам, не к полному прохождению урока.",13f),4)
-        val next=ru.keyquest.core.MethodCourseLogic.nextTraining(scoredIds,methodCourseTrainingStates(id,scoredIds))
-        if(next!=null)button(c,"Следующая тренировка",true){
-            for((i,screen) in screens.withIndex()){
-                val j=method001Objects(screen.getJSONArray("tasks")).indexOfFirst{it.getString("id")==next}
-                if(j>=0){methodCourseScreen(id,i);methodCourseTask(id,i,j);return@button}
-            }
-        }.tag="method-next-training"
+        val currentStage=screens.indices.firstOrNull{!methodStageDone(id,it)}?:screens.lastIndex
+        if(currentStage>=0)button(c,"Следующая тренировка",true){methodCourseScreen(id,currentStage)}.tag="method-next-training"
         if(screens.isNotEmpty()){
-            val cursor=methodCourseNavigationPrefs().getInt("screen_"+id,0).coerceIn(0,screens.lastIndex)
-            button(c,"Продолжить с экрана "+(cursor+1),true){methodCourseScreen(id,cursor)}.tag="method-resume-screen"
+            val cursor=screens.indices.firstOrNull{!methodStageDone(id,it)}?:screens.lastIndex
+            button(c,"Продолжить с этапа "+(cursor+1),true){methodCourseScreen(id,cursor)}.tag="method-resume-screen"
         }
+        val grid=col();add(c,grid,4)
         for((i,s) in screens.withIndex()){
-            button(c,(i+1).toString()+". "+s.getString("title")){methodCourseScreen(id,i)}.tag="method-screen-"+i
+            methodStageTile(grid,i+1,s.getString("title"),methodStageDone(id,i),methodStageBlocker(id,i)<0,"method-screen-"+i){methodCourseScreen(id,i)}
         }
         button(c,"Все миры"){methodCourseIntro()}
     }
     private fun methodCourseScreen(id:String,index:Int){
-        if(!methodCourseRequireAccess(id))return
+        if(!methodRequireStage(id,index))return
         val l=methodCourseData(id)
         val screens=method001Objects(l.getJSONArray("screens"))
+        if(index !in screens.indices)return
         val s=screens[index]
         methodCourseNavigationPrefs().edit().putString("last_lesson",id).putInt("screen_"+id,index).apply()
         routedPage({methodCourseScreen(id,index)},false,"methodCourseScreen",s.getString("title"),"Экран "+(index+1)+" из "+screens.size)
@@ -289,7 +406,25 @@
                 button(c,"Без подсветки · упражнение "+(i+1)+(if(recalled)" · выполнено" else "")){methodCourseRunTask(id,index,i,null,false,true)}
             }
         }
-        if(index+1<screens.size)button(c,"Следующий экран",true){methodCourseScreen(id,index+1)}
+        for(t in tasks.filter{!methodTaskEvidence(it)&&methodManualReviewAvailable(it)}){
+            val tid=t.getString("id")
+            button(c,"Самопроверка задания "+(tasks.indexOf(t)+1)){
+                val wp=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
+                android.app.AlertDialog.Builder(this).setTitle("Проверь результат")
+                    .setMessage((wp.getString("report_"+tid,"")?:"")+"\n\nПодтверди только если выполнил исходные условия. Это личная самопроверка, а не автоматический зачёт.")
+                    .setPositiveButton("Условия выполнены"){_,_->if(methodStagePrefs().edit().putBoolean("manual_"+tid,true).commit())methodCourseScreen(id,index)}
+                    .setNegativeButton("Повторить",null).show()
+            }
+        }
+        val incomplete=tasks.indices.filter{!methodTaskEvidence(tasks[it])}
+        add(c,method001Plain(if(incomplete.isEmpty())"Все обязательные задания этапа выполнены или проверены самостоятельно." else "Осталось выполнить задания: "+incomplete.joinToString(", "){(it+1).toString()}+".",14f),4)
+        button(c,if(index+1<screens.size)"Завершить этап и продолжить" else "Завершить уровень",true){
+            if(!methodCourseUiFixture&&tasks.any{!methodTaskEvidence(it)}){
+                android.app.AlertDialog.Builder(this).setTitle("Этап ещё не пройден").setMessage("Сначала выполни все задания этого этапа.").setPositiveButton("Понятно",null).show()
+            }else if(methodMarkStage(id,index,screens.size)){
+                if(index+1<screens.size)methodCourseScreen(id,index+1)else methodCourseIntro()
+            }
+        }.tag="method-complete-stage"
         if(index>0)button(c,"Предыдущий экран"){methodCourseScreen(id,index-1)}
         button(c,"К списку экранов"){methodCourseLesson(id)}
     }
@@ -297,11 +432,13 @@
         methodCourseRunTask(lesson,screenIndex,taskIndex,null)
     }
     private fun methodCourseRunTask(lesson:String,screenIndex:Int,taskIndex:Int,guardian:String?,supplement:Boolean=false,pitchRecall:Boolean=false){
-        if(!methodCourseRequireAccess(lesson))return
+        if(!methodRequireStage(lesson,screenIndex))return
         if(guardian!=null){
             val g=methodGuardianData(guardian)?:return
-            if(!methodCourseRequireAccess(guardian))return
-            if(method001Objects(g.getJSONArray("tasks")).none{it.getString("lesson")==lesson&&it.getInt("screen")==screenIndex&&it.getInt("task")==taskIndex})return
+            if(!methodRequireRoute("g:"+guardian))return
+            val list=method001Objects(g.getJSONArray("tasks"))
+            val i=list.indexOfFirst{it.getString("lesson")==lesson&&it.getInt("screen")==screenIndex&&it.getInt("task")==taskIndex}
+            if(i<0||(!methodCourseUiFixture&&list.take(i).any{!ru.keyquest.core.MethodCourseLogic.trainingPassed(methodGuardianState(guardian,it.getString("id")))}))return
         }
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)

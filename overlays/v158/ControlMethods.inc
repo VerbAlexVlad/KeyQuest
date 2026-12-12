@@ -14,14 +14,20 @@
         var finished=false
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
         val shown=variants.map{it.getString("id")}.filter{prefs.contains("shown_"+it)}.toSet()
-        val selected=logic.nextControlVariant(variants.map{it.getString("id")},shown)
+        val fresh=logic.nextControlVariant(variants.map{it.getString("id")},shown)
+        val rehearsal=fresh==null
+        val selected=fresh?:variants.lastOrNull()?.getString("id")
         val v=variants.firstOrNull{it.getString("id")==selected}
         fun finish(passed:Boolean?,detail:String){
             if(!live()||selected==null)return
             stopLab();finished=true;body.removeAllViews()
-            val saved=prefs.contains("shown_"+selected)&&!prefs.contains("result_"+selected)&&
+            val saved=if(rehearsal){
+                val edit=prefs.edit().putString("rehearsal_result_"+selected,logic.previewAttemptResult(passed)).putString("rehearsal_detail_"+selected,detail)
+                if(passed==true)edit.putString("rehearsal_pass_"+t.getString("id"),"passed")
+                edit.commit()
+            }else prefs.contains("shown_"+selected)&&!prefs.contains("result_"+selected)&&
                 prefs.edit().putString("result_"+selected,logic.previewAttemptResult(passed)).putString("detail_"+selected,detail).commit()
-            info.text=detail+if(saved)"\nРезультат сохранён отдельно от звёзд." else "\nНе удалось сохранить результат."
+            info.text=detail+if(saved)(if(rehearsal)"\nРезультат репетиции сохранён отдельно от первой попытки." else "\nРезультат сохранён отдельно от звёзд.") else "\nНе удалось сохранить результат."
             button(body,"Следующая попытка"){methodCourseTask(lesson,screenIndex,taskIndex)}
         }
         fun ear(v:org.json.JSONObject){
@@ -311,7 +317,7 @@
             if(v?.optBoolean("newStimulusCandidate")==true)"Новый звуковой вариант: полное совпадение проверяемой последовательности или набора высот с текущими исходниками исключено. Равноценность и личная история требуют проверки."
             else "Фиксированный набор из методики. Независимость этого материала не подтверждена.",
             13f),4)
-        if(v==null){info.text="Все локальные варианты уже предъявлены. Новых вариантов пока нет; повтори обычную тренировку."}
+        if(v==null){info.text="Варианты отсутствуют."}
         else{
             if(kind=="timed"){
                 val tempoText=method001Plain("Выбран темп: "+chosenTempo+" BPM",16f)
@@ -320,10 +326,10 @@
                     chosenTempo=bpm;tempoText.text="Выбран темп: "+bpm+" BPM"
                 }
             }
-            val start=button(body,"Начать новую попытку",true){
-                if(live()&&!prefs.contains("shown_"+v.getString("id"))){
+            val start=button(body,if(rehearsal)"Повторить знакомый вариант" else "Начать новую попытку",true){
+                if(live()&&(rehearsal||!prefs.contains("shown_"+v.getString("id")))){
                     if(midiMode&&!midi.ready){info.text="Подключи синтезатор по USB-MIDI."}
-                    else if(!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit()){info.text="Не удалось записать предъявление. Попытка не начата."}
+                    else if(!rehearsal&&!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit()){info.text="Не удалось записать предъявление. Попытка не начата."}
                     else{info.text="";when(kind){"timed"->timed(v);"midi"->playing(v);"ear_choice","ear_midi"->ear(v);"ear_dictation"->written(v);else->quiz(v)}}
                 }
             }

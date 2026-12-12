@@ -90,6 +90,7 @@
                 }
             }
             if(supplement)edit.putString("supplement_state_"+id,outcome)
+            else edit.putString("stage_workshop_outcome_"+id,outcome)
             val saved=edit.commit()
             val resultLabel=when(outcome){"passed"->"Условия упражнения выполнены. ";"review"->"Нужно повторить упражнение. ";"not_evaluated"->"Попытка не оценена. ";else->""}
             info.text=resultLabel+report+if(saved)(if(control&&firstAttempt)"\nПервый локальный отчёт сохранён отдельно. Независимость не подтверждена." else if(control)"\nОтчёт репетиции сохранён. Первый результат не изменён." else "\nЛокальный отчёт сохранён. Звёзды и независимый зачёт не начислены.") else "\nОтчёт не сохранён."

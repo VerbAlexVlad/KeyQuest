@@ -30,6 +30,12 @@ object MethodCourseLogic {
         val completed:Boolean get()=available>0&&passed==available
     }
     fun trainingPassed(state:String?):Boolean=progress(listOf(state)).successful==1
+    fun stageEvidence(state:String?):Boolean=trainingPassed(state)||state in setOf("viewed","listened","audio_example_ok","self_report","range_limited","diagnostic_ok","creative_saved","creative_play_ok","creative_recorded","creative_compared")
+    fun sequenceBlocker(target:String,ordered:List<String>,done:Set<String>):String?{
+        val i=ordered.indexOf(target)
+        if(i<0)return ordered.firstOrNull()?:target
+        return ordered.take(i).firstOrNull{it !in done}
+    }
     fun trainingRating(scoredIds:List<String>,states:Map<String,String?>):TrainingRating {
         val ids=scoredIds.distinct()
         return TrainingRating(ids.count{trainingPassed(states[it])},ids.size)
