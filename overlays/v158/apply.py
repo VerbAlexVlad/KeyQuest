@@ -429,8 +429,143 @@ class MethodPrimaryCourseTest {
 runpy.run_path(str(src/"ribbon_order.py"))
 runpy.run_path(str(src/"handsfree.py"))
 runpy.run_path(str(src/"midi_polish.py"))
+
+# 4.0.74: visual hierarchy for question screens, after all earlier overlays.
+p=app/"MainActivity.kt"
+s=p.read_text(encoding="utf-8")
+def question_replace(source,old,new,count=1):
+    assert source.count(old)==count,(old[:120],source.count(old),count)
+    return source.replace(old,new)
+a=s.index("    private fun method001Task(index:Int){")
+b=s.index("\n    private fun ",a+10)
+part=s[a:b]
+part=question_replace(part,'add(c,method001Plain("Задание "+(index+1)+" из "+tasks.size,13f),0)',
+    'add(c,methodTaskLabel("Задание "+(index+1)+" из "+tasks.size),0)')
+part=question_replace(part,'add(activeContent,method001Plain("Сравнение "+(questionIndex+1)+" из "+items.size,14f),4)',
+    'methodQuestionCounter(activeContent,"Сравнение",questionIndex+1,items.size)')
+part=question_replace(part,'val q=items[answers.size]\n                add(activeContent,method001Plain(q.getString("prompt")),4)',
+    'val q=items[answers.size]\n                methodQuestionCounter(activeContent,"Вопрос",answers.size+1,items.size)\n                add(activeContent,methodQuestionTitle(q.getString("prompt")),10)')
+part=question_replace(part,'val q=items[i]\n                add(activeContent,method001Plain(q.getString("prompt")),4)',
+    'val q=items[i]\n                methodQuestionCounter(activeContent,"Вопрос",i+1,items.size)\n                add(activeContent,methodQuestionTitle(q.getString("prompt")),10)')
+part=question_replace(part,'add(activeContent,method001Plain(q.getString("prompt")),4)',
+    'add(activeContent,methodQuestionTitle(q.getString("prompt")),10)',2)
+s=s[:a]+part+s[b:]
+a=s.index("    private fun methodCourseRunTask(")
+b=s.index("\n    private fun ",a+10)
+part=s[a:b]
+part=question_replace(part,'        if(t.has("bulkScope"))add(c,method001Plain(t.getString("bulkScope"),13f),4)',
+    '        add(c,methodTaskLabel("Задание "+(taskIndex+1)+" из "+screen.getJSONArray("tasks").length()),0)\n        if(t.has("bulkScope"))add(c,method001Plain(t.getString("bulkScope"),13f),4)')
+part=question_replace(part,'add(body,method001Plain(prompt),6)','add(body,methodQuestionTitle(prompt),10)')
+part=question_replace(part,'question(item.first,item.second,item.third){correct->',
+    'methodQuestionCounter(body,"Вопрос",i+1,items.size)\n                question(item.first,item.second,item.third){correct->')
+part=question_replace(part,'question(item.getString("prompt"),choices,item.getInt("correct")){ok->',
+    'methodQuestionCounter(body,"Вопрос",i+1,items.size)\n                question(item.getString("prompt"),choices,item.getInt("correct")){ok->')
+part=question_replace(part,'add(body,method001Plain("Пример "+(i+1)+" из "+items.size),4)\n                add(body,method001Plain(item.getString("prompt")),6)',
+    'methodQuestionCounter(body,"Пример",i+1,items.size)\n                add(body,methodQuestionTitle(item.getString("prompt")),10)')
+s=s[:a]+part+s[b:]
+# Shared quiz screens in source workshops and control previews.
+s=question_replace(s,'add(body,method001Plain("Вопрос "+(i+1)+"/"+items.size,16f),4)\n                add(body,method001Plain(item.getString("prompt"),20f),6)',
+    'methodQuestionCounter(body,"Вопрос",i+1,items.size)\n                add(body,methodQuestionTitle(item.getString("prompt")),10)')
+s=question_replace(s,'add(body,method001Plain("Вопрос "+(index+1)+" из "+items.size,14f),4)\n                add(body,method001Plain(item.getString("prompt"),20f),6)',
+    'methodQuestionCounter(body,"Вопрос",index+1,items.size)\n                add(body,methodQuestionTitle(item.getString("prompt")),10)')
+helper=r'''
+    private fun methodTaskLabel(value:String):android.widget.TextView=method001Plain(value,12f).apply{
+        tag="method-task-label"
+        setTextColor(0xffe6c58c.toInt())
+        typeface=android.graphics.Typeface.DEFAULT_BOLD
+        letterSpacing=.045f
+        setPadding(dp(2),dp(2),dp(2),dp(8))
+    }
+    private fun methodQuestionCounter(parent:android.widget.LinearLayout,label:String,current:Int,total:Int){
+        val block=android.widget.LinearLayout(this).apply{
+            orientation=android.widget.LinearLayout.VERTICAL
+            setPadding(0,dp(8),0,dp(3))
+        }
+        val count=method001Plain(label+" "+current+" из "+total,14f).apply{
+            tag="method-question-counter"
+            setTextColor(0xffb5c5db.toInt())
+        }
+        block.addView(count,android.widget.LinearLayout.LayoutParams(-1,-2))
+        val progress=android.widget.ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal).apply{
+            tag="method-question-progress"
+            max=total.coerceAtLeast(1)
+            this.progress=current.coerceIn(0,max)
+            progressTintList=android.content.res.ColorStateList.valueOf(0xffa4bddf.toInt())
+            progressBackgroundTintList=android.content.res.ColorStateList.valueOf(0xff38465b.toInt())
+            importantForAccessibility=android.view.View.IMPORTANT_FOR_ACCESSIBILITY_NO
+        }
+        block.addView(progress,android.widget.LinearLayout.LayoutParams(-1,dp(4)).apply{topMargin=dp(6)})
+        add(parent,block,4)
+    }
+    private fun methodQuestionTitle(value:String):android.widget.TextView=method001Plain(value,23f).apply{
+        tag="method-question-title"
+        typeface=android.graphics.Typeface.DEFAULT_BOLD
+        setTextColor(0xfffff8ec.toInt())
+        setLineSpacing(dp(3).toFloat(),1.12f)
+        setPadding(dp(12),dp(12),dp(12),dp(12))
+        background=android.graphics.drawable.GradientDrawable().apply{
+            setColor(0xff25354e.toInt())
+            cornerRadius=dp(12).toFloat()
+        }
+        if(android.os.Build.VERSION.SDK_INT>=28)isAccessibilityHeading=true
+    }
+'''
+s=question_replace(s,"    private fun method001Plain(value:String,sp:Float=16f)",helper+"\n    private fun method001Plain(value:String,sp:Float=16f)")
+p.write_text(s,encoding="utf-8")
+
+# Instrumentation checks the actual first-lesson comparison screen, not a mock.
+(tests/"MethodQuestionHierarchyTest.kt").write_text(r'''package ru.keyquest.app
+
+import androidx.test.core.app.ActivityScenario
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import android.view.View
+import android.view.ViewGroup
+import android.widget.TextView
+import android.widget.ProgressBar
+
+@RunWith(AndroidJUnit4::class)
+class MethodQuestionHierarchyTest {
+    private fun walk(v:View):Sequence<View> = sequence {
+        yield(v)
+        if(v is ViewGroup)for(i in 0 until v.childCount)yieldAll(walk(v.getChildAt(i)))
+    }
+    @Test fun comparisonSeparatesTaskCounterAndQuestion(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                MainActivity::class.java.getDeclaredField("methodCourseUiFixture").apply{isAccessible=true}.setBoolean(a,true)
+                val data=MainActivity::class.java.getDeclaredMethod("method001Data").apply{isAccessible=true}.invoke(a) as org.json.JSONObject
+                val tasks=data.getJSONArray("tasks")
+                val index=(0 until tasks.length()).first{tasks.getJSONObject(it).getString("id")=="001.05-T01"}
+                MainActivity::class.java.getDeclaredMethod("method001Task",Int::class.javaPrimitiveType!!).apply{isAccessible=true}.invoke(a,index)
+                fun views()=walk(a.findViewById<View>(android.R.id.content)).toList()
+                val start=views().filterIsInstance<TextView>().first{it.text.toString()=="Начать сравнения"}
+                assertTrue(start.performClick())
+                val all=views()
+                val task=all.first{it.tag=="method-task-label"} as TextView
+                val count=all.first{it.tag=="method-question-counter"} as TextView
+                val question=all.first{it.tag=="method-question-title"} as TextView
+                val progress=all.first{it.tag=="method-question-progress"} as ProgressBar
+                assertTrue(task.text.toString().startsWith("Задание "))
+                assertTrue(count.text.toString().startsWith("Сравнение 1 из "))
+                assertTrue(question.text.isNotBlank())
+                assertTrue(task.textSize<count.textSize && count.textSize<question.textSize)
+                assertTrue(task.currentTextColor!=count.currentTextColor)
+                assertTrue(count.currentTextColor!=question.currentTextColor)
+                assertTrue(question.typeface.isBold)
+                assertNotNull(question.background)
+                assertEquals(1,progress.progress)
+                assertEquals(data.getJSONObject("quiz").getJSONArray("ear").length(),progress.max)
+                assertTrue(all.indexOf(task)<all.indexOf(count) && all.indexOf(count)<all.indexOf(question))
+            }
+        }
+    }
+}
+''',encoding="utf-8")
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.73-methodcourse-primary"').replace("versionCode = 162","versionCode = 217"),encoding="utf-8")
-print("4.0.73: consistent listen/continue key pairs and Android UI regression.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.74-methodcourse-primary"').replace("versionCode = 162","versionCode = 218"),encoding="utf-8")
+print("4.0.74: question hierarchy, progress and comparison UI regression.")
