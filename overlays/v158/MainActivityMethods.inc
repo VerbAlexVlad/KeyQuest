@@ -22,7 +22,25 @@
         ru.keyquest.core.MethodCourseLogic.trainingRating(ids,methodCourseTrainingStates(lesson,ids))
     private fun methodCourseStarText(r:ru.keyquest.core.MethodCourseLogic.TrainingRating):String=
         if(r.available==0)"Тренировки ещё не подключены" else "★".repeat(r.stars)+"☆".repeat(3-r.stars)+" · "+r.passed+"/"+r.available+" тренировок"
+    private fun methodCourseSequential()=getSharedPreferences("methodcourse_settings_v1",MODE_PRIVATE).getBoolean("sequential_training",false)
+    private fun methodCourseRequireAccess(lesson:String):Boolean {
+        if(!methodCourseSequential()||lesson=="001")return true
+        val entries=method001Objects(methodCourseData("index").getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}
+        val order=entries.map{entry->
+            val id=entry.getString("id")
+            val ids=if(id=="001")methodCourseScoredIds(id) else method001ObjectsForProgress(entry.getJSONArray("scoredTrainingIds"))
+            id to methodCourseTrainingRating(id,ids)
+        }
+        val blocker=ru.keyquest.core.MethodCourseLogic.trainingBlocker(lesson,order)?:return true
+        val name=entries.first{it.getString("id")==blocker}.getString("title")
+        android.app.AlertDialog.Builder(this).setTitle("Сначала изучи")
+            .setMessage(name+". Выполни доступные оцениваемые тренировки этого занятия. Это порядок тренировок, а не полный зачёт курса.")
+            .setPositiveButton("К занятию"){_,_->if(blocker=="001")method001Intro() else methodCourseLesson(blocker)}
+            .setNegativeButton("Закрыть",null).show()
+        return false
+    }
     private fun methodCourseOpenTraining(lesson:String,taskId:String){
+        if(!methodCourseRequireAccess(lesson))return
         if(lesson=="001"){
             val tasks=method001Objects(method001Data().getJSONArray("tasks"))
             val i=tasks.indexOfFirst{it.getString("id")==taskId}
@@ -93,6 +111,7 @@
         button(c,"Все миры"){methodCourseIntro()}
     }
     private fun methodCourseLesson(id:String){
+        if(!methodCourseRequireAccess(id))return
         val l=methodCourseData(id)
         methodCourseRememberLesson(id)
         routedPage({methodCourseLesson(id)},false,"methodCourseLesson",l.getString("title"),"Новый курс")
@@ -121,6 +140,7 @@
         button(c,"Все миры"){methodCourseIntro()}
     }
     private fun methodCourseScreen(id:String,index:Int){
+        if(!methodCourseRequireAccess(id))return
         val l=methodCourseData(id)
         val screens=method001Objects(l.getJSONArray("screens"))
         val s=screens[index]
@@ -168,6 +188,7 @@
         button(c,"К списку экранов"){methodCourseLesson(id)}
     }
     private fun methodCourseTask(lesson:String,screenIndex:Int,taskIndex:Int){
+        if(!methodCourseRequireAccess(lesson))return
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")

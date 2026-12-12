@@ -36,6 +36,12 @@ object MethodCourseLogic {
     }
     fun nextTraining(scoredIds:List<String>,states:Map<String,String?>):String? =
         scoredIds.distinct().firstOrNull{!trainingPassed(states[it])}
+    /** A materials-only lesson is never a barrier. This is training order, not mastery. */
+    fun trainingBlocker(target:String,ordered:List<Pair<String,TrainingRating>>):String? {
+        val i=ordered.indexOfFirst{it.first==target}
+        if(i<0||ordered[i].second.available==0)return null
+        return ordered.take(i).firstOrNull{it.second.available>0&&!it.second.completed}?.first
+    }
     fun phrase(actual:List<Int>,target:List<Int>,policy:String):Boolean {
         if(actual.isEmpty()||actual.size!=target.size||
             !Method001Logic.valid(actual)||!Method001Logic.valid(target))return false

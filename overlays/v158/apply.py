@@ -75,6 +75,16 @@ s=s[:a]+'''    private fun methodCourseIntro(){
             id to if(id=="001")methodCourseScoredIds(id) else method001ObjectsForProgress(lesson.getJSONArray("scoredTrainingIds"))
         }
         val ratings=scoredByLesson.mapValues{(id,ids)->methodCourseTrainingRating(id,ids)}
+        val sequential=methodCourseSequential()
+        val trainingOrder=allLessons.map{val id=it.getString("id");id to ratings.getValue(id)}
+        val modeButton=button(intro,if(sequential)"Режим: по порядку" else "Режим: свободный"){
+            android.app.AlertDialog.Builder(this).setTitle("Порядок обучения")
+                .setItems(arrayOf("Свободный просмотр всех занятий","Последовательные тренировки")){_,which->
+                    getSharedPreferences("methodcourse_settings_v1",MODE_PRIVATE).edit().putBoolean("sequential_training",which==1).apply()
+                    methodCourseIntro()
+                }.setNegativeButton("Отмена",null).show()
+        }
+        modeButton.tag="method-training-mode"
         add(intro,method001Plain("Тренировочные звёзды: "+ratings.values.sumOf{it.stars}+" · выполнены доступные тренировки в "+ratings.values.count{it.completed}+" занятиях",14f),4)
         add(intro,method001Plain("Звёзды оценивают только доступные упражнения. Полное освоение и независимый контроль не засчитываются.",13f),4)
         val upcoming=allLessons.firstNotNullOfOrNull{lesson->
@@ -149,7 +159,9 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 val target=if(ordinal%2==1)left else right
                 val rating=ratings.getValue(id)
                 val resultSuffix=if(rating.available>0)" · "+"★".repeat(rating.stars)+"☆".repeat(3-rating.stars)+" "+rating.passed+"/"+rating.available else ""
-                val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix+resultSuffix){
+                val locked=sequential&&ru.keyquest.core.MethodCourseLogic.trainingBlocker(id,trainingOrder)!=null
+                val lockSuffix=if(locked)" · закрыто" else ""
+                val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix+resultSuffix+lockSuffix){
                     if(id=="001")method001Intro() else methodCourseLesson(id)
                 }
                 item.tag="method-lesson-"+id
@@ -286,6 +298,53 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+    @Test fun sequentialModeGuardsLaterLessonsAndFreeModeRestoresAccess(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val settings=a.getSharedPreferences("methodcourse_settings_v1",android.content.Context.MODE_PRIVATE)
+                val first=a.getSharedPreferences("method001_preview_0294",android.content.Context.MODE_PRIVATE)
+                val had=settings.contains("sequential_training")
+                val original=settings.getBoolean("sequential_training",false)
+                val key="state_001.03-T01"
+                val previous=first.getString(key,null)
+                try{
+                    assertTrue(first.edit().remove(key).commit())
+                    assertTrue(settings.edit().putBoolean("sequential_training",true).commit())
+                    MainActivity::class.java.getDeclaredMethod("methodCourseIntro").apply{isAccessible=true}.invoke(a)
+                    val node=views(a).first{it.tag=="method-lesson-002"} as TextView
+                    assertTrue(node.text.toString().contains("закрыто"))
+                    // The guard returns false before navigating. Test the actual guard
+                    // through its dialog, then dismiss using Android Back.
+                    node.performClick()
+                    assertEquals("methodCourseIntro",screen(a))
+                    // Dialog window receives Back from the instrumentation thread below.
+                }finally{
+                    val edit=settings.edit()
+                    if(had)edit.putBoolean("sequential_training",original)else edit.remove("sequential_training")
+                    edit.commit()
+                    val restore=first.edit()
+                    if(previous==null)restore.remove(key)else restore.putString(key,previous)
+                    restore.commit()
+                }
+            }
+            androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().sendKeyDownUpSync(android.view.KeyEvent.KEYCODE_BACK)
+            scenario.onActivity{a->
+                assertEquals("methodCourseIntro",screen(a))
+                val settings=a.getSharedPreferences("methodcourse_settings_v1",android.content.Context.MODE_PRIVATE)
+                val old=settings.getBoolean("sequential_training",false)
+                val had=settings.contains("sequential_training")
+                try{
+                    settings.edit().putBoolean("sequential_training",false).commit()
+                    views(a).first{it.tag=="method-lesson-002"}.performClick()
+                    assertEquals("methodCourseLesson",screen(a))
+                }finally{
+                    val edit=settings.edit()
+                    if(had)edit.putBoolean("sequential_training",old)else edit.remove("sequential_training")
+                    edit.commit()
+                }
+            }
+        }
+    }
     @Test fun nextTrainingOpensARealTask(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
@@ -347,5 +406,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.26-methodcourse-primary"').replace("versionCode = 162","versionCode = 170"),encoding="utf-8")
-print("4.0.26: training stars and next available training task; no mastery credit.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.27-methodcourse-primary"').replace("versionCode = 162","versionCode = 171"),encoding="utf-8")
+print("4.0.27: optional sequential training gate and free access mode.")
