@@ -690,6 +690,13 @@
                             }
                             tick+=pulseTicks
                         }
+                        if(own)for(n in frame.optJSONArray("background")?.let{method001Objects(it)}?:emptyList()){
+                            val moment=origin+ms(n.getInt("at"));val end=origin+ms(n.getInt("at")+n.getInt("duration"))
+                            at(moment*1_000_000L,token){if(active()){
+                                val stream=audio.note(n.getInt("pitch"),45)
+                                if(stream==0)fail("Фон не воспроизведён. Повтори попытку.") else at(end*1_000_000L,token){audio.stop(stream)}
+                            }}
+                        }
                         pilotInput={event->
                             if(active()&&midi.ready&&hasWindowFocus()){
                                 val now=System.nanoTime()/1_000_000L-origin

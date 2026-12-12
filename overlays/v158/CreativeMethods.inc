@@ -17,16 +17,23 @@
                 if(old.size>=40){info.text="Достигнут предел 40 версий. Старые версии не удалены.";return false}
                 return prefs.edit().putString(key,org.json.JSONArray(old+value).toString()).commit()
             }
-            fun scoreEvents(a:List<ru.keyquest.core.MethodCourseLogic.ScoreCell>,bpm:Int,chords:List<String> = emptyList()):org.json.JSONArray{
+            fun scoreEvents(a:List<ru.keyquest.core.MethodCourseLogic.ScoreCell>,bpm:Int,chords:List<String> = emptyList(),arranged:Boolean=false,expression:String="",rootOnly:Boolean=false):org.json.JSONArray{
                 val out=org.json.JSONArray()
                 fun ms(tick:Int)=kotlin.math.round(tick*60000.0/(480*bpm)).toLong()
                 var cursor=0
                 for(cell in a){
-                    cell.pitch?.let{out.put(org.json.JSONObject().put("midi",it).put("atMs",ms(cursor)).put("durationMs",(ms(cursor+cell.ticks)-ms(cursor)-20).coerceAtLeast(1)).put("velocity",70))}
+                    cell.pitch?.let{out.put(org.json.JSONObject().put("midi",it).put("atMs",ms(cursor)).put("durationMs",(ms(cursor+cell.ticks)-ms(cursor)-20).coerceAtLeast(1)).put("velocity",when(expression){"p"->45;"f"->90;"crescendo"->(40+45*cursor/a.sumOf{it.ticks}.coerceAtLeast(1)).coerceIn(40,85);else->70}))}
                     cursor+=cell.ticks
                 }
                 val voicings=mapOf("C" to listOf(48,52,55),"F" to listOf(41,45,48),"G" to listOf(43,47,50),"Am" to listOf(45,48,52))
-                for((i,chord) in chords.withIndex())for(n in voicings[chord].orEmpty())out.put(org.json.JSONObject().put("midi",n).put("atMs",ms(i*1920)).put("durationMs",ms(1920)-30).put("velocity",45))
+                for((i,chord) in chords.withIndex()){
+                    val ns=voicings[chord].orEmpty();if(ns.isEmpty())continue
+                    if(arranged){
+                        val pattern=listOf(ns[0],ns[1],ns[2])
+                        for((j,n) in pattern.withIndex()){val tick=if(j==0)0 else if(j==1)960 else 1440;val d=if(j==0)960 else 480
+                            out.put(org.json.JSONObject().put("midi",n).put("atMs",ms(i*1920+tick)).put("durationMs",ms(d)-30).put("velocity",45))}
+                    }else for(n in if(rootOnly)listOf(ns[0]) else ns)out.put(org.json.JSONObject().put("midi",n).put("atMs",ms(i*1920)).put("durationMs",ms(1920)-30).put("velocity",45))
+                }
                 return out
             }
             fun latest(source:String)=list("scores").lastOrNull{it.optString("task")==source}
@@ -44,11 +51,22 @@
             }
             if(adapter=="creative_editor"){
                 val bars=p.getInt("bars");val rule=p.getString("rule")
-                val allowed=method001Ints(p.getJSONArray("notes"));val durations=method001Ints(p.getJSONArray("durations"))
+                var allowed=method001Ints(p.getJSONArray("notes"));val durations=method001Ints(p.getJSONArray("durations"))
+                var finals=p.optJSONArray("final")?.let{method001Ints(it).toSet()}?:emptySet<Int>()
                 val values=mutableListOf<ru.keyquest.core.MethodCourseLogic.ScoreCell>()
                 val original=latest(p.optString("source"))?.let{cells(it.getJSONArray("cells"))}?:p.optJSONArray("fallback")?.let{cells(it)}?:emptyList()
                 val chords=p.optJSONArray("chords")?.let{a->List(a.length()){a.getString(it)}.toMutableList()}?:mutableListOf()
-                if(rule=="variation"||rule=="aba"||rule=="harmony"&&original.sumOf{it.ticks}==bars*1920)values.addAll(original)
+                val alternate=chords.toMutableList()
+                if(alternate.isNotEmpty())alternate[1%alternate.size]="F"
+                var expression="mf";var stage=0;var rhythmVariant:List<ru.keyquest.core.MethodCourseLogic.ScoreCell>?=null
+                var heardA=false;var heardB=false
+                if(rule in setOf("variation","two_variations")||rule=="repeat"&&original.sumOf{it.ticks}==1920||rule in setOf("aba","harmony","two_maps","arrangement","expression")&&original.sumOf{it.ticks}<=bars*1920)values.addAll(original)
+                val explanation=android.widget.EditText(this)
+                explanation.setTextColor(0xffe6eaf2.toInt());explanation.setHintTextColor(0xffaeb9ca.toInt());explanation.hint="Объясни, чем отличаются варианты или зачем выбрана динамика."
+                if(rule=="arrangement"||rule=="expression"){
+                    val saved=latest(p.optString("source"))
+                    if(saved!=null&&saved.optJSONArray("chords")?.length()==bars){chords.clear();chords.addAll(method001ObjectsForProgress(saved.getJSONArray("chords")))}
+                }
                 val names=mapOf(240 to "Восьмая",480 to "Четверть",960 to "Половинная",1440 to "Половинная с точкой",1920 to "Целая")
                 var duration=480
                 var bpm=60
@@ -58,8 +76,16 @@
                     body.removeAllViews()
                     (name.parent as? android.view.ViewGroup)?.removeView(name)
                     add(body,method001Plain("Мастерская · "+bars+" такт(а/ов) 4/4",20f),4)
-                    add(body,method001Plain(when(rule){"motif"->"Сочини один такт из 3–4 звуков. Можно вставлять паузы.";"black"->"Сочини один такт из 3–5 звуков на чёрных клавишах.";"variation"->"Измени только ритм или одну внутреннюю высоту.";"aba"->"Первые два такта — A. Добавь два отличающихся такта B, затем скопируй A.";"period"->"Сочини четыре такта: попробуй сходное начало и разные окончания.";"harmony"->"Сочини мелодию и выбери один аккорд для каждого такта.";else->"Собери четырёхтактовый учебный проект."},15f),4)
+                    add(body,method001Plain(when(rule){"motif"->"Сочини один такт из 3–4 звуков. Можно вставлять паузы.";"black"->"Сочини один такт из 3–5 звуков на чёрных клавишах.";"variation"->"Измени только ритм или одну внутреннюю высоту.";"aba"->"Первые два такта — A. Добавь два отличающихся такта B, затем скопируй A.";"period"->"Сочини четыре такта: попробуй сходное начало и разные окончания.";"repeat"->"Сочини мотив из 3–4 звуков и точно повтори во втором такте.";"answer"->"Сочини два такта ответа; заверши на До.";"two_variations"->if(stage==0)"Сохрани высоты Соль–Ми–До, измени только ритм." else "Верни исходный ритм, измени только внутреннюю высоту.";"pentatonic"->"Выбери пентатонику, сочини два такта и закончи на опорном звуке.";"blues"->"Сочини четыре такта, используй хотя бы три разные высоты и паузу не короче восьмой.";"two_maps"->"Одна мелодия, две разные карты аккордов. Прослушай и объясни различие.";"arrangement"->"Одна мелодия, один темп и одна карта: целые басы и разложенный фон.";"expression"->"Выбери характер динамики и объясни выбор.";"harmony"->"Сочини мелодию и выбери один аккорд для каждого такта.";else->"Собери четырёхтактовый учебный проект."},15f),4)
                     add(body,name,4)
+                    if(rule=="pentatonic"){
+                        val scales=method001Objects(p.getJSONArray("scales"))
+                        for(s in scales)button(body,s.getString("name")){
+                            if(values.isNotEmpty()){info.text="Сначала очисти запись, чтобы сменить лад.";return@button}
+                            allowed=method001Ints(s.getJSONArray("notes"));finals=method001Ints(s.getJSONArray("final")).toSet();render()
+                        }
+                        if(finals.isEmpty()){allowed=method001Ints(scales[0].getJSONArray("notes"));finals=method001Ints(scales[0].getJSONArray("final")).toSet()}
+                    }
                     val used=values.sumOf{it.ticks}
                     add(body,method001Plain("Заполнено "+used/480.0+" / "+bars*4+" долей · темп "+bpm,14f),4)
                     var tick=0
@@ -69,7 +95,8 @@
                         add(body,method001Plain((i+1).toString()+". "+label,14f),2)
                         tick+=cell.ticks
                     }
-                    if(rule=="variation")button(body,"Вернуть исходный мотив"){values.clear();values.addAll(original);render()}
+                    if(rule in setOf("variation","two_variations"))button(body,"Вернуть исходный мотив"){values.clear();values.addAll(original);render()}
+                    if(rule=="repeat"&&used==1920)button(body,"Повторить первый такт"){values.addAll(values.toList());render()}
                     if(rule=="aba"&&used==7680)button(body,"Повторить A в конце",true){
                         val a=mutableListOf<ru.keyquest.core.MethodCourseLogic.ScoreCell>();var sum=0
                         for(cell in values){if(sum>=3840)break;a.add(cell);sum+=cell.ticks}
@@ -77,33 +104,54 @@
                     }
                     if(chords.isNotEmpty()){
                         add(body,method001Plain("Аккорды для прослушивания",14f),4)
-                        for(i in chords.indices)button(body,"Такт "+(i+1)+": "+chords[i]){
-                            val opts=listOf("C","F","G","Am");chords[i]=opts[(opts.indexOf(chords[i])+1)%opts.size];render()
+                        for(i in chords.indices)button(body,"Карта A · такт "+(i+1)+": "+chords[i]){
+                            val opts=listOf("C","F","G","Am");chords[i]=opts[(opts.indexOf(chords[i])+1)%opts.size];heardA=false;heardB=false;render()
                         }
+                        if(rule=="two_maps")for(i in alternate.indices)button(body,"Карта B · такт "+(i+1)+": "+alternate[i]){
+                            val opts=listOf("C","F","G","Am");alternate[i]=opts[(opts.indexOf(alternate[i])+1)%opts.size];heardB=false;render()
+                        }
+                    }
+                    if(rule=="expression"){
+                        add(body,method001Plain("Динамика: "+expression,14f),4)
+                        for(e in listOf("p","mf","f","crescendo"))button(body,e){expression=e;render()}
+                    }
+                    if(rule in setOf("two_maps","arrangement","expression")){
+                        (explanation.parent as? android.view.ViewGroup)?.removeView(explanation);add(body,explanation,4)
                     }
                     add(body,method001Plain("Длительность: "+names[duration],15f),4)
                     for(d in durations)button(body,names[d]?:d.toString()){duration=d;render()}
                     fun insert(n:Int?){
                         val now=values.sumOf{it.ticks}
                         if(now>=bars*1920||duration>1920-now%1920){info.text="Длительность не помещается в текущий такт.";return}
-                        values.add(ru.keyquest.core.MethodCourseLogic.ScoreCell(n,duration));render()
+                        values.add(ru.keyquest.core.MethodCourseLogic.ScoreCell(n,duration));heardA=false;heardB=false;render()
                     }
                     for(n in allowed)button(body,methodCourseName(n)+" · MIDI "+n){insert(n)}
                     button(body,"Добавить паузу"){insert(null)}
                     button(body,"Ввести ноту с MIDI"){receive(1){a->val n=a.singleOrNull();if(n!=null&&n in allowed)insert(n)else info.text="Выбери звук из разрешённого набора."}}
-                    button(body,"Удалить последний знак"){if(values.isNotEmpty()){values.removeAt(values.lastIndex);render()}}
-                    button(body,"Очистить"){values.clear();render()}
-                    button(body,"Темп −5"){bpm=(bpm-5).coerceAtLeast(40);render()}
-                    button(body,"Темп +5"){bpm=(bpm+5).coerceAtMost(90);render()}
-                    button(body,"Послушать мелодию"){preview(scoreEvents(values,bpm))}
-                    if(chords.isNotEmpty()&&used==bars*1920)button(body,"Послушать с фоном"){preview(scoreEvents(values,bpm,chords))}
-                    if(rule=="variation")button(body,"Послушать исходник"){preview(scoreEvents(original,bpm))}
+                    button(body,"Удалить последний знак"){if(values.isNotEmpty()){values.removeAt(values.lastIndex);heardA=false;heardB=false;render()}}
+                    button(body,"Очистить"){values.clear();heardA=false;heardB=false;render()}
+                    button(body,"Темп −5"){bpm=(bpm-5).coerceAtLeast(40);heardA=false;heardB=false;render()}
+                    button(body,"Темп +5"){bpm=(bpm+5).coerceAtMost(90);heardA=false;heardB=false;render()}
+                    button(body,"Послушать мелодию"){preview(scoreEvents(values,bpm,expression=expression))}
+                    if(chords.isNotEmpty()&&used==bars*1920)button(body,if(rule=="arrangement")"A: целые басы" else "Послушать с картой A"){
+                        val ev=scoreEvents(values,bpm,chords,expression=expression,rootOnly=rule=="arrangement");stopLab();audioEvents(ev){heardA=true;info.text="Вариант A прослушан."}
+                    }
+                    if(rule in setOf("two_maps","arrangement")&&used==bars*1920)button(body,if(rule=="arrangement")"B: половинные и четвертные" else "Послушать с картой B"){
+                        val ev=scoreEvents(values,bpm,if(rule=="two_maps")alternate else chords,rule=="arrangement",expression);stopLab();audioEvents(ev){heardB=true;info.text="Вариант B прослушан."}
+                    }
+                    if(rule in setOf("variation","two_variations"))button(body,"Послушать исходник"){preview(scoreEvents(original,bpm))}
                     button(body,"Сохранить новую версию",true){
-                        val ok=model.validScore(values,bars,allowed,durations,p.getInt("minA"),p.getInt("maxA"))&&(rule!="variation"||model.validVariation(original,values))&&(rule!="aba"||model.validAba(values))
+                        val ok=model.validScore(values,bars,allowed,durations,p.getInt("minA"),p.getInt("maxA"))&&(rule!="variation"||model.validVariation(original,values))&&(rule!="aba"||model.validAba(values))&&(rule!="repeat"||model.repeatedMotif(values))&&model.creativeConstraints(values,finals,p.optInt("distinct",1),p.optInt("restTicks",0))&&(rule!="two_variations"||if(stage==0)model.validRhythmVariation(original,values) else model.validPitchVariation(original,values))&&(rule!="two_maps"||chords!=alternate&&heardA&&heardB&&explanation.text.isNotBlank())&&(rule!="arrangement"||heardA&&heardB&&explanation.text.isNotBlank())&&(rule!="expression"||explanation.text.isNotBlank())
                         if(!ok){info.text="Проверь заполнение тактов, число атак и условия упражнения.";return@button}
                         val title=name.text.toString().trim()
                         if(title.isEmpty()){info.text="Дай мелодии название.";return@button}
-                        val saved=org.json.JSONObject().put("version",java.util.UUID.randomUUID().toString()).put("task",id).put("title",title).put("bpm",bpm).put("bars",bars).put("cells",encode(values)).put("chords",org.json.JSONArray(chords))
+                        if(rule=="two_variations"&&stage==0){
+                            rhythmVariant=values.toList();stage=1;values.clear();values.addAll(original);info.text="Ритмическая вариация подготовлена. Теперь сделай вариант с изменённой высотой.";render();return@button
+                        }
+                        val saved=org.json.JSONObject().put("version",java.util.UUID.randomUUID().toString()).put("task",id).put("title",title).put("bpm",bpm).put("bars",bars).put("cells",encode(values)).put("chords",org.json.JSONArray(chords)).put("expression",expression).put("explanation",explanation.text.toString())
+                        if(rule=="two_maps")saved.put("alternateChords",org.json.JSONArray(alternate))
+                        if(rule=="arrangement")saved.put("arrangementPair",true)
+                        if(rule=="two_variations")saved.put("rhythmVariant",encode(rhythmVariant?:emptyList()))
                         if(append("scores",saved))finish("creative_saved","Новая версия сохранена. Исходные мелодии не изменены.")
                     }
                 }
@@ -111,13 +159,33 @@
             }else if(adapter=="creative_play"){
                 val saved=latest(p.getString("source"))
                 if(saved==null){add(body,method001Plain("Сначала сохрани собственную мелодию в задании "+p.getString("source")+"."),4);return}
-                val a=List(p.optInt("repeat",1)){cells(saved.getJSONArray("cells"))}.flatten()
+                val variants=mutableListOf(saved.getJSONArray("cells"));saved.optJSONArray("rhythmVariant")?.let{variants.add(it)}
+                var selected=0;var useBackground=p.optBoolean("background");var arranged=false;var alt=false
                 add(body,method001Plain("Твоя мелодия: "+saved.getString("title"),18f),4)
+                if(variants.size>1)for(i in variants.indices)button(body,"Вариация "+(i+1)){selected=i;info.text="Выбрана вариация "+(i+1)}
+                if((saved.optJSONArray("chords")?.length()?:0)>0){
+                    button(body,"Без фона"){useBackground=false;info.text="Соло."}
+                    button(body,"Карта A"){useBackground=true;alt=false;arranged=false;info.text="Фон A."}
+                    if(saved.has("alternateChords"))button(body,"Карта B"){useBackground=true;alt=true;info.text="Фон B."}
+                    if(saved.optBoolean("arrangementPair"))button(body,"Разложенный фон"){useBackground=true;arranged=true;info.text="Разложенный фон."}
+                }
                 button(body,"Начать репетицию",true){
+                    val a=List(p.optInt("repeat",1)){cells(variants[selected])}.flatten()
                     val notes=org.json.JSONArray();var tick=0
                     for(cell in a){cell.pitch?.let{notes.put(org.json.JSONObject().put("pitch",it).put("at",tick).put("duration",cell.ticks))};tick+=cell.ticks}
                     if(notes.length()==0){info.text="Нет нот.";return@button}
-                    p=org.json.JSONObject().put("bpm",saved.getInt("bpm")).put("frames",org.json.JSONArray().put(org.json.JSONObject().put("notes",notes).put("totalTicks",tick).put("pulseTicks",480)))
+                    val frame=org.json.JSONObject().put("notes",notes).put("totalTicks",tick).put("pulseTicks",480)
+                    if(useBackground){
+                        val cs=saved.optJSONArray(if(alt)"alternateChords" else "chords")?.let{method001ObjectsForProgress(it)}?:emptyList()
+                        val voicings=mapOf("C" to listOf(48,52,55),"F" to listOf(41,45,48),"G" to listOf(43,47,50),"Am" to listOf(45,48,52))
+                        val bg=org.json.JSONArray()
+                        for(i in 0 until tick/1920){if(cs.isEmpty())break;val ns=voicings[cs[i%cs.size]].orEmpty();if(ns.isEmpty())continue
+                            if(arranged)for(j in ns.indices)bg.put(org.json.JSONObject().put("pitch",ns[j]).put("at",i*1920+listOf(0,960,1440)[j]).put("duration",if(j==0)960 else 480))
+                            else bg.put(org.json.JSONObject().put("pitch",ns[0]).put("at",i*1920).put("duration",1920))
+                        }
+                        frame.put("background",bg)
+                    }
+                    p=org.json.JSONObject().put("bpm",saved.getInt("bpm")).put("frames",org.json.JSONArray().put(frame))
                     timedDrill()
                 }
             }else if(adapter=="creative_record"){

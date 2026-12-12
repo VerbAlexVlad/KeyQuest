@@ -63,6 +63,28 @@ object MethodCourseLogic {
         val changes=a.indices.filter{a[it]!=b[it]}
         return changes.size==1&&changes[0] in 1 until a.lastIndex
     }
+    fun scoreBars(cells:List<ScoreCell>):List<List<ScoreCell>>{
+        val out=mutableListOf<List<ScoreCell>>();val current=mutableListOf<ScoreCell>();var ticks=0
+        for(c in cells){
+            if(c.ticks<=0||ticks+c.ticks>1920)return emptyList()
+            current.add(c);ticks+=c.ticks
+            if(ticks==1920){out.add(current.toList());current.clear();ticks=0}
+        }
+        return if(ticks==0)out else emptyList()
+    }
+    fun repeatedMotif(cells:List<ScoreCell>):Boolean{
+        val b=scoreBars(cells)
+        return b.size==2&&b[0]==b[1]&&b[0].count{it.pitch!=null} in 3..4
+    }
+    fun validRhythmVariation(base:List<ScoreCell>,v:List<ScoreCell>):Boolean=
+        validVariation(base,v)&&base.mapNotNull{it.pitch}==v.mapNotNull{it.pitch}
+    fun validPitchVariation(base:List<ScoreCell>,v:List<ScoreCell>):Boolean=
+        validVariation(base,v)&&base.mapNotNull{it.pitch}!=v.mapNotNull{it.pitch}
+    fun creativeConstraints(cells:List<ScoreCell>,last:Set<Int>,distinct:Int,restTicks:Int):Boolean{
+        val pitches=cells.mapNotNull{it.pitch}
+        return pitches.isNotEmpty()&&(last.isEmpty()||pitches.last() in last)&&pitches.toSet().size>=distinct&&
+            (restTicks<=0||cells.any{it.pitch==null&&it.ticks>=restTicks})
+    }
     fun validAba(cells:List<ScoreCell>):Boolean{
         val parts=List(3){mutableListOf<ScoreCell>()}
         var cursor=0

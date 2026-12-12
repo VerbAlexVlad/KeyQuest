@@ -308,7 +308,7 @@ connected=sum(coverage[k] for k in ("dedicated_first_lesson","native","partial_t
 assert sum(bulk_by_adapter.values())==133,bulk_by_adapter
 assert study_by_adapter["staff_drill"]>=5 and study_by_adapter["rhythm_builder"]==1 and study_by_adapter["manual_review"]>=30,study_by_adapter
 assert sum(study_by_adapter.values())==54,study_by_adapter
-assert creative_by_adapter["creative_editor"]==8 and creative_by_adapter["creative_record"]==5 and creative_by_adapter["creative_play"]==4,creative_by_adapter
+assert creative_by_adapter["creative_editor"]==18 and creative_by_adapter["creative_record"]==5 and creative_by_adapter["creative_play"]==11,creative_by_adapter
 assert connected==554+sum(creative_by_adapter.values()),(connected,creative_by_adapter)
 assert coverage["control_preview"]==len(control_previews)==36
 connected+=coverage["control_preview"]

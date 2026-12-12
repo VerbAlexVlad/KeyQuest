@@ -14,16 +14,30 @@ def make_creative():
         "108A.3-T01":editor("harmony",4,[60,62,64,65,67,69],ds,4,32,chords=["C","G","C","C"],source="102.3-T03"),
         "110.2-T01":editor("project",4,[60,62,64,65,67,69,71,72],ds,4,32,chords=["C","F","G","C"])
     }
-    own={"101.4-T03":("101.3-T01",2),"103A.3-T02":("103A.3-T01",1),"107.3-T02":("107.3-T01",1),"110.3-T02":("110.2-T01",1)}
+    # Each control remains a local composition exercise, never formal mastery.
+    editors.update({
+        "101.4-T02":editor("repeat",2,white,[240,480,960],6,8,source="101.3-T01"),
+        "102.4-T01":editor("answer",2,white,ds,2,16,chords=["C","C"],final=[60,72]),
+        "103A.4-T01":editor("two_variations",1,white,ds,3,3,fallback=[[67,480],[64,480],[60,960]]),
+        "104.4-T01":editor("pentatonic",2,[57,60,62,64,67,69,72],ds,2,16,scales=[{"name":"До мажор","notes":[60,62,64,67,69,72],"final":[60,72]},{"name":"Ля минор","notes":[57,60,62,64,67,69],"final":[57,69]}]),
+        "105B.4-T02":editor("blues",4,[60,63,65,66,67,70,72],ds,3,32,chords=["C","C","F","C"],distinct=3,restTicks=240),
+        "107.4-T02":editor("aba",6,[60,62,64,65,67,69],ds,3,48,source="107.3-T01"),
+        "108A.4-T02":editor("two_maps",4,[60,62,64,65,67,69,71,72],ds,4,32,chords=["C","G","C","C"],source="108A.3-T01"),
+        "108B.3-T01":editor("arrangement",4,[60,62,64,65,67,69,71,72],ds,4,32,chords=["C","F","G","C"],source="108A.3-T01"),
+        "108B.4-T01":editor("arrangement",4,[60,62,64,65,67,69,71,72],ds,4,32,chords=["C","F","G","C"],source="108B.3-T01"),
+        "110.3-T01":editor("expression",4,[60,62,64,65,67,69,71,72],ds,4,32,chords=["C","F","G","C"],source="110.2-T01"),
+    })
+    editors["108A.3-T01"]["rule"]="two_maps"
+    own={"101.4-T03":("101.3-T01",2),"102.4-T02":("102.4-T01",1),"103A.3-T02":("103A.3-T01",1),"103A.4-T02":("103A.4-T01",1),"104.4-T03":("104.4-T01",1),"107.3-T02":("107.3-T01",1),"107.4-T03":("107.4-T02",1),"108A.4-T03":("108A.4-T02",1),"108B.4-T02":("108B.4-T01",1),"110.3-T02":("110.3-T01",1),"060.05-T02":("060.05-T01",1)}
     records={"109.1-T02","109.2-T01","110.4-T01","119.2-T01","119.3-T02"}
     def adapt(t):
         mode=t["mode"];tid=t["id"];p=t.get("payload") or {}
         if t.get("assessmentEnabled") is not False:return None
-        if mode=="creative_editor" and tid in editors:
+        if mode in ("creative_editor","creative_control") and tid in editors:
             return "creative_editor",editors[tid],"Учебный редактор мелодии: заполнение тактов, допустимые звуки и сохранение версий. Не оценка художественного результата."
-        if mode=="own_score_play" and tid in own:
+        if mode in ("own_score_play","creative_midi") and tid in own:
             source,repeat=own[tid]
-            return "creative_play",{"source":source,"repeat":repeat},"Репетиция по собственной мелодии с MIDI-проверкой высот и времени. Не независимый контроль."
+            return "creative_play",{"source":source,"repeat":repeat,"background":tid in ("060.05-T02","108A.4-T03","108B.4-T02","110.3-T02")},"Репетиция по собственной мелодии с MIDI-проверкой высот и времени. Не независимый контроль."
         if mode in ("record_practice","record_take") and tid in records:
             return "creative_record",{"group":"concert" if tid.startswith("119.") else "workshop","bpm":p.get("bpm",55)},"Локальная запись завершённых нажатий и отпусканий без педали либо числовых показателей. Не запись звука и не полный концертный отчёт."
         if mode=="compare_takes" and tid=="119.3-T01":
