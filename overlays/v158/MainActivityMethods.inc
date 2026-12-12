@@ -209,6 +209,9 @@
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
                 add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
+            }else if(t.optString("adapter")=="pedal_drill"){
+                val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pedal_drill_ok"
+                button(c,(i+1).toString()+". Педаль сустейна"+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter")=="articulation_drill"){
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)=="articulation_drill_ok"
                 button(c,(i+1).toString()+". "+(if(t.getJSONObject("payload").getString("kind")=="legato")"Легато" else "Стаккато")+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
@@ -240,7 +243,7 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
-        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill")){methodCourseScreen(lesson,screenIndex);return}
+        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")){methodCourseScreen(lesson,screenIndex);return}
         val p=t.getJSONObject("payload")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
@@ -426,6 +429,7 @@
                 if(!calibration&&performed.size==patterns.size){
                     val directions=method001Ints(p.getJSONArray("directions"))
                     val good=if(p.getString("kind")=="trend")performed.indices.all{i->evaluator.velocityTrend(performed[i],directions[i],span!!)}
+                    else if(p.getString("kind")=="accent")performed.indices.all{i->evaluator.velocityAccent(performed[i],directions[i],span!!)}
                     else directions.indices.filter{directions[it]!=0}.all{i->evaluator.velocityContrast(listOf(performed[i],performed[i+1]),listOf(directions[i]),span!!,p.getDouble("factor"),p.getInt("minimum"))}
                     add(body,method001Plain("Скорость атак: "+performed.joinToString(" | "){it.joinToString(", ")},14f),4)
                     if(good){finish("velocity_drill_ok","Ноты, порядок и относительная динамика выполнены. Ритм и реальная громкость здесь не измерялись.");return}
@@ -533,7 +537,8 @@
         }
         fun timedDrill(){
             val articulation=t.optString("adapter")=="articulation_drill"
-            val kind=if(articulation)p.getString("kind") else ""
+            val pedal=t.optString("adapter")=="pedal_drill"
+            val kind=if(articulation||pedal)p.getString("kind") else ""
             val frames=method001Objects(p.getJSONArray("frames"))
             var position=0
             var tempo=p.getInt("bpm")
@@ -542,12 +547,15 @@
             var request=0L
             fun render(){
                 body.removeAllViews()
-                if(position==frames.size){finish(if(articulation)"articulation_drill_ok" else "timed_drill_ok",if(articulation)"Тренировка артикуляции выполнена. Проверены моменты нажатия и отпускания, не акустическое звучание." else "Все фрагменты сыграны по тренировочной сетке. Это не независимое чтение или подтверждённое освоение.");return}
+                if(position==frames.size){finish(if(pedal)"pedal_drill_ok" else if(articulation)"articulation_drill_ok" else "timed_drill_ok",if(pedal)"Ноты, отпускания клавиш и моменты педали выполнены. Акустическое звучание не измерялось." else if(articulation)"Тренировка артикуляции выполнена. Проверены моменты нажатия и отпускания, не акустическое звучание." else "Все фрагменты сыграны по тренировочной сетке. Это не независимое чтение или подтверждённое освоение.");return}
                 val frame=frames[position]
                 val totalTicks=frame.getInt("totalTicks")
                 val pulseTicks=frame.getInt("pulseTicks")
                 val ticks=method001Objects(frame.getJSONArray("notes"))
                 val pitches=ticks.map{it.getInt("pitch")}.distinct().sortedDescending()
+                val pedalPlan=if(pedal)method001Objects(frame.getJSONArray("pedal")) else emptyList()
+                var pedalChecked=false
+                var pedalChecking=false
                 var cursorTick=-1f
                 val grid=object:android.view.View(this@MainActivity){
                     val pen=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
@@ -574,11 +582,36 @@
                 add(body,method001Plain("Фрагмент "+(position+1)+" из "+frames.size+" · темп "+tempo,16f),4)
                 add(body,method001Plain(if(kind=="legato")"Соединяй соседние звуки внутри дуг почти без промежутка. После каждой дуги отпускай клавиши. Связать нужно переходы: "+method001Ints(p.getJSONArray("indices")).joinToString(", "){(it+1).toString()+"→"+(it+2)} else if(kind=="staccato")"Нажимай коротко: примерно половину длительности, затем оставляй тишину до следующей доли." else "Полоски: когда нажимать и сколько держать. Пустое место между ними означает тишину. Это тренировочная сетка, не нотный стан.",14f),4)
                 add(body,grid,6,150)
+                if(pedal){
+                    add(body,method001Plain(frame.getString("label"),18f),4)
+                    add(body,method001Plain(if(pedalPlan.isEmpty())"Играй без педали." else pedalPlan.joinToString(" · "){(if(it.getBoolean("down"))"Нажать" else "Отпустить")+" на доле "+(1+it.getInt("tick")/480.0)},14f),4)
+                    add(body,method001Plain("Отпусти клавишу вовремя, даже если педаль ещё нажата. Проверяется CC64, а не длительность звучания.",14f),4)
+                    button(body,"Проверить педаль"){
+                        if(!live()||current!=null||pending||!midi.ready)return@button
+                        stopLab();pedalChecked=false;pedalChecking=true
+                        var pressed=false
+                        info.text="Нажми и отпусти педаль."
+                        val handler=android.os.Handler(android.os.Looper.getMainLooper())
+                        val start=System.nanoTime()/1_000_000L
+                        pilotInput={event->
+                            if(live()&&pedalChecking&&midi.ready&&hasWindowFocus()&&event is MidiEvent.Control&&event.number==64){
+                                if(event.value>=64)pressed=true
+                                else if(pressed){pedalChecked=true;pedalChecking=false;info.text="Педаль распознана и отпущена. Можно начинать."}
+                            }
+                        }
+                        fun monitor(){
+                            if(!live()||!pedalChecking)return
+                            if(!midi.ready||!hasWindowFocus()||System.nanoTime()/1_000_000L-start>30000L){pedalChecking=false;pedalChecked=false;info.text="Проверка прервана. Повтори."}
+                            else handler.postDelayed({monitor()},100)
+                        }
+                        monitor()
+                    }
+                }
                 val lo=(pitches.minOrNull()!!/12)*12;val hi=minOf(127,(pitches.maxOrNull()!!/12)*12+11)
                 val keys=Method001Keys(this,lo,hi,setOf(0,2,4,5,7,9,11));keys.marked=emptySet()
                 add(body,keys,4,110)
                 val beatText=method001Plain("Приготовься",18f);add(body,beatText,6)
-                add(body,method001Plain(if(articulation)"Проверяются высоты, начало звуков и артикуляция. Не используй педаль. Временные допуски пробные." else "Проверяются высоты, начало, удержание и общие паузы. Не используй педаль. Временные допуски пробные, без калибровки задержки.",13f),4)
+                add(body,method001Plain(if(pedal)"Проверь педаль перед попыткой. Следи за отсчётом и указанными долями; допуски пробные." else if(articulation)"Проверяются высоты, начало звуков и артикуляция. Не используй педаль. Временные допуски пробные." else "Проверяются высоты, начало, удержание и общие паузы. Не используй педаль. Временные допуски пробные, без калибровки задержки.",13f),4)
                 fun ms(t:Int)=kotlin.math.round(t.toDouble()*60000.0/(tempo*pulseTicks)).toLong()
                 fun model()=ticks.map{n->
                     val at=n.getInt("at");val duration=n.getInt("duration")
@@ -605,6 +638,8 @@
                 button(body,"Начать с отсчётом",true){
                     if(!live()||current!=null||pending)return@button
                     if(!midi.ready){info.text="Подключи синтезатор по MIDI.";return@button}
+                    if(pedal&&!pedalChecked){info.text="Сначала проверь педаль.";return@button}
+                    pedalChecking=false;pedalChecked=false
                     pending=true
                     val requestId=++request
                     ensureAudio(c){
@@ -613,7 +648,9 @@
                         if(!midi.ready||!hasWindowFocus()){info.text="MIDI не готов. Начни заново.";return@ensureAudio}
                         stopLab()
                         val token=labToken
-                        val cap=ru.keyquest.core.MethodTiming.Capture();current=cap
+                        val cap=ru.keyquest.core.MethodTiming.Capture(pedal);current=cap
+                        val pedalCapture=ru.keyquest.core.MethodTiming.PedalCapture()
+                        val pedalTarget=pedalPlan.map{ru.keyquest.core.MethodTiming.PedalChange(ms(it.getInt("tick")),it.getBoolean("down"))}
                         val notes=model();val pulse=ms(pulseTicks);val total=ms(totalTicks)
                         val origin=System.nanoTime()/1_000_000L+250L+3*pulse
                         val handler=android.os.Handler(android.os.Looper.getMainLooper())
@@ -640,9 +677,12 @@
                                 when(event){
                                     is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now)
                                     is MidiEvent.NoteOff->cap.off(event.note,event.channel,now)
-                                    is MidiEvent.Control->cap.control(event.number)
+                                    is MidiEvent.Control->{
+                                        cap.control(event.number)
+                                        if(pedal&&event.number==64)pedalCapture.event(event.value,now)
+                                    }
                                 }
-                                if(cap.invalid)fail("Лишнее нажатие, педаль или неверное отпускание. Попытка не проверена.")
+                                if(cap.invalid||pedalCapture.invalid)fail("Лишнее нажатие, педаль или неверное отпускание. Попытка не проверена.")
                             }
                         }
                         fun monitor(){
@@ -666,7 +706,11 @@
                                     " · удержания: "+r.holds+"/"+r.expected+" · паузы: "+r.goodPauses+"/"+r.pauses+
                                     " · лишних: "+r.extra+" · пропущено: "+r.missing
                                 info.text=result
-                                if(r.passed){position++;render();if(!finished)info.text=result}
+                                val pedalOk=!pedal||(ru.keyquest.core.MethodTiming.pedalMatches(pedalTarget,pedalCapture.snapshot(),pulse,pedalCapture.complete)&&
+                                    (kind!="before"||ru.keyquest.core.MethodTiming.pedalBeforeAttacks(cap.snapshot(),pedalCapture.snapshot())))
+                                val report=result+if(pedal)if(pedalOk)" · педаль: верно" else " · педаль: повтори моменты нажатия и отпускания" else ""
+                                info.text=report
+                                if(r.passed&&pedalOk){position++;render();if(!finished)info.text=report}
                                 else beatText.text="Повтори фрагмент"
                                 return
                             }
@@ -1003,7 +1047,7 @@
                 Triple("Какая белая клавиша находится слева от тройки чёрных?",listOf("Фа","Соль","Си"),0),
                 Triple("Какое имя идёт после Си?",listOf("До","Ре","Ля"),0),
                 Triple("В каких двух парах нет чёрной клавиши между белыми?",listOf("Ми–Фа и Си–До","До–Ре и Ре–Ми","Фа–Соль и Соль–Ля"),0)))
-            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill"->timedDrill();else->finish("not_checked","Этот тип задания ещё не подключён.")}
+            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill","pedal_drill"->timedDrill();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
         button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}

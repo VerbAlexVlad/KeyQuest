@@ -145,7 +145,7 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 }
                 ordinal++
                 val id=l.getString("id")
-                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill").sumOf{l.optInt(it)}
+                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill").sumOf{l.optInt(it)}
                 val suffix=if(id=="001"||id=="002"||n>0)"" else " · материалы"
                 val row=android.widget.LinearLayout(this@MainActivity).apply{
                     orientation=android.widget.LinearLayout.HORIZONTAL
@@ -426,5 +426,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.31-methodcourse-primary"').replace("versionCode = 162","versionCode = 175"),encoding="utf-8")
-print("4.0.31: timed legato and staccato articulation practice.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.32-methodcourse-primary"').replace("versionCode = 162","versionCode = 176"),encoding="utf-8")
+print("4.0.32: first sustain pedal and accent exercises, separate MIDI checks.")

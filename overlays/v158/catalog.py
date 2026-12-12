@@ -67,6 +67,22 @@ chord_drill,timed_drill=runpy.run_path("overlays/v158/timing_catalog.py")["make_
 ear_adapt=runpy.run_path("overlays/v158/ear_catalog.py")["make_ear"](data,load)
 # Velocity exercises use the authored pitches; rhythm is deliberately a separate criterion.
 expression_scores={s["id"]:s for s in load(data/"WORLD7_EXPRESSION_PROFILES.json")["scoreProfiles"] if s.get("assessmentEnabled") is False}
+def pedal_adapter(t):
+    # First pedal experience and clear-before-change exercise. Delayed pedal change
+    # requires a separate stricter held-chord/reset evaluator and remains pending.
+    if t["id"] not in ("067.4-T01","068A.3-T01") or t["mode"]!="pedal_practice":return None
+    p=t["payload"];refs=p.get("scoreRefs",[])
+    if len(refs)!=1 or refs[0] not in expression_scores:return None
+    score=expression_scores[refs[0]]
+    notes=[{"pitch":n,"at":a["at"],"duration":a["duration"]} for a in score["attacks"] for n in a["midi"]]
+    base={"ref":refs[0],"notes":notes,"totalTicks":score["totalTicks"],"pulseTicks":480}
+    def changes(down,up):
+        assert len(down)==len(up)
+        return [{"tick":round(beat*480),"down":flag} for a,b in zip(down,up) for beat,flag in ((a,True),(b,False))]
+    if t["id"]=="067.4-T01":
+        frames=[dict(base,pedal=[],label="Без педали"),dict(base,pedal=changes([.5],[3.5]),label="С педалью")]
+        return {"frames":frames,"bpm":p["bpm"],"kind":"single"}
+    return {"frames":[dict(base,pedal=changes(p["down"],p["up"]),label="Отпусти педаль перед сменой аккорда")],"bpm":p["bpmRange"][0],"kind":"before"}
 def articulation_adapter(t):
     if t["id"] not in ("063.3-T02","064.3-T02") or t["mode"]!="articulation_practice":return None
     p=t["payload"];refs=p.get("scoreRefs",[])
@@ -84,8 +100,17 @@ def velocity_adapter(t):
     tid=t["id"];p=t.get("payload") or {}
     if tid=="061A.3-T02" and t["mode"]=="velocity_calibration":
         return {"kind":"calibration","patterns":[]}
-    if tid not in ("061A.4-T01","061B.2-T01","062.3-T01","062.4-T01") or t["mode"]!="expressive_practice":return None
+    if tid not in ("061A.4-T01","061B.2-T01","062.3-T01","062.4-T01","065.3-T01") or t["mode"]!="expressive_practice":return None
     refs=p.get("scoreRefs",[])
+    if tid=="065.3-T01":
+        if len(refs)!=2 or not all(r in expression_scores for r in refs):return None
+        patterns=[];indices=[]
+        for ref,accents in zip(refs,p["accentsByRef"]):
+            notes=[a["midi"][0] for a in expression_scores[ref]["attacks"] if len(a["midi"])==1]
+            if len(notes)!=8 or len(accents)!=2 or not (0<=accents[0]<4<=accents[1]<8):return None
+            patterns.extend([notes[:4],notes[4:]])
+            indices.extend([accents[0],accents[1]-4])
+        return {"kind":"accent","patterns":patterns,"labels":["Выдели "+str(i+1)+"-ю ноту" for i in indices],"directions":indices}
     if len(refs)!=1 or refs[0] not in expression_scores:return None
     attacks=expression_scores[refs[0]]["attacks"]
     if not all(len(a["midi"])==1 and 36<=a["midi"][0]<=96 for a in attacks):return None
@@ -144,7 +169,12 @@ for lesson in route:
                     else:
                         articulation=articulation_adapter(t)
                         velocity=velocity_adapter(t)
-                        if articulation:
+                        pedal=pedal_adapter(t)
+                        if pedal:
+                            entry["adapter"]="pedal_drill"
+                            entry["payload"]=pedal
+                            counts["pedal_drill"]+=1
+                        elif articulation:
                             entry["adapter"]="articulation_drill"
                             entry["payload"]=articulation
                             counts["articulation_drill"]+=1
@@ -168,7 +198,7 @@ for lesson in route:
         for ti,entry in enumerate(screen["tasks"]):
             adapter=entry.get("adapter")
             kind=None
-            if adapter in ("pitch_drill","timed_drill","chord_drill","echo_drill","velocity_drill","articulation_drill"): kind="midi"
+            if adapter in ("pitch_drill","timed_drill","chord_drill","echo_drill","velocity_drill","articulation_drill","pedal_drill"): kind="midi"
             elif adapter in ("ear_drill","dictation_drill"): kind="ear"
             elif adapter=="theory_drill": kind="theory"
             elif entry["ready"]:
@@ -177,12 +207,12 @@ for lesson in route:
                 elif entry["id"] in ("002.03-T01","002.04-T01","002.06-T02"): kind="theory"
             if lid!="001" and kind:
                 guardian_candidates[lesson["block"]].append({"lesson":lid,"screen":si,"task":ti,"id":entry["id"],"kind":kind,"title":screen["title"]})
-    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill")}})
-assert counts["velocity_drill"]==4 and counts["velocity_calibration"]==1 and counts["articulation_drill"]==2,counts
+    blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")}})
+assert counts["velocity_drill"]==5 and counts["velocity_calibration"]==1 and counts["articulation_drill"]==2 and counts["pedal_drill"]==2,counts
 assert counts["screens"]==660 and counts["tasks"]==1238
 assert counts["learnerText"]==531 and counts["pitchDrills"]==88 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
 index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
-for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill"):
+for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill"):
     assert counts[k]>0,(k,counts)
     index[k]=counts[k]
 guardians=[]

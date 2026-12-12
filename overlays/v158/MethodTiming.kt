@@ -9,7 +9,32 @@ object MethodTiming {
     data class Report(val expected:Int,val pitches:Int,val attacks:Int,val holds:Int,val extra:Int,val missing:Int,val pauses:Int,val goodPauses:Int,val valid:Boolean){
         val passed get()=valid&&expected>0&&pitches==expected&&attacks==expected&&holds==expected&&extra==0&&missing==0&&pauses==goodPauses
     }
-    class Capture {
+    data class PedalChange(val at:Long,val down:Boolean)
+    class PedalCapture {
+        private val events=mutableListOf<PedalChange>()
+        var invalid=false;private set
+        private var down=false
+        private var last=Long.MIN_VALUE
+        fun event(value:Int,time:Long){
+            if(value !in 0..127||time<last||events.size>=128){invalid=true;return}
+            last=time
+            val next=value>=64
+            if(next!=down){events.add(PedalChange(time,next));down=next}
+        }
+        val complete get()=!invalid&&!down
+        fun snapshot()=events.toList()
+    }
+    fun pedalMatches(expected:List<PedalChange>,actual:List<PedalChange>,pulse:Long,closed:Boolean):Boolean{
+        if(!closed||pulse !in 100..6000||expected.size!=actual.size||expected.size%2!=0)return false
+        if(expected.indices.any{i->expected[i].down!=(i%2==0)||actual[i].down!=expected[i].down||
+            abs(actual[i].at-expected[i].at)>(pulse*.20).roundToLong()})return false
+        return actual.zipWithNext().all{(a,b)->a.at<b.at}
+    }
+    fun pedalBeforeAttacks(actual:List<Played>,changes:List<PedalChange>):Boolean{
+        if(actual.isEmpty()||changes.isEmpty())return false
+        return actual.all{n->changes.lastOrNull{it.at<=n.on}?.down!=true}
+    }
+    class Capture(private val allowPedal:Boolean=false) {
         private val held=mutableMapOf<Int,Pair<Int,Long>>()
         private val played=mutableListOf<Played>()
         private var last=Long.MIN_VALUE
@@ -31,7 +56,7 @@ object MethodTiming {
             if(aborted||invalid||pitch !in 0..127||channel !in 0..15||time<last){invalid=true;return false}
             last=time;return true
         }
-        fun control(number:Int){if(number in listOf(64,120,121,123))invalid=true}
+        fun control(number:Int){if(number in listOf(120,121,123)||number==64&&!allowPedal)invalid=true}
         fun abort(){aborted=true;held.clear()}
         fun snapshot()=played.sortedWith(compareBy<Played>{it.on}.thenBy{it.pitch})
     }
@@ -125,6 +150,10 @@ object MethodTiming {
         if(!span.isFinite()||span<8||groups.size!=directions.size+1||directions.isEmpty()||groups.any{it.isEmpty()||it.any{v->v !in 1..127}}||directions.any{it!=1&&it != -1})return false
         val threshold=maxOf(min.toDouble(),ceil(span*factor))
         return directions.indices.all{i->directions[i]*(median(groups[i+1])-median(groups[i]))>=threshold}
+    }
+    fun velocityAccent(values:List<Int>,index:Int,span:Double):Boolean{
+        if(values.size!=4||index !in values.indices||values.any{it !in 1..127}||!span.isFinite()||span<8)return false
+        return values[index]-median(values.filterIndexed{i,_->i!=index})>=maxOf(5.0,ceil(span*.25))
     }
     fun velocityTrend(values:List<Int>,direction:Int,span:Double):Boolean {
         if(values.size!=4||values.any{it !in 1..127}||direction !in listOf(-1,1)||!span.isFinite()||span<8)return false

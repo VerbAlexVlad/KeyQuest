@@ -44,7 +44,7 @@ class MethodCourseAssetsTest {
                     val ts=s.getJSONArray("tasks")
                     for(j in 0 until ts.length()){
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
-                        if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill"))actualScored.add(t.getString("id"))
+                        if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill"))actualScored.add(t.getString("id"))
                         if(t.getBoolean("ready")){assertTrue(id=="002");ready++}
                         else if(t.optString("adapter")=="pitch_drill"){
                             val p=t.getJSONObject("payload")
@@ -80,6 +80,21 @@ class MethodCourseAssetsTest {
                                 "dictation_drill","audio_example"->assertTrue(p.getJSONArray("frames").length()>0)
                             }
                             earCounts[type]=(earCounts[type]?:0)+1
+                        }else if(t.optString("adapter")=="pedal_drill"){
+                            val payload=t.getJSONObject("payload")
+                            assertEquals("pedal_practice",t.getString("mode"))
+                            val frames=payload.getJSONArray("frames")
+                            assertTrue(frames.length()>0)
+                            for(f in 0 until frames.length()){
+                                val frame=frames.getJSONObject(f)
+                                val changes=frame.getJSONArray("pedal")
+                                assertEquals(0,changes.length()%2)
+                                for(j in 0 until changes.length()){
+                                    assertEquals(j%2==0,changes.getJSONObject(j).getBoolean("down"))
+                                    assertTrue(changes.getJSONObject(j).getInt("tick") in 0..frame.getInt("totalTicks"))
+                                }
+                            }
+                            earCounts["pedal_drill"]=(earCounts["pedal_drill"]?:0)+1
                         }else if(t.optString("adapter")=="articulation_drill"){
                             val payload=t.getJSONObject("payload")
                             assertEquals("articulation_practice",t.getString("mode"))
@@ -124,7 +139,7 @@ class MethodCourseAssetsTest {
                 assertTrue(kinds.add(item.getString("kind")))
                 val actual=read(item.getString("lesson")).getJSONArray("screens").getJSONObject(item.getInt("screen")).getJSONArray("tasks").getJSONObject(item.getInt("task"))
                 assertEquals(actual.getString("id"),item.getString("id"))
-                assertTrue(actual.getBoolean("ready")||actual.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","echo_drill","ear_drill","dictation_drill","theory_drill","velocity_drill","articulation_drill"))
+                assertTrue(actual.getBoolean("ready")||actual.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","echo_drill","ear_drill","dictation_drill","theory_drill","velocity_drill","articulation_drill","pedal_drill"))
             }
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
@@ -135,7 +150,7 @@ class MethodCourseAssetsTest {
         for(i in 0 until guardians.length())assertTrue("Every guardian now has practice: "+guardians.getJSONObject(i).getString("id"),guardians.getJSONObject(i).getJSONArray("tasks").length()>0)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
         assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
-        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
+        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
         assertEquals(idx.getInt("glossaryLinks"),links);assertTrue(links>0)
         assertEquals(303,read("glossary").getJSONArray("terms").length())
     }
