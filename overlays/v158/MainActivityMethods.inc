@@ -495,6 +495,7 @@
         add(c,body,6);add(c,info,8)
         var finished=false;var capture:ru.keyquest.core.Method001Logic.Capture?=null
         var specializedIdle:(()->Boolean)?=null
+        var handsEditor=false
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
         fun finish(state:String,message:String){
             if(!live())return
@@ -1090,6 +1091,7 @@
             render()
         }
         fun dictationDrill(){
+            handsEditor=true
             val frames=method001Objects(p.getJSONArray("frames"));val kind=p.getString("kind")
             val rhythm=kind!="pitch";val pitch=kind!="rhythm"
             val e=ru.keyquest.core.MethodEar
@@ -1103,6 +1105,7 @@
                 val expected=method001Objects(frame.getJSONArray("cells")).map{ru.keyquest.core.MethodEar.Cell(if(it.isNull("pitch"))null else it.getInt("pitch"),it.getInt("ticks"))}
                 val actual=mutableListOf<ru.keyquest.core.MethodEar.Cell>()
                 var selected=480;var heard=false;var answered=false
+                specializedIdle={true}
                 val bottom=if(bass)25 else 37
                 val status=method001Plain("",14f)
                 val ribbon=method001Plain("",14f)
@@ -1194,6 +1197,14 @@
                     info.text=if(rhythm)"Сначала отсчёт, затем диктант." else "Слушай до конца."
                     audioEvents(combined,tail,guard={!answered&&request==playback}){if(live()&&!answered&&request==playback){heard=true;info.text="Запиши услышанное."}}
                 }
+                if(pitch)button(body,"Ввести ноту с MIDI"){
+                    if(heard&&!answered)methodHandsEnterPitch{n->
+                        val natural=if(key=="G"&&n%12==6)n-1 else if(key=="F"&&n%12==10)n+1 else n
+                        val pos=e.naturalPosition(natural)
+                        if(pos!=null&&pos in bottom-3..bottom+11&&e.staffPitch(pos,key)==n)append(n)
+                        else info.text="Нота не входит в доступные позиции этого стана."
+                    }else info.text="Сначала дослушай пример."
+                }
                 if(pitch){add(body,method001Plain("Схема нотного стана: высота головки. Длительности и паузы также показаны в строке записи.",13f),3);add(body,staff,6,220)}
                 if(rhythm){
                     add(body,selection,4)
@@ -1222,6 +1233,7 @@
             render()
         }
         fun manualReview(){
+            handsEditor=true
             val prefs=methodCoursePrefs()
             val key="manual_note_"+id
             val previous=try{org.json.JSONObject(prefs.getString(key,"{}")?:"{}")}catch(_:Exception){org.json.JSONObject()}
@@ -1250,6 +1262,7 @@
             }
         }
         fun staffDrill(){
+            handsEditor=true
             val positions=method001Ints(p.getJSONArray("positions"))
             val kind=p.getString("kind")
             val clef=p.getString("clef")
@@ -1305,7 +1318,24 @@
                 }
                 add(body,staff,6,300)
                 if(placement){
-                    add(body,method001Plain("Коснись линии, промежутка или места добавочной линии.",14f),4)
+                    add(body,method001Plain("Выбери линию, промежуток или место добавочной линии.",14f),4)
+                    if(!methodCourseUiFixture){
+                        var candidate=0
+                        val label=method001Plain("Позиция: нижняя линия",14f)
+                        add(body,label,4)
+                        fun choose(delta:Int){
+                            candidate=(candidate+delta).coerceIn(-6,14);marked=candidate
+                            label.text="Позиция относительно нижней линии: "+candidate+" (шаг — половина межлинейного расстояния)"
+                            staff.invalidate()
+                        }
+                        button(body,"Позиция ниже"){if(!correct)choose(-1)}
+                        button(body,"Позиция выше"){if(!correct)choose(1)}
+                        button(body,"Подтвердить позицию"){
+                            if(!correct){marked=candidate;correct=candidate==target;staff.invalidate()
+                                if(correct){i++;render()}else info.text="Проверь позицию и попробуй снова."
+                            }
+                        }
+                    }
                     if(kind=="place")button(body,"Послушать поставленную ноту"){
                         if(correct)play(listOf(notes[i])){info.text="Верно."}else info.text="Сначала найди правильную позицию."
                     }
@@ -1322,6 +1352,7 @@
             render()
         }
         fun rhythmBuilder(){
+            handsEditor=true
             val required=p.getJSONArray("required")
             val patterns=List(required.length()){method001Ints(required.getJSONArray(it))}
             val extra=p.getJSONArray("extra")
@@ -1473,5 +1504,5 @@
         // not intercept specialized timed/velocity/studio state machines.
         val safeAdapter=t.optString("adapter") in setOf("pitch_drill","theory_drill","ear_drill","echo_drill","audio_example")||
             id in setOf("002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02","002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02")
-        if(!methodCourseUiFixture&&(safeAdapter||specializedIdle!=null))methodHandsPanel(body,info,{capture==null&&(specializedIdle?.invoke()!=false)},{methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished&&!methodTaskEvidence(t)})
+        if(!methodCourseUiFixture)methodHandsPanel(body,info,{capture==null&&(specializedIdle?.invoke()!=false)},{if(finished&&methodTaskEvidence(t)&&guardian==null)methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished},handsEditor||(!safeAdapter&&specializedIdle==null))
     }

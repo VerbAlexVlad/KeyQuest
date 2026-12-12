@@ -4,6 +4,8 @@
     private var methodHandsIdle:(()->Boolean)?=null
     private var methodHandsAction:((Int)->Unit)?=null
     private val methodHandsTapGate=ru.keyquest.core.MethodCourseLogic.NavigationTap()
+    private var methodHandsEntryGeneration=-1L
+    private var methodHandsEntry:((Int)->Unit)?=null
     private var methodHandsAudioGeneration=-1L
     private var methodHandsAudioUntil=0L
     private val methodHandsRead=mutableSetOf<String>()
@@ -22,7 +24,11 @@
             is MidiEvent.NoteOff->methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
             is MidiEvent.Control->{if(event.number in listOf(120,123))methodHandsTapGate.reset();return available||methodHandsAudioBusy()}
         }
-        if(result.fire!=null&&available&&!methodHandsAudioBusy())methodHandsAction?.invoke(result.fire!!)
+        if(result.fire!=null&&available&&!methodHandsAudioBusy()){
+            val entry=methodHandsEntry.takeIf{methodHandsEntryGeneration==pageGeneration}
+            if(entry!=null){methodHandsEntry=null;entry(result.fire!!)}
+            else methodHandsAction?.invoke(result.fire!!)
+        }
         return result.consume||available||methodHandsAudioBusy()
     }
     private fun methodHandsHint(parent:android.widget.LinearLayout,label:String,action:()->Unit):android.widget.TextView{
@@ -98,17 +104,71 @@
             if(pages.isEmpty()&&art==null)openExercise()else render()
         }
     }
+    private fun methodHandsEnterPitch(action:(Int)->Unit){
+        methodHandsEntryGeneration=pageGeneration
+        methodHandsEntry=action
+    }
+    private fun methodHandsEditorControls(panel:android.view.ViewGroup):List<android.widget.TextView>{
+        val result=mutableListOf<android.widget.TextView>()
+        fun walk(v:View){
+            if(v.visibility!=View.VISIBLE||!v.isEnabled)return
+            if(v is android.widget.EditText||v is android.widget.CheckBox||
+                v is android.widget.TextView&&v.isClickable){
+                result.add(v as android.widget.TextView)
+            }else if(v is android.view.ViewGroup)for(i in 0 until v.childCount)walk(v.getChildAt(i))
+        }
+        walk(panel)
+        return result.filterNot{it.text.toString() in setOf("Подключение MIDI","К экрану","К стражу","К списку экранов")}
+    }
     private fun methodHandsButtons(panel:android.widget.LinearLayout):List<android.widget.TextView>{
         // Only direct, actionable controls in the task panel. Diagnostics,
         // destructive/skip and navigation actions are never selected by a note.
-        return (0 until panel.childCount).mapNotNull{panel.getChildAt(it) as? android.widget.TextView}
-            .filter{it.visibility==View.VISIBLE&&it.isEnabled&&it.isClickable}
+        return methodHandsEditorControls(panel).filterNot{it is android.widget.EditText||it is android.widget.CheckBox}
             .filterNot{v->val t=v.text.toString();t in setOf("Подключение MIDI","Пропустить игру","Пропустить","Отменить","Отменить попытку","К экрану","К стражу","К списку экранов")||t.startsWith("Вернуться к ")||t.startsWith("На инструменте только")}
     }
-    private fun methodHandsPanel(panel:android.widget.LinearLayout,feedback:android.widget.TextView,idle:()->Boolean,onRetry:()->Unit,finished:()->Boolean){
+    private fun methodHandsPanel(panel:android.widget.LinearLayout,feedback:android.widget.TextView,idle:()->Boolean,onRetry:()->Unit,finished:()->Boolean,editor:Boolean=false){
         val gen=pageGeneration
         val hint=methodHandsHint(panel.parent as android.widget.LinearLayout,"Управление с синтезатора"){}
         hint.tag="method-hands-controls"
+        if(editor){
+            val parent=panel.parent as android.widget.LinearLayout
+            parent.removeView(hint)
+            parent.addView(hint,parent.indexOfChild(panel).coerceAtLeast(0))
+        }
+        var cursor=0
+        var lastMenu=emptyList<String>()
+        var field:android.widget.EditText?=null
+        var letter=0
+        val alphabet="абвгдеёжзийклмнопрстуфхцчшщъыьэюяabcdefghijklmnopqrstuvwxyz0123456789.,!?-".toList()
+        fun title(v:android.widget.TextView):String=when(v){
+            is android.widget.EditText->"Текст: "+(v.hint?.toString()?.takeIf{it.isNotBlank()}?:v.text.toString().take(40).ifBlank{"ввести"})
+            is android.widget.CheckBox->(if(v.isChecked)"✓ " else "□ ")+v.text
+            else->v.text.toString()
+        }
+        fun menu():List<android.widget.TextView>{
+            val all=methodHandsEditorControls(panel)
+            val labels=all.map{title(it)}
+            if(labels!=lastMenu){cursor=cursor.coerceIn(0,(all.size-1).coerceAtLeast(0));lastMenu=labels}
+            return all
+        }
+        fun activate(v:android.widget.TextView){
+            if(v is android.widget.EditText){field=v;letter=0}
+            else v.performClick()
+        }
+        fun editText(note:Int){
+            val e=field?:return
+            if(!e.isAttachedToWindow){field=null;return}
+            val chars=e.text
+            when(note%12){
+                0->letter=ru.keyquest.core.MethodCourseLogic.menuMove(letter,alphabet.size,-1)
+                2->letter=ru.keyquest.core.MethodCourseLogic.menuMove(letter,alphabet.size,1)
+                4->chars.append(alphabet[letter])
+                5->if(chars.isNotEmpty())chars.delete(chars.length-1,chars.length)
+                7->chars.append(" ")
+                9->field=null
+                11->{letter=if(letter<33)33 else if(letter<59)59 else 0}
+            }
+        }
         val played=java.util.WeakHashMap<android.widget.TextView,Boolean>()
         fun options():List<android.widget.TextView>{
             val buttons=methodHandsButtons(panel)
@@ -127,12 +187,17 @@
         }
         fun refresh(){
             if(gen!=pageGeneration||!hint.isAttachedToWindow)return
-            val buttons=options()
+            val buttons=if(editor)menu()else options()
+            if(field?.isAttachedToWindow==false)field=null
             val label=when{
                 !midi.ready->"MIDI отключён · используй экран или подключи синтезатор"
                 methodHandsAudioBusy()->"Слушай пример до конца"
-                finished()->"Нажми любую клавишу, чтобы повторить"
                 !idle()->"Играй на синтезаторе"
+                methodHandsEntry!=null&&methodHandsEntryGeneration==gen->"Сыграй нужную ноту и отпусти клавишу"
+                field!=null->"Текст: "+field!!.text.toString().takeLast(70)+"\nБуква: "+alphabet[letter]+"\nДо/Ре — выбрать букву · Ми — добавить\nФа — стереть · Соль — пробел · Ля — готово · Си — сменить алфавит"
+                finished()->"Нажми любую клавишу, чтобы продолжить или повторить"
+                editor&&buttons.isNotEmpty()->"Команда "+(cursor+1)+"/"+buttons.size+": "+title(buttons[cursor])+"\nДо — назад · Ре — вперёд · Ми — выполнить"
+                !editor&&buttons.size>7->"Команда "+(cursor.coerceAtMost(buttons.lastIndex)+1)+"/"+buttons.size+": "+title(buttons[cursor.coerceAtMost(buttons.lastIndex)])+"\nДо — назад · Ре — вперёд · Ми — выполнить"
                 buttons.size==1->"Любая клавиша · "+buttons[0].text
                 buttons.size==2->"Белая клавиша: "+buttons[0].text+"\nЧёрная клавиша: "+buttons[1].text
                 buttons.size in 3..7->buttons.mapIndexed{i,v->listOf("До","Ре","Ми","Фа","Соль","Ля","Си")[i]+": "+v.text}.joinToString("\n")
@@ -142,12 +207,24 @@
             hint.postDelayed({refresh()},250)
         }
         methodHandsInstall(idle){
+            if(field!=null){editText(it);return@methodHandsInstall}
             if(finished()){onRetry();return@methodHandsInstall}
-            val buttons=options()
-            val option=ru.keyquest.core.MethodCourseLogic.navigationChoice(it,buttons.size)
-            if(option>=0){val selected=buttons[option];played[selected]=true;selected.performClick()}
+            val buttons=if(editor)menu()else options()
+            if(editor||buttons.size>7){
+                if(buttons.isNotEmpty()){
+                    cursor=cursor.coerceIn(0,buttons.lastIndex)
+                    when(it%12){
+                        0->cursor=ru.keyquest.core.MethodCourseLogic.menuMove(cursor,buttons.size,-1)
+                        2->cursor=ru.keyquest.core.MethodCourseLogic.menuMove(cursor,buttons.size,1)
+                        4->activate(buttons[cursor])
+                    }
+                }
+            }else{
+                val option=ru.keyquest.core.MethodCourseLogic.navigationChoice(it,buttons.size)
+                if(option>=0){val selected=buttons[option];played[selected]=true;selected.performClick()}
+            }
         }
-        hint.setOnClickListener{if(idle()&&!methodHandsAudioBusy()){if(finished())onRetry()else options().singleOrNull()?.let{played[it]=true;it.performClick()}}}
+        hint.setOnClickListener{if(idle()&&!methodHandsAudioBusy()){if(finished())onRetry()else if(editor)menu().getOrNull(cursor)?.let{activate(it)}else options().singleOrNull()?.let{played[it]=true;it.performClick()}}}
         hint.post{refresh()}
     }
     private fun methodHandsAdvanceCourse(lesson:String,screenIndex:Int){

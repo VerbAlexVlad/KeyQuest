@@ -20,6 +20,7 @@
                 val actual=mutableListOf<ru.keyquest.core.MethodEar.Cell>()
                 val limit=frame.getInt("maxPlays")
                 var started=0;var heard=false;var pending=false;var selectedDuration=480;var tieNext=false
+                handsIdle={!pending}
                 fun current()=live()&&answers.size==step
                 fun used()=actual.sumOf{it.ticks}
                 val status=method001Plain("",14f);val ribbon=method001Plain("",14f);val selection=method001Plain("",14f)
@@ -89,6 +90,14 @@
                     ensureAudio(c){if(current()&&pending)method001Audio(sample,"control-written",onError={if(current())finish(null,"Воспроизведение прервано. Вариант не оценён.")}){
                         handler.postDelayed({if(current()&&pending){pending=false;heard=true;info.text="Запиши услышанное."}},frame.optLong("tail",0L))
                     }}
+                }
+                if(pitch)button(body,"Ввести ноту с MIDI"){
+                    if(current()&&heard&&!pending)methodHandsEnterPitch{n->
+                        val natural=if(key=="G"&&n%12==6)n-1 else if(key=="F"&&n%12==10)n+1 else n
+                        val pos=e.naturalPosition(natural)
+                        if(pos!=null&&pos in bottom-3..bottom+11&&e.staffPitch(pos,key)==n)append(n)
+                        else info.text="Нота не входит в доступные позиции этого стана."
+                    }else info.text="Сначала дослушай пример."
                 }
                 if(pitch){add(body,method001Plain("Коснись линии или промежутка. Стан показывает высоты; длительности и паузы дополнительно указаны в твоей строке записи.",13f),3);add(body,staff,6,240)}
                 if(rhythm){

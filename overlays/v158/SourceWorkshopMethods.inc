@@ -412,6 +412,7 @@
                 var span:Double?=null
                 var pedalReady=false
                 var calibrating=false
+                handsIdle={!active&&!pending&&!calibrating}
                 var calibratedChannel:Int?=null
                 val label=method001Plain("Темп: "+tempo+" BPM",16f)
                 val meter=f.getJSONArray("meter")
@@ -431,10 +432,19 @@
                     val expected=raw.map{it.getInt("pitch")}
                     var recording=false
                     var locked=false
+                    handsIdle={!recording}
                     fun watch(){
                         if(!live()||!recording)return
                         if(!midi.ready||!hasWindowFocus()){cap.abort();recording=false;finish("Связь или окно потеряны. Попытка не оценена.","not_evaluated");return}
                         handler.postDelayed({watch()},100)
+                    }
+                    fun evaluateSequence(){
+                        if(!recording||locked||!cap.complete){info.text="Начни игру и отпусти все клавиши.";return}
+                        recording=false;locked=true;stopLab()
+                        val actual=cap.snapshot()
+                        val ok=actual.map{it.pitch}==expected&&actual.zipWithNext().all{(a,b)->a.off<=b.on}
+                        reports.add("Фрагмент "+(index+1)+": "+if(ok)"Свободная последовательность верна." else "Повтори последовательность.")
+                        if(index+1>=frames.size)finishScore(reports.joinToString("\n"))else show(index+1)
                     }
                     button(body,"Начать свободное исполнение",true){
                         if(recording||locked||!live())return@button
@@ -445,17 +455,11 @@
                                 val now=System.nanoTime()/1_000_000L
                                 when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
                                 if(cap.invalid){recording=false;stopLab();finish("Некорректные MIDI-события. Повтори задание.","not_evaluated")}
+                                else if(!methodCourseUiFixture&&cap.complete&&cap.snapshot().size>=expected.size)evaluateSequence()
                             }
                         };watch()
                     }
-                    button(body,"Зафиксировать ответ"){
-                        if(!recording||locked||!cap.complete){info.text="Начни игру и отпусти все клавиши.";return@button}
-                        recording=false;locked=true;stopLab()
-                        val actual=cap.snapshot()
-                        val ok=actual.map{it.pitch}==expected&&actual.zipWithNext().all{(a,b)->a.off<=b.on}
-                        reports.add("Фрагмент "+(index+1)+": "+if(ok)"Свободная последовательность верна." else "Повтори последовательность.")
-                        if(index+1>=frames.size)finishScore(reports.joinToString("\n"))else show(index+1)
-                    }
+                    button(body,"Зафиксировать ответ"){evaluateSequence()}
                     return
                 }
                 add(body,label,4)
@@ -783,6 +787,7 @@
             val tracks=method001Objects(w.getJSONArray("tracks"))
             val questions=method001Objects(w.getJSONArray("questions"))
             val heard=mutableSetOf<Int>();var busy=false;var request=0
+            handsIdle={!busy}
             fun showQuestions(){
                 body.removeAllViews()
                 var i=0;var correct=0
@@ -829,6 +834,7 @@
                 val total=f.optInt("total",0)
                 val display=method001Plain("",18f);val sum=method001Plain("",15f)
                 var heard=!f.has("events");var pending=false;var locked=false
+                handsIdle={!pending}
                 fun used()=selected.sumOf{weights?.optInt(it,0)?:0}
                 fun redraw(){display.text=if(selected.isEmpty())"Пока пусто" else selected.mapIndexed{i,v->(i+1).toString()+". "+labels[v]}.joinToString("\n");sum.text=if(total>0)"Доли: "+used()/480.0+" / "+total/480.0 else "Карточек: "+selected.size+(target?.let{" / "+it.size}?:"")}
                 add(body,method001Plain("Конструкция "+(step+1)+"/"+frames.size,15f),4)
@@ -869,6 +875,7 @@
             val ns=method001Ints(w.getJSONArray("notes"));val pedal=w.optBoolean("pedal")
             add(body,method001Plain(if(pedal)"Нажми педаль, нажми и отпусти До, затем отпусти педаль. Повтори три раза." else "Сыграй указанные клавиши: "+ns.joinToString(" → "){noteName(it)+" (MIDI "+it+")"},18f),4)
             val actual=mutableListOf<Int>();var active=false;var down=false;var pairs=0;var noteHeld=false;var released=false;var bad=false
+            handsIdle={!active}
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
             button(body,"Начать диагностику",true){
                 if(active||!live())return@button
@@ -1002,9 +1009,10 @@
         fun pulseTap(){
             val bpm=w.getInt("bpm");val count=w.getInt("count");val pulse=60000L/bpm
             var active=false;var pending=false;var origin=0L
+            handsIdle={!active&&!pending}
             val taps=mutableListOf<Long>()
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
-            val status=method001Plain("Нажми «Начать», затем касайся кнопки на каждый щелчок.",18f);add(body,status,4)
+            val status=method001Plain("Нажми «Начать», затем нажимай любую клавишу на каждый щелчок. Без MIDI можно касаться кнопки.",18f);add(body,status,4)
             button(body,"Начать",true){
                 if(active||pending||!live())return@button
                 pending=true
@@ -1012,6 +1020,7 @@
                     if(!live()||!pending)return@ensureAudio
                     pending=false;stopLab();active=true;taps.clear()
                     val token=labToken;origin=System.nanoTime()/1_000_000L+500
+                    pilotInput={event->if(active&&live()&&midi.ready&&hasWindowFocus()&&event is MidiEvent.NoteOn&&event.velocity>0&&taps.size<128){taps.add(System.nanoTime()/1_000_000L-origin);status.text="Нажатий: "+taps.size}}
                     status.text="Слушай и нажимай."
                     for(i in 0 until count){
                         val whenMs=origin+i*pulse
@@ -1048,6 +1057,7 @@
                 val actual=mutableListOf<ru.keyquest.core.MethodEar.Cell>()
                 val expected=method001Objects(f.getJSONArray("cells")).map{ru.keyquest.core.MethodEar.Cell(if(it.isNull("pitch"))null else it.getInt("pitch"),it.getInt("ticks"),it.optBoolean("tie"))}
                 var d=480;var heard=construction;var pending=false;var plays=0;var tie=false
+                handsIdle={!pending}
                 fun current()=live()&&position==step
                 val ribbon=method001Plain("",16f);val label=method001Plain("",14f)
                 fun used()=actual.sumOf{it.ticks}
@@ -1102,6 +1112,7 @@
                 val index=step;val f=frames[index];val bpm=f.getInt("bpm");val pulse=60000L/bpm;val total=f.getInt("beats")*pulse
                 val allowed=method001Ints(f.getJSONArray("allowed")).toSet();val finals=method001Ints(f.getJSONArray("final")).toSet()
                 var pending=false;var active=false;var locked=false
+                handsIdle={!pending&&!active}
                 val status=method001Plain("Приготовься",18f)
                 add(body,method001Plain(f.getString("instruction"),18f),4);add(body,status,4)
                 if(f.optBoolean("showAllowed",true)&&allowed.isNotEmpty())add(body,method001Plain("Клавиши: "+allowed.sorted().joinToString(" · "){noteName(it)},15f),4)
@@ -1264,5 +1275,5 @@
             }
         }
         if(methodCourseUiFixture||!midi.ready)button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
-        if(!methodCourseUiFixture&&w.getString("kind") in setOf("quiz","cards","aural"))methodHandsPanel(body,info,{finished||handsIdle()},{if(methodTaskEvidence(t))methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseScreen(lesson,screenIndex)},{finished})
+        if(!methodCourseUiFixture)methodHandsPanel(body,info,{finished||handsIdle()},{if(methodTaskEvidence(t))methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseScreen(lesson,screenIndex)},{finished},w.getString("kind") !in setOf("quiz","cards","aural"))
     }

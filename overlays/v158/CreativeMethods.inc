@@ -1,4 +1,5 @@
         fun creativeWorkshop(){
+            handsEditor=true
             val model=ru.keyquest.core.MethodCourseLogic
             val prefs=getSharedPreferences("methodcourse_creative_v1",MODE_PRIVATE)
             val adapter=t.getString("adapter")
@@ -127,7 +128,7 @@
                     }
                     for(n in allowed)button(body,methodCourseName(n)+" · MIDI "+n){insert(n)}
                     button(body,"Добавить паузу"){insert(null)}
-                    button(body,"Ввести ноту с MIDI"){receive(1){a->val n=a.singleOrNull();if(n!=null&&n in allowed)insert(n)else info.text="Выбери звук из разрешённого набора."}}
+                    button(body,"Ввести ноту с MIDI"){if(methodCourseUiFixture)receive(1){a->val n=a.singleOrNull();if(n!=null&&n in allowed)insert(n)else info.text="Выбери звук из разрешённого набора."}else methodHandsEnterPitch{n->if(n in allowed)insert(n)else info.text="Выбери звук из разрешённого набора."}}
                     button(body,"Удалить последний знак"){if(values.isNotEmpty()){values.removeAt(values.lastIndex);heardA=false;heardB=false;render()}}
                     button(body,"Очистить"){values.clear();heardA=false;heardB=false;render()}
                     button(body,"Темп −5"){bpm=(bpm-5).coerceAtLeast(40);heardA=false;heardB=false;render()}
@@ -193,6 +194,7 @@
                 val choices=listOf<org.json.JSONObject?>(null)+list("scores")
                 var selected=choices.lastIndex;var metricsOnly=false;var bpm=p.optInt("bpm",55).coerceIn(40,90)
                 var active=false;var start=0L;var channel:Int?=null;var invalid=false
+                specializedIdle={!active}
                 val held=mutableMapOf<Int,Pair<Long,Int>>()
                 val notes=mutableListOf<org.json.JSONObject>()
                 var draft:org.json.JSONObject?=null

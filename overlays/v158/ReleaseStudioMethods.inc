@@ -26,6 +26,7 @@
                 val handler=android.os.Handler(android.os.Looper.getMainLooper())
                 val savedIds=mutableListOf<String>()
                 var pending=false;var active=false;var draft:org.json.JSONObject?=null;var heard=false;var request=0
+                handsIdle={!pending&&!active}
                 fun render(){
                     if(!live())return
                     body.removeAllViews()
@@ -121,6 +122,7 @@
                     for((ticks,name) in names)button(body,name+(if(ticks==d)" ✓" else "")){d=ticks;render()}
                     fun insert(n:Int?){if(used+d<=1920){values.add(ru.keyquest.core.MethodCourseLogic.ScoreCell(n,d));render()}else info.text="Не помещается в такт."}
                     for(n in if(answer)scale else scale.dropLast(1))button(body,noteName(n)){insert(n)}
+                    button(body,"Ввести ноту с MIDI"){methodHandsEnterPitch{n->if(n in (if(answer)scale else scale.dropLast(1)))insert(n)else info.text="Выбери ноту в разрешённом диапазоне."}}
                     button(body,"Пауза"){insert(null)}
                     button(body,"Удалить последний"){if(values.isNotEmpty()){values.removeAt(values.lastIndex);render()}}
                     button(body,"Послушать"){val es=org.json.JSONArray();var tick=0L;for(n in values){n.pitch?.let{es.put(ev(it,tick,n.ticks*1000L/480-20))};tick+=n.ticks*1000L/480};preview(es)}
@@ -255,6 +257,7 @@
                     for((dt,label) in names.filterKeys{it<=bt})button(body,label+(if(d==dt)" ✓" else "")){d=dt;render()}
                     fun insert(n:Int?){if(used+d<=bars*bt&&d<=bt-used%bt){values.add(ru.keyquest.core.MethodCourseLogic.ScoreCell(n,d));render()}else info.text="Не помещается в текущий такт."}
                     for(n in allowed())button(body,noteName(n)){insert(n)}
+                    button(body,"Ввести ноту с MIDI"){methodHandsEnterPitch{n->if(n in allowed())insert(n)else info.text="Выбери ноту в разрешённом диапазоне."}}
                     button(body,"Пауза"){insert(null)}
                     button(body,"Удалить последний"){if(values.isNotEmpty()){values.removeAt(values.lastIndex);render()}}
                     button(body,"Очистить черновик"){values.clear();render()}

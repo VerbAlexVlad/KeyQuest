@@ -50,6 +50,10 @@ object MethodCourseLogic {
             return TapResult(true,fire)
         }
     }
+    fun menuMove(current:Int,count:Int,delta:Int):Int{
+        if(count<=0)return 0
+        return Math.floorMod(current.coerceIn(0,count-1)+delta,count)
+    }
     fun navigationChoice(note:Int,count:Int):Int{
         if(note !in 0..127||count !in 1..7)return -1
         if(count==1)return 0

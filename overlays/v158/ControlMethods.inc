@@ -344,5 +344,5 @@
             start.tag="method-control-start"
         }
         if(methodCourseUiFixture||!midi.ready)button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
-        if(!methodCourseUiFixture&&kind!="ear_dictation")methodHandsPanel(body,info,{finished||handsIdle()},{if(methodTaskEvidence(t))methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseTask(lesson,screenIndex,taskIndex)},{finished})
+        if(!methodCourseUiFixture)methodHandsPanel(body,info,{finished||handsIdle()},{if(methodTaskEvidence(t))methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseTask(lesson,screenIndex,taskIndex)},{finished},kind=="ear_dictation")
     }
