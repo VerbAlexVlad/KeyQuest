@@ -16,7 +16,7 @@ class MethodCourseAssetsTest {
         val blocks=idx.getJSONArray("blocks")
         val ids=mutableSetOf<String>();val screens=mutableSetOf<String>();val tasks=mutableSetOf<String>()
         var ready=0;var drills=0;var timed=0;var chords=0;var texts=0;var links=0
-        var bulkAdded=0;var connected=0;var previews=0;var workshops=0
+        var bulkAdded=0;var connected=0;var previews=0;var workshops=0;var sourceReviewed=0;var criteria=0;var recall=0;var supplements=0
         val earCounts=mutableMapOf<String,Int>()
         for(b in 0 until blocks.length()){
             val ls=blocks.getJSONObject(b).getJSONArray("lessons")
@@ -47,6 +47,27 @@ class MethodCourseAssetsTest {
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
                         try {
                         if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview")||t.has("workshop"))connected++
+                        if(t.has("sourceReview")){
+                            sourceReviewed++;val review=t.getJSONObject("sourceReview")
+                            if(review.getString("criterion").isNotBlank())criteria++
+                            assertTrue(t.has("adapter"));assertFalse(t.has("controlPreview"));assertFalse(t.has("workshop"))
+                        }
+                        if(t.optBoolean("recallPractice")){recall++;assertEquals("pitch_drill",t.getString("adapter"))}
+                        if(t.has("supplement")){
+                            supplements++;assertEquals("timed_drill",t.getString("adapter"))
+                            val w=t.getJSONObject("supplement");assertEquals("score",w.getString("kind"));assertFalse(w.optBoolean("control"))
+                            val aa=t.getJSONObject("payload").getJSONArray("frames");val bb=w.getJSONArray("frames")
+                            assertEquals(aa.length(),bb.length())
+                            for(k in 0 until aa.length()){
+                                val x=aa.getJSONObject(k);val y=bb.getJSONObject(k)
+                                assertEquals(x.getString("ref"),y.getString("ref"));assertEquals(x.getInt("totalTicks"),y.getInt("totalTicks"));assertEquals(x.getInt("pulseTicks"),y.getInt("pulseTicks"));assertTrue(y.getJSONArray("staves").length()>0)
+                                fun sig(frame:org.json.JSONObject):List<String>{
+                                    val ns=frame.getJSONArray("notes")
+                                    return (0 until ns.length()).map{j->val n=ns.getJSONObject(j);listOf(n.getInt("pitch"),n.getInt("at"),n.getInt("duration")).joinToString(":")}.sorted()
+                                }
+                                assertEquals(sig(x),sig(y))
+                            }
+                        }
                         if(t.has("workshop")){
                             workshops++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertFalse(t.has("controlPreview"));assertFalse(t.getString("id") in expectedScored)
                             val w=t.getJSONObject("workshop");assertTrue(w.getString("scope").isNotBlank())
@@ -248,6 +269,12 @@ class MethodCourseAssetsTest {
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
         assertEquals(531,texts);assertEquals(12,ready);assertEquals(idx.getInt("pitchDrills"),drills);assertTrue(drills>=88)
+        val quality=idx.getJSONObject("qualityPass")
+        assertEquals(439,sourceReviewed);assertEquals(sourceReviewed,quality.getInt("partialRoutes"))
+        assertEquals(criteria,quality.getInt("sourceCriteria"))
+        assertEquals(110,recall);assertEquals(recall,quality.getInt("pitchRecall"))
+        assertEquals(supplements,quality.getInt("notationSupplement"))
+        assertEquals(236,quality.getInt("workshopFirstAttempt"));assertEquals(36,quality.getInt("previewAttemptIntegrity"));assertEquals(0,quality.getInt("formalCredit"))
         val coverage=idx.getJSONObject("coverage")
         assertEquals(1238,coverage.getInt("total"))
         assertEquals(connected,coverage.getInt("connected"))

@@ -40,6 +40,16 @@ creative_adapt=runpy.run_path("overlays/v158/creative_catalog.py")["make_creativ
 creative_by_adapter=collections.Counter()
 workshop_adapt=runpy.run_path("overlays/v158/workshop_catalog.py")["make_workshop"](data,load)
 workshop_counts=collections.Counter()
+quality_counts=collections.Counter()
+quality_by_adapter=collections.Counter()
+def same_timed_material(practice,work):
+    if work.get("kind")!="score" or work.get("control") or work.get("demoOnly") or work.get("echo") or work.get("chooseOne"):return False
+    a=practice.get("frames",[]);b=work.get("frames",[])
+    if not a or len(a)!=len(b):return False
+    def signature(f):
+        return (f.get("ref"),f.get("totalTicks"),f.get("pulseTicks"),sorted((n["pitch"],n["at"],n["duration"]) for n in f["notes"]))
+    return all(y.get("staves") and not y.get("background") and signature(x)==signature(y) for x,y in zip(a,b))
+
 supported={
 "002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02",
 "002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02"}
@@ -256,6 +266,26 @@ for lesson in route:
             else:
                 state="specialized_interaction_pending"
                 reason="Нужен специализированный механизм либо однозначные входные данные."
+            if state=="partial_training":
+                quality_counts["partialReviewed"]+=1
+                quality_by_adapter[adapter]+=1
+                criterion=t.get("criterion","")
+                feedback=t.get("feedback","")
+                criterion=criterion if isinstance(criterion,str) else ""
+                feedback=feedback if isinstance(feedback,str) else ""
+                entry["sourceReview"]={"criterion":criterion,"feedback":feedback}
+                quality_counts["withSourceCriterion"]+=bool(criterion.strip())
+                if adapter=="pitch_drill":
+                    entry["recallPractice"]=True
+                    quality_counts["pitchRecall"]+=1
+                if adapter=="timed_drill":
+                    try:
+                        supplement=workshop_adapt(t)
+                        if supplement and same_timed_material(entry["payload"],supplement):
+                            entry["supplement"]=supplement
+                            quality_counts["notationSupplement"]+=1
+                    except (KeyError,TypeError,ValueError,IndexError) as e:
+                        print("NOTATION_SUPPLEMENT_UNAVAILABLE",t["id"],repr(e))
             coverage[state]+=1
             audit_rows.append({"block":lesson["block"],"lesson":lid,"screen":sid,"task":t["id"],"mode":t["mode"],"status":state,"adapter":adapter,"new_bulk":int("bulkScope" in entry),"scope":reason})
             ts.append(entry)
@@ -321,6 +351,10 @@ connected+=sum(workshop_counts.values())
 assert connected==1238,(connected,workshop_counts)
 assert workshop_counts["studio"]==14,workshop_counts
 index["coverage"]={"total":1238,"connected":connected,"controlPreview":coverage["control_preview"],"workshopAdded":sum(workshop_counts.values()),"workshopByKind":dict(workshop_counts),"workshopControl":coverage["workshop_control"],"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
+assert quality_counts["partialReviewed"]==coverage["partial_training"]==439
+assert quality_counts["pitchRecall"]==counts["pitchDrills"]==110
+index["qualityPass"]={"partialRoutes":quality_counts["partialReviewed"],"sourceCriteria":quality_counts["withSourceCriterion"],"pitchRecall":quality_counts["pitchRecall"],"notationSupplement":quality_counts["notationSupplement"],"workshopFirstAttempt":coverage["workshop_control"],"previewAttemptIntegrity":coverage["control_preview"],"partialByAdapter":dict(quality_by_adapter),"formalCredit":0}
+print("QUALITY PASS:",json.dumps(index["qualityPass"],ensure_ascii=False))
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)
 with (audit/"methodcourse-task-coverage.tsv").open("w",encoding="utf-8-sig",newline="") as f:

@@ -1,11 +1,16 @@
     /** Source-backed score and construction work, deliberately separate from formal training credit. */
-    private fun methodSourceWorkshop(lesson:String,screenIndex:Int,taskIndex:Int,t:org.json.JSONObject){
-        val w=t.getJSONObject("workshop");val id=t.getString("id");val control=w.optBoolean("control")
-        routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,null)},false,"methodCourseTask","Музыкальная мастерская",if(control)"Пробная проверка" else "Работа с нотами")
+    private fun methodSourceWorkshop(lesson:String,screenIndex:Int,taskIndex:Int,t:org.json.JSONObject,supplement:Boolean=false){
+        val w=t.getJSONObject(if(supplement)"supplement" else "workshop");val id=t.getString("id");val control=w.optBoolean("control")
+        routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,null,supplement)},false,"methodCourseTask","Музыкальная мастерская",if(control)"Пробная проверка" else "Работа с нотами")
         val gen=pageGeneration;val c=card();val body=col();val info=method001Plain("",15f)
         val prefs=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
         val timing=ru.keyquest.core.MethodTiming;val logic=ru.keyquest.core.MethodCourseLogic
         var finished=false
+        var firstAttempt=false
+        var presented=false
+        val firstKey="first_control_"+id
+        val firstReportKey="first_control_report_"+id
+        fun history()=logic.firstControlHistory(prefs.getString(firstKey,null),prefs.contains("report_"+id)||prefs.all.keys.any{it.startsWith("shown_"+id+"_")})
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
         // Separate pool for the original synthesized instructional sounds. No MIDI input is generated.
         val specialFiles=mutableMapOf<String,Int>();val specialLoaded=mutableSetOf<Int>();val specialStreams=mutableSetOf<Int>()
@@ -68,8 +73,12 @@
         fun finish(report:String){
             if(!live())return
             stopLab();finished=true;body.removeAllViews()
-            val saved=prefs.edit().putString("report_"+id,report).commit()
-            info.text=report+if(saved)"\nЛокальный отчёт сохранён. Звёзды и независимый зачёт не начислены." else "\nОтчёт не сохранён."
+            val edit=prefs.edit().putString(if(supplement)"supplement_report_"+id else "report_"+id,report)
+            if(control&&logic.mayRecordFirstControl(prefs.getString(firstKey,null),firstAttempt)){
+                edit.putString(firstKey,"recorded").putString(firstReportKey,report)
+            }
+            val saved=edit.commit()
+            info.text=report+if(saved)(if(control&&firstAttempt)"\nПервый локальный отчёт сохранён отдельно. Независимость не подтверждена." else if(control)"\nОтчёт репетиции сохранён. Первый результат не изменён." else "\nЛокальный отчёт сохранён. Звёзды и независимый зачёт не начислены.") else "\nОтчёт не сохранён."
             button(body,"К заданию"){methodCourseScreen(lesson,screenIndex)}
         }
         fun noteName(n:Int)=methodCourseName(n)+" "+(n/12-1)
@@ -538,9 +547,9 @@
                     if(pedalRequired&&!pedalReady){info.text="Сначала проверь педаль.";return@button}
                     if(echo&&!heard){info.text="Сначала дослушай пример.";return@button}
                     if(back.any{it.has("sound")||it.has("voice")}&&!specialReady()){info.text="Звуки ещё не загружены или недоступны. Попробуй снова.";return@button}
-                    if(control&&prefs.contains("shown_"+id+"_"+ref)){info.text="Этот вариант уже предъявлялся. Повтори материал в учебном режиме.";return@button}
+                    if(control&&firstAttempt&&prefs.contains("shown_"+id+"_"+ref)){info.text="Этот вариант уже предъявлялся. Повтори материал в учебном режиме.";return@button}
                     if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
-                    if(control&&!prefs.edit().putBoolean("shown_"+id+"_"+ref,true).commit()){info.text="Не удалось сохранить предъявление.";return@button}
+                    if(control&&firstAttempt&&!prefs.edit().putBoolean("shown_"+id+"_"+ref,true).commit()){info.text="Не удалось сохранить предъявление.";return@button}
                     pending=true;val request=++attempt
                     ensureAudio(c){
                         if(!live()||!pending||attempt!=request)return@ensureAudio
@@ -1150,8 +1159,9 @@
             button(body,"К экрану"){methodCourseScreen(lesson,screenIndex)}
             return
         }
-        val prev=prefs.getString("report_"+id,null)
-        if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
+        val prev=prefs.getString(if(supplement)"supplement_report_"+id else "report_"+id,null)
+        if(prev!=null&&!control)add(c,method001Plain("Последняя запись: "+prev,13f),4)
+        fun presentWorkshop(){
         when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();"pulseTap"->pulseTap();"rhythmDictation"->rhythmDictation();"freeMidi"->freeMidi();"summary"->summary();"studio"->studio();else->{
             val patternSource=w.optString("patternSource")
             val sameVariant=w.optString("variantReadKey")
@@ -1174,5 +1184,33 @@
                 }
             }
         }}
+        }
+        if(!control){presentWorkshop()}
+        else{
+            val initial=history()
+            val heading=when(initial){
+                "unseen"->"Первое локальное предъявление. После начала оно будет отмечено даже при выходе или отключении MIDI."
+                "incomplete"->"Первое предъявление уже началось, но отчёт не завершён. Повтор будет репетицией."
+                "recorded"->"Первый локальный отчёт сохранён. Повтор знакомого материала будет репетицией."
+                else->"Есть прежние предъявления или история не подтверждена. Доступна репетиция, не новый контроль."
+            }
+            add(body,method001Plain(heading,16f),4)
+            val firstReport=prefs.getString(firstReportKey,null)
+            if(firstReport!=null)button(body,"Первый отчёт"){
+                android.app.AlertDialog.Builder(this@MainActivity).setTitle("Первый локальный отчёт").setMessage(firstReport).setPositiveButton("Закрыть",null).show()
+            }
+            val start=button(body,if(initial=="unseen")"Начать первую попытку" else "Повторить как репетицию",true){
+                if(!live()||presented)return@button
+                val current=history()
+                if(current!=initial){info.text="История изменилась. Открой задание заново.";return@button}
+                firstAttempt=current=="unseen"
+                if(firstAttempt&&!prefs.edit().putString(firstKey,"started").commit()){
+                    firstAttempt=false;info.text="Не удалось сохранить предъявление. Задание не открыто.";return@button
+                }
+                presented=true;body.removeAllViews();info.text=if(firstAttempt)"Первая локальная попытка" else "Репетиция знакомого материала"
+                presentWorkshop()
+            }
+            start.tag="method-workshop-control-start"
+        }
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }

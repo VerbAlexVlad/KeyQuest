@@ -182,7 +182,7 @@
         val c=card()
         val copy=s.getString("text")
         if(copy.isNotBlank())add(c,methodCourseExplanation(s),8)
-        else add(c,method001Plain("Здесь будет самостоятельное задание. Его интерактивная часть ещё не подключена."),8)
+        else add(c,method001Plain("На этом экране нет отдельного объяснения. Открой задания ниже.",15f),8)
         if(id=="002"&&index in 0..3){
             val labels=if(index==0)setOf(0,2,4) else setOf(0,2,4,5,7,9,11)
             add(c,Method001Keys(this,60,83,labels),4,120)
@@ -241,6 +241,13 @@
                 val done=methodCoursePrefs().getString("state_"+t.getString("id"),null)==type+"_ok"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
             }else add(c,method001Plain("Задание "+(i+1)+" · интерактивная часть ещё не подключена",14f),4)
+            if(t.has("supplement")){
+                button(c,"По нотам · дополнительная практика "+(i+1)){methodCourseRunTask(id,index,i,null,true)}
+            }
+            if(t.optBoolean("recallPractice")&&methodCoursePrefs().getString("state_"+t.getString("id"),null)=="pitch_drill_ok"){
+                val recalled=methodCoursePrefs().getString("recall_"+t.getString("id"),null)=="pitch_drill_ok"
+                button(c,"Без подсветки · упражнение "+(i+1)+(if(recalled)" · выполнено" else "")){methodCourseRunTask(id,index,i,null,false,true)}
+            }
         }
         if(index+1<screens.size)button(c,"Следующий экран",true){methodCourseScreen(id,index+1)}
         if(index>0)button(c,"Предыдущий экран"){methodCourseScreen(id,index-1)}
@@ -249,7 +256,7 @@
     private fun methodCourseTask(lesson:String,screenIndex:Int,taskIndex:Int){
         methodCourseRunTask(lesson,screenIndex,taskIndex,null)
     }
-    private fun methodCourseRunTask(lesson:String,screenIndex:Int,taskIndex:Int,guardian:String?){
+    private fun methodCourseRunTask(lesson:String,screenIndex:Int,taskIndex:Int,guardian:String?,supplement:Boolean=false,pitchRecall:Boolean=false){
         if(!methodCourseRequireAccess(lesson))return
         if(guardian!=null){
             val g=methodGuardianData(guardian)?:return
@@ -259,11 +266,16 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
+        if(supplement){
+            if(guardian==null&&t.has("supplement"))methodSourceWorkshop(lesson,screenIndex,taskIndex,t,true)
+            return
+        }
+        if(pitchRecall&&(guardian!=null||!t.optBoolean("recallPractice")||methodCoursePrefs().getString("state_"+id,null)!="pitch_drill_ok"))return
         if(t.has("controlPreview")&&guardian==null){methodControlPreview(lesson,screenIndex,taskIndex,t);return}
         if(t.has("workshop")&&guardian==null){methodSourceWorkshop(lesson,screenIndex,taskIndex,t);return}
         if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){methodCourseScreen(lesson,screenIndex);return}
         var p=t.getJSONObject("payload")
-        routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
+        routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,false,pitchRecall)},false,"methodCourseTask",screen.getString("title"),if(pitchRecall)"Без подсветки · учебная практика" else if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
         if(t.has("bulkScope"))add(c,method001Plain(t.getString("bulkScope"),13f),4)
@@ -274,11 +286,22 @@
             if(!live())return
             capture?.abort();capture=null
             val prefs=if(guardian==null)methodCoursePrefs() else methodGuardianPrefs()
-            val key=if(guardian==null)"state_"+id else ru.keyquest.core.MethodCourseLogic.guardianResultKey(guardian,id)
+            val key=if(pitchRecall)"recall_"+id else if(guardian==null)"state_"+id else ru.keyquest.core.MethodCourseLogic.guardianResultKey(guardian,id)
             if(!prefs.edit().putString(key,state).commit()){
                 info.text="Не удалось сохранить результат.";return
             }
             finished=true;body.removeAllViews();info.text=message
+            if(guardian==null){
+                t.optJSONObject("sourceReview")?.let{review->
+                    val goal=review.optString("criterion");val feedback=review.optString("feedback")
+                    if(goal.isNotBlank()||feedback.isNotBlank())button(body,"Что ещё проверить по исходному заданию"){
+                        android.app.AlertDialog.Builder(this@MainActivity).setTitle("Критерии исходного задания")
+                            .setMessage(listOf(goal,feedback,"Это исходные учебные условия, а не автоматически подтверждённый результат.").filter{it.isNotBlank()}.joinToString("\n\n")).setPositiveButton("Закрыть",null).show()
+                    }
+                }
+                if(t.has("supplement"))button(body,"Сыграть по нотному стану"){methodCourseRunTask(lesson,screenIndex,taskIndex,null,true)}
+                if(!pitchRecall&&t.optBoolean("recallPractice")&&state=="pitch_drill_ok")button(body,"Повторить без подсветки и аудио",true){methodCourseRunTask(lesson,screenIndex,taskIndex,null,false,true)}
+            }
         }
         fun play(notes:List<Int>,done:()->Unit){
             if(!live())return
@@ -296,13 +319,15 @@
             val cap=ru.keyquest.core.Method001Logic.Capture(n);capture=cap
             info.text="Нажимай и отпускай каждую клавишу отдельно."
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
+            val startedAt=System.nanoTime()/1_000_000L
             fun monitor(){
-                if(!live()||capture!==cap)return
-                if(!midi.ready){cap.abort();capture=null;info.text="MIDI отключён. Попытка не проверена."}
-                else handler.postDelayed({monitor()},150)
+                if(!live()||capture!==cap){cap.abort();return}
+                if(!midi.ready||!hasWindowFocus()||System.nanoTime()/1_000_000L-startedAt>90000L){
+                    cap.abort();capture=null;stopLab();info.text="Связь, окно или время попытки потеряны. Результат не оценён."
+                }else handler.postDelayed({monitor()},100)
             }
             pilotInput={event->
-                if(live()&&capture===cap&&midi.ready){
+                if(live()&&capture===cap&&midi.ready&&hasWindowFocus()){
                     when(event){
                         is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity)
                         is MidiEvent.NoteOff->cap.off(event.note,event.channel)
@@ -386,7 +411,7 @@
             var i=0
             fun render(){
                 body.removeAllViews()
-                if(i==frames.size){finish("pitch_drill_ok","Высоты и порядок верны. Ритм, чтение с листа, аппликатура и другие критерии исходного задания здесь не проверялись.");return}
+                if(i==frames.size){finish("pitch_drill_ok",if(pitchRecall)"Высоты и порядок верны без подсветки и звукового примера. Это повтор знакомого материала, не независимый контроль." else "Высоты и порядок верны. Ритм, чтение с листа, аппликатура и другие критерии исходного задания здесь не проверялись.");return}
                 val frame=frames[i];val target=method001Ints(frame.getJSONArray("notes"))
                 val shown=if(policy=="pitch_class")target.map{it+60}else target
                 val lo=(shown.minOrNull()!!/12)*12
@@ -396,21 +421,21 @@
                 add(body,method001Plain("Тренировка "+(i+1)+" из "+frames.size+" · без таймера",14f),4)
                 val cardLabel=if(frame.has("label"))frame.getString("label") else if(id=="003.01-T02")"До · C" else shown.joinToString(" · "){label(it)}
                 add(body,method001Plain(cardLabel,18f),4)
-                add(body,keys,6,120)
+                if(!pitchRecall)add(body,keys,6,120)
                 if(policy!="exact")add(body,method001Plain("Можно выбрать другую октаву.",14f),4)
                 if(p.optBoolean("noStretch"))add(body,method001Plain("Переноси кисть, не растягивай пальцы.",14f),4)
                 val hand=frame.optString("hand")
                 if(hand.isNotBlank())add(body,method001Plain(if(hand=="RH")"Правая рука" else "Левая рука"),3)
                 frame.optJSONArray("fingers")?.let{a->add(body,method001Plain("Пальцы: "+method001Ints(a).joinToString(" · ")+" (самопроверка)",14f),3)}
                 add(body,method001Plain("Проверяются только высоты и порядок отпусканий. Это подготовка к заданию, не его полный зачёт.",13f),4)
-                button(body,"Послушать пример"){if(capture==null)play(shown){info.text="Пример закончился. Сыграй по подсветке."}}
+                if(!pitchRecall)button(body,"Послушать пример"){if(capture==null)play(shown){info.text="Пример закончился. Сыграй по подсветке."}}
                 button(body,"Начать игру",true){
                     if(capture!=null)return@button
                     keys.marked=setOf(shown.first())
                     receive(target.size,onProgress={actual->
                         val matched=actual.isEmpty()||ru.keyquest.core.MethodCourseLogic.phrase(actual,target.take(actual.size),policy)
                         keys.marked=if(matched&&actual.size<shown.size)setOf(shown[actual.size])else if(!matched)setOf(shown.first())else emptySet()
-                        matched
+                        pitchRecall||matched
                     }){actual->
                         if(ru.keyquest.core.MethodCourseLogic.phrase(actual,target,policy)){i++;info.text="Верно.";render()}
                         else {keys.marked=setOf(shown.first());info.text="Повтори фрагмент."}

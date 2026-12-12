@@ -86,7 +86,7 @@
                     started++;pending=true;heard=false
                     info.text="Слушай до конца. "+started+"/"+limit
                     val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","control-written").put("events",frame.getJSONArray("events"))))
-                    ensureAudio(c){if(current()&&pending)method001Audio(sample,"control-written",onError={if(current())finish(false,"Воспроизведение прервано. Вариант не оценён.")}){
+                    ensureAudio(c){if(current()&&pending)method001Audio(sample,"control-written",onError={if(current())finish(null,"Воспроизведение прервано. Вариант не оценён.")}){
                         handler.postDelayed({if(current()&&pending){pending=false;heard=true;info.text="Запиши услышанное."}},frame.optLong("tail",0L))
                     }}
                 }

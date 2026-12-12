@@ -1,5 +1,13 @@
 fun auditMethodCourse(ok:(Boolean,String)->Unit){
     val m=ru.keyquest.core.MethodCourseLogic
+    ok(m.firstControlHistory(null,false)=="unseen","first control empty history")
+    ok(m.firstControlHistory(null,true)=="legacy","first control prior data not new")
+    ok(m.firstControlHistory("started",false)=="incomplete","first control interrupted remains exposed")
+    ok(m.firstControlHistory("recorded",true)=="recorded","first control completed preserved")
+    ok(m.firstControlHistory("unknown",false)=="legacy","first control unknown history fails closed")
+    ok(m.mayRecordFirstControl("started",true),"first control can record reserved attempt")
+    ok(!m.mayRecordFirstControl("recorded",true)&&!m.mayRecordFirstControl("started",false)&&!m.mayRecordFirstControl(null,true),"first control rehearsal cannot overwrite")
+    ok(m.previewAttemptResult(null)=="not_evaluated"&&m.previewAttemptResult(false)=="review"&&m.previewAttemptResult(true)=="passed","preview cancellation distinct from wrong answer")
     val summary=m.progress(listOf("practice_ok","timed_drill_ok","correct","ear_drill_ok","listened","needs_review","self_report","not_checked",null,"unknown","diagnostic_ok","range_limited"))
     ok(summary.midi==2&&summary.theory==2&&summary.listening==1&&summary.review==1&&summary.other==3,"course progress separate result categories")
     ok(summary.successful==4&&summary.recorded==9,"course progress excludes unverified states")

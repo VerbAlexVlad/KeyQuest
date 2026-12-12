@@ -16,10 +16,11 @@
         val shown=variants.map{it.getString("id")}.filter{prefs.contains("shown_"+it)}.toSet()
         val selected=logic.nextControlVariant(variants.map{it.getString("id")},shown)
         val v=variants.firstOrNull{it.getString("id")==selected}
-        fun finish(passed:Boolean,detail:String){
+        fun finish(passed:Boolean?,detail:String){
             if(!live()||selected==null)return
             stopLab();finished=true;body.removeAllViews()
-            val saved=prefs.edit().putString("result_"+selected,if(passed)"passed" else "review").putString("detail_"+selected,detail).commit()
+            val saved=prefs.contains("shown_"+selected)&&!prefs.contains("result_"+selected)&&
+                prefs.edit().putString("result_"+selected,logic.previewAttemptResult(passed)).putString("detail_"+selected,detail).commit()
             info.text=detail+if(saved)"\nРезультат сохранён отдельно от звёзд." else "\nНе удалось сохранить результат."
             button(body,"Следующая попытка"){methodCourseTask(lesson,screenIndex,taskIndex)}
         }
@@ -59,7 +60,7 @@
                     val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","control-ear").put("events",item.getJSONArray("events"))))
                     ensureAudio(c){
                         if(current()&&pending)method001Audio(sample,"control-ear",onError={
-                            if(current())finish(false,"Воспроизведение прервано. Вариант не оценён.")
+                            if(current())finish(null,"Воспроизведение прервано. Вариант не оценён.")
                         }){
                             if(current()&&pending){
                                 if(silence>0L){
@@ -78,7 +79,7 @@
                     }
                 }else{
                     val cap=ru.keyquest.core.Method001Logic.Capture(notes.size)
-                    fun interrupt(message:String){if(current()&&active){active=false;cap.abort();finish(false,message)}}
+                    fun interrupt(message:String){if(current()&&active){active=false;cap.abort();finish(null,message)}}
                     fun monitor(){
                         if(!current()||!active)return
                         if(!midi.ready||!hasWindowFocus())interrupt("Связь или окно потеряны. Попытка прервана.")
@@ -194,12 +195,12 @@
                 ensureAudio(c){
                     if(!live()||!pending)return@ensureAudio
                     pending=false
-                    if(!midi.ready||!hasWindowFocus()){finish(false,"Попытка прервана.");return@ensureAudio}
+                    if(!midi.ready||!hasWindowFocus()){finish(null,"Попытка прервана.");return@ensureAudio}
                     stopLab();active=true
                     val token=labToken
                     val origin=System.nanoTime()/1_000_000L+250L+3*pulse
                     val handler=android.os.Handler(android.os.Looper.getMainLooper())
-                    fun fail(message:String){if(active&&live()){active=false;cap.abort();finish(false,message)}}
+                    fun fail(message:String){if(active&&live()){active=false;cap.abort();finish(null,message)}}
                     for(tick in -3 until totalTicks/480){
                         val moment=origin+ms(tick*480)
                         at(moment*1_000_000L,token){
@@ -268,7 +269,7 @@
                 var active=false
                 fun interrupt(message:String){
                     if(!live()||!active||results.size!=step)return
-                    active=false;cap.abort();finish(false,message)
+                    active=false;cap.abort();finish(null,message)
                 }
                 fun monitor(){
                     if(!live()||!active||results.size!=step)return

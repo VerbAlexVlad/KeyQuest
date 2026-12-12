@@ -143,6 +143,15 @@ object MethodCourseLogic {
         if(minByClass==0)return true
         return classes.toSet().all{c->c.isNotBlank()&&classes.indices.count{classes[it]==c&&answers[it]}>=minByClass}
     }
+    /** First local exposure is not evidence that the material was historically independent. */
+    fun firstControlHistory(state:String?,legacySeen:Boolean):String=when{
+        state=="recorded"->"recorded"
+        state=="started"->"incomplete"
+        state==null&&!legacySeen->"unseen"
+        else->"legacy"
+    }
+    fun mayRecordFirstControl(state:String?,firstAttempt:Boolean):Boolean=firstAttempt&&state=="started"
+    fun previewAttemptResult(passed:Boolean?):String=when(passed){true->"passed";false->"review";null->"not_evaluated"}
     fun nextControlVariant(ids:List<String>,shown:Set<String>):String? =
         ids.firstOrNull{it.isNotBlank()&&it !in shown}
     fun distinctRegister(first:List<Int>,second:List<Int>):Boolean =
