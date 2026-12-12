@@ -299,6 +299,15 @@ jobs:
             echo 'KEYQUEST_APK=KeyQuest-4.0.18-methodcourse-preview-debug.apk' >> "$GITHUB_ENV"
             echo 'KEYQUEST_ARTIFACT=keyquest-v4015-main-apk' >> "$GITHUB_ENV"
           fi
+      - name: Read actual APK version from patched Gradle project
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=$(sed -n 's/^[[:space:]]*versionName = "\([^"]*\)".*/\1/p' KeyQuest-v2.0/app/build.gradle.kts)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+([a-zA-Z0-9.-]*)$ ]]
+          echo "KEYQUEST_BUILD_VERSION=$version" >> "$GITHUB_ENV"
+          echo "KEYQUEST_APK=KeyQuest-$version-debug.apk" >> "$GITHUB_ENV"
+          echo "KEYQUEST_ARTIFACT=keyquest-$version-main-apk" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         if: ${{ hashFiles('batch08-preview/manifest.json') != '' }}
         with:
@@ -419,7 +428,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always() && hashFiles('course-audit/*.tsv') != ''
         with:
-          name: keyquest-v4015-course-audit
+          name: keyquest-${{ env.KEYQUEST_BUILD_VERSION }}-course-audit
           path: course-audit/
           if-no-files-found: error
       - name: Verify and package APK
@@ -513,7 +522,7 @@ jobs:
           actual=$("$aapt" dump badging "$apk" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
           [[ "$actual" == "$original.preview" ]] || { echo "::error::Preview application ID is not isolated"; exit 1; }
           mkdir -p preview-distribution
-          signed=preview-distribution/KeyQuest-4.0.18-PREVIEW.apk
+          signed=preview-distribution/KeyQuest-$KEYQUEST_BUILD_VERSION-PREVIEW.apk
           "$signer" sign --ks "$KEYQUEST_PREVIEW_KEYSTORE_PATH" --ks-type PKCS12 --ks-key-alias keyquest --ks-pass env:KEYQUEST_PREVIEW_PASSWORD --key-pass env:KEYQUEST_PREVIEW_PASSWORD --out "$signed" "$apk"
           "$signer" verify --verbose --print-certs "$signed" > preview-distribution/signature.txt
           digest=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' preview-distribution/signature.txt)
@@ -521,12 +530,12 @@ jobs:
           signed_id=$("$aapt" dump badging "$signed" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")
           [[ "$signed_id" == "$original.preview" ]] || { echo "::error::Signed preview package ID mismatch"; exit 1; }
           printf '%s\n' "$digest" > preview-distribution/certificate-sha256.txt
-          (cd preview-distribution && sha256sum KeyQuest-4.0.18-PREVIEW.apk > SHA256.txt)
+          (cd preview-distribution && sha256sum KeyQuest-$KEYQUEST_BUILD_VERSION-PREVIEW.apk > SHA256.txt)
           printf '%s\n' 'Separate test app with permanent Preview certificate. First migration from old temporary Preview may require export and reinstall. Never uninstall main KeyQuest. Subsequent Preview updates require the same certificate.' > preview-distribution/README.txt
       - uses: actions/upload-artifact@v4
         if: success() && env.KEYQUEST_TEST_ONLY == 'true' && env.KEYQUEST_PREVIEW_READY == 'true'
         with:
-          name: keyquest-v4018-isolated-preview-apk
+          name: keyquest-${{ env.KEYQUEST_BUILD_VERSION }}-isolated-preview-apk
           path: preview-distribution/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
@@ -556,11 +565,12 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import xml.etree.ElementTree as ET
+          import os
           path=Path("KeyQuest-v2.0/app/src/main/AndroidManifest.xml")
           ns="http://schemas.android.com/apk/res/android"
           ET.register_namespace("android",ns)
           tree=ET.parse(path)
-          tree.getroot().find("application").set("{"+ns+"}label","KeyQuest Design 4.0.18")
+          tree.getroot().find("application").set("{"+ns+"}label","KeyQuest Design "+os.environ["KEYQUEST_BUILD_VERSION"])
           tree.write(path,encoding="utf-8",xml_declaration=True)
           PY
           (cd KeyQuest-v2.0 && gradle :app:assembleDebug --stacktrace --console=plain) 2>&1 | tee design-check.log
@@ -577,14 +587,14 @@ jobs:
                   data=apk.read("assets/castle/"+name)
                   assert hashlib.sha256(data).hexdigest()==meta,name
           PY
-          cp "$apk" design-check-distribution/KeyQuest-4.0.18-DESIGN-CHECK.apk
-          (cd design-check-distribution && sha256sum KeyQuest-4.0.18-DESIGN-CHECK.apk > SHA256.txt)
+          cp "$apk" design-check-distribution/KeyQuest-$KEYQUEST_BUILD_VERSION-DESIGN-CHECK.apk
+          (cd design-check-distribution && sha256sum KeyQuest-$KEYQUEST_BUILD_VERSION-DESIGN-CHECK.apk > SHA256.txt)
           printf '%s\n' "$actual" > design-check-distribution/package-id.txt
           printf '%s\n' 'One-off isolated design check. All 17 reference-castle assets verified. Separate app and fresh progress; not an update to KeyQuest or Preview. Debug signing only. Each run has its own package ID.' > design-check-distribution/README.txt
       - uses: actions/upload-artifact@v4
-        if: success() && hashFiles('design-check-distribution/KeyQuest-4.0.18-DESIGN-CHECK.apk') != ''
+        if: success() && hashFiles('design-check-distribution/*.apk') != ''
         with:
-          name: keyquest-v4018-methodcourse-design-apk
+          name: keyquest-${{ env.KEYQUEST_BUILD_VERSION }}-design-apk
           path: design-check-distribution/
           if-no-files-found: error
       - name: Report missing academy art

@@ -64,18 +64,66 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         button(intro,"Начать / продолжить первый урок",true){method001Intro()}
         button(intro,"Музыкальный словарь"){methodCourseGlossary()}
         var ordinal=0
-        for(b in method001Objects(data.getJSONArray("blocks"))){
+        val palette=listOf(0xff243a64.toInt(),0xff23483e.toInt(),0xff4a345d.toInt(),0xff51402e.toInt(),0xff234b58.toInt(),0xff513440.toInt())
+        for((blockIndex,b) in method001Objects(data.getJSONArray("blocks")).withIndex()){
             val c=card()
+            val density=resources.displayMetrics.density
+            val blockBackground=android.graphics.drawable.GradientDrawable().apply{
+                setColor(palette[blockIndex%palette.size])
+                cornerRadius=16f*density
+                setStroke((density).toInt().coerceAtLeast(1),gold)
+            }
+            c.background=blockBackground
             add(c,method001Plain(b.getString("title"),20f),4)
             for(l in method001Objects(b.getJSONArray("lessons"))){
+                if(ordinal>0){
+                    val previousOnLeft=ordinal%2==1
+                    val stairs=object:android.view.View(this@MainActivity){
+                        private val ink=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG).apply{
+                            color=0xffe6c57f.toInt()
+                            strokeWidth=2f*density
+                            style=android.graphics.Paint.Style.STROKE
+                            strokeJoin=android.graphics.Paint.Join.ROUND
+                            strokeCap=android.graphics.Paint.Cap.ROUND
+                        }
+                        override fun onDraw(canvas:android.graphics.Canvas){
+                            super.onDraw(canvas)
+                            val from=width*(if(previousOnLeft)0.25f else 0.75f)
+                            val to=width-from
+                            val path=android.graphics.Path()
+                            path.moveTo(from,0f)
+                            for(i in 0 until 4){
+                                val y=height*(i+0.5f)/4f
+                                path.lineTo(from+(to-from)*i/4f,y)
+                                path.lineTo(from+(to-from)*(i+1)/4f,y)
+                            }
+                            path.lineTo(to,height.toFloat())
+                            canvas.drawPath(path,ink)
+                        }
+                    }
+                    stairs.tag="method-stairs-"+ordinal
+                    stairs.importantForAccessibility=android.view.View.IMPORTANT_FOR_ACCESSIBILITY_NO
+                    add(c,stairs,0,28)
+                }
                 ordinal++
                 val id=l.getString("id")
                 val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example").sumOf{l.optInt(it)}
                 val suffix=if(id=="001"||id=="002"||n>0)"" else " · материалы"
-                val item=button(c,ordinal.toString()+". "+l.getString("title")+suffix){
+                val row=android.widget.LinearLayout(this@MainActivity).apply{
+                    orientation=android.widget.LinearLayout.HORIZONTAL
+                }
+                val left=col()
+                val right=col()
+                left.tag="method-slot-left"
+                right.tag="method-slot-right"
+                row.addView(left,android.widget.LinearLayout.LayoutParams(0,-2,1f))
+                row.addView(right,android.widget.LinearLayout.LayoutParams(0,-2,1f))
+                val target=if(ordinal%2==1)left else right
+                val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix){
                     if(id=="001")method001Intro() else methodCourseLesson(id)
                 }
                 item.tag="method-lesson-"+id
+                add(c,row,0)
             }
         }
     }
@@ -160,6 +208,10 @@ class MethodPrimaryCourseTest {
                 val nodes=views(a).filter{it.tag?.toString()?.startsWith("method-lesson-")==true}
                 assertEquals(153,nodes.size)
                 assertEquals(153,nodes.map{it.tag}.toSet().size)
+                nodes.forEachIndexed{i,node->
+                    assertEquals(if(i%2==0)"method-slot-left" else "method-slot-right",(node.parent as View).tag)
+                }
+                assertEquals(152,views(a).count{it.tag?.toString()?.startsWith("method-stairs-")==true})
                 assertFalse(views(a).any{it.tag?.toString()?.startsWith("ribbon-lesson-")==true})
                 assertTrue(nodes.first{it.tag=="method-lesson-001"}.performClick())
                 assertEquals("method001Intro",screen(a))
@@ -186,5 +238,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.21-methodcourse-primary"').replace("versionCode = 162","versionCode = 165"),encoding="utf-8")
-print("4.0.21: new curriculum default; legacy course entry points blocked; explicit historical and new-route tests.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.22-methodcourse-primary"').replace("versionCode = 162","versionCode = 166"),encoding="utf-8")
+print("4.0.22: primary course zigzag ribbon; unique nodes and staircase assertions.")
