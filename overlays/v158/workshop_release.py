@@ -70,8 +70,18 @@ def make_release(data,load,bank,source,versions):
             return studio("record","Два отдельных четырёхтактовых MIDI-дубля, прослушивание и сохранение исходных времён.",takes=2,bars=4,bpm=55,frame=a) if a else None
         if tid=="110.1-T01":
             return studio("projectChoice","Выбор собственного проекта A, B или C. Черновики каждой формы хранятся отдельно.")
+        if tid=="110.2-T01":
+            return studio("projectEditor","Редактор выбранной формы A/B либо живая блюзовая заготовка C. Черновики не перезаписывают прежние сохранённые версии.")
+        if tid=="110.3-T01":
+            return studio("projectExpression","Личный план динамики и сопровождения для сохранённого проекта.")
+        if tid=="110.3-T02":
+            return studio("projectRehearsal","Репетиция по собственной партитуре или свободному блюзовому плану.")
+        if tid=="110.4-T01":
+            return studio("projectRecord","Полный дубль выбранной формы с прослушиванием и сохранением MIDI.")
         if tid=="110.5-T01":
             return studio("projectControl","Техническая проверка выбранной формы, а не оценка художественного результата.")
+        if tid=="110.5-T02":
+            return studio("projectPortfolio","Название, выбранная версия, пояснение и честный статус исполнения.")
         if tid=="112.4-T01":
             return studio("workMap","Паспорт выбранной редакции и два конкретных участка работы, не автоматическая оценка техники.",versions=versions)
         if tid=="120B.1-T01":

@@ -95,6 +95,21 @@ object MethodCourseLogic {
         }
         return cursor==11520&&parts[0]==parts[2]&&parts[0]!=parts[1]&&parts.all{part->part.any{it.pitch!=null}}
     }
+    fun projectFormValid(cells:List<ScoreCell>,form:String,meter:Int,key:String):Boolean{
+        val bars=when(form){"A"->4;"B"->6;else->return false}
+        if(meter !in 3..4||form=="A"&&meter!=4||cells.isEmpty()||cells.size>192)return false
+        val allowed=when(key){"C"->listOf(60,62,64,65,67,69,71,72);"Am"->listOf(57,59,60,62,64,65,67,69);"G"->listOf(55,57,59,60,62,64,66,67);"F"->listOf(53,55,57,58,60,62,64,65);else->return false}
+        if(form=="A"&&key !in listOf("C","Am"))return false
+        val bar=meter*480
+        val parts=List(bars/2){mutableListOf<ScoreCell>()}
+        var cursor=0
+        for(n in cells){
+            if(n.ticks !in setOf(240,480,960,1440,1920)||n.ticks>bar-cursor%bar||cursor>=bar*bars||n.pitch?.let{it !in allowed}==true)return false
+            parts[cursor/(2*bar)].add(n);cursor+=n.ticks
+        }
+        if(cursor!=bar*bars||parts.any{p->p.none{it.pitch!=null}})return false
+        return if(form=="A")cells.last().pitch?.let{it%12==allowed.first()%12&&cells.last().ticks>=480}==true else parts[0]==parts[2]&&parts[0]!=parts[1]
+    }
     fun rhythmPatternAllowed(values:List<Int>,allowed:List<List<Int>>):Boolean =
         values.isNotEmpty()&&values.all{it in listOf(1,2,4)}&&values.sum()==4&&values in allowed
     fun guardianResultKey(guardian:String,task:String):String="guardian_"+guardian+"__"+task

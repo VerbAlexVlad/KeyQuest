@@ -33,6 +33,8 @@ def make_creative():
     def adapt(t):
         mode=t["mode"];tid=t["id"];p=t.get("payload") or {}
         if t.get("assessmentEnabled") is not False:return None
+        # The selected A/B/C project uses the dedicated linked studio.
+        if tid in ("110.2-T01","110.3-T01","110.3-T02","110.4-T01","110.5-T02"):return None
         if mode in ("creative_editor","creative_control") and tid in editors:
             return "creative_editor",editors[tid],"Учебный редактор мелодии: заполнение тактов, допустимые звуки и сохранение версий. Не оценка художественного результата."
         if mode in ("own_score_play","creative_midi") and tid in own:

@@ -82,7 +82,7 @@ class MethodCourseAssetsTest {
                                 "freeMidi"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getInt("beats") in 4..32);assertTrue(f.getInt("bpm") in 30..100);assertTrue(f.getInt("minAttacks")>0);assertTrue(f.getInt("minDistinct")>0)}}
                                 "summary"->assertTrue(w.getJSONArray("entries").length()>0)
                                 "studio"->{
-                                    assertTrue(w.getString("phase") in setOf("record","motif","chordMaps","quantize","projectChoice","projectControl","workMap","diagnosticMenu"))
+                                    assertTrue(w.getString("phase") in setOf("record","motif","chordMaps","quantize","projectChoice","projectEditor","projectExpression","projectRehearsal","projectRecord","projectControl","projectPortfolio","workMap","diagnosticMenu"))
                                     if(w.getString("phase")=="record"){assertTrue(w.getInt("takes") in 1..2);assertEquals(4,w.getInt("bars"))}
                                     if(w.getString("phase")=="workMap")assertTrue(w.getJSONArray("versions").length()>0)
                                     if(w.getString("phase")=="diagnosticMenu")assertEquals(4,w.getJSONArray("entries").length())
@@ -256,9 +256,9 @@ class MethodCourseAssetsTest {
         assertTrue(coverage.getInt("studyAdded")>=36)
         assertTrue(coverage.getInt("manualSupport")>=30)
         assertEquals(133,coverage.getInt("previousBulkAdded"))
-        assertEquals(37,coverage.getInt("creativeAdded"))
+        assertEquals(32,coverage.getInt("creativeAdded"))
         assertEquals(36,previews);assertEquals(previews,coverage.getInt("controlPreview"))
-        assertEquals(627+workshops,connected);assertEquals(workshops,coverage.getInt("workshopAdded"));assertTrue(workshops>=50)
+        assertEquals(590+coverage.getInt("creativeAdded")+workshops,connected);assertEquals(workshops,coverage.getInt("workshopAdded"));assertTrue(workshops>=50)
         assertEquals(367+bulkAdded+previews+workshops,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
@@ -268,7 +268,7 @@ class MethodCourseAssetsTest {
         for(i in 0 until guardians.length())assertTrue("Every guardian now has practice: "+guardians.getJSONObject(i).getString("id"),guardians.getJSONObject(i).getJSONArray("tasks").length()>0)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
         assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
-        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
+        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){if(k!="creative_portfolio")assertTrue((earCounts[k]?:0)>0);assertEquals(idx.optInt(k,0),earCounts[k]?:0)}
         assertEquals(idx.getInt("glossaryLinks"),links);assertTrue(links>0)
         assertEquals(303,read("glossary").getJSONArray("terms").length())
     }
