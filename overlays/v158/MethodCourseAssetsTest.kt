@@ -20,7 +20,12 @@ class MethodCourseAssetsTest {
         for(b in 0 until blocks.length()){
             val ls=blocks.getJSONObject(b).getJSONArray("lessons")
             for(l in 0 until ls.length()){
-                val id=ls.getJSONObject(l).getString("id")
+                val entry=ls.getJSONObject(l)
+                val id=entry.getString("id")
+                val scored=entry.getJSONArray("scoredTrainingIds")
+                val expectedScored=(0 until scored.length()).map{scored.getString(it)}
+                assertEquals(expectedScored.size,expectedScored.toSet().size)
+                val actualScored=mutableListOf<String>()
                 assertTrue(ids.add(id))
                 val ss=read(id).getJSONArray("screens")
                 for(i in 0 until ss.length()){
@@ -39,6 +44,7 @@ class MethodCourseAssetsTest {
                     val ts=s.getJSONArray("tasks")
                     for(j in 0 until ts.length()){
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
+                        if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill"))actualScored.add(t.getString("id"))
                         if(t.getBoolean("ready")){assertTrue(id=="002");ready++}
                         else if(t.optString("adapter")=="pitch_drill"){
                             val p=t.getJSONObject("payload")
@@ -77,6 +83,7 @@ class MethodCourseAssetsTest {
                         }else assertFalse(t.has("payload"))
                     }
                 }
+                assertEquals(expectedScored,actualScored)
             }
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)

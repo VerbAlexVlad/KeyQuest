@@ -70,7 +70,19 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         }
         val totalProgress=progressByLesson.values.fold(ru.keyquest.core.MethodCourseLogic.Progress()){a,b->a+b}
         add(intro,method001Plain(methodCourseProgressText(totalProgress),14f),4)
-        add(intro,method001Plain("Это результаты тренировок, а не зачёт курса или звёзды.",13f),4)
+        val scoredByLesson=allLessons.associate{lesson->
+            val id=lesson.getString("id")
+            id to if(id=="001")methodCourseScoredIds(id) else method001ObjectsForProgress(lesson.getJSONArray("scoredTrainingIds"))
+        }
+        val ratings=scoredByLesson.mapValues{(id,ids)->methodCourseTrainingRating(id,ids)}
+        add(intro,method001Plain("Тренировочные звёзды: "+ratings.values.sumOf{it.stars}+" · выполнены доступные тренировки в "+ratings.values.count{it.completed}+" занятиях",14f),4)
+        add(intro,method001Plain("Звёзды оценивают только доступные упражнения. Полное освоение и независимый контроль не засчитываются.",13f),4)
+        val upcoming=allLessons.firstNotNullOfOrNull{lesson->
+            val id=lesson.getString("id")
+            val ids=scoredByLesson.getValue(id)
+            ru.keyquest.core.MethodCourseLogic.nextTraining(ids,methodCourseTrainingStates(id,ids))?.let{id to it}
+        }
+        if(upcoming!=null)button(intro,"Следующая тренировка",true){methodCourseOpenTraining(upcoming.first,upcoming.second)}.tag="method-next-training"
         val savedId=methodCourseNavigationPrefs().getString("last_lesson","001")
         val resume=allLessons.firstOrNull{it.getString("id")==savedId}?:allLessons.first()
         val resumeId=resume.getString("id")
@@ -135,8 +147,8 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 row.addView(left,android.widget.LinearLayout.LayoutParams(0,-2,1f))
                 row.addView(right,android.widget.LinearLayout.LayoutParams(0,-2,1f))
                 val target=if(ordinal%2==1)left else right
-                val lessonProgress=progressByLesson.getValue(id)
-                val resultSuffix=if(lessonProgress.successful>0)" · тренировок "+lessonProgress.successful else ""
+                val rating=ratings.getValue(id)
+                val resultSuffix=if(rating.available>0)" · "+"★".repeat(rating.stars)+"☆".repeat(3-rating.stars)+" "+rating.passed+"/"+rating.available else ""
                 val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix+resultSuffix){
                     if(id=="001")method001Intro() else methodCourseLesson(id)
                 }
@@ -274,6 +286,19 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+    @Test fun nextTrainingOpensARealTask(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                views(a).first{it.tag=="method-lesson-002"}.performClick()
+                val next=views(a).firstOrNull{it.tag=="method-next-training"}
+                assertNotNull(next)
+                assertTrue(next!!.performClick())
+                assertEquals("methodCourseTask",screen(a))
+                a.onBackPressed()
+                assertEquals("methodCourseScreen",screen(a))
+            }
+        }
+    }
     @Test fun resumeReturnsToLastOpenedLessonAndScreen(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
@@ -322,5 +347,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.25-methodcourse-primary"').replace("versionCode = 162","versionCode = 169"),encoding="utf-8")
-print("4.0.25: training result summaries; executable instrumentation script.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.26-methodcourse-primary"').replace("versionCode = 162","versionCode = 170"),encoding="utf-8")
+print("4.0.26: training stars and next available training task; no mastery credit.")

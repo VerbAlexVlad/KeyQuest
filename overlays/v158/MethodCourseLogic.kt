@@ -19,6 +19,23 @@ object MethodCourseLogic {
         }
         return result
     }
+    /** Stars describe available scored training only, never mastery or course credit. */
+    data class TrainingRating(val passed:Int,val available:Int){
+        val stars:Int get()=when{
+            available<=0||passed<=0->0
+            passed==available->3
+            passed.toLong()*2>=available->2
+            else->1
+        }
+        val completed:Boolean get()=available>0&&passed==available
+    }
+    fun trainingPassed(state:String?):Boolean=progress(listOf(state)).successful==1
+    fun trainingRating(scoredIds:List<String>,states:Map<String,String?>):TrainingRating {
+        val ids=scoredIds.distinct()
+        return TrainingRating(ids.count{trainingPassed(states[it])},ids.size)
+    }
+    fun nextTraining(scoredIds:List<String>,states:Map<String,String?>):String? =
+        scoredIds.distinct().firstOrNull{!trainingPassed(states[it])}
     fun phrase(actual:List<Int>,target:List<Int>,policy:String):Boolean {
         if(actual.isEmpty()||actual.size!=target.size||
             !Method001Logic.valid(actual)||!Method001Logic.valid(target))return false

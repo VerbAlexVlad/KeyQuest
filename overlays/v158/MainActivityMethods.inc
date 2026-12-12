@@ -7,6 +7,35 @@
         val prefs=if(id=="001")method001Prefs() else methodCoursePrefs()
         return ru.keyquest.core.MethodCourseLogic.progress(taskIds.distinct().map{prefs.getString("state_"+it,null)})
     }
+    private fun methodCourseScoredIds(lesson:String):List<String>{
+        if(lesson=="001")return method001Objects(method001Data().getJSONArray("tasks"))
+            .filter{it.getString("mode") in setOf("guided_quiz","guided_listening","physical_practice","rehearsal")}
+            .map{it.getString("id")}
+        val entry=method001Objects(methodCourseData("index").getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}.first{it.getString("id")==lesson}
+        return method001ObjectsForProgress(entry.getJSONArray("scoredTrainingIds"))
+    }
+    private fun methodCourseTrainingStates(lesson:String,ids:List<String>):Map<String,String?>{
+        val prefs=if(lesson=="001")method001Prefs() else methodCoursePrefs()
+        return ids.associateWith{prefs.getString("state_"+it,null)}
+    }
+    private fun methodCourseTrainingRating(lesson:String,ids:List<String>)=
+        ru.keyquest.core.MethodCourseLogic.trainingRating(ids,methodCourseTrainingStates(lesson,ids))
+    private fun methodCourseStarText(r:ru.keyquest.core.MethodCourseLogic.TrainingRating):String=
+        if(r.available==0)"Тренировки ещё не подключены" else "★".repeat(r.stars)+"☆".repeat(3-r.stars)+" · "+r.passed+"/"+r.available+" тренировок"
+    private fun methodCourseOpenTraining(lesson:String,taskId:String){
+        if(lesson=="001"){
+            val tasks=method001Objects(method001Data().getJSONArray("tasks"))
+            val i=tasks.indexOfFirst{it.getString("id")==taskId}
+            if(i>=0){method001Intro();method001Task(i);return}
+        }else{
+            val screens=method001Objects(methodCourseData(lesson).getJSONArray("screens"))
+            for((i,screen) in screens.withIndex()){
+                val j=method001Objects(screen.getJSONArray("tasks")).indexOfFirst{it.getString("id")==taskId}
+                if(j>=0){methodCourseLesson(lesson);methodCourseScreen(lesson,i);methodCourseTask(lesson,i,j);return}
+            }
+        }
+        methodCourseIntro()
+    }
     private fun methodCourseProgressText(p:ru.keyquest.core.MethodCourseLogic.Progress):String =
         "Тренировки: MIDI "+p.midi+" · теория и слух "+p.theory+" · ознакомление "+p.listening+" · повторить "+p.review
     private fun methodCourseRememberLesson(id:String){
@@ -71,6 +100,17 @@
         val screens=method001Objects(l.getJSONArray("screens"))
         val taskIds=screens.flatMap{method001Objects(it.getJSONArray("tasks"))}.map{it.getString("id")}
         add(c,method001Plain(methodCourseProgressText(methodCourseProgress(id,taskIds)),14f),4)
+        val scoredIds=methodCourseScoredIds(id)
+        val rating=methodCourseTrainingRating(id,scoredIds)
+        add(c,method001Plain(methodCourseStarText(rating),16f),4)
+        add(c,method001Plain("Звёзды относятся только к доступным тренировкам, не к полному прохождению урока.",13f),4)
+        val next=ru.keyquest.core.MethodCourseLogic.nextTraining(scoredIds,methodCourseTrainingStates(id,scoredIds))
+        if(next!=null)button(c,"Следующая тренировка",true){
+            for((i,screen) in screens.withIndex()){
+                val j=method001Objects(screen.getJSONArray("tasks")).indexOfFirst{it.getString("id")==next}
+                if(j>=0){methodCourseScreen(id,i);methodCourseTask(id,i,j);return@button}
+            }
+        }.tag="method-next-training"
         if(screens.isNotEmpty()){
             val cursor=methodCourseNavigationPrefs().getInt("screen_"+id,0).coerceIn(0,screens.lastIndex)
             button(c,"Продолжить с экрана "+(cursor+1),true){methodCourseScreen(id,cursor)}.tag="method-resume-screen"
