@@ -4,7 +4,7 @@ Existing specialized adapters take precedence.
 """
 import re
 
-PITCH_SCOPE="Проверяются высоты и порядок. Чтение нот, аппликатура, ритм и остальные условия исходного задания отдельно."
+PITCH_SCOPE="Проверяются высоты и порядок. Чтение нот, аппликатура, ритм и остальные условия исходного задания здесь не проверяются."
 TIMED_SCOPE="Подготовительная игра по временной сетке. Проверяются высоты, атаки, удержания и паузы; не самостоятельное чтение с листа."
 CHORD_SCOPE="Проверяются показанные сочетания и одновременность. Не самостоятельный выбор обращения или распознавание гармонии."
 AUDIO_SCOPE="Звуковой пример указанного нотного материала; не самостоятельная проверка слуха или полного демонстрационного задания."
@@ -104,7 +104,7 @@ def make_bulk(data,load):
         if not seq:
             a=p.get("sequence",p.get("notes"))
             if valid(a):seq=[a]
-        if not seq and p.get("pairs") and (p.get("separate") or "endpoints_only" in p.get("phases",[]) or mode=="midi_practice" and p.get("free") and not p.get("syncMs") and not p.get("syncMsProposal")):
+        if not seq and p.get("pairs") and (p.get("separate") or "endpoints_only" in (p.get("phases") or []) or mode=="midi_practice" and p.get("free") and not p.get("syncMs") and not p.get("syncMsProposal")):
             seq=p["pairs"]
         # Explicit spelled note card -> physical-key rehearsal, not proof of spelling.
         cards=p.get("cards")
@@ -165,8 +165,10 @@ def make_bulk(data,load):
         if all(s.get("mode")=="free" for s in ss):
             seq=[]
             for s in ss:
-                a=s.get("measures",[])
-                if not a or not all(isinstance(n.get("midi"),list) and len(n["midi"])==1 for n in a):return None
+                measures=s.get("measures",[])
+                if not isinstance(measures,list) or not measures or not all(isinstance(bar,list) for bar in measures):return None
+                a=[n for bar in measures for n in bar]
+                if not a or not all(isinstance(n,dict) and isinstance(n.get("midi"),list) and len(n["midi"])==1 for n in a):return None
                 seq.append([n["midi"][0] for n in a])
             v=patterns(seq)
             return ("pitch_drill",v,PITCH_SCOPE) if v else None
@@ -205,7 +207,7 @@ def make_bulk(data,load):
             if not seq and valid(p.get("sequence",p.get("notes"))):seq=[p.get("sequence",p.get("notes"))]
             for a in seq or []:
                 if not add(a):return None
-            for a in p.get("sets",[]):
+            for a in (p.get("sets") or []):
                 if not add(a,True):return None
         return {"frames":frames} if frames else None
     def echo(t):
