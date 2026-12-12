@@ -64,5 +64,9 @@ def make_controls(data,load,tasks):
             variants.append({"id":e["id"],"notes":[{"pitch":a["midi"][0],"at":a["at"],"duration":a["duration"]} for a in attacks],"totalTicks":total,"requiredHolds":required,"minAttacks":min_attacks})
         assert len(variants)==len(ids)
         result[tid]={"kind":"timed","display":display,"tempos":tempos,"variants":variants}
-    assert len(result)==11 and all(t in tasks and "control" in tasks[t]["mode"] for t in result)
+    import runpy
+    ear=runpy.run_path("overlays/v158/ear_control_catalog.py")["make_ear_controls"](data,load,tasks)
+    assert not set(result)&set(ear)
+    result.update(ear)
+    assert len(result)==27 and all(t in tasks and "control" in tasks[t]["mode"] for t in result)
     return result,groups

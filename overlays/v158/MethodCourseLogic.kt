@@ -95,6 +95,12 @@ object MethodCourseLogic {
         val missing=required-components.indices.filter{answers[it]}.map{components[it]}.toSet()
         return ControlQuizResult(correct,missing,correct>=minimum&&missing.isEmpty())
     }
+    fun earControlPassed(classes:List<String>,answers:List<Boolean>,minimum:Int,minByClass:Int):Boolean{
+        if(classes.isEmpty()||classes.size!=answers.size||minimum !in 1..classes.size||minByClass<0)return false
+        if(answers.count{it}<minimum)return false
+        if(minByClass==0)return true
+        return classes.toSet().all{c->c.isNotBlank()&&classes.indices.count{classes[it]==c&&answers[it]}>=minByClass}
+    }
     fun nextControlVariant(ids:List<String>,shown:Set<String>):String? =
         ids.firstOrNull{it.isNotBlank()&&it !in shown}
     fun distinctRegister(first:List<Int>,second:List<Int>):Boolean =

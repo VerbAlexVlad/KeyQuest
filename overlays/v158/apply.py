@@ -428,5 +428,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.38-methodcourse-primary"').replace("versionCode = 162","versionCode = 182"),encoding="utf-8")
-print("4.0.38: timed control previews and unlabelled treble staff.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.39-methodcourse-primary"').replace("versionCode = 162","versionCode = 183"),encoding="utf-8")
+print("4.0.39: fixed ear-control previews, class thresholds and MIDI response.")

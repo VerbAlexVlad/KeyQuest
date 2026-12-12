@@ -4,7 +4,7 @@
         val variants=method001Objects(plan.getJSONArray("variants"))
         val prefs=getSharedPreferences("methodcourse_control_preview_v1",MODE_PRIVATE)
         val kind=plan.getString("kind")
-        val midiMode=kind!="quiz"
+        val midiMode=kind in setOf("midi","timed","ear_midi")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,null)},false,"methodCourseTask","Самостоятельная проверка","Пробный контроль")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
@@ -22,6 +22,96 @@
             val saved=prefs.edit().putString("result_"+selected,if(passed)"passed" else "review").putString("detail_"+selected,detail).commit()
             info.text=detail+if(saved)"\nРезультат сохранён отдельно от звёзд." else "\nНе удалось сохранить результат."
             button(body,"Следующая попытка"){methodCourseTask(lesson,screenIndex,taskIndex)}
+        }
+        fun ear(v:org.json.JSONObject){
+            val cards=method001Objects(v.getJSONArray("cards")).shuffled()
+            val answers=mutableListOf<Boolean>()
+            val plays=mutableListOf<Int>()
+            val limit=v.getInt("maxPlays")
+            val silence=v.optLong("silenceMs",0L)
+            val echo=kind=="ear_midi"
+            val handler=android.os.Handler(android.os.Looper.getMainLooper())
+            fun render(){
+                if(!live())return
+                body.removeAllViews()
+                if(answers.size==cards.size){
+                    val pass=logic.earControlPassed(cards.map{it.optString("class")},answers,v.getInt("minimum"),v.getInt("minByClass"))
+                    val detail="Верных: "+answers.count{it}+"/"+cards.size+" · прослушивания: "+plays.joinToString(", ")+". "+if(pass)"Пробные условия выполнены." else "Условия не выполнены. Вернись к тренировкам."
+                    finish(pass,detail);return
+                }
+                val step=answers.size;val item=cards[step]
+                var started=0;var heard=false;var pending=false;var active=false
+                fun current()=live()&&answers.size==step
+                fun respond(ok:Boolean){
+                    if(!current())return
+                    active=false;stopLab();answers.add(ok);plays.add(started);info.text="";render()
+                }
+                add(body,method001Plain("Пример "+(step+1)+" из "+cards.size,16f),4)
+                val notes=if(echo)method001Ints(item.getJSONArray("notes"))else emptyList()
+                if(echo){
+                    add(body,method001Plain(if(item.optBoolean("firstNoteGiven"))"Повтори услышанные звуки. Первый звук: "+methodCourseName(notes.first())+(notes.first()/12-1) else "Сыграй самый низкий звук услышанного аккорда.",18f),4)
+                }else add(body,method001Plain(item.getString("prompt"),18f),4)
+                button(body,"Послушать",true){
+                    if(!current()||pending||active)return@button
+                    if(started>=limit){info.text="Лимит прослушиваний исчерпан.";return@button}
+                    started++;heard=false;pending=true
+                    info.text="Слушай до конца. "+started+"/"+limit
+                    val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","control-ear").put("events",item.getJSONArray("events"))))
+                    ensureAudio(c){
+                        if(current()&&pending)method001Audio(sample,"control-ear",onError={
+                            if(current())finish(false,"Воспроизведение прервано. Вариант не оценён.")
+                        }){
+                            if(current()&&pending){
+                                if(silence>0L){
+                                    info.text="Подожди "+silence/1000L+" секунд, сохраняя мелодию в памяти."
+                                    handler.postDelayed({if(current()&&pending){pending=false;heard=true;info.text="Теперь ответь."}},silence)
+                                }else{pending=false;heard=true;info.text="Теперь ответь."}
+                            }
+                        }
+                    }
+                }
+                if(!echo){
+                    val choices=item.getJSONArray("choices")
+                    for(k in (0 until choices.length()).shuffled())button(body,choices.getString(k)){
+                        if(current()&&heard&&!pending)respond(k==item.getInt("correct"))
+                        else if(current())info.text="Сначала дослушай пример."
+                    }
+                }else{
+                    val cap=ru.keyquest.core.Method001Logic.Capture(notes.size)
+                    fun interrupt(message:String){if(current()&&active){active=false;cap.abort();finish(false,message)}}
+                    fun monitor(){
+                        if(!current()||!active)return
+                        if(!midi.ready||!hasWindowFocus())interrupt("Связь или окно потеряны. Попытка прервана.")
+                        else handler.postDelayed({monitor()},100)
+                    }
+                    button(body,"Начать ответ на MIDI"){
+                        if(!current()||active)return@button
+                        if(!heard||pending){info.text="Сначала дослушай пример.";return@button}
+                        if(!midi.ready){info.text="Подключи синтезатор по MIDI.";return@button}
+                        stopLab();active=true;info.text="Играй по одному звуку, затем заверши ответ."
+                        pilotInput={event->
+                            if(current()&&active&&midi.ready&&hasWindowFocus()){
+                                when(event){
+                                    is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity)
+                                    is MidiEvent.NoteOff->cap.off(event.note,event.channel)
+                                    is MidiEvent.Control->cap.control(event.number)
+                                }
+                                if(cap.invalid)interrupt("Некорректная попытка: лишнее нажатие, педаль или непарное отпускание.")
+                            }
+                        }
+                        monitor()
+                    }
+                    button(body,"Зафиксировать ответ"){
+                        if(current()&&active){
+                            if(!midi.ready||!hasWindowFocus())interrupt("Связь с инструментом прервана.")
+                            else if(cap.complete)respond(cap.snapshot()==notes)
+                            else info.text="Закончи ответ и отпусти все клавиши."
+                        }
+                    }
+                }
+                button(body,"Пропустить пример"){if(current()&&heard&&!pending&&!active)respond(false)}
+            }
+            render()
         }
         fun quiz(v:org.json.JSONObject){
             val items=method001Objects(v.getJSONArray("items"))
@@ -215,6 +305,7 @@
             }
             render()
         }
+        if(kind.startsWith("ear_"))add(c,method001Plain("Фиксированный набор из методики. Новые равноценные резервы и подтверждение независимости пока не подключены.",13f),4)
         if(v==null){info.text="Все локальные варианты уже предъявлены. Новых вариантов пока нет; повтори обычную тренировку."}
         else{
             if(kind=="timed"){
@@ -228,7 +319,7 @@
                 if(live()&&!prefs.contains("shown_"+v.getString("id"))){
                     if(midiMode&&!midi.ready){info.text="Подключи синтезатор по USB-MIDI."}
                     else if(!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit()){info.text="Не удалось записать предъявление. Попытка не начата."}
-                    else{info.text="";when(kind){"timed"->timed(v);"midi"->playing(v);else->quiz(v)}}
+                    else{info.text="";when(kind){"timed"->timed(v);"midi"->playing(v);"ear_choice","ear_midi"->ear(v);else->quiz(v)}}
                 }
             }
             start.tag="method-control-start"
