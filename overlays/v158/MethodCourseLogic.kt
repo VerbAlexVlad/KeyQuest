@@ -10,7 +10,7 @@ object MethodCourseLogic {
     fun progress(states:Iterable<String?>):Progress {
         var result=Progress()
         for(state in states) result+=when(state){
-            "practice_ok","practice_only","pitch_drill_ok","timed_drill_ok","chord_drill_ok","echo_drill_ok","velocity_drill_ok"->Progress(midi=1)
+            "practice_ok","practice_only","pitch_drill_ok","timed_drill_ok","chord_drill_ok","echo_drill_ok","velocity_drill_ok","articulation_drill_ok"->Progress(midi=1)
             "correct","quiz_ok","theory_drill_ok","ear_drill_ok","dictation_drill_ok"->Progress(theory=1)
             "viewed","listened","audio_example_ok"->Progress(listening=1)
             "needs_review"->Progress(review=1)

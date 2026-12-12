@@ -67,6 +67,44 @@ object MethodTiming {
         }
         return Report(notes.size,pitch,attack,hold,extra,missing,gaps.size,good,true)
     }
+    data class Articulation(val pitchesAndAttacks:Boolean,val good:Int,val expected:Int,val required:Int){
+        val passed get()=pitchesAndAttacks&&expected>0&&required in 1..expected&&good>=required
+    }
+    fun articulation(notes:List<Note>,actual:List<Played>,total:Long,pulse:Long,closed:Boolean,kind:String,indices:List<Int>,required:Int):Articulation{
+        val expected=indices.size
+        val fail=Articulation(false,0,expected,required)
+        if(!closed||pulse !in 100..6000||total !in 1..180000||notes.isEmpty()||notes.size!=actual.size||
+            indices.isEmpty()||indices.distinct().size!=indices.size||required !in 1..expected)return fail
+        val n=notes.sortedBy{it.at};val a=actual.sortedBy{it.on}
+        if(n.any{it.pitch !in 0..127||it.at<0||it.duration<=0||it.at+it.duration>total}||
+            a.any{it.pitch !in 0..127||it.off<=it.on}||
+            n.zipWithNext().any{(x,y)->x.at>=y.at}||
+            n.indices.any{i->n[i].pitch!=a[i].pitch||abs(n[i].at-a[i].on)>minOf(250L,pulse/5)}||
+            a.any{it.off>total+minOf(250L,pulse/5)})return fail
+        val good=when(kind){
+            "legato"->{
+                if(indices.any{it !in 0 until n.lastIndex})return fail
+                // A short gap or overlap is allowed; long overlap is not legato.
+                val acceptable=indices.count{i->
+                    val gap=a[i+1].on-a[i].off
+                    gap in -minOf(150L,(pulse*.12).roundToLong())..minOf(150L,(pulse*.12).roundToLong())
+                }
+                // Outside the marked slurs do not accept notes held far beyond their own values.
+                if(a.indices.filter{it !in indices}.any{i->a[i].off-a[i].on !in (n[i].duration*.65).roundToLong()..(n[i].duration*1.20).roundToLong()})return fail
+                acceptable
+            }
+            "staccato"->{
+                if(indices.any{it !in n.indices})return fail
+                indices.count{i->
+                    val duration=a[i].off-a[i].on
+                    val next=if(i<a.lastIndex)a[i+1].on else total
+                    duration>=n[i].duration*.25&&duration<=n[i].duration*.65&&next>a[i].off
+                }
+            }
+            else->return fail
+        }
+        return Articulation(true,good,expected,required)
+    }
     /** Relative MIDI attack velocity. Not measured acoustic loudness. */
     fun median(values:List<Int>):Double {
         require(values.isNotEmpty())
