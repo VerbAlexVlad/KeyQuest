@@ -209,6 +209,10 @@
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
                 add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
+            }else if(t.optString("adapter") in setOf("velocity_drill","velocity_calibration")){
+                val type=t.getString("adapter")
+                val label=if(type=="velocity_drill")"Динамика на синтезаторе" else "Проверка чувствительности клавиш"
+                button(c,(i+1).toString()+". "+label){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter") in setOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){
                 val type=t.getString("adapter")
                 val label=when(type){"theory_drill"->"Теория";"ear_drill"->"Слух";"echo_drill"->"Повтори на синтезаторе";"audio_example"->"Послушать пример";else->"Музыкальный диктант"}
@@ -233,7 +237,7 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
-        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){methodCourseScreen(lesson,screenIndex);return}
+        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration")){methodCourseScreen(lesson,screenIndex);return}
         val p=t.getJSONObject("payload")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
@@ -387,6 +391,89 @@
                         else {keys.marked=setOf(shown.first());info.text="Повтори фрагмент."}
                     }
                 }
+            }
+            render()
+        }
+        fun velocityDrill(){
+            val evaluator=ru.keyquest.core.MethodTiming
+            val patterns=List(p.getJSONArray("patterns").length()){i->method001Ints(p.getJSONArray("patterns").getJSONArray(i))}
+            val calLabels=listOf("Мягко","Увереннее","Снова мягко","Снова увереннее")
+            val series=mutableListOf<List<Int>>()
+            val performed=mutableListOf<List<Int>>()
+            var channel:Int?=null
+            var span:Double?=null
+            var current:ru.keyquest.core.MethodTiming.VelocityCapture?=null
+            fun restart(){
+                current?.abort();current=null;series.clear();performed.clear();channel=null;span=null
+            }
+            fun render(){
+                body.removeAllViews()
+                add(body,method001Plain("MIDI передаёт скорость нажатия (число 1–127), а не громкость в децибелах. Не дави на уже нажатую клавишу и не бей по ней. Не меняй тембр и чувствительность в ходе задания.",14f),4)
+                val calibration=span==null
+                if(calibration&&series.size==4){
+                    span=evaluator.velocitySpan(series)
+                    if(span==null){
+                        add(body,method001Plain("Чувствительность не подтверждена. Проверь Touch и режим инструмента; не пытайся нажимать с чрезмерным усилием.",16f),4)
+                        button(body,"Повторить диагностику",true){restart();render()}
+                        return
+                    }
+                    if(p.getString("kind")=="calibration"){finish("diagnostic_ok","Две серии подтвердили различия скорости нажатия. При смене устройства, тембра или Touch повтори проверку.");return}
+                    render();return
+                }
+                if(!calibration&&performed.size==patterns.size){
+                    val directions=method001Ints(p.getJSONArray("directions"))
+                    val good=if(p.getString("kind")=="trend")performed.indices.all{i->evaluator.velocityTrend(performed[i],directions[i],span!!)}
+                    else directions.indices.filter{directions[it]!=0}.all{i->evaluator.velocityContrast(listOf(performed[i],performed[i+1]),listOf(directions[i]),span!!,p.getDouble("factor"),p.getInt("minimum"))}
+                    add(body,method001Plain("Скорость атак: "+performed.joinToString(" | "){it.joinToString(", ")},14f),4)
+                    if(good){finish("velocity_drill_ok","Ноты, порядок и относительная динамика выполнены. Ритм и реальная громкость здесь не измерялись.");return}
+                    add(body,method001Plain("Контраст пока не получился. Повтори спокойно; не увеличивай усилие до дискомфорта.",16f),4)
+                    button(body,"Повторить фразы",true){performed.clear();render()}
+                    button(body,"Начать с диагностики"){restart();render()}
+                    return
+                }
+                val target=if(calibration)List(4){60} else patterns[performed.size]
+                val instruction=if(calibration)calLabels[series.size] else p.getJSONArray("labels").getString(performed.size)
+                add(body,method001Plain(if(calibration)"Проверка "+(series.size+1)+"/4 · "+instruction else "Фраза "+(performed.size+1)+"/"+patterns.size+" · "+instruction,20f),6)
+                add(body,method001Plain(target.joinToString(" · "){methodCourseName(it)},18f),4)
+                val lo=(target.minOrNull()!!/12)*12;val hi=minOf(127,(target.maxOrNull()!!/12)*12+11)
+                val keys=Method001Keys(this,lo,hi,setOf(0,2,4,5,7,9,11));keys.marked=setOf(target.first())
+                add(body,keys,4,120)
+                add(body,method001Plain("Играй без педали в удобном темпе, полностью отпуская каждую клавишу. Следуй порядку нот.",14f),4)
+                button(body,"Начать игру",true){
+                    if(!live()||current!=null)return@button
+                    if(!midi.ready){info.text="Подключи синтезатор по MIDI.";return@button}
+                    stopLab()
+                    val cap=ru.keyquest.core.MethodTiming.VelocityCapture(target,channel)
+                    current=cap
+                    val start=System.nanoTime()/1_000_000L
+                    val handler=android.os.Handler(android.os.Looper.getMainLooper())
+                    info.text="Сыграй всю группу."
+                    fun fail(message:String){cap.abort();current=null;restart();info.text=message;render()}
+                    fun monitor(){
+                        if(!live()||current!==cap){cap.abort();return}
+                        if(!midi.ready||!hasWindowFocus()||System.nanoTime()/1_000_000L-start>60000L)fail("Попытка прервана. Диагностика начинается заново.")
+                        else handler.postDelayed({monitor()},100)
+                    }
+                    pilotInput={event->
+                        if(live()&&current===cap&&midi.ready&&hasWindowFocus()){
+                            val now=System.nanoTime()/1_000_000L
+                            when(event){
+                                is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now)
+                                is MidiEvent.NoteOff->cap.off(event.note,event.channel,now)
+                                is MidiEvent.Control->cap.control(event.number)
+                            }
+                            if(cap.invalid){cap.abort();current=null;info.text="Неверная клавиша, канал или отпускание. Повтори группу."}
+                            else if(cap.complete){
+                                channel=cap.channel;current=null
+                                val values=cap.values()
+                                if(calibration)series.add(values) else performed.add(values)
+                                info.text="Группа записана.";render()
+                            }
+                        }
+                    }
+                    monitor()
+                }
+                button(body,"Начать с диагностики"){restart();render()}
             }
             render()
         }
@@ -900,7 +987,7 @@
                 Triple("Какая белая клавиша находится слева от тройки чёрных?",listOf("Фа","Соль","Си"),0),
                 Triple("Какое имя идёт после Си?",listOf("До","Ре","Ля"),0),
                 Triple("В каких двух парах нет чёрной клавиши между белыми?",listOf("Ми–Фа и Си–До","До–Ре и Ре–Ми","Фа–Соль и Соль–Ля"),0)))
-            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();else->finish("not_checked","Этот тип задания ещё не подключён.")}
+            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
         button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}

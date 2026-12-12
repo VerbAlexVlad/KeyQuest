@@ -67,6 +67,52 @@ object MethodTiming {
         }
         return Report(notes.size,pitch,attack,hold,extra,missing,gaps.size,good,true)
     }
+    /** Relative MIDI attack velocity. Not measured acoustic loudness. */
+    fun median(values:List<Int>):Double {
+        require(values.isNotEmpty())
+        val s=values.sorted()
+        return (s[(s.size-1)/2]+s[s.size/2])/2.0
+    }
+    fun velocitySpan(series:List<List<Int>>):Double? {
+        if(series.size!=4||series.any{it.size!=4||it.any{v->v !in 1..127}})return null
+        val spans=(0..1).map{i->
+            val soft=series[i*2];val firm=series[i*2+1]
+            val span=median(firm)-median(soft)
+            if(span<8||soft.sorted()[2]>=firm.sorted()[1])return null
+            span
+        }
+        return spans.minOrNull()
+    }
+    fun velocityContrast(groups:List<List<Int>>,directions:List<Int>,span:Double,factor:Double,min:Int):Boolean {
+        if(!span.isFinite()||span<8||groups.size!=directions.size+1||directions.isEmpty()||groups.any{it.isEmpty()||it.any{v->v !in 1..127}}||directions.any{it!=1&&it != -1})return false
+        val threshold=maxOf(min.toDouble(),ceil(span*factor))
+        return directions.indices.all{i->directions[i]*(median(groups[i+1])-median(groups[i]))>=threshold}
+    }
+    fun velocityTrend(values:List<Int>,direction:Int,span:Double):Boolean {
+        if(values.size!=4||values.any{it !in 1..127}||direction !in listOf(-1,1)||!span.isFinite()||span<8)return false
+        val delta=values.zipWithNext{a,b->(b-a)*direction}
+        return delta.count{it>0}>=2&&delta.none{it < -maxOf(4.0,ceil(span*.20))}&&
+            (values.last()-values.first())*direction>=maxOf(6.0,ceil(span*.35))
+    }
+    class VelocityCapture(private val expected:List<Int>,private val requiredChannel:Int?=null){
+        private val inner=Capture()
+        private val velocities=mutableListOf<Int>()
+        var channel:Int?=requiredChannel;private set
+        var wrong=false;private set
+        val invalid get()=wrong||inner.invalid
+        val complete get()=!invalid&&inner.complete&&velocities.size==expected.size
+        fun on(pitch:Int,ch:Int,v:Int,time:Long){
+            if(v==0){off(pitch,ch,time);return}
+            if(channel!=null&&channel!=ch||velocities.size>=expected.size||expected.getOrNull(velocities.size)!=pitch||!inner.complete){wrong=true;return}
+            channel=ch
+            inner.on(pitch,ch,v,time)
+            if(!inner.invalid)velocities.add(v)
+        }
+        fun off(pitch:Int,ch:Int,time:Long){inner.off(pitch,ch,time)}
+        fun control(number:Int){inner.control(number)}
+        fun abort(){inner.abort();wrong=true}
+        fun values():List<Int> = if(complete)velocities.toList() else emptyList()
+    }
     fun chord(target:List<Int>,actual:List<Played>,closed:Boolean,sync:Long=180L,allowSingle:Boolean=false):Boolean{
         if(!closed||sync !in 1..500||target.size !in (if(allowSingle)1 else 2)..8||target.toSet().size!=target.size||target.any{it !in 0..127}||actual.size!=target.size||actual.map{it.pitch}.sorted()!=target.sorted()||actual.any{it.off<=it.on})return false
         val latest=actual.maxOf{it.on};val earliest=actual.minOf{it.on}
