@@ -191,6 +191,11 @@
         }
         button(c,"Итоговое занятие",true){methodCourseLesson(id)}.tag="method-guardian-lesson"
         button(c,"Все миры"){methodCourseIntro()}
+        if(!methodCourseUiFixture){
+            val hint=methodHandsHint(c,if(ready)"Нажми любую клавишу, чтобы продолжить" else "Нажми любую клавишу для следующей тренировки Стража"){methodHandsAdvanceGuardian(id)}
+            methodHandsInstall({true}){hint.performClick()}
+            if(midi.ready){val gen=pageGeneration;hint.postDelayed({if(gen==pageGeneration&&midi.ready&&hasWindowFocus())hint.performClick()},300)}
+        }
     }
     private fun methodCourseOpenTraining(lesson:String,taskId:String){
         if(!methodCourseRequireAccess(lesson))return
@@ -318,6 +323,10 @@
             methodStageTile(grid,i+1,s.getString("title"),methodStageDone(id,i),methodStageBlocker(id,i)<0,"method-screen-"+i){methodCourseScreen(id,i)}
         }
         button(c,"Все миры"){methodCourseIntro()}
+        if(!methodCourseUiFixture&&currentStage>=0){
+            val hint=methodHandsHint(c,"Нажми любую клавишу, чтобы начать этап "+(currentStage+1)){methodCourseScreen(id,currentStage)}
+            methodHandsInstall({true}){hint.performClick()}
+        }
     }
     private fun methodCourseScreen(id:String,index:Int){
         if(!methodRequireStage(id,index))return
@@ -517,7 +526,7 @@
                 if(t.has("supplement"))button(body,"Сыграть по нотному стану"){methodCourseRunTask(lesson,screenIndex,taskIndex,null,true)}
                 if(!pitchRecall&&t.optBoolean("recallPractice")&&state=="pitch_drill_ok")button(body,"Повторить без подсветки и аудио",true){methodCourseRunTask(lesson,screenIndex,taskIndex,null,false,true)}
                 if(!pitchRecall&&methodTaskEvidence(t)&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
-            }
+            }else if(ru.keyquest.core.MethodCourseLogic.trainingPassed(state)&&midi.ready)methodHandsAdvanceGuardian(guardian)
         }
         fun play(notes:List<Int>,done:()->Unit){
             if(!live())return
@@ -1504,5 +1513,7 @@
         // not intercept specialized timed/velocity/studio state machines.
         val safeAdapter=t.optString("adapter") in setOf("pitch_drill","theory_drill","ear_drill","echo_drill","audio_example")||
             id in setOf("002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02","002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02")
-        if(!methodCourseUiFixture)methodHandsPanel(body,info,{capture==null&&(specializedIdle?.invoke()!=false)},{if(finished&&methodTaskEvidence(t)&&guardian==null)methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished},handsEditor||(!safeAdapter&&specializedIdle==null))
+        if(!methodCourseUiFixture)methodHandsPanel(body,info,{capture==null&&(specializedIdle?.invoke()!=false)},{if(finished&&guardian!=null&&ru.keyquest.core.MethodCourseLogic.trainingPassed(methodGuardianState(guardian,id)))methodHandsAdvanceGuardian(guardian)
+            else if(finished&&methodTaskEvidence(t)&&guardian==null)methodHandsAdvanceCourse(lesson,screenIndex)
+            else methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished},handsEditor||(!safeAdapter&&specializedIdle==null))
     }

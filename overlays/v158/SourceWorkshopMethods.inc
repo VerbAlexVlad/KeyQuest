@@ -98,7 +98,8 @@
             val resultLabel=when(outcome){"passed"->"Условия упражнения выполнены. ";"review"->"Нужно повторить упражнение. ";"not_evaluated"->"Попытка не оценена. ";else->""}
             info.text=resultLabel+report+if(saved)(if(control&&firstAttempt)"\nПервый локальный отчёт сохранён отдельно. Независимость не подтверждена." else if(control)"\nОтчёт репетиции сохранён. Первый результат не изменён." else "\nЛокальный отчёт сохранён. Звёзды и независимый зачёт не начислены.") else "\nОтчёт не сохранён."
             button(body,"К заданию"){methodCourseScreen(lesson,screenIndex)}
-            if(saved&&outcome=="passed"&&!supplement&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
+            if(saved&&outcome=="passed"&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
+            else if(saved&&outcome=="report_only"&&!supplement&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
         }
         fun noteName(n:Int)=methodCourseName(n)+" "+(n/12-1)
         // Render each measure on its own row, so small phones do not squeeze the notation.
@@ -725,7 +726,9 @@
                                     val updated=org.json.JSONArray();for(j in maxOf(0,old.length()-49) until old.length())updated.put(old.get(j));updated.put(item)
                                     if(!prefs.edit().putString(key,updated.toString()).commit())info.text=line+"\nНе удалось сохранить дубль."
                                 }
-                                if(control){next()}else{beat.text="Попытка завершена. Можно повторить или продолжить."}
+                                if(control){next()}
+                                else if(!methodCourseUiFixture&&midi.ready&&supplement&&frameOutcomes[index]=="passed"){next()}
+                                else{beat.text="Попытка завершена. Можно повторить или продолжить."}
                                 return
                             }
                             beat.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse).coerceAtMost(countIn.toLong()) else if(elapsed<total)"Играй" else "Отпусти клавиши"

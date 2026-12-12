@@ -17,7 +17,7 @@ assert before.rstrip().endswith("{")
 line=before.rsplit("\n",2)[-2]
 assert "method001Task" in line and "methodCourseTask" in line,line
 s=s[:a]+s[a:].replace("            pilotInput?.invoke(e)","            if(!methodHandsMidi(e))pilotInput?.invoke(e)",1)
-once('screen=="method001Task"||screen=="methodCourseTask"){','screen=="method001Task"||screen=="methodCourseTask"||screen=="methodCourseScreen"){')
+once('screen=="method001Task"||screen=="methodCourseTask"){','screen=="method001Task"||screen=="methodCourseTask"||screen=="methodCourseScreen"||screen=="methodGuardian"||screen=="method001Intro"||screen=="methodCourseLesson"){')
 # Scope edits to the first-lesson code, not to shared audio/other exercises.
 a=s.index("    private fun method001Task(index:Int){")
 b=s.index("\n    private fun ",a+10)

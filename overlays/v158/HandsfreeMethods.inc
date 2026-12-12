@@ -18,18 +18,19 @@
     private fun methodHandsMidi(event:MidiEvent):Boolean{
         if(methodCourseUiFixture||methodHandsGeneration!=pageGeneration||!midi.ready||!hasWindowFocus())return false
         val available=methodHandsIdle?.invoke()==true
+        val audioBlocked=available&&methodHandsAudioBusy()
         val result=when(event){
-            is MidiEvent.NoteOn->if(event.velocity>0)methodHandsTapGate.down(event.channel,event.note,available||methodHandsAudioBusy(),available&&!methodHandsAudioBusy())
-                else methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
-            is MidiEvent.NoteOff->methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
-            is MidiEvent.Control->{if(event.number in listOf(120,123))methodHandsTapGate.reset();return available||methodHandsAudioBusy()}
+            is MidiEvent.NoteOn->if(event.velocity>0)methodHandsTapGate.down(event.channel,event.note,available,available&&!audioBlocked)
+                else methodHandsTapGate.up(event.channel,event.note,available&&!audioBlocked)
+            is MidiEvent.NoteOff->methodHandsTapGate.up(event.channel,event.note,available&&!audioBlocked)
+            is MidiEvent.Control->{if(event.number in listOf(120,123))methodHandsTapGate.reset();return available}
         }
-        if(result.fire!=null&&available&&!methodHandsAudioBusy()){
+        if(result.fire!=null&&available&&!audioBlocked){
             val entry=methodHandsEntry.takeIf{methodHandsEntryGeneration==pageGeneration}
             if(entry!=null){methodHandsEntry=null;entry(result.fire!!)}
             else methodHandsAction?.invoke(result.fire!!)
         }
-        return result.consume||available||methodHandsAudioBusy()
+        return result.consume||available
     }
     private fun methodHandsHint(parent:android.widget.LinearLayout,label:String,action:()->Unit):android.widget.TextView{
         val hint=method001Plain(label,14f).apply{
@@ -226,6 +227,22 @@
         }
         hint.setOnClickListener{if(idle()&&!methodHandsAudioBusy()){if(finished())onRetry()else if(editor)menu().getOrNull(cursor)?.let{activate(it)}else options().singleOrNull()?.let{played[it]=true;it.performClick()}}}
         hint.post{refresh()}
+    }
+    private fun methodHandsAdvanceGuardian(id:String){
+        if(methodCourseUiFixture||!midi.ready)return
+        val gen=pageGeneration
+        body.postDelayed({
+            if(gen!=pageGeneration||!midi.ready||!hasWindowFocus())return@postDelayed
+            val g=methodGuardianData(id)?:return@postDelayed
+            val tasks=method001Objects(g.getJSONArray("tasks"))
+            val next=tasks.firstOrNull{!ru.keyquest.core.MethodCourseLogic.trainingPassed(methodGuardianState(id,it.getString("id")))}
+            if(next!=null)methodCourseRunTask(next.getString("lesson"),next.getInt("screen"),next.getInt("task"),id)
+            else if(tasks.isNotEmpty()){
+                val route=methodRouteTokens()
+                val following=route.getOrNull(route.indexOf("g:"+id)+1)
+                if(following!=null)methodOpenRoute(following)else methodCourseIntro()
+            }
+        },850)
     }
     private fun methodHandsAdvanceCourse(lesson:String,screenIndex:Int){
         if(methodCourseUiFixture||!midi.ready)return

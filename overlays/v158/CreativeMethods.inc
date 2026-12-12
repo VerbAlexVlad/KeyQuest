@@ -198,12 +198,13 @@
                 val held=mutableMapOf<Int,Pair<Long,Int>>()
                 val notes=mutableListOf<org.json.JSONObject>()
                 var draft:org.json.JSONObject?=null
+                var stopRecording:(()->Unit)?=null
                 fun render(){
                     body.removeAllViews()
                     add(body,method001Plain("Запись исполнения · только MIDI",20f),4)
-                    add(body,method001Plain("Играй без педали и автоаккомпанемента. Записываются нажатия, отпускания и velocity; максимум 120 секунд. Это не микрофон.",14f),4)
+                    add(body,method001Plain("Играй без педали и автоаккомпанемента. Записываются нажатия, отпускания и velocity; максимум 120 секунд. Для окончания отпусти все клавиши и нажми педаль один раз. Это не микрофон.",14f),4)
                     if(active){
-                        button(body,"Остановить запись",true){
+                        val stop=button(body,"Остановить запись",true){
                             if(!active)return@button
                             active=false;stopLab()
                             val duration=(System.nanoTime()/1_000_000L-start).coerceAtLeast(0)
@@ -213,6 +214,7 @@
                             if(!metricsOnly)result.put("notes",org.json.JSONArray(notes.sortedBy{it.getLong("on")}))
                             draft=result;notes.clear();render()
                         }
+                        stopRecording={stop.performClick()}
                         return
                     }
                     val result=draft
@@ -255,7 +257,10 @@
                                         else{channel=event.channel;held[event.note]=now to event.velocity}
                                     }
                                     is MidiEvent.NoteOff->off(event.note,event.channel,now)
-                                    is MidiEvent.Control->if(event.number in listOf(64,120,121,123))invalid=true
+                                    is MidiEvent.Control->{
+                                        if(event.number==64&&event.value>=64&&!methodCourseUiFixture&&held.isEmpty()&&notes.isNotEmpty()&&event.channel==channel){stopRecording?.invoke()}
+                                        else if(event.number in listOf(64,120,121,123))invalid=true
+                                    }
                                 }
                             }
                         }

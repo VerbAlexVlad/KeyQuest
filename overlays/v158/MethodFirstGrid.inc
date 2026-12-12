@@ -14,4 +14,5 @@
             methodStageTile(grid,index+1,s.getString("title"),methodStageDone("001",index),methodStageBlocker("001",index)<0,"method-screen-"+index){method001OpenStage(index)}
         }
         button(c,"В миры"){home()}
+        if(!methodCourseUiFixture){val hint=methodHandsHint(c,"Нажми любую клавишу, чтобы начать этап "+(current+1)){method001OpenStage(current)};methodHandsInstall({true}){hint.performClick()}}
     }
