@@ -282,6 +282,10 @@
             val continueExample=buttons.firstOrNull{it.text.toString()=="Продолжить обучение"}
             val optionalExample=buttons.firstOrNull{it.text.toString() in setOf("Послушать пример","Послушать пример звука","Послушать")}
             if(continueExample!=null&&optionalExample!=null)return listOf(optionalExample,continueExample)
+            // Exposition adapters which require listening retain their existing
+            // heard/completion guard, but both commands are visible together.
+            val nextExample=buttons.firstOrNull{it.text.toString() in setOf("Дальше","Продолжить","Следующий пример")}
+            if(buttons.size==2&&optionalExample!=null&&nextExample!=null)return listOf(optionalExample,nextExample)
             val starts=buttons.filter{it.text.toString() in setOf("Начать игру","Начать с отсчётом","Начать","Играть","Повторить на MIDI","Начать ответ на MIDI","Начать тренировку","Начать сравнения","Начать пробную проверку","Повторить знакомый вариант","Начать новую попытку","Следующее сравнение","Дальше","Продолжить","Исправить ответ","Повторить все пять вопросов","Повторить фразы","Проверить педаль")}
             val sample=buttons.firstOrNull{it.text.toString() in setOf("Прослушать образец","Послушать","Послушать два звука","Послушать диктант")}
             val message=feedback.text.toString()
@@ -301,7 +305,7 @@
             if(editor)compactControls(buttons)
             if(!midi.ready){methodHandsTapGate.reset();methodHandsEntry=null}
             if(field?.isAttachedToWindow==false)field=null
-            decorateAnswers(buttons,midi.ready&&idle()&&!finished()&&!methodHandsAudioBusy())
+            decorateAnswers(buttons,idle()&&!finished()&&!methodHandsAudioBusy())
             val label=when{
                 !midi.ready->"MIDI отключён · используй экран или подключи синтезатор"
                 methodHandsAudioBusy()->"Слушай пример до конца"

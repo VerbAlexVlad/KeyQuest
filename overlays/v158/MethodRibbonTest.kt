@@ -98,6 +98,7 @@ class MethodPrimaryCourseTest {
                 repeat(20){if(hint.isShown)hint.performClick()}
                 assertFalse(hint.isShown)
                 assertTrue(views(a).filterIsInstance<android.widget.TextView>().any{it.isShown&&it.text.toString()=="Послушать"})
+                assertTrue(views(a).filterIsInstance<android.widget.TextView>().any{it.isShown&&it.text.toString()=="Продолжить обучение"})
                 assertFalse(views(a).filterIsInstance<android.widget.TextView>().any{it.isShown&&it.text.toString() in setOf("Дальше","К списку экранов")})
             }
         }
@@ -131,6 +132,41 @@ class MethodPrimaryCourseTest {
                     assertEquals("а",field.text.toString())
                     action(61);assertEquals("pitch",selected)
                 }finally{host.removeView(parent)}
+            }
+        }
+    }
+
+    @Test fun audioExampleOffersSeparateWhiteAndBlackCommands(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            lateinit var whiteButton:android.widget.TextView
+            lateinit var blackButton:android.widget.TextView
+            var played=0
+            var continued=0
+            scenario.onActivity{a->
+                val host=a.findViewById<ViewGroup>(android.R.id.content)
+                val parent=LinearLayout(a).apply{orientation=LinearLayout.VERTICAL}
+                val panel=LinearLayout(a).apply{orientation=LinearLayout.VERTICAL}
+                host.addView(parent);parent.addView(panel)
+                whiteButton=android.widget.Button(a).apply{text="Послушать";setOnClickListener{played++}}
+                blackButton=android.widget.Button(a).apply{text="Продолжить обучение";setOnClickListener{continued++}}
+                panel.addView(whiteButton);panel.addView(blackButton)
+                val info=android.widget.TextView(a);parent.addView(info)
+                val method=MainActivity::class.java.declaredMethods.single{it.name=="methodHandsPanel"}.apply{isAccessible=true}
+                val idle:()->Boolean={true};val retry:()->Unit={};val finished:()->Boolean={false}
+                method.invoke(a,panel,info,idle,retry,finished,false)
+            }
+            androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().waitForIdleSync()
+            scenario.onActivity{a->
+                assertNotNull(whiteButton.compoundDrawables[0]);assertNotNull(blackButton.compoundDrawables[0])
+                assertTrue(whiteButton.contentDescription.toString().startsWith("Любая белая"))
+                assertTrue(blackButton.contentDescription.toString().startsWith("Любая чёрная"))
+                @Suppress("UNCHECKED_CAST")
+                val action=MainActivity::class.java.getDeclaredField("methodHandsAction").apply{isAccessible=true}.get(a) as (Int)->Unit
+                action(60);action(64)
+                assertEquals(2,played);assertEquals(0,continued)
+                action(61);assertEquals(1,continued)
+                val parent=whiteButton.parent.parent as View
+                (parent.parent as ViewGroup).removeView(parent)
             }
         }
     }

@@ -432,5 +432,5 @@ runpy.run_path(str(src/"midi_polish.py"))
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.72-methodcourse-primary"').replace("versionCode = 162","versionCode = 216"),encoding="utf-8")
-print("4.0.72: MIDI attach picker, answer key artwork and explicit example continuation.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.73-methodcourse-primary"').replace("versionCode = 162","versionCode = 217"),encoding="utf-8")
+print("4.0.73: consistent listen/continue key pairs and Android UI regression.")
