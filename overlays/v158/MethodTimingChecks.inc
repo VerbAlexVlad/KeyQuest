@@ -88,6 +88,19 @@ fun auditMethodTiming(ok:(Boolean,String)->Unit){
     val disconnect=ru.keyquest.core.MethodTiming.Capture();disconnect.on(60,0,80,0);disconnect.abort();ok(!disconnect.complete,"interrupted capture")
     val held=ru.keyquest.core.MethodTiming.Capture();held.on(60,0,80,0);ok(!held.complete,"unreleased key")
     val zero=ru.keyquest.core.MethodTiming.Capture();zero.on(60,0,80,0);zero.on(60,0,0,100);ok(zero.complete&&zero.snapshot().size==1,"zero velocity off")
+    val cn=listOf(ru.keyquest.core.MethodTiming.Note(60,0,1000),ru.keyquest.core.MethodTiming.Note(62,1000,500),ru.keyquest.core.MethodTiming.Note(64,1500,500))
+    val ca=cn.map{ru.keyquest.core.MethodTiming.Played(it.pitch,it.at,it.at+it.duration)}
+    ok(m.control(cn,ca,2000,500,true,3,listOf(0)).passed,"control timing exact")
+    ok(!m.control(cn,ca.dropLast(1),2000,500,true,2,listOf(0)).passed,"control missing note")
+    ok(!m.control(cn,ca+ca.last(),2000,500,true,2,listOf(0)).passed,"control extra note")
+    ok(!m.control(cn,ca.mapIndexed{i,p->if(i==0)p.copy(off=500)else p},2000,500,true,3,listOf(0)).passed,"control required half-note hold")
+    val late=ca.mapIndexed{i,p->if(i==1)p.copy(on=1120)else p}
+    ok(m.control(cn,late,2000,500,true,2,listOf(0)).passed,"control one permitted late attack")
+    ok(!m.control(cn,late,2000,500,true,3,listOf(0)).passed,"control exact attack threshold")
+    ok(!m.control(cn,ca.mapIndexed{i,p->if(i==1)p.copy(pitch=64)else p},2000,500,true,2,listOf(0)).passed,"control wrong pitch")
+    ok(!m.control(cn,ca,2000,500,false,2,listOf(0)).passed,"control interruption")
+    ok(!m.control(cn,ca,2000,500,true,2,listOf(3)).passed,"control invalid hold index")
+    ok(m.control(cn,ca.mapIndexed{i,p->if(i==0)p.copy(off=500)else p},2000,500,true,3,emptyList()).passed,"pulse check does not require holds")
     val time=ru.keyquest.core.MethodTiming.Capture();time.on(60,0,80,10);time.off(60,0,9);ok(time.invalid,"nonmonotonic event")
     val repeated=ru.keyquest.core.MethodTiming.Capture();repeated.on(60,0,80,0);repeated.off(60,0,100);repeated.on(60,0,80,100);repeated.off(60,0,200);ok(repeated.complete&&repeated.snapshot().size==2,"repeated pitch with release")
 }

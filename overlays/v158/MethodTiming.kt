@@ -92,6 +92,19 @@ object MethodTiming {
         }
         return Report(notes.size,pitch,attack,hold,extra,missing,gaps.size,good,true)
     }
+    data class ControlReport(val correctPitch:Int,val attacks:Int,val holds:Int,val requiredHolds:Int,val expected:Int,val valid:Boolean,val passed:Boolean)
+    /** Ordered monophonic candidate assessment. No calibration or course credit. */
+    fun control(notes:List<Note>,actual:List<Played>,total:Long,pulse:Long,closed:Boolean,minAttacks:Int,requiredHolds:List<Int>):ControlReport{
+        val n=notes.size
+        val valid=closed&&n>0&&pulse in 100..6000&&total in 1..180000&&minAttacks in 1..n&&requiredHolds.distinct().size==requiredHolds.size&&requiredHolds.all{it in notes.indices}&&
+            notes.all{it.pitch in 0..127&&it.at>=0&&it.duration>0&&it.at<=total&&it.duration<=total-it.at}&&notes.zipWithNext().all{(a,b)->a.at+a.duration<=b.at}&&
+            actual.size==n&&actual.all{it.pitch in 0..127&&it.off>it.on&&it.off<=total+minOf(250L,pulse/5)}&&actual.zipWithNext().all{(a,b)->a.on<b.on&&a.off<=b.on+minOf(80L,pulse/10)}
+        if(!valid)return ControlReport(0,0,0,requiredHolds.size,n,false,false)
+        val matching=notes.indices.filter{notes[it].pitch==actual[it].pitch}
+        val attacks=matching.count{abs(notes[it].at-actual[it].on)<=minOf(250L,pulse/5)}
+        val holds=requiredHolds.count{i->i in matching&&(actual[i].off-actual[i].on)>=notes[i].duration*.65&&(actual[i].off-actual[i].on)<=notes[i].duration*1.20}
+        return ControlReport(matching.size,attacks,holds,requiredHolds.size,n,true,matching.size==n&&attacks>=minAttacks&&holds==requiredHolds.size)
+    }
     data class Articulation(val pitchesAndAttacks:Boolean,val good:Int,val expected:Int,val required:Int){
         val passed get()=pitchesAndAttacks&&expected>0&&required in 1..expected&&good>=required
     }

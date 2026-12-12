@@ -3,7 +3,8 @@
         val plan=t.getJSONObject("controlPreview")
         val variants=method001Objects(plan.getJSONArray("variants"))
         val prefs=getSharedPreferences("methodcourse_control_preview_v1",MODE_PRIVATE)
-        val midiMode=plan.getString("kind")=="midi"
+        val kind=plan.getString("kind")
+        val midiMode=kind!="quiz"
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,null)},false,"methodCourseTask","Самостоятельная проверка","Пробный контроль")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
@@ -45,6 +46,108 @@
             }
             render()
         }
+        // Static treble staff: no pitch labels, cursor, or answer-key highlights.
+        fun staff(notes:List<Int>,durations:List<Int>,starts:List<Int>,total:Int){
+            add(body,method001Plain(if(total==3840)"Скрипичный ключ · 4/4" else "Скрипичный ключ",14f),4)
+            val view=object:android.view.View(this@MainActivity){
+                val paint=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
+                override fun onDraw(canvas:android.graphics.Canvas){
+                    canvas.drawColor(0xfffaf7ed.toInt())
+                    val w=width.toFloat();val h=height.toFloat()
+                    val step=minOf(h/12f,w/24f);val bottom=h*.65f
+                    val left=step*3.4f;val right=w-step
+                    paint.color=0xff252525.toInt();paint.strokeWidth=1.5f
+                    for(i in 0..4)canvas.drawLine(step,bottom-i*step,right,bottom-i*step,paint)
+                    paint.textSize=step*3.5f
+                    canvas.drawText("𝄞",step,bottom+step*.5f,paint)
+                    val available=right-left-step*1.5f
+                    fun x(t:Int)=left+available*t/total.toFloat()
+                    for(i in notes.indices){
+                        val degree=when(notes[i]){60->-2;62->-1;64->0;65->1;67->2;else->0}
+                        val y=bottom-degree*step/2f;val px=x(starts[i])
+                        if(notes[i]==60)canvas.drawLine(px-step*.8f,y,px+step*.8f,y,paint)
+                        paint.style=if(durations[i]==960||durations[i]==0)android.graphics.Paint.Style.STROKE else android.graphics.Paint.Style.FILL
+                        paint.strokeWidth=2f
+                        canvas.drawOval(px-step*.54f,y-step*.35f,px+step*.54f,y+step*.35f,paint)
+                        paint.style=android.graphics.Paint.Style.FILL
+                        if(durations[i]>0)canvas.drawLine(px+step*.5f,y,px+step*.5f,y-step*2.7f,paint)
+                    }
+                    if(total==3840)canvas.drawLine(x(1920)-step*.75f,bottom-4*step,x(1920)-step*.75f,bottom,paint)
+                    canvas.drawLine(right,bottom-4*step,right,bottom,paint)
+                }
+            }
+            add(body,view,6,180)
+        }
+        var chosenTempo=50
+        fun timed(v:org.json.JSONObject){
+            body.removeAllViews()
+            val timing=ru.keyquest.core.MethodTiming
+            val ticks=method001Objects(v.getJSONArray("notes"))
+            val totalTicks=v.getInt("totalTicks")
+            val tempo=chosenTempo
+            fun ms(t:Int)=kotlin.math.round(t.toDouble()*60000.0/(tempo*480)).toLong()
+            val notes=ticks.map{a->val at=a.getInt("at");ru.keyquest.core.MethodTiming.Note(a.getInt("pitch"),ms(at),ms(at+a.getInt("duration"))-ms(at))}
+            val total=ms(totalTicks);val pulse=ms(480)
+            val required=method001Ints(v.getJSONArray("requiredHolds"))
+            add(body,method001Plain("Темп: "+tempo+" BPM. После трёх сигналов начни играть. Без педали.",16f),4)
+            if(plan.getString("display")=="staff")staff(ticks.map{it.getInt("pitch")},ticks.map{it.getInt("duration")},ticks.map{it.getInt("at")},totalTicks)
+            else add(body,method001Plain(ticks.joinToString(" – "){methodCourseName(it.getInt("pitch"))},24f),6)
+            add(body,method001Plain("Проверяем все высоты, не менее "+v.getInt("minAttacks")+" из "+notes.size+" атак"+if(required.isEmpty())". Длительность удержания не оценивается." else " и удержание половинных нот. Допуски пробные.",14f),4)
+            var pending=false;var active=false
+            val cap=ru.keyquest.core.MethodTiming.Capture()
+            val beat=method001Plain("Приготовься",18f);add(body,beat,6)
+            button(body,"Начать с отсчётом",true){
+                if(!live()||pending||active)return@button
+                if(!midi.ready){info.text="Подключи синтезатор по MIDI.";return@button}
+                pending=true
+                ensureAudio(c){
+                    if(!live()||!pending)return@ensureAudio
+                    pending=false
+                    if(!midi.ready||!hasWindowFocus()){finish(false,"Попытка прервана.");return@ensureAudio}
+                    stopLab();active=true
+                    val token=labToken
+                    val origin=System.nanoTime()/1_000_000L+250L+3*pulse
+                    val handler=android.os.Handler(android.os.Looper.getMainLooper())
+                    fun fail(message:String){if(active&&live()){active=false;cap.abort();finish(false,message)}}
+                    for(tick in -3 until totalTicks/480){
+                        val moment=origin+ms(tick*480)
+                        at(moment*1_000_000L,token){
+                            if(active&&live()){
+                                val stream=audio.note(84,48)
+                                if(stream==0)fail("Отсчёт не воспроизведён. Попытка не оценена.")
+                                else at((moment+65L)*1_000_000L,token){audio.stop(stream)}
+                            }
+                        }
+                    }
+                    pilotInput={event->
+                        if(active&&live()&&midi.ready&&hasWindowFocus()){
+                            val now=System.nanoTime()/1_000_000L-origin
+                            when(event){
+                                is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now)
+                                is MidiEvent.NoteOff->cap.off(event.note,event.channel,now)
+                                is MidiEvent.Control->cap.control(event.number)
+                            }
+                            if(cap.invalid)fail("Некорректные MIDI-события. Попытка не оценена.")
+                        }
+                    }
+                    fun monitor(){
+                        if(!active||!live()){cap.abort();return}
+                        if(!midi.ready||!hasWindowFocus()){fail("Связь или окно потеряны. Попытка прервана.");return}
+                        val elapsed=System.nanoTime()/1_000_000L-origin
+                        if(elapsed>=total+minOf(250L,pulse/5)+100L){
+                            active=false
+                            val r=timing.control(notes,cap.snapshot(),total,pulse,cap.complete,v.getInt("minAttacks"),required)
+                            val result=if(!r.valid)"Попытка не соответствует условиям: число нот, отпускания или порядок событий." else "Высоты: "+r.correctPitch+"/"+r.expected+" · атаки: "+r.attacks+"/"+r.expected+" · половинные: "+r.holds+"/"+r.requiredHolds
+                            finish(r.passed,"Темп "+tempo+" BPM. "+result)
+                            return
+                        }
+                        beat.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse).coerceAtMost(3L) else if(elapsed<total)"Играй" else "Отпусти клавиши"
+                        handler.postDelayed({monitor()},30)
+                    }
+                    monitor()
+                }
+            }
+        }
         fun playing(v:org.json.JSONObject){
             val patterns=method001Objects(v.getJSONArray("patterns"))
             val policy=plan.getString("policy")
@@ -62,8 +165,13 @@
                 val target=method001Ints(patterns[results.size].getJSONArray("notes"))
                 val phrase=target.joinToString(" – "){n->if(plan.getString("display")=="letters")letters[n%12] else methodCourseName(n)+(n/12-1).toString()}
                 add(body,method001Plain("Фрагмент "+(results.size+1)+" из "+patterns.size,14f),4)
-                add(body,method001Plain(phrase,23f),8)
-                add(body,method001Plain(if(policy=="octave_shift")"Играй в удобной октаве, сохраняя интервалы и направление." else "Играй в указанной октаве. Цифра 4 обозначает первую октаву.",14f),4)
+                if(plan.getString("display")=="staff"){
+                    staff(target,List(target.size){0},target.indices.map{it*480},target.size*480)
+                    add(body,method001Plain("Сыграй ноты со стана в свободном темпе. Длительности не оцениваются.",14f),4)
+                }else{
+                    add(body,method001Plain(phrase,23f),8)
+                    add(body,method001Plain(if(policy=="octave_shift")"Играй в удобной октаве, сохраняя интервалы и направление." else "Играй в указанной октаве. Цифра 4 обозначает первую октаву.",14f),4)
+                }
                 val cap=ru.keyquest.core.Method001Logic.Capture(target.size)
                 val step=results.size
                 var active=false
@@ -109,11 +217,18 @@
         }
         if(v==null){info.text="Все локальные варианты уже предъявлены. Новых вариантов пока нет; повтори обычную тренировку."}
         else{
+            if(kind=="timed"){
+                val tempoText=method001Plain("Выбран темп: "+chosenTempo+" BPM",16f)
+                add(body,tempoText,4)
+                for(bpm in method001Ints(plan.getJSONArray("tempos")))button(body,bpm.toString()+" BPM"){
+                    chosenTempo=bpm;tempoText.text="Выбран темп: "+bpm+" BPM"
+                }
+            }
             val start=button(body,"Начать новую попытку",true){
                 if(live()&&!prefs.contains("shown_"+v.getString("id"))){
                     if(midiMode&&!midi.ready){info.text="Подключи синтезатор по USB-MIDI."}
                     else if(!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit()){info.text="Не удалось записать предъявление. Попытка не начата."}
-                    else{info.text="";if(midiMode)playing(v) else quiz(v)}
+                    else{info.text="";when(kind){"timed"->timed(v);"midi"->playing(v);else->quiz(v)}}
                 }
             }
             start.tag="method-control-start"

@@ -38,5 +38,31 @@ def make_controls(data,load,tasks):
             assert len(entries)==2
             pairs=[(e,) for e in entries];policy="exact";display="russian"
         result[tid]={"kind":"midi","policy":policy,"display":display,"variants":[{"id":"+".join(e["id"] for e in pair),"patterns":[pattern(e) for e in pair]} for pair in pairs]}
-    assert len(result)==7 and all(t in tasks and "control" in tasks[t]["mode"] for t in result)
+    # Staff reading: pitch only, without names or keyboard hints.
+    tid="008.06-T02"
+    entries=groups[tid]
+    assert len(entries)==2 and all(e["type"]=="sequence" and review[e["id"]]["decision"]=="candidate_no_match_in_checked_scope" for e in entries)
+    assert all(len(e["payload"]["notes"])==5 and set(e["payload"]["notes"])<={60,62,64} for e in entries)
+    result[tid]={"kind":"midi","policy":"exact","display":"staff","variants":[{"id":e["id"],"patterns":[{"notes":e["payload"]["notes"]}]} for e in entries]}
+    # Timed candidates: keep the original attack and half-note requirements separate.
+    for tid,ids,min_attacks,display,tempos in (
+        ("006.06-T02",["006.06-R01","006.06-R02"],4,"names",[40,50,60]),
+        ("009.07-T02",["009.07-R03","009.07-R04"],3,"staff",[40,50,60]),
+        ("010.06-T02",["010.06-R01","010.06-R02","010.06-R05","010.06-R06"],5,"staff",[40,50,60])):
+        variants=[]
+        for e in groups[tid]:
+            if e["id"] not in ids:continue
+            assert e["type"]=="timed_sequence" and e["mode"]=="independent" and review[e["id"]]["decision"]=="candidate_no_match_in_checked_scope"
+            p=e["payload"];attacks=p["attacks"];total=p["totalTicks"]
+            assert p["ppq"]==480 and total in (1920,3840)
+            assert all(len(a["midi"])==1 and a["midi"][0] in (60,62,64,65,67) and a["duration"] in (480,960) for a in attacks)
+            assert [a["at"] for a in attacks]==[sum(b["duration"] for b in attacks[:i]) for i in range(len(attacks))]
+            assert sum(a["duration"] for a in attacks)==total
+            required=[i for i,a in enumerate(attacks) if a["duration"]==960]
+            assert len(attacks)==(6 if tid=="010.06-T02" else min_attacks)
+            assert len(required)==(2 if tid=="010.06-T02" else 1 if tid=="009.07-T02" else 0)
+            variants.append({"id":e["id"],"notes":[{"pitch":a["midi"][0],"at":a["at"],"duration":a["duration"]} for a in attacks],"totalTicks":total,"requiredHolds":required,"minAttacks":min_attacks})
+        assert len(variants)==len(ids)
+        result[tid]={"kind":"timed","display":display,"tempos":tempos,"variants":variants}
+    assert len(result)==11 and all(t in tasks and "control" in tasks[t]["mode"] for t in result)
     return result,groups

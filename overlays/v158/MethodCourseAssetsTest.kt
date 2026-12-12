@@ -48,7 +48,10 @@ class MethodCourseAssetsTest {
                         if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview"))connected++
                         if(t.has("controlPreview")){
                             previews++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertTrue(t.getString("mode").contains("control"));assertFalse(t.getString("id") in expectedScored)
-                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi"));assertEquals(2,p.getJSONArray("variants").length())
+                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi","timed"));assertTrue(p.getJSONArray("variants").length() in 2..4)
+                            if(p.getString("kind")=="timed")for(k in 0 until p.getJSONArray("variants").length()){
+                                val v=p.getJSONArray("variants").getJSONObject(k);val ns=v.getJSONArray("notes");assertTrue(ns.length() in 3..6);assertTrue(v.getInt("minAttacks") in 1..ns.length());assertTrue(v.getInt("totalTicks") in setOf(1920,3840))
+                            }
                         }
                         if(t.has("bulkScope")){
                             bulkAdded++
@@ -192,8 +195,8 @@ class MethodCourseAssetsTest {
         assertTrue(coverage.getInt("manualSupport")>=30)
         assertEquals(133,coverage.getInt("previousBulkAdded"))
         assertEquals(20,coverage.getInt("creativeAdded"))
-        assertEquals(7,previews);assertEquals(previews,coverage.getInt("controlPreview"))
-        assertEquals(581,connected)
+        assertEquals(11,previews);assertEquals(previews,coverage.getInt("controlPreview"))
+        assertEquals(585,connected)
         assertEquals(367+bulkAdded+previews,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
