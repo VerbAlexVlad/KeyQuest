@@ -20,6 +20,7 @@ for path in maps:
         tasks[tid]=t
         by_screen[t["screen"]].append(t)
 assert len(tasks)==1238 and len(route)==153
+control_previews,control_reserves=runpy.run_path("overlays/v158/control_catalog.py")["make_controls"](data,load,tasks)
 screens=[s for lesson in route for s in lesson["screens"]]
 assert len(screens)==660 and len({s["id"] for s in screens})==660
 assert set(by_screen)<=set(s["id"] for s in screens)
@@ -217,6 +218,9 @@ for lesson in route:
                     entry["adapter"],entry["payload"],entry["bulkScope"]=creative
                     counts[entry["adapter"]]+=1
                     creative_by_adapter[entry["adapter"]]+=1
+            if t["id"] in control_previews:
+                assert not ready and not entry.get("adapter"),t["id"]
+                entry["controlPreview"]=control_previews[t["id"]]
             adapter=entry.get("adapter","")
             if lid=="001":
                 state="dedicated_first_lesson"
@@ -227,6 +231,9 @@ for lesson in route:
             elif adapter:
                 state="creative_support" if adapter.startswith("creative_") else "manual_support" if adapter=="manual_review" else "exposure" if adapter=="audio_example" else "diagnostic" if adapter=="velocity_calibration" else "partial_training"
                 reason=entry.get("bulkScope","Специализированная учебная тренировка; не самостоятельный зачёт.")
+            elif entry.get("controlPreview"):
+                state="control_preview"
+                reason="Локальный пробный контроль без подсказок в попытке; без подтверждения независимости и зачёта."
             elif re.search(r"control|reserve|candidate|assessment",t["mode"]):
                 state="independent_control_pending"
                 reason="Нужен отдельный проверенный критерий и независимый банк заданий."
@@ -293,7 +300,9 @@ assert study_by_adapter["staff_drill"]>=5 and study_by_adapter["rhythm_builder"]
 assert sum(study_by_adapter.values())==54,study_by_adapter
 assert creative_by_adapter["creative_editor"]==8 and creative_by_adapter["creative_record"]==5 and creative_by_adapter["creative_play"]==4,creative_by_adapter
 assert connected==554+sum(creative_by_adapter.values()),(connected,creative_by_adapter)
-index["coverage"]={"total":1238,"connected":connected,"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
+assert coverage["control_preview"]==len(control_previews)==7
+connected+=coverage["control_preview"]
+index["coverage"]={"total":1238,"connected":connected,"controlPreview":coverage["control_preview"],"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)
 with (audit/"methodcourse-task-coverage.tsv").open("w",encoding="utf-8-sig",newline="") as f:
@@ -301,6 +310,8 @@ with (audit/"methodcourse-task-coverage.tsv").open("w",encoding="utf-8-sig",newl
     writer.writeheader()
     writer.writerows(audit_rows)
 write(audit/"methodcourse-coverage-summary.json",index["coverage"])
+control_rows=[dict(r,reserveCandidates=len(control_reserves.get(r["task"],[]))) for r in audit_rows if re.search(r"control|reserve|candidate|assessment",r["mode"])]
+write(audit/"methodcourse-control-inventory.json",{"total":len(control_rows),"preview":len(control_previews),"tasks":control_rows})
 print("FULL COURSE COVERAGE:",json.dumps(index["coverage"],ensure_ascii=False))
 write(out/"index.json",index)
 print("Guardian rehearsal inventory:", [(g["id"],len(g["tasks"])) for g in guardians])

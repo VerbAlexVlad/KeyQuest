@@ -88,6 +88,15 @@ object MethodCourseLogic {
             else->false
         }
     }
+    data class ControlQuizResult(val correct:Int,val missing:Set<String>,val passed:Boolean)
+    fun controlQuiz(components:List<String>,answers:List<Boolean>,minimum:Int,required:Set<String>):ControlQuizResult{
+        if(components.isEmpty()||components.size!=answers.size||minimum !in 1..components.size||required.isEmpty()||components.toSet()!=required)return ControlQuizResult(0,required,false)
+        val correct=answers.count{it}
+        val missing=required-components.indices.filter{answers[it]}.map{components[it]}.toSet()
+        return ControlQuizResult(correct,missing,correct>=minimum&&missing.isEmpty())
+    }
+    fun nextControlVariant(ids:List<String>,shown:Set<String>):String? =
+        ids.firstOrNull{it.isNotBlank()&&it !in shown}
     fun distinctRegister(first:List<Int>,second:List<Int>):Boolean =
         phrase(first,listOf(60,62,64),"octave_shift")&&
             phrase(second,listOf(60,62,64),"octave_shift")&&first.first()!=second.first()

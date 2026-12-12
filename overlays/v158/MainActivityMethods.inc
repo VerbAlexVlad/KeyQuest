@@ -189,7 +189,9 @@
         }
         val tasks=method001Objects(s.getJSONArray("tasks"))
         for((i,t) in tasks.withIndex()){
-            if(t.getBoolean("ready")){
+            if(t.has("controlPreview")){
+                button(c,(i+1).toString()+". Самостоятельная проверка · пробная"){methodCourseTask(id,index,i)}
+            }else if(t.getBoolean("ready")){
                 val mode=t.getString("mode")
                 val label=when{
                     mode.contains("listening")->"Слух"
@@ -252,6 +254,7 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
+        if(t.has("controlPreview")&&guardian==null){methodControlPreview(lesson,screenIndex,taskIndex,t);return}
         if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){methodCourseScreen(lesson,screenIndex);return}
         var p=t.getJSONObject("payload")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")

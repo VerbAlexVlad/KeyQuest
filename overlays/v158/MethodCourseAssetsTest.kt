@@ -16,7 +16,7 @@ class MethodCourseAssetsTest {
         val blocks=idx.getJSONArray("blocks")
         val ids=mutableSetOf<String>();val screens=mutableSetOf<String>();val tasks=mutableSetOf<String>()
         var ready=0;var drills=0;var timed=0;var chords=0;var texts=0;var links=0
-        var bulkAdded=0;var connected=0
+        var bulkAdded=0;var connected=0;var previews=0
         val earCounts=mutableMapOf<String,Int>()
         for(b in 0 until blocks.length()){
             val ls=blocks.getJSONObject(b).getJSONArray("lessons")
@@ -45,7 +45,11 @@ class MethodCourseAssetsTest {
                     val ts=s.getJSONArray("tasks")
                     for(j in 0 until ts.length()){
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
-                        if(id=="001"||t.getBoolean("ready")||t.has("adapter"))connected++
+                        if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview"))connected++
+                        if(t.has("controlPreview")){
+                            previews++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertTrue(t.getString("mode").contains("control"));assertFalse(t.getString("id") in expectedScored)
+                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi"));assertEquals(2,p.getJSONArray("variants").length())
+                        }
                         if(t.has("bulkScope")){
                             bulkAdded++
                             assertTrue(t.getString("bulkScope").isNotBlank())
@@ -188,8 +192,9 @@ class MethodCourseAssetsTest {
         assertTrue(coverage.getInt("manualSupport")>=30)
         assertEquals(133,coverage.getInt("previousBulkAdded"))
         assertEquals(20,coverage.getInt("creativeAdded"))
-        assertEquals(574,connected)
-        assertEquals(367+bulkAdded,connected)
+        assertEquals(7,previews);assertEquals(previews,coverage.getInt("controlPreview"))
+        assertEquals(581,connected)
+        assertEquals(367+bulkAdded+previews,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
         assertTrue("Ensemble training exists",read("024").getJSONArray("screens").toString().contains("ensembleExample"))
