@@ -1,10 +1,10 @@
     // Hands-free navigation is a separate input consumer. A navigation tap
     // consumes both edges; the next physical key can be musical input.
-    private var methodHandsGeneration=-1
+    private var methodHandsGeneration=-1L
     private var methodHandsIdle:(()->Boolean)?=null
     private var methodHandsAction:((Int)->Unit)?=null
     private val methodHandsTapGate=ru.keyquest.core.MethodCourseLogic.NavigationTap()
-    private var methodHandsAudioGeneration=-1
+    private var methodHandsAudioGeneration=-1L
     private var methodHandsAudioUntil=0L
     private val methodHandsRead=mutableSetOf<String>()
     private fun methodHandsAudioBusy()=methodHandsAudioGeneration==pageGeneration&&android.os.SystemClock.elapsedRealtime()<methodHandsAudioUntil
