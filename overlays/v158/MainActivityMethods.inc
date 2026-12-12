@@ -476,6 +476,7 @@
         if(t.has("bulkScope"))add(c,method001Plain(t.getString("bulkScope"),13f),4)
         add(c,body,6);add(c,info,8)
         var finished=false;var capture:ru.keyquest.core.Method001Logic.Capture?=null
+        var specializedIdle:(()->Boolean)?=null
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
         fun finish(state:String,message:String){
             if(!live())return
@@ -649,6 +650,7 @@
             var channel:Int?=null
             var span:Double?=null
             var current:ru.keyquest.core.MethodTiming.VelocityCapture?=null
+            specializedIdle={current==null}
             fun restart(){
                 current?.abort();current=null;series.clear();performed.clear();channel=null;span=null
             }
@@ -728,6 +730,7 @@
             val sets=p.getJSONArray("sets")
             var position=0
             var current:ru.keyquest.core.MethodTiming.Capture?=null
+            specializedIdle={current==null}
             fun render(){
                 body.removeAllViews()
                 if(position==sets.length()){finish("chord_drill_ok",if(p.optBoolean("ensembleExample"))"Все показанные группы сыграны. Автоаккомпанемент, распознавание аккордов инструментом и самостоятельный выбор обращения не проверены." else "Все группы нажаты вместе и отпущены. Физическая рука и пальцы не оцениваются.");return}
@@ -786,6 +789,7 @@
             var current:ru.keyquest.core.MethodTiming.Capture?=null
             var pending=false
             var request=0L
+            specializedIdle={current==null&&!pending}
             fun render(){
                 body.removeAllViews()
                 if(position==frames.size){finish(if(own)"creative_play_ok" else if(pedal)"pedal_drill_ok" else if(articulation)"articulation_drill_ok" else "timed_drill_ok",if(own)"Собственная мелодия сыграна по временной сетке. Это репетиция, не концертный зачёт." else if(pedal)"Ноты, отпускания клавиш и моменты педали выполнены. Акустическое звучание не измерялось." else if(articulation)"Тренировка артикуляции выполнена. Проверены моменты нажатия и отпускания, не акустическое звучание." else "Все фрагменты сыграны по тренировочной сетке. Это не независимое чтение или подтверждённое освоение.");return}
@@ -797,6 +801,7 @@
                 val pedalPlan=if(pedal)method001Objects(frame.getJSONArray("pedal")) else emptyList()
                 var pedalChecked=false
                 var pedalChecking=false
+                specializedIdle={current==null&&!pending&&!pedalChecking}
                 var cursorTick=-1f
                 val grid=object:android.view.View(this@MainActivity){
                     val pen=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
@@ -1450,5 +1455,5 @@
         // not intercept specialized timed/velocity/studio state machines.
         val safeAdapter=t.optString("adapter") in setOf("pitch_drill","theory_drill","ear_drill","echo_drill","audio_example")||
             id in setOf("002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02","002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02")
-        if(!methodCourseUiFixture&&safeAdapter)methodHandsPanel(body,info,{capture==null},{methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished&&!methodTaskEvidence(t)})
+        if(!methodCourseUiFixture&&(safeAdapter||specializedIdle!=null))methodHandsPanel(body,info,{capture==null&&(specializedIdle?.invoke()!=false)},{methodCourseRunTask(lesson,screenIndex,taskIndex,guardian,supplement,pitchRecall)},{finished&&!methodTaskEvidence(t)})
     }

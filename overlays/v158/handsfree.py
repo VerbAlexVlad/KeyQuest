@@ -42,10 +42,13 @@ once("        fun live()=generation==pageGeneration&&!isFinishing\n        fun s
         }
         fun save''')
 once("            activeContent.visibility=View.GONE\n        }",'''            activeContent.visibility=View.GONE
-            if(!methodCourseUiFixture&&method001TaskDone(task)&&midi.ready){
-                autoAdvance=true
-                methodHandsInstall({true}){}
-                c.postDelayed({if(live()&&midi.ready&&hasWindowFocus())advance()else autoAdvance=false},850)
+            if(!methodCourseUiFixture){
+                if(method001TaskDone(task)&&midi.ready){
+                    autoAdvance=true
+                    methodHandsInstall({true}){}
+                    c.postDelayed({if(live()&&midi.ready&&hasWindowFocus())advance()else autoAdvance=false},850)
+                }else if(!method001TaskDone(task))methodHandsInstall({true}){method001Task(index)}
+                else methodHandsInstall({true}){advance()}
             }
         }''')
 once('        }else add(c,method001Plain("Проверка без подсветки. Результат пробный; история прежних версий пока неполная."),6)','''        }else {
@@ -103,6 +106,17 @@ once('''                    add(activeContent,Method001Keys(this,range[0],range[
 once('''                renderExercise()
                 methodHandsPanel(activeContent,feedback,{!active&&!autoAdvance},{method001Task(index)},{finished&&!autoAdvance})''','''                methodHandsPanel(activeContent,feedback,{!active&&!autoAdvance},{method001Task(index)},{finished&&!autoAdvance})
                 renderExercise()''')
+# Automatic ear playback and advance between comparisons; retain explicit
+# replay controls for touch and retry without replacing the assessment.
+once('                    button(activeContent,"Послушать два звука",true){','                    val listen=button(activeContent,"Послушать два звука",true){')
+once('                        button(activeContent,"Следующее сравнение",true){if(live()&&!finished&&answers.size==questionIndex+1){stopLab();feedback.text="";ear()}}','''                        val nextComparison=button(activeContent,"Следующее сравнение",true){if(live()&&!finished&&answers.size==questionIndex+1){stopLab();feedback.text="";ear()}}
+                        if(!methodCourseUiFixture&&midi.ready)c.postDelayed({if(live()&&!finished&&nextComparison.isAttachedToWindow&&midi.ready)nextComparison.performClick()},650)''')
+once('''                    }
+                }
+                add(activeContent,method001Plain("Три примера:''','''                    }
+                    if(!methodCourseUiFixture&&midi.ready)c.postDelayed({if(live()&&!finished&&listen.isAttachedToWindow&&midi.ready)listen.performClick()},200)
+                }
+                add(activeContent,method001Plain("Три примера:''')
 # Keep audio note capture disabled during app playback; duration follows the
 # already validated source events, with a small release guard.
 s=prefix+s+"\n"+tail

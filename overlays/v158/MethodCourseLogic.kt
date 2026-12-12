@@ -36,10 +36,10 @@ object MethodCourseLogic {
         private val held=mutableSetOf<Pair<Int,Int>>()
         private var invalid=false
         fun reset(){held.clear();invalid=false}
-        fun down(channel:Int,note:Int,enabled:Boolean):TapResult{
+        fun down(channel:Int,note:Int,enabled:Boolean,allowFire:Boolean=enabled):TapResult{
             val key=channel to note
             if(!enabled&&held.isEmpty())return TapResult(false)
-            if(held.isNotEmpty())invalid=true
+            if(held.isNotEmpty()||!allowFire)invalid=true
             if(!held.add(key))invalid=true
             return TapResult(true)
         }

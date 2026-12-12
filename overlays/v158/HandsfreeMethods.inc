@@ -17,7 +17,7 @@
         if(methodCourseUiFixture||methodHandsGeneration!=pageGeneration||!midi.ready||!hasWindowFocus())return false
         val available=methodHandsIdle?.invoke()==true
         val result=when(event){
-            is MidiEvent.NoteOn->if(event.velocity>0)methodHandsTapGate.down(event.channel,event.note,available&&!methodHandsAudioBusy())
+            is MidiEvent.NoteOn->if(event.velocity>0)methodHandsTapGate.down(event.channel,event.note,available||methodHandsAudioBusy(),available&&!methodHandsAudioBusy())
                 else methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
             is MidiEvent.NoteOff->methodHandsTapGate.up(event.channel,event.note,available&&!methodHandsAudioBusy())
             is MidiEvent.Control->{if(event.number in listOf(120,123))methodHandsTapGate.reset();return available||methodHandsAudioBusy()}
@@ -107,18 +107,20 @@
     private fun methodHandsPanel(panel:android.widget.LinearLayout,feedback:android.widget.TextView,idle:()->Boolean,onRetry:()->Unit,finished:()->Boolean){
         val gen=pageGeneration
         val hint=methodHandsHint(panel.parent as android.widget.LinearLayout,"Управление с синтезатора"){}
+        val played=java.util.WeakHashMap<android.widget.TextView,Boolean>()
         fun options():List<android.widget.TextView>{
             val buttons=methodHandsButtons(panel)
-            val starts=buttons.filter{it.text.toString() in setOf("Начать игру","Начать с отсчётом","Начать","Играть","Повторить на MIDI","Начать тренировку","Начать сравнения","Начать пробную проверку","Повторить знакомый вариант","Начать новую попытку","Следующее сравнение","Дальше","Продолжить","Исправить ответ","Повторить все пять вопросов")}
-            val answers=buttons.filterNot{it in starts||it.text.toString().startsWith("Послушать")||it.text.toString().startsWith("Прослушать")||it.text.toString().matches(Regex("[123]\\. .*звук.*"))}
-            if(starts.isNotEmpty()){
-                // Listening before a required echo or comparison is explicit.
-                val sample=buttons.firstOrNull{it.text.toString() in setOf("Прослушать образец","Послушать","Послушать два звука")}
-                if(sample!=null&&feedback.text.toString().let{it.contains("Сначала дослушай")||it.isBlank()||it.contains("Повтори прослушивание")})return listOf(sample)
-                return starts.take(1)
-            }
+            val starts=buttons.filter{it.text.toString() in setOf("Начать игру","Начать с отсчётом","Начать","Играть","Повторить на MIDI","Начать ответ на MIDI","Начать тренировку","Начать сравнения","Начать пробную проверку","Повторить знакомый вариант","Начать новую попытку","Следующее сравнение","Дальше","Продолжить","Исправить ответ","Повторить все пять вопросов","Повторить фразы","Проверить педаль")}
+            val sample=buttons.firstOrNull{it.text.toString() in setOf("Прослушать образец","Послушать","Послушать два звука","Послушать диктант")}
+            val message=feedback.text.toString()
+            if(sample!=null&&(played[sample]!=true||message.contains("Сначала дослушай")||message.contains("Повтори прослушивание")||message.contains("Не удалось воспроизвести")))return listOf(sample)
+            val pedalCheck=starts.firstOrNull{it.text.toString()=="Проверить педаль"}
+            if(pedalCheck!=null&&!message.contains("Педаль распознана"))return listOf(pedalCheck)
+            val primary=starts.firstOrNull{it!==pedalCheck}
+            if(primary!=null)return listOf(primary)
+            val answers=buttons.filterNot{it.text.toString().startsWith("Послушать")||it.text.toString().startsWith("Прослушать")||it.text.toString().matches(Regex("[123]\\. .*звук.*"))||it.text.toString() in setOf("Медленнее","Быстрее","Начать с диагностики","Пропустить пример","Зафиксировать ответ","Завершить фрагмент")}
             if(answers.isNotEmpty())return answers
-            return buttons
+            return buttons.filterNot{it.text.toString() in setOf("Пропустить пример","Зафиксировать ответ","Завершить фрагмент")}
         }
         fun refresh(){
             if(gen!=pageGeneration||!hint.isAttachedToWindow)return
@@ -140,9 +142,9 @@
             if(finished()){onRetry();return@methodHandsInstall}
             val buttons=options()
             val option=ru.keyquest.core.MethodCourseLogic.navigationChoice(it,buttons.size)
-            if(option>=0)buttons[option].performClick()
+            if(option>=0){val selected=buttons[option];played[selected]=true;selected.performClick()}
         }
-        hint.setOnClickListener{if(idle()&&!methodHandsAudioBusy()){if(finished())onRetry()else options().singleOrNull()?.performClick()}}
+        hint.setOnClickListener{if(idle()&&!methodHandsAudioBusy()){if(finished())onRetry()else options().singleOrNull()?.let{played[it]=true;it.performClick()}}}
         hint.post{refresh()}
     }
     private fun methodHandsAdvanceCourse(lesson:String,screenIndex:Int){

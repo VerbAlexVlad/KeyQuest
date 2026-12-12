@@ -1,11 +1,12 @@
 fun auditMethodCourse(ok:(Boolean,String)->Unit){
     val m=ru.keyquest.core.MethodCourseLogic
-    val navTap=m.NavigationTap()
+    val navTap=ru.keyquest.core.MethodCourseLogic.NavigationTap()
     ok(navTap.down(0,60,true).consume&&navTap.up(0,60,true).fire==60,"navigation consumes full key tap")
     ok(!navTap.down(0,60,false).consume&&!navTap.up(0,60,false).consume,"musical input not consumed")
     navTap.down(0,60,true);navTap.down(0,64,true)
     ok(navTap.up(0,60,true).fire==null&&navTap.up(0,64,true).fire==null,"navigation chord does not advance")
     navTap.down(0,60,true);ok(navTap.up(0,60,false).consume,"release cannot leak to musical capture")
+    navTap.down(0,60,true,false);ok(navTap.up(0,60,true).fire==null,"playback key never advances after playback")
     ok(m.navigationChoice(60,2)==0&&m.navigationChoice(61,2)==1&&m.navigationChoice(72,3)==0&&m.navigationChoice(61,3)==-1,"answer mapping")
     ok(m.pageLines(listOf(20,40,60,80,100),45)==listOf(0 to 2,2 to 4,4 to 5),"theory line pagination")
     ok(m.pageLines(listOf(80,160),40)==listOf(0 to 1,1 to 2),"oversize line progresses")
