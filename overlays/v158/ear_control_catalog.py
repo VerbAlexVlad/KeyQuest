@@ -64,4 +64,6 @@ def make_ear_controls(data,load,tasks):
         assert len(cards)==len(r["cards"]) and p["minCorrect"]==r["minCorrect"]
         result[tid]={"kind":"ear_midi","variants":[{"id":tid+"-fixed-ear-v1","cards":cards,"minimum":r["minCorrect"],"minByClass":0,"maxPlays":2,"silenceMs":p.get("silenceMs",0)}]}
     assert len(result)==16
+    import runpy
+    runpy.run_path("overlays/v158/ear_reserve_catalog.py")["append_reserves"](data,load,tasks,result)
     return result

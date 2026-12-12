@@ -1,0 +1,5 @@
+# 4.0.59 — ear reserve candidates
+
+In addition to 4.0.58, five ear classification controls have nine new candidate sets (76 cards). Source review was executed against all 1238 task payloads and 646 note-bank records. Conservative exact absolute-pitch set exclusion includes contiguous windows of length 2–4 and unordered sets; 1241 known/candidate signatures after generation. Each candidate preserves class, directed interval or chord inversion, or contour and step/leap category. Timing, choices, thresholds and number of cards are unchanged. The generator repeats the checks in CI. The candidate sets are offered before the fixed source version.
+
+This does not prove equivalence, complete historical exposure or full course mastery. No formal credit is enabled. 090.4-T02 was excluded because a full set could not be found under the stated constraints. Other controls still require new independently reviewed material and assessment implementation. Physical MIDI and build results still need confirmation.
