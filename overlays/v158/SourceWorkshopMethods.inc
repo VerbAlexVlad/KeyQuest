@@ -8,6 +8,7 @@
         var finished=false
         var firstAttempt=false
         var presented=false
+        var activeQuizReserve:org.json.JSONObject?=null
         val firstKey="first_control_"+id
         val firstReportKey="first_control_report_"+id
         fun history()=logic.firstControlHistory(prefs.getString(firstKey,null),prefs.contains("report_"+id)||prefs.all.keys.any{it.startsWith("shown_"+id+"_")})
@@ -73,6 +74,14 @@
         fun finish(report:String,outcome:String="report_only"){
             if(!live())return
             stopLab();finished=true;body.removeAllViews()
+            val reserveId=activeQuizReserve?.getString("id")
+            if(reserveId!=null){
+                val saved=prefs.contains("quiz_reserve_shown_"+reserveId)&&!prefs.contains("quiz_reserve_result_"+reserveId)&&
+                    prefs.edit().putString("quiz_reserve_result_"+reserveId,outcome).putString("quiz_reserve_report_"+reserveId,report).commit()
+                info.text=report+if(saved)"\\nРезультат нового набора сохранён отдельно от первой попытки. Независимый зачёт не начислен." else "\\nНе удалось сохранить результат."
+                button(body,"К заданию"){methodCourseScreen(lesson,screenIndex)}
+                return
+            }
             val edit=prefs.edit().putString(if(supplement)"supplement_report_"+id else "report_"+id,report)
             if(control){
                 edit.putString("last_control_outcome_"+id,outcome)
@@ -266,11 +275,12 @@
             }else series(all.shuffled())
         }
         fun quiz(){
-            val items=method001Objects(w.getJSONArray("items")).shuffled();var i=0;var correct=0
+            val qdata=activeQuizReserve?:w
+            val items=method001Objects(qdata.getJSONArray("items")).shuffled();var i=0;var correct=0
             fun render(){
                 if(!live())return
                 body.removeAllViews()
-                if(i==items.size){finish("Верных: "+correct+"/"+items.size+". Ориентир: "+w.getInt("minimum")+".",logic.localOutcome(correct,items.size,w.getInt("minimum")));return}
+                if(i==items.size){finish("Верных: "+correct+"/"+items.size+". Ориентир: "+qdata.getInt("minimum")+".",logic.localOutcome(correct,items.size,qdata.getInt("minimum")));return}
                 val step=i;val item=items[i];val options=item.getJSONArray("choices")
                 add(body,method001Plain("Вопрос "+(i+1)+"/"+items.size,16f),4)
                 add(body,method001Plain(item.getString("prompt"),20f),6)
@@ -1219,6 +1229,27 @@
                 presentWorkshop()
             }
             start.tag="method-workshop-control-start"
+            val reserves=w.optJSONArray("quizReserves")?.let{method001Objects(it)}?:emptyList()
+            for((i,r) in reserves.withIndex()){
+                val rid=r.getString("id")
+                val result=prefs.getString("quiz_reserve_result_"+rid,null)
+                if(prefs.contains("quiz_reserve_shown_"+rid)){
+                    val label=if(result==null)"предъявлен, результат не сохранён" else logic.localOutcomeLabel(result)
+                    add(body,method001Plain("Новый набор "+(i+1)+": "+label,14f),4)
+                    val detail=prefs.getString("quiz_reserve_report_"+rid,null)
+                    if(detail!=null)button(body,"Отчёт набора "+(i+1)){
+                        android.app.AlertDialog.Builder(this@MainActivity).setTitle("Результат набора "+(i+1)).setMessage(detail).setPositiveButton("Закрыть",null).show()
+                    }
+                }else button(body,"Новый набор вопросов "+(i+1),true){
+                    if(!live()||presented||prefs.contains("quiz_reserve_shown_"+rid))return@button
+                    if(!prefs.edit().putBoolean("quiz_reserve_shown_"+rid,true).commit()){
+                        info.text="Не удалось сохранить предъявление.";return@button
+                    }
+                    activeQuizReserve=r;presented=true;body.removeAllViews()
+                    info.text="Новые вопросы на те же темы. Часть проверяет применение, часть — знание фиксированных правил."
+                    presentWorkshop()
+                }.tag="method-quiz-reserve-"+i
+            }
         }
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }

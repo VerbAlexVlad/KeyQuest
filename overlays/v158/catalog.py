@@ -40,6 +40,9 @@ creative_adapt=runpy.run_path("overlays/v158/creative_catalog.py")["make_creativ
 creative_by_adapter=collections.Counter()
 workshop_adapt=runpy.run_path("overlays/v158/workshop_catalog.py")["make_workshop"](data,load)
 workshop_counts=collections.Counter()
+quiz_reserve_module=runpy.run_path("overlays/v158/theory_reserve_catalog.py")
+quiz_reserve_ids=set()
+quiz_reserve_cards=0
 quality_counts=collections.Counter()
 quality_by_adapter=collections.Counter()
 def same_timed_material(practice,work):
@@ -236,6 +239,9 @@ for lesson in route:
             if not ready and not entry.get("adapter") and not entry.get("controlPreview") and lid!="001":
                 work=workshop_adapt(t)
                 if work:
+                    if quiz_reserve_module["attach"](t,work):
+                        quiz_reserve_ids.add(t["id"])
+                        quiz_reserve_cards+=len(work["quizReserves"][0]["items"])
                     entry["workshop"]=work
                     workshop_counts[work["kind"]]+=1
             adapter=entry.get("adapter","")
@@ -358,6 +364,10 @@ new_ear_reserves=[v for plan in control_previews.values() for v in plan.get("var
 index["qualityPass"]["newEarReserveSets"]=len(new_ear_reserves)
 index["qualityPass"]["newEarReserveCards"]=sum(len(v["cards"]) for v in new_ear_reserves)
 assert index["qualityPass"]["newEarReserveSets"]==18 and index["qualityPass"]["newEarReserveCards"]==110
+assert quiz_reserve_ids==set(quiz_reserve_module["BANK"]),(quiz_reserve_ids,set(quiz_reserve_module["BANK"]))
+assert len(quiz_reserve_ids)==22 and quiz_reserve_cards==88
+index["qualityPass"]["theoryReserveSets"]=len(quiz_reserve_ids)
+index["qualityPass"]["theoryReserveCards"]=quiz_reserve_cards
 print("QUALITY PASS:",json.dumps(index["qualityPass"],ensure_ascii=False))
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)

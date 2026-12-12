@@ -1,0 +1,3 @@
+# 4.0.62 — theory variants
+
+22 author-written alternate theory sets, 88 questions, same topic/count/minimum as fixed quiz. Some transfer scenarios, some retention questions for fixed facts. Independent assessment not claimed. Source spelling exercise 054B still requires separate MIDI evidence; quiz alone does not establish that. Generator asserts exact matched IDs/counts and distinct prompts against original fixed set. Android asset checks validate counts, choices, thresholds. New per-variant exposure stored before questions; result preserved and separate from original first attempt. No formal credit. Build results not yet verified.
