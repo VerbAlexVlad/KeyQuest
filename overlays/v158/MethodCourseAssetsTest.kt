@@ -59,6 +59,7 @@ class MethodCourseAssetsTest {
                                 "checklist"->assertTrue(w.getJSONArray("items").length()>0)
                                 "diagnostic"->assertTrue(w.getJSONArray("notes").length()>0)
                                 "form"->assertTrue(w.getJSONArray("bars").length()>0)
+                                "listen"->{val ts=w.getJSONArray("tracks");assertTrue(ts.length()>0);for(k in 0 until ts.length())assertTrue(ts.getJSONObject(k).getJSONArray("events").length()>0);assertTrue(w.has("questions"))}
                                 else->fail("Unknown workshop")
                             }
                         }

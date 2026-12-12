@@ -200,7 +200,10 @@
                 add(body,method001Plain("Карточка "+(step+1)+"/"+items.size,16f),4)
                 val prompt=item.getString("prompt")
                 add(body,method001Plain(if(item.has("startPitch"))prompt.replace(Regex("указанной ноты: [0-9]+"),noteName(item.getInt("startPitch"))) else prompt,18f),4)
-                if(item.optBoolean("staffSequence")){
+                if(item.has("staffHeads")){
+                    val ev=org.json.JSONObject().put("heads",item.getJSONArray("staffHeads")).put("ticks",0).put("at",0)
+                    showStaff(org.json.JSONObject().put("clef","treble").put("bars",org.json.JSONArray().put(org.json.JSONObject().put("events",org.json.JSONArray().put(ev)))))
+                }else if(item.optBoolean("staffSequence")){
                     val clef=item.getString("clef");val offset=if(clef=="bass")25 else 37
                     val events=org.json.JSONArray();for((j,n) in ns.withIndex()){val pos=ru.keyquest.core.MethodEar.naturalPosition(n)?:continue;events.put(org.json.JSONObject().put("heads",org.json.JSONArray().put(org.json.JSONObject().put("position",pos-offset).put("sign",""))).put("ticks",0).put("at",j*480))}
                     showStaff(org.json.JSONObject().put("clef",clef).put("bars",org.json.JSONArray().put(org.json.JSONObject().put("events",events))))
@@ -247,13 +250,15 @@
                 body.removeAllViews()
                 if(index>=frames.size){finish(reports.joinToString("\n").ifBlank{"Примеры прослушаны."});return}
                 val f=frames[index];val ref=f.getString("ref");val totalTicks=f.getInt("totalTicks");val pulseTicks=f.getInt("pulseTicks")
+                if(f.has("bpm"))tempo=f.getInt("bpm")
+                val countIn=f.optInt("countIn",3).coerceIn(1,8)
                 val raw=method001Objects(f.getJSONArray("notes"))
                 val back=f.optJSONArray("background")?.let{method001Objects(it)}?:emptyList()
                 val demo=f.optJSONArray("demo")?.let{method001Objects(it)}?:raw+back
                 var active=false;var pending=false;var heard=false;var attempt=0;var plays=0
                 val label=method001Plain("Темп: "+tempo+" BPM",16f)
                 val meter=f.getJSONArray("meter")
-                add(body,method001Plain("Фрагмент "+(index+1)+"/"+frames.size+" · "+meter.getInt(0)+"/"+meter.getInt(1),18f),4)
+                add(body,method001Plain("Фрагмент "+(index+1)+"/"+frames.size+if(f.optBoolean("unmetered"))"" else " · "+meter.getInt(0)+"/"+meter.getInt(1),18f),4)
                 if(echo)add(body,method001Plain("Послушай мелодию и повтори её с отсчётом. Ноты скрыты.",14f),4)
                 else{
                     if(control)add(body,method001Plain("Без предварительного звучания. Результат — отдельная диагностика, не зачёт.",14f),4)
@@ -269,7 +274,7 @@
                     };return arr
                 }
                 fun next(){if(!live())return;if(choose)finish(reports.joinToString("\n"))else{position=index+1;show(position)}}
-                if(!echo&&(!control||!prefs.contains("shown_"+id+"_"+ref))){
+                if(!echo&&!f.has("bpm")&&(!control||!prefs.contains("shown_"+id+"_"+ref))){
                     button(body,"Медленнее"){if(!pending&&!active){tempo=(tempo-5).coerceAtLeast(30);label.text="Темп: "+tempo+" BPM"}}
                     button(body,"Быстрее"){if(!pending&&!active){tempo=(tempo+5).coerceAtMost(100);label.text="Темп: "+tempo+" BPM"}}
                 }
@@ -305,9 +310,9 @@
                         stopLab();active=true;val token=labToken
                         val cap=ru.keyquest.core.MethodTiming.Capture()
                         val notes=model();val pulse=ms(pulseTicks);val total=ms(totalTicks)
-                        val origin=System.nanoTime()/1_000_000L+250L+3*pulse
+                        val origin=System.nanoTime()/1_000_000L+250L+countIn*pulse
                         fun fail(message:String){if(live()&&active){active=false;cap.abort();stopLab();finish(message)}}
-                        for(k in -3 until (totalTicks+pulseTicks-1)/pulseTicks){
+                        for(k in -countIn until (totalTicks+pulseTicks-1)/pulseTicks){
                             val atMs=origin+ms(k*pulseTicks)
                             at(atMs*1_000_000L,token){if(live()&&active){val s=audio.note(84,42);if(s==0)fail("Отсчёт не воспроизведён.")else at((atMs+65L)*1_000_000L,token){audio.stop(s)}}}
                         }
@@ -329,7 +334,7 @@
                             if(elapsed>=total+minOf(250L,pulse/5)+100L){
                                 active=false;stopLab()
                                 val r=timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
-                                val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+" · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses+" · лишние "+r.extra+" · пропущенные "+r.missing
+                                val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
                                 val line="Фрагмент "+(index+1)+", "+tempo+" BPM: "+report
                                 reports.add(line);info.text=line
                                 if(projectKey!=null&&r.valid){
@@ -342,7 +347,7 @@
                                 if(control){next()}else{beat.text="Попытка завершена. Можно повторить или продолжить."}
                                 return
                             }
-                            beat.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse).coerceAtMost(3L) else if(elapsed<total)"Играй" else "Отпусти клавиши"
+                            beat.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse).coerceAtMost(countIn.toLong()) else if(elapsed<total)"Играй" else "Отпусти клавиши"
                             handler.postDelayed({monitor()},30)
                         };monitor()
                     }
@@ -358,6 +363,36 @@
                     if(!control||!prefs.contains("shown_"+id+"_"+ref))button(body,"Вариант "+(i+1)){show(i)}
                 }
             }else show(0)
+        }
+        fun listening(){
+            val tracks=method001Objects(w.getJSONArray("tracks"))
+            val questions=method001Objects(w.getJSONArray("questions"))
+            val heard=mutableSetOf<Int>();var busy=false;var request=0
+            fun showQuestions(){
+                body.removeAllViews()
+                var i=0;var correct=0
+                fun render(){
+                    if(!live())return
+                    body.removeAllViews()
+                    if(i>=questions.size){finish("Прослушано примеров: "+heard.size+". Верных ответов: "+correct+"/"+questions.size+".");return}
+                    val index=i;val item=questions[i];val opts=item.getJSONArray("choices")
+                    add(body,method001Plain(item.getString("prompt"),20f),4)
+                    for(k in (0 until opts.length()).shuffled())button(body,opts.getString(k)){
+                        if(live()&&i==index){if(k==item.getInt("correct"))correct++;i++;render()}
+                    }
+                };render()
+            }
+            val status=method001Plain("Прослушано 0/"+tracks.size,16f);add(body,status,4)
+            for((i,track) in tracks.withIndex())button(body,"▶ "+track.getString("title"),true){
+                if(!live()||busy)return@button
+                busy=true;val token=++request
+                val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","source-listen").put("events",track.getJSONArray("events"))))
+                info.text="Слушай до конца."
+                ensureAudio(c){if(live()&&busy&&token==request)method001Audio(sample,"source-listen",onError={if(live()&&token==request){busy=false;info.text="Не удалось проиграть. Повтори."}}){
+                    if(live()&&token==request){busy=false;heard.add(i);status.text="Прослушано "+heard.size+"/"+tracks.size;info.text="Пример завершён."}
+                }}
+            }
+            button(body,"Дальше"){if(!busy&&heard.size==tracks.size){if(questions.isEmpty())finish("Все примеры прослушаны.")else showQuestions()}else info.text="Сначала дослушай все примеры."}
         }
         fun builder(){
             val frames=method001Objects(w.getJSONArray("frames"));var step=0;val results=mutableListOf<Boolean>()
@@ -544,6 +579,6 @@
         }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
-        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();else->scores()}
+        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();else->scores()}
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }

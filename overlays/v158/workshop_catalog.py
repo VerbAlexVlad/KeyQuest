@@ -28,9 +28,10 @@ def make_workshop(data,load):
         lengths=[sum(n.get("duration",0) for n in bar) for bar in measures]
         if lengths and len(set(lengths))==1 and lengths[0] in (960,1440,1920):return [lengths[0]//480,4]
         return None
+    reviewed_inline={"010.02-N001","011A.05-N001","011B.05-N001","012.05-N001","013.05-N001","013.05-N002","014.04-N001","015.05-N001","016.06-N001","017.05-N001","017.05-N002","018A.04-N001","018B.04-N001","019A.04-N001","020.03-N001","020.03-N002","020.04-N001","020.04-N002"}
     def source(ref,p,allow_control,part="solo"):
         s=bank.get(ref)
-        if not s or s.get("issues") or s.get("source",{}).get("kind")!="code" or not allow_control and s.get("roleHint")=="Контроль":return None
+        if not s or s.get("issues") or (s.get("source",{}).get("kind")!="code" and ref not in reviewed_inline) or not allow_control and s.get("roleHint")=="Контроль":return None
         if s.get("mode")!="timed":return None
         meter=meter_for(s,p)
         if not meter:return None
@@ -64,7 +65,7 @@ def make_workshop(data,load):
         compiled={n["at"]:n for n in profile.get("notation",[]) if isinstance(n,dict) and "at" in n}
         for i,bar in enumerate(measures):
             if not isinstance(bar,list) or not bar:return None
-            events=[]
+            events=[];accidental_state={}
             for n in bar:
                 ns=n.get("midi",[]);names=n.get("names",[]);d=n.get("duration");at=n.get("at")
                 if not isinstance(ns,list) or len(ns)!=len(names) or (ns and not valid(ns)) or type(d) is not int or d not in (120,160,240,360,480,720,960,1440,1920) or at!=cursor:return None
@@ -76,11 +77,13 @@ def make_workshop(data,load):
                     letter,acc,octave=m.groups()
                     if (int(octave)+1)*12+note_names[letter]+{"":0,"#":1,"b":-1}[acc]!=value:return None
                     pos=(int(octave)+1)*7+"CDEFGAB".index(letter)-(25 if clef=="bass" else 37)
-                    # Explicit signs when no approved signature information exists.
-                    sign=(cp.get("signs") or [None]*len(ns))[j] if len(cp.get("signs") or [])==len(ns) else None
-                    if sign not in ("#","b","n","♮","natural"):sign=acc if acc!=signs.get(letter,"") else ""
-                    if not acc and signs.get(letter):sign="n"
-                    written.append({"position":pos,"sign":sign or ""})
+                    base=signs.get(letter,"")
+                    if base not in ("#","b"):base=""
+                    previous=accidental_state.get((letter,octave),base)
+                    sign=(acc or "n") if acc!=previous else ""
+                    if n.get("tieFromPrevious"):sign=""
+                    else:accidental_state[(letter,octave)]=acc
+                    written.append({"position":pos,"sign":sign})
                 ties=profile.get("ties",[])
                 tie=bool(n.get("tieFromPrevious") or any(t.get("continuationAt")==at for t in ties if isinstance(t,dict)))
                 # Derive a tie only if a compiled attack spans this same continuation.
@@ -218,6 +221,7 @@ def make_workshop(data,load):
     extra_theory=runpy.run_path("overlays/v158/workshop_theory.py")["make_theory"]()
     extra_ear=runpy.run_path("overlays/v158/workshop_ear.py")["make_ear"](data,load)
     extra=runpy.run_path("overlays/v158/workshop_extra.py")["make_extra"](data,load)
+    finish_adapt=runpy.run_path("overlays/v158/workshop_finish.py")["make_finish"](bank)
     project=load(data/"WORLD12_CONCERT_PROFILES.json")
     for r in project["repertoireScores"]:
         bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
@@ -249,5 +253,10 @@ def make_workshop(data,load):
         if v:return v
         v=score(t)
         if v:return v
-        return extra(t)
+        v=extra(t)
+        if v:return v
+        try:return finish_adapt(t)
+        except (KeyError,TypeError,ValueError,IndexError) as e:
+            print("FINISH_PAYLOAD_PENDING",t["id"],repr(e))
+            return None
     return adapt
