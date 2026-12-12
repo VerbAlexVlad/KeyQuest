@@ -50,7 +50,7 @@ class MethodCourseAssetsTest {
                             bulkAdded++
                             assertTrue(t.getString("bulkScope").isNotBlank())
                             assertFalse(t.getString("mode").contains("control"))
-                            assertTrue(t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","echo_drill","audio_example","staff_drill","rhythm_builder","manual_review"))
+                            assertTrue(t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","echo_drill","audio_example","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio"))
                             assertFalse(id=="001")
                         }
                         if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill","staff_drill","rhythm_builder"))actualScored.add(t.getString("id"))
@@ -88,6 +88,16 @@ class MethodCourseAssetsTest {
                                 "echo_drill"->assertTrue(p.getJSONArray("patterns").length()>0)
                                 "dictation_drill","audio_example"->assertTrue(p.getJSONArray("frames").length()>0)
                             }
+                            earCounts[type]=(earCounts[type]?:0)+1
+                        }else if(t.optString("adapter") in setOf("creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){
+                            val type=t.getString("adapter");val payload=t.getJSONObject("payload")
+                            assertFalse(t.getString("id") in expectedScored)
+                            if(type=="creative_editor"){
+                                assertTrue(payload.getInt("bars") in 1..12)
+                                assertTrue(payload.getJSONArray("notes").length()>0)
+                                assertTrue(payload.getJSONArray("durations").length()>0)
+                            }
+                            if(type=="creative_play")assertTrue(payload.getString("source").isNotBlank())
                             earCounts[type]=(earCounts[type]?:0)+1
                         }else if(t.optString("adapter") in setOf("staff_drill","rhythm_builder","manual_review")){
                             val type=t.getString("adapter");val payload=t.getJSONObject("payload")
@@ -177,6 +187,8 @@ class MethodCourseAssetsTest {
         assertTrue(coverage.getInt("studyAdded")>=36)
         assertTrue(coverage.getInt("manualSupport")>=30)
         assertEquals(133,coverage.getInt("previousBulkAdded"))
+        assertEquals(20,coverage.getInt("creativeAdded"))
+        assertEquals(574,connected)
         assertEquals(367+bulkAdded,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
@@ -186,7 +198,7 @@ class MethodCourseAssetsTest {
         for(i in 0 until guardians.length())assertTrue("Every guardian now has practice: "+guardians.getJSONObject(i).getString("id"),guardians.getJSONObject(i).getJSONArray("tasks").length()>0)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
         assertEquals(idx.getInt("chordDrills"),chords);assertTrue(chords>0)
-        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
+        for(k in listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){assertTrue((earCounts[k]?:0)>0);assertEquals(idx.getInt(k),earCounts[k]?:0)}
         assertEquals(idx.getInt("glossaryLinks"),links);assertTrue(links>0)
         assertEquals(303,read("glossary").getJSONArray("terms").length())
     }

@@ -20,7 +20,7 @@ patch(anchor,anchor+'\n        button(c,"Новый курс · все заня�
 anchor='        button(c,"К прежнему пробному курсу"){pilotIntro()}'
 patch(anchor,'        button(c,"Все занятия нового курса"){methodCourseIntro()}\n'+anchor)
 patch('screen=="method001Task"){','screen=="method001Task"||screen=="methodCourseTask"){')
-patch('    private fun pilotIntro(){',(src/"MainActivityMethods.inc").read_text(encoding="utf-8")+'\n    private fun pilotIntro(){')
+patch('    private fun pilotIntro(){',(src/"MainActivityMethods.inc").read_text(encoding="utf-8").replace("        // KEYQUEST_CREATIVE_METHODS",(src/"CreativeMethods.inc").read_text(encoding="utf-8"))+'\n    private fun pilotIntro(){')
 p.write_text(s,encoding="utf-8")
 p=app/"Method001Keys.kt"
 s=p.read_text(encoding="utf-8")
@@ -147,7 +147,7 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 }
                 ordinal++
                 val id=l.getString("id")
-                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review").sumOf{l.optInt(it)}
+                val n=l.optInt("pitchDrills")+l.optInt("timedDrills")+l.optInt("chordDrills")+listOf("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio").sumOf{l.optInt(it)}
                 val suffix=if(id=="001"||id=="002"||n>0)"" else " · материалы"
                 val row=android.widget.LinearLayout(this@MainActivity).apply{
                     orientation=android.widget.LinearLayout.HORIZONTAL
@@ -428,5 +428,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.35-methodcourse-primary"').replace("versionCode = 162","versionCode = 179"),encoding="utf-8")
-print("4.0.35: staff placement, MIDI note reading, rhythm builder and saved manual reviews.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.36-methodcourse-primary"').replace("versionCode = 162","versionCode = 180"),encoding="utf-8")
+print("4.0.36: creative workshop, versioned scores, MIDI recordings and take comparison.")

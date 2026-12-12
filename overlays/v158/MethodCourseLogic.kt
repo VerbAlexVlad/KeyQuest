@@ -14,7 +14,7 @@ object MethodCourseLogic {
             "correct","quiz_ok","theory_drill_ok","ear_drill_ok","dictation_drill_ok","staff_entry_ok","rhythm_builder_ok"->Progress(theory=1)
             "viewed","listened","audio_example_ok"->Progress(listening=1)
             "needs_review"->Progress(review=1)
-            "self_report","range_limited","diagnostic_ok"->Progress(other=1)
+            "self_report","range_limited","diagnostic_ok","creative_saved","creative_play_ok","creative_recorded","creative_compared"->Progress(other=1)
             else->Progress()
         }
         return result
@@ -41,6 +41,37 @@ object MethodCourseLogic {
         val i=ordered.indexOfFirst{it.first==target}
         if(i<0||ordered[i].second.available==0)return null
         return ordered.take(i).firstOrNull{it.second.available>0&&!it.second.completed}?.first
+    }
+    data class ScoreCell(val pitch:Int?,val ticks:Int)
+    fun validScore(cells:List<ScoreCell>,bars:Int,allowed:List<Int>,durations:List<Int>,minA:Int,maxA:Int):Boolean{
+        if(bars !in 1..12||cells.isEmpty()||cells.size>192||allowed.isEmpty()||minA<1||maxA<minA)return false
+        var used=0
+        for(c in cells){
+            if(c.ticks !in durations||c.ticks<=0||c.ticks>1920-used%1920||c.pitch?.let{it !in allowed}==true)return false
+            used+=c.ticks
+            if(used>bars*1920)return false
+        }
+        return used==bars*1920&&cells.count{it.pitch!=null} in minA..maxA
+    }
+    fun validVariation(base:List<ScoreCell>,v:List<ScoreCell>):Boolean{
+        if(base==v||base.sumOf{it.ticks}!=1920||v.sumOf{it.ticks}!=1920)return false
+        val a=base.mapNotNull{it.pitch};val b=v.mapNotNull{it.pitch}
+        val layoutA=base.map{it.ticks to (it.pitch==null)}
+        val layoutB=v.map{it.ticks to (it.pitch==null)}
+        if(a==b)return layoutA!=layoutB
+        if(a.size!=b.size||layoutA!=layoutB)return false
+        val changes=a.indices.filter{a[it]!=b[it]}
+        return changes.size==1&&changes[0] in 1 until a.lastIndex
+    }
+    fun validAba(cells:List<ScoreCell>):Boolean{
+        val parts=List(3){mutableListOf<ScoreCell>()}
+        var cursor=0
+        for(c in cells){
+            val section=cursor/3840
+            if(section !in 0..2||c.ticks<=0||cursor%3840+c.ticks>3840)return false
+            parts[section].add(c);cursor+=c.ticks
+        }
+        return cursor==11520&&parts[0]==parts[2]&&parts[0]!=parts[1]&&parts.all{part->part.any{it.pitch!=null}}
     }
     fun rhythmPatternAllowed(values:List<Int>,allowed:List<List<Int>>):Boolean =
         values.isNotEmpty()&&values.all{it in listOf(1,2,4)}&&values.sum()==4&&values in allowed

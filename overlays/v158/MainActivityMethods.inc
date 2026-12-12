@@ -209,6 +209,9 @@
                 val label=if(timed)"Ритм и длительности" else "Одновременное нажатие"
                 button(c,(i+1).toString()+". "+label+if(done)" · выполнено" else ""){methodCourseTask(id,index,i)}
                 add(c,method001Plain("Дополнительная MIDI-практика, без зачёта исходного задания.",13f),3)
+            }else if(t.optString("adapter") in setOf("creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){
+                val label=when(t.getString("adapter")){"creative_editor"->"Музыкальный редактор";"creative_play"->"Сыграть свою мелодию";"creative_record"->"Запись MIDI";"creative_compare"->"Сравнить дубли";"creative_quantize"->"Предпросмотр квантования";else->"Мои работы"}
+                button(c,(i+1).toString()+". "+label){methodCourseTask(id,index,i)}
             }else if(t.optString("adapter") in setOf("staff_drill","rhythm_builder","manual_review")){
                 val type=t.getString("adapter")
                 val state=methodCoursePrefs().getString("state_"+t.getString("id"),null)
@@ -249,8 +252,8 @@
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
-        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review")){methodCourseScreen(lesson,screenIndex);return}
-        val p=t.getJSONObject("payload")
+        if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio")){methodCourseScreen(lesson,screenIndex);return}
+        var p=t.getJSONObject("payload")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
@@ -543,6 +546,7 @@
             render()
         }
         fun timedDrill(){
+            val own=t.optString("adapter")=="creative_play"
             val articulation=t.optString("adapter")=="articulation_drill"
             val pedal=t.optString("adapter")=="pedal_drill"
             val kind=if(articulation||pedal)p.getString("kind") else ""
@@ -554,7 +558,7 @@
             var request=0L
             fun render(){
                 body.removeAllViews()
-                if(position==frames.size){finish(if(pedal)"pedal_drill_ok" else if(articulation)"articulation_drill_ok" else "timed_drill_ok",if(pedal)"Ноты, отпускания клавиш и моменты педали выполнены. Акустическое звучание не измерялось." else if(articulation)"Тренировка артикуляции выполнена. Проверены моменты нажатия и отпускания, не акустическое звучание." else "Все фрагменты сыграны по тренировочной сетке. Это не независимое чтение или подтверждённое освоение.");return}
+                if(position==frames.size){finish(if(own)"creative_play_ok" else if(pedal)"pedal_drill_ok" else if(articulation)"articulation_drill_ok" else "timed_drill_ok",if(own)"Собственная мелодия сыграна по временной сетке. Это репетиция, не концертный зачёт." else if(pedal)"Ноты, отпускания клавиш и моменты педали выполнены. Акустическое звучание не измерялось." else if(articulation)"Тренировка артикуляции выполнена. Проверены моменты нажатия и отпускания, не акустическое звучание." else "Все фрагменты сыграны по тренировочной сетке. Это не независимое чтение или подтверждённое освоение.");return}
                 val frame=frames[position]
                 val totalTicks=frame.getInt("totalTicks")
                 val pulseTicks=frame.getInt("pulseTicks")
@@ -1090,6 +1094,7 @@
             }
             render()
         }
+        // KEYQUEST_CREATIVE_METHODS
         fun audioExample(){
             val frames=method001Objects(p.getJSONArray("frames"))
             var i=0;var request=0L
@@ -1191,7 +1196,7 @@
                 Triple("Какая белая клавиша находится слева от тройки чёрных?",listOf("Фа","Соль","Си"),0),
                 Triple("Какое имя идёт после Си?",listOf("До","Ре","Ля"),0),
                 Triple("В каких двух парах нет чёрной клавиши между белыми?",listOf("Ми–Фа и Си–До","До–Ре и Ре–Ми","Фа–Соль и Соль–Ля"),0)))
-            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill","pedal_drill"->timedDrill();"staff_drill"->staffDrill();"rhythm_builder"->rhythmBuilder();"manual_review"->manualReview();else->finish("not_checked","Этот тип задания ещё не подключён.")}
+            else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();"velocity_drill","velocity_calibration"->velocityDrill();"articulation_drill","pedal_drill"->timedDrill();"staff_drill"->staffDrill();"rhythm_builder"->rhythmBuilder();"manual_review"->manualReview();"creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio"->creativeWorkshop();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
         button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}
