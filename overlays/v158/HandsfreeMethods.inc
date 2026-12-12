@@ -75,6 +75,7 @@
             if(page+1>=count)openExercise()else{page++;render()}
         }
         hint=methodHandsHint(parent,"Подготовка теории…"){advance()}
+        hint?.tag="method-hands-theory"
         methodHandsInstall({reading}){advance()}
         parent.post{
             if(generation!=pageGeneration)return@post
@@ -102,18 +103,20 @@
         // destructive/skip and navigation actions are never selected by a note.
         return (0 until panel.childCount).mapNotNull{panel.getChildAt(it) as? android.widget.TextView}
             .filter{it.visibility==View.VISIBLE&&it.isEnabled&&it.isClickable}
-            .filterNot{v->val t=v.text.toString();t in setOf("Подключение MIDI","Пропустить игру","Отменить попытку","К экрану","К стражу","К списку экранов")||t.startsWith("Вернуться к ")||t.startsWith("На инструменте только")}
+            .filterNot{v->val t=v.text.toString();t in setOf("Подключение MIDI","Пропустить игру","Пропустить","Отменить","Отменить попытку","К экрану","К стражу","К списку экранов")||t.startsWith("Вернуться к ")||t.startsWith("На инструменте только")}
     }
     private fun methodHandsPanel(panel:android.widget.LinearLayout,feedback:android.widget.TextView,idle:()->Boolean,onRetry:()->Unit,finished:()->Boolean){
         val gen=pageGeneration
         val hint=methodHandsHint(panel.parent as android.widget.LinearLayout,"Управление с синтезатора"){}
+        hint.tag="method-hands-controls"
         val played=java.util.WeakHashMap<android.widget.TextView,Boolean>()
         fun options():List<android.widget.TextView>{
             val buttons=methodHandsButtons(panel)
             val starts=buttons.filter{it.text.toString() in setOf("Начать игру","Начать с отсчётом","Начать","Играть","Повторить на MIDI","Начать ответ на MIDI","Начать тренировку","Начать сравнения","Начать пробную проверку","Повторить знакомый вариант","Начать новую попытку","Следующее сравнение","Дальше","Продолжить","Исправить ответ","Повторить все пять вопросов","Повторить фразы","Проверить педаль")}
             val sample=buttons.firstOrNull{it.text.toString() in setOf("Прослушать образец","Послушать","Послушать два звука","Послушать диктант")}
             val message=feedback.text.toString()
-            if(sample!=null&&(played[sample]!=true||message.contains("Сначала дослушай")||message.contains("Повтори прослушивание")||message.contains("Не удалось воспроизвести")))return listOf(sample)
+            val readyToAnswer=message.contains("Теперь")||message.contains("Пример завершён")||message.contains("Пример закончился")||message.contains("Прослушано")
+            if(sample!=null&&!readyToAnswer&&(played[sample]!=true||message.contains("Сначала дослушай")||message.contains("Повтори прослушивание")||message.contains("Не удалось воспроизвести")))return listOf(sample)
             val pedalCheck=starts.firstOrNull{it.text.toString()=="Проверить педаль"}
             if(pedalCheck!=null&&!message.contains("Педаль распознана"))return listOf(pedalCheck)
             val primary=starts.firstOrNull{it!==pedalCheck}

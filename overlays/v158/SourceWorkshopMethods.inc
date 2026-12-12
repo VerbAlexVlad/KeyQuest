@@ -3,9 +3,11 @@
         val w=t.getJSONObject(if(supplement)"supplement" else "workshop");val id=t.getString("id");val control=w.optBoolean("control")
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,null,supplement)},false,"methodCourseTask","Музыкальная мастерская",if(control)"Пробная проверка" else "Работа с нотами")
         val gen=pageGeneration;val c=card();val body=col();val info=method001Plain("",15f)
+        if(!methodCourseUiFixture)methodHandsTop(c,"Этап "+(screenIndex+1)+" / Мастерская"){methodCourseLesson(lesson)}
         val prefs=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE)
         val timing=ru.keyquest.core.MethodTiming;val logic=ru.keyquest.core.MethodCourseLogic
         var finished=false
+        var handsIdle:()->Boolean={true}
         var firstAttempt=false
         var presented=false
         var activeQuizReserve:org.json.JSONObject?=null
@@ -80,6 +82,7 @@
                     prefs.edit().putString("quiz_reserve_result_"+reserveId,outcome).putString("quiz_reserve_report_"+reserveId,report).commit()
                 info.text=report+if(saved)"\\nРезультат нового набора сохранён отдельно от первой попытки. Независимый зачёт не начислен." else "\\nНе удалось сохранить результат."
                 button(body,"К заданию"){methodCourseScreen(lesson,screenIndex)}
+                if(saved&&outcome=="passed"&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
                 return
             }
             val edit=prefs.edit().putString(if(supplement)"supplement_report_"+id else "report_"+id,report)
@@ -95,6 +98,7 @@
             val resultLabel=when(outcome){"passed"->"Условия упражнения выполнены. ";"review"->"Нужно повторить упражнение. ";"not_evaluated"->"Попытка не оценена. ";else->""}
             info.text=resultLabel+report+if(saved)(if(control&&firstAttempt)"\nПервый локальный отчёт сохранён отдельно. Независимость не подтверждена." else if(control)"\nОтчёт репетиции сохранён. Первый результат не изменён." else "\nЛокальный отчёт сохранён. Звёзды и независимый зачёт не начислены.") else "\nОтчёт не сохранён."
             button(body,"К заданию"){methodCourseScreen(lesson,screenIndex)}
+            if(saved&&outcome=="passed"&&!supplement&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
         }
         fun noteName(n:Int)=methodCourseName(n)+" "+(n/12-1)
         // Render each measure on its own row, so small phones do not squeeze the notation.
@@ -219,6 +223,7 @@
                     }
                     val step=answers.size;val item=items[step];val isMidi=item.has("notes")
                     var plays=0;var heard=false;var pending=false;var active=false
+                    handsIdle={!pending&&!active}
                     val limit=item.optInt("limit",if(control)2 else 5)
                     fun current()=live()&&answers.size==step
                     fun respond(ok:Boolean){if(current()){stopLab();active=false;answers.add(ok);playCounts.add(plays);info.text="";render()}}
@@ -257,6 +262,9 @@
                                     val now=System.nanoTime()/1_000_000L
                                     when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
                                     if(cap.invalid)respond(false)
+                                    else if(!methodCourseUiFixture&&cap.complete&&cap.snapshot().isNotEmpty()&&(chord||cap.snapshot().size>=ns.size)){
+                                        val p=cap.snapshot();respond(if(chord)timing.chord(ns,p,true,180)else p.map{it.pitch}==ns&&p.zipWithNext().all{(a,b)->a.off<=b.on})
+                                    }
                                 }
                             };monitor()
                         }
@@ -315,6 +323,7 @@
                 }
                 val step=results.size;val item=items[step];val ns=method001Ints(item.getJSONArray("notes"));val chord=item.optBoolean("chord")
                 var active=false
+                handsIdle={!active}
                 fun current()=live()&&results.size==step
                 fun advance(ok:Boolean){if(current()){active=false;stopLab();results.add(ok);info.text="";render()}}
                 add(body,method001Plain("Карточка "+(step+1)+"/"+items.size,16f),4)
@@ -335,19 +344,7 @@
                 }
                 val cap=ru.keyquest.core.MethodTiming.Capture()
                 fun monitor(){if(current()&&active){if(!midi.ready||!hasWindowFocus()){cap.abort();finish("Попытка прервана, не оценена.","not_evaluated")}else handler.postDelayed({monitor()},100)}}
-                button(body,"Начать ответ на MIDI",true){
-                    if(!current()||active)return@button
-                    if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
-                    stopLab();active=true;info.text=if(chord)"Нажми аккорд одновременно, затем отпусти все клавиши." else "Сыграй по одному звуку и отпусти клавиши."
-                    pilotInput={event->
-                        if(current()&&active&&midi.ready&&hasWindowFocus()){
-                            val now=System.nanoTime()/1_000_000L
-                            when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
-                            if(cap.invalid)advance(false)
-                        }
-                    };monitor()
-                }
-                button(body,"Зафиксировать ответ"){
+                fun evaluateCard(){
                     if(current()&&active&&cap.complete){
                         val played=cap.snapshot()
                         val ok=if(chord){
@@ -358,6 +355,20 @@
                         advance(ok)
                     }else if(current())info.text="Начни ответ и отпусти все клавиши."
                 }
+                button(body,"Начать ответ на MIDI",true){
+                    if(!current()||active)return@button
+                    if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
+                    stopLab();active=true;info.text=if(chord)"Нажми аккорд одновременно, затем отпусти все клавиши." else "Сыграй по одному звуку и отпусти клавиши."
+                    pilotInput={event->
+                        if(current()&&active&&midi.ready&&hasWindowFocus()){
+                            val now=System.nanoTime()/1_000_000L
+                            when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
+                            if(cap.invalid)advance(false)
+                            else if(!methodCourseUiFixture&&cap.complete&&cap.snapshot().isNotEmpty()&&(chord||cap.snapshot().size>=ns.size))evaluateCard()
+                        }
+                    };monitor()
+                }
+                button(body,"Зафиксировать ответ"){evaluateCard()}
                 button(body,"Пропустить"){if(current()&&!active)advance(false)}
             }
             render()
@@ -1252,5 +1263,6 @@
                 }.tag="method-quiz-reserve-"+i
             }
         }
-        button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
+        if(methodCourseUiFixture||!midi.ready)button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
+        if(!methodCourseUiFixture&&w.getString("kind") in setOf("quiz","cards","aural"))methodHandsPanel(body,info,{finished||handsIdle()},{if(methodTaskEvidence(t))methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseScreen(lesson,screenIndex)},{finished})
     }

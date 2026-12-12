@@ -82,4 +82,24 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+
+    @Test fun firstLessonTheoryIsPagedAndNoBottomNextBeforeReading(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                views(a).first{it.tag=="method-lesson-001"}.performClick()
+                views(a).first{it.tag=="method-screen-0"}.performClick()
+                assertEquals("method001Task",screen(a))
+            }
+            androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().waitForIdleSync()
+            scenario.onActivity{a->
+                val hint=views(a).first{it.tag=="method-hands-theory"}
+                assertTrue(hint.isShown)
+                assertFalse(views(a).filterIsInstance<android.widget.TextView>().any{it.isShown&&it.text.toString()=="Послушать"})
+                repeat(20){if(hint.isShown)hint.performClick()}
+                assertFalse(hint.isShown)
+                assertTrue(views(a).filterIsInstance<android.widget.TextView>().any{it.isShown&&it.text.toString()=="Послушать"})
+                assertFalse(views(a).filterIsInstance<android.widget.TextView>().any{it.isShown&&it.text.toString() in setOf("Дальше","К списку экранов")})
+            }
+        }
+    }
 }

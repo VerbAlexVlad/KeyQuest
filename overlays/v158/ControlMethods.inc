@@ -8,10 +8,12 @@
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,null)},false,"methodCourseTask","Самостоятельная проверка","Пробный контроль")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
+        if(!methodCourseUiFixture)methodHandsTop(c,"Этап "+(screenIndex+1)+" / Проверка"){methodCourseLesson(lesson)}
         add(c,method001Plain("Без подсказок в попытке. Результат локальный, не зачёт курса. Независимость от прежних предъявлений не подтверждена.",14f),4)
         add(c,body,6);add(c,info,8)
         val logic=ru.keyquest.core.MethodCourseLogic
         var finished=false
+        var handsIdle:()->Boolean={true}
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
         val shown=variants.map{it.getString("id")}.filter{prefs.contains("shown_"+it)}.toSet()
         val fresh=logic.nextControlVariant(variants.map{it.getString("id")},shown)
@@ -29,6 +31,7 @@
                 prefs.edit().putString("result_"+selected,logic.previewAttemptResult(passed)).putString("detail_"+selected,detail).commit()
             info.text=detail+if(saved)(if(rehearsal)"\nРезультат репетиции сохранён отдельно от первой попытки." else "\nРезультат сохранён отдельно от звёзд.") else "\nНе удалось сохранить результат."
             button(body,"Следующая попытка"){methodCourseTask(lesson,screenIndex,taskIndex)}
+            if(saved&&passed==true&&midi.ready)methodHandsAdvanceCourse(lesson,screenIndex)
         }
         fun ear(v:org.json.JSONObject){
             val cards=method001Objects(v.getJSONArray("cards")).let{if(it.any{c->c.has("maxPlays")})it else it.shuffled()}
@@ -48,6 +51,7 @@
                 val step=answers.size;val item=cards[step]
                 val limit=item.optInt("maxPlays",v.getInt("maxPlays"))
                 var started=0;var heard=false;var pending=false;var active=false
+                handsIdle={!pending&&!active}
                 fun current()=live()&&answers.size==step
                 fun respond(ok:Boolean){
                     if(!current())return
@@ -104,6 +108,7 @@
                                     is MidiEvent.Control->cap.control(event.number)
                                 }
                                 if(cap.invalid)interrupt("Некорректная попытка: лишнее нажатие, педаль или непарное отпускание.")
+                                else if(!methodCourseUiFixture&&cap.complete)respond(cap.snapshot()==notes)
                             }
                         }
                         monitor()
@@ -192,6 +197,7 @@
             else add(body,method001Plain(ticks.joinToString(" – "){methodCourseName(it.getInt("pitch"))},24f),6)
             add(body,method001Plain("Проверяем все высоты, не менее "+v.getInt("minAttacks")+" из "+notes.size+" атак"+if(required.isEmpty())". Длительность удержания не оценивается." else " и удержание половинных нот. Допуски пробные.",14f),4)
             var pending=false;var active=false
+            handsIdle={!pending&&!active}
             val cap=ru.keyquest.core.MethodTiming.Capture()
             val beat=method001Plain("Приготовься",18f);add(body,beat,6)
             button(body,"Начать с отсчётом",true){
@@ -273,6 +279,7 @@
                 val cap=ru.keyquest.core.Method001Logic.Capture(target.size)
                 val step=results.size
                 var active=false
+                handsIdle={!active}
                 fun interrupt(message:String){
                     if(!live()||!active||results.size!=step)return
                     active=false;cap.abort();finish(null,message)
@@ -295,6 +302,7 @@
                                         is MidiEvent.Control->cap.control(event.number)
                                     }
                                     if(cap.invalid)interrupt("Некорректная попытка: лишнее или одновременное нажатие, непарное отпускание либо педаль.")
+                                    else if(!methodCourseUiFixture&&cap.complete){active=false;stopLab();results.add(logic.phrase(cap.snapshot(),target,policy));info.text="";render()}
                                 }
                             }
                             monitor()
@@ -335,5 +343,6 @@
             }
             start.tag="method-control-start"
         }
-        button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
+        if(methodCourseUiFixture||!midi.ready)button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
+        if(!methodCourseUiFixture&&kind!="ear_dictation")methodHandsPanel(body,info,{finished||handsIdle()},{if(methodTaskEvidence(t))methodHandsAdvanceCourse(lesson,screenIndex)else methodCourseTask(lesson,screenIndex,taskIndex)},{finished})
     }

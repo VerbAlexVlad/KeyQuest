@@ -46,7 +46,7 @@ once("            activeContent.visibility=View.GONE\n        }",'''            
                 if(method001TaskDone(task)&&midi.ready){
                     autoAdvance=true
                     methodHandsInstall({true}){}
-                    c.postDelayed({if(live()&&midi.ready&&hasWindowFocus())advance()else autoAdvance=false},850)
+                    c.postDelayed({if(live()&&midi.ready&&hasWindowFocus())advance()else{autoAdvance=false;if(live())methodHandsInstall({true}){advance()}}},850)
                 }else if(!method001TaskDone(task))methodHandsInstall({true}){method001Task(index)}
                 else methodHandsInstall({true}){advance()}
             }
