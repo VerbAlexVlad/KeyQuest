@@ -248,6 +248,7 @@
         routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
+        if(t.has("bulkScope"))add(c,method001Plain(t.getString("bulkScope"),13f),4)
         add(c,body,6);add(c,info,8)
         var finished=false;var capture:ru.keyquest.core.Method001Logic.Capture?=null
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
@@ -375,7 +376,7 @@
                 val keys=Method001Keys(this,lo,hi,setOf(0,2,4,5,7,9,11))
                 keys.marked=setOf(shown.first())
                 add(body,method001Plain("Тренировка "+(i+1)+" из "+frames.size+" · без таймера",14f),4)
-                val cardLabel=if(id=="003.01-T02")"До · C" else shown.joinToString(" · "){label(it)}
+                val cardLabel=if(frame.has("label"))frame.getString("label") else if(id=="003.01-T02")"До · C" else shown.joinToString(" · "){label(it)}
                 add(body,method001Plain(cardLabel,18f),4)
                 add(body,keys,6,120)
                 if(policy!="exact")add(body,method001Plain("Можно выбрать другую октаву.",14f),4)

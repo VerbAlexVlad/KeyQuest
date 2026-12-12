@@ -1,5 +1,5 @@
 from pathlib import Path
-import json, re, collections, subprocess, runpy
+import json, re, collections, subprocess, runpy, csv
 root=Path("KeyQuest-v2.0")
 data=Path("docs/methodology/data")
 gen=Path("docs/methodology/generated")
@@ -28,6 +28,11 @@ marker=re.compile(r"\*\*(?:[^*\n]*?\. )?Текст[.:]\*\*")
 blocks=collections.OrderedDict()
 guardian_candidates=collections.defaultdict(list)
 counts=collections.Counter()
+audit_rows=[]
+coverage=collections.Counter()
+bulk_by_adapter=collections.Counter()
+bulk_by_block=collections.Counter()
+bulk_adapt=runpy.run_path("overlays/v158/bulk_catalog.py")["make_bulk"](data,load)
 supported={
 "002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02",
 "002.04-T01","002.04-T02","002.05-T01","002.05-T02","002.06-T01","002.06-T02"}
@@ -187,6 +192,39 @@ for lesson in route:
                             if ear:
                                 entry["adapter"],entry["payload"]=ear
                                 counts[ear[0]]+=1
+            if not ready and not entry.get("adapter"):
+                bulk=bulk_adapt(t)
+                if bulk:
+                    entry["adapter"],entry["payload"],entry["bulkScope"]=bulk
+                    adapter=entry["adapter"]
+                    count_key={"pitch_drill":"pitchDrills","timed_drill":"timedDrills","chord_drill":"chordDrills"}.get(adapter,adapter)
+                    counts[count_key]+=1
+                    bulk_by_adapter[adapter]+=1
+                    bulk_by_block[lesson["block"]]+=1
+            adapter=entry.get("adapter","")
+            if lid=="001":
+                state="dedicated_first_lesson"
+                reason="Отдельный интерфейс урока 001; статус зависит от режима задания."
+            elif ready:
+                state="native"
+                reason="Специальный интерфейс урока 002."
+            elif adapter:
+                state="exposure" if adapter=="audio_example" else "diagnostic" if adapter=="velocity_calibration" else "partial_training"
+                reason=entry.get("bulkScope","Специализированная учебная тренировка; не самостоятельный зачёт.")
+            elif re.search(r"control|reserve|candidate|assessment",t["mode"]):
+                state="independent_control_pending"
+                reason="Нужен отдельный проверенный критерий и независимый банк заданий."
+            elif re.search(r"self_check|manual|setup|hardware|fallback|checklist|plan|report|summary",t["mode"]):
+                state="manual_or_support_pending"
+                reason="Нужен экран самостоятельной проверки, объяснения или работы с инструментом."
+            elif re.search(r"creative|project|record|edit|improv|concert|portfolio|quantize",t["mode"]):
+                state="editor_or_project_pending"
+                reason="Нужен редактор, запись исполнения или проектный интерфейс."
+            else:
+                state="specialized_interaction_pending"
+                reason="Нужен специализированный механизм либо однозначные входные данные."
+            coverage[state]+=1
+            audit_rows.append({"block":lesson["block"],"lesson":lid,"screen":sid,"task":t["id"],"mode":t["mode"],"status":state,"adapter":adapter,"new_bulk":int("bulkScope" in entry),"scope":reason})
             ts.append(entry)
         cards.append({"id":sid,"title":title,"text":text,"tasks":ts})
         counts["screens"]+=1
@@ -210,7 +248,7 @@ for lesson in route:
     blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill")}})
 assert counts["velocity_drill"]==5 and counts["velocity_calibration"]==1 and counts["articulation_drill"]==2 and counts["pedal_drill"]==2,counts
 assert counts["screens"]==660 and counts["tasks"]==1238
-assert counts["learnerText"]==531 and counts["pitchDrills"]==88 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
+assert counts["learnerText"]==531 and counts["pitchDrills"]>=88 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
 index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts["learnerText"],"interactiveTasks":len(supported),"pitchDrills":counts["pitchDrills"],"timedDrills":counts["timedDrills"],"chordDrills":counts["chordDrills"],"blocks":[{"title":k,"lessons":v} for k,v in blocks.items()]}
 for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example","velocity_drill","velocity_calibration","articulation_drill","pedal_drill"):
     assert counts[k]>0,(k,counts)
@@ -228,6 +266,20 @@ for b in index["blocks"]:
     guardians.append(guardian)
 assert len(guardians)==13 and len({g["id"] for g in guardians})==13
 index["guardians"]=guardians
+assert len(audit_rows)==1238 and len({r["task"] for r in audit_rows})==1238
+assert sum(coverage.values())==1238
+assert sum(bulk_by_adapter.values())>=40,bulk_by_adapter
+connected=sum(coverage[k] for k in ("dedicated_first_lesson","native","partial_training","exposure","diagnostic"))
+assert connected==367+sum(bulk_by_adapter.values()),(connected,bulk_by_adapter)
+index["coverage"]={"total":1238,"connected":connected,"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values()),"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
+audit=Path("course-audit")
+audit.mkdir(parents=True,exist_ok=True)
+with (audit/"methodcourse-task-coverage.tsv").open("w",encoding="utf-8-sig",newline="") as f:
+    writer=csv.DictWriter(f,fieldnames=list(audit_rows[0]),delimiter="\t")
+    writer.writeheader()
+    writer.writerows(audit_rows)
+write(audit/"methodcourse-coverage-summary.json",index["coverage"])
+print("FULL COURSE COVERAGE:",json.dumps(index["coverage"],ensure_ascii=False))
 write(out/"index.json",index)
 print("Guardian rehearsal inventory:", [(g["id"],len(g["tasks"])) for g in guardians])
 subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)

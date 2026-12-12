@@ -60,6 +60,8 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         routedPage({methodCourseIntro()},true,"methodCourseIntro","Обучение","KEY QUEST")
         val intro=card()
         add(intro,method001Plain("Твой курс · "+data.getInt("lessons")+" занятия",20f),4)
+        val coverage=data.getJSONObject("coverage")
+        add(intro,method001Plain("Подключено полностью или частично "+coverage.getInt("connected")+" из "+coverage.getInt("total")+" заданий. Это готовность учебных материалов, не твой личный прогресс.",14f),4)
         add(intro,method001Plain("Начни с первого урока. Часть упражнений пока доступна только как учебный материал; самостоятельный зачёт ещё не подключён.",14f),4)
         val allLessons=method001Objects(data.getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}
         val firstTaskIds=method001Objects(method001Data().getJSONArray("tasks")).map{it.getString("id")}
@@ -426,5 +428,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.32-methodcourse-primary"').replace("versionCode = 162","versionCode = 176"),encoding="utf-8")
-print("4.0.32: first sustain pedal and accent exercises, separate MIDI checks.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.33-methodcourse-primary"').replace("versionCode = 162","versionCode = 177"),encoding="utf-8")
+print("4.0.33: bulk runtime catalogue adaptation and complete task-by-task coverage audit.")

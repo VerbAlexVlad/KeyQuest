@@ -16,6 +16,7 @@ class MethodCourseAssetsTest {
         val blocks=idx.getJSONArray("blocks")
         val ids=mutableSetOf<String>();val screens=mutableSetOf<String>();val tasks=mutableSetOf<String>()
         var ready=0;var drills=0;var timed=0;var chords=0;var texts=0;var links=0
+        var bulkAdded=0;var connected=0
         val earCounts=mutableMapOf<String,Int>()
         for(b in 0 until blocks.length()){
             val ls=blocks.getJSONObject(b).getJSONArray("lessons")
@@ -44,6 +45,14 @@ class MethodCourseAssetsTest {
                     val ts=s.getJSONArray("tasks")
                     for(j in 0 until ts.length()){
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
+                        if(id=="001"||t.getBoolean("ready")||t.has("adapter"))connected++
+                        if(t.has("bulkScope")){
+                            bulkAdded++
+                            assertTrue(t.getString("bulkScope").isNotBlank())
+                            assertFalse(t.getString("mode").contains("control"))
+                            assertTrue(t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","echo_drill","audio_example"))
+                            assertFalse(id=="001")
+                        }
                         if((t.getBoolean("ready")&&t.getString("id") !in setOf("002.01-T01","002.02-T01"))||t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","velocity_drill","articulation_drill","pedal_drill"))actualScored.add(t.getString("id"))
                         if(t.getBoolean("ready")){assertTrue(id=="002");ready++}
                         else if(t.optString("adapter")=="pitch_drill"){
@@ -143,7 +152,16 @@ class MethodCourseAssetsTest {
             }
         }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
-        assertEquals(531,texts);assertEquals(12,ready);assertEquals(88,drills)
+        assertEquals(531,texts);assertEquals(12,ready);assertEquals(idx.getInt("pitchDrills"),drills);assertTrue(drills>=88)
+        val coverage=idx.getJSONObject("coverage")
+        assertEquals(1238,coverage.getInt("total"))
+        assertEquals(connected,coverage.getInt("connected"))
+        assertEquals(1238-connected,coverage.getInt("pending"))
+        assertEquals(bulkAdded,coverage.getInt("bulkAdded"))
+        assertTrue(bulkAdded>=40)
+        assertEquals(367+bulkAdded,connected)
+        val counts=coverage.getJSONObject("byStatus")
+        assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})
         assertTrue("Ensemble training exists",read("024").getJSONArray("screens").toString().contains("ensembleExample"))
         assertTrue("Expression training exists",read("063").getJSONArray("screens").toString().contains("pitch_drill"))
         assertTrue("Concert timing training exists",read("112").getJSONArray("screens").toString().contains("timed_drill"))
