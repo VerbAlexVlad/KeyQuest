@@ -26,6 +26,7 @@ assert set(by_screen)<=set(s["id"] for s in screens)
 # Only explicitly marked learner-facing text; never show author-side criteria/answers.
 marker=re.compile(r"\*\*(?:[^*\n]*?\. )?Текст[.:]\*\*")
 blocks=collections.OrderedDict()
+guardian_candidates=collections.defaultdict(list)
 counts=collections.Counter()
 supported={
 "002.01-T01","002.01-T02","002.02-T01","002.02-T02","002.03-T01","002.03-T02",
@@ -113,6 +114,21 @@ for lesson in route:
         counts["screens"]+=1
         counts["tasks"]+=len(ts)
     write(out/(lid+".json"),{"id":lid,"title":lesson["title"],"screens":cards})
+    # Select existing executable tasks from this block, not unimplemented control candidates.
+    # These are rehearsals of taught material, not independent final assessment.
+    for si,screen in enumerate(cards):
+        for ti,entry in enumerate(screen["tasks"]):
+            adapter=entry.get("adapter")
+            kind=None
+            if adapter in ("pitch_drill","timed_drill","chord_drill","echo_drill"): kind="midi"
+            elif adapter in ("ear_drill","dictation_drill"): kind="ear"
+            elif adapter=="theory_drill": kind="theory"
+            elif entry["ready"]:
+                if entry["id"] in ("002.01-T02","002.02-T02","002.03-T02","002.04-T02","002.05-T02","002.06-T01"): kind="midi"
+                elif entry["id"]=="002.05-T01": kind="ear"
+                elif entry["id"] in ("002.03-T01","002.04-T01","002.06-T02"): kind="theory"
+            if lid!="001" and kind:
+                guardian_candidates[lesson["block"]].append({"lesson":lid,"screen":si,"task":ti,"id":entry["id"],"kind":kind,"title":screen["title"]})
     blocks.setdefault(lesson["block"],[]).append({"id":lid,"title":lesson["title"],"screens":len(cards),"taskIds":[t["id"] for s in cards for t in s["tasks"]],"scoredTrainingIds":[t["id"] for s in cards for t in s["tasks"] if (t["ready"] and t["id"] not in ("002.01-T01","002.02-T01")) or t.get("adapter") in ("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill")],"pitchDrills":sum(t.get("adapter")=="pitch_drill" for s in cards for t in s["tasks"]),"timedDrills":sum(t.get("adapter")=="timed_drill" for s in cards for t in s["tasks"]),"chordDrills":sum(t.get("adapter")=="chord_drill" for s in cards for t in s["tasks"]),**{k:sum(t.get("adapter")==k for s in cards for t in s["tasks"]) for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")}})
 assert counts["screens"]==660 and counts["tasks"]==1238
 assert counts["learnerText"]==531 and counts["pitchDrills"]==84 and counts["timedDrills"]>0 and counts["chordDrills"]>0,counts
@@ -120,6 +136,20 @@ index={"schema":1,"lessons":153,"screens":660,"tasks":1238,"learnerText":counts[
 for k in ("theory_drill","ear_drill","echo_drill","dictation_drill","audio_example"):
     assert counts[k]>0,(k,counts)
     index[k]=counts[k]
+guardians=[]
+for b in index["blocks"]:
+    candidates=guardian_candidates[b["title"]]
+    selected=[]
+    for kind in ("midi","ear","theory"):
+        pool=[c for c in candidates if c["kind"]==kind]
+        if pool: selected.append(pool[-1])
+    terminal=b["lessons"][-1]
+    guardian={"id":terminal["id"],"block":b["title"],"title":terminal["title"],"tasks":selected}
+    terminal["guardian"]=True
+    guardians.append(guardian)
+assert len(guardians)==13 and len({g["id"] for g in guardians})==13
+index["guardians"]=guardians
 write(out/"index.json",index)
+print("Guardian rehearsal inventory:", [(g["id"],len(g["tasks"])) for g in guardians])
 subprocess.run(["node","overlays/v158/glossary.mjs",str(out)],check=True)
 print("Method course assets:",counts,"lesson 002 interactive:",len(supported))

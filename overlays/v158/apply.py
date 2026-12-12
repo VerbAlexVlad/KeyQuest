@@ -97,7 +97,7 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         val resume=allLessons.firstOrNull{it.getString("id")==savedId}?:allLessons.first()
         val resumeId=resume.getString("id")
         val resumeButton=button(intro,"Продолжить: "+resume.getString("title"),true){
-            if(resumeId=="001")method001Intro() else methodCourseLesson(resumeId)
+            if(resumeId=="001")method001Intro() else if(resume.optBoolean("guardian"))methodGuardian(resumeId) else methodCourseLesson(resumeId)
         }
         resumeButton.tag="method-resume"
         button(intro,"Музыкальный словарь"){methodCourseGlossary()}
@@ -161,12 +161,14 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                 val resultSuffix=if(rating.available>0)" · "+"★".repeat(rating.stars)+"☆".repeat(3-rating.stars)+" "+rating.passed+"/"+rating.available else ""
                 val locked=sequential&&ru.keyquest.core.MethodCourseLogic.trainingBlocker(id,trainingOrder)!=null
                 val lockSuffix=if(locked)" · закрыто" else ""
-                val item=button(target,ordinal.toString()+". "+l.getString("title")+suffix+resultSuffix+lockSuffix){
-                    if(id=="001")method001Intro() else methodCourseLesson(id)
+                val guardian=l.optBoolean("guardian")
+                val item=button(target,ordinal.toString()+". "+(if(guardian)"⚔ " else "")+l.getString("title")+suffix+resultSuffix+lockSuffix){
+                    if(id=="001")method001Intro() else if(guardian)methodGuardian(id) else methodCourseLesson(id)
                 }
                 item.tag="method-lesson-"+id
+                if(guardian)item.contentDescription="Страж мира, "+item.text.toString()
                 if(id==resumeId){
-                    item.contentDescription=item.text.toString()+", последнее открытое занятие"
+                    item.contentDescription=(if(guardian)"Страж мира, " else "")+item.text.toString()+", последнее открытое занятие"
                     if(resumeId!="001"){
                         val generation=pageGeneration
                         item.post{
@@ -345,6 +347,24 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+    @Test fun guardianNodeOpensRehearsalWithoutDuplicatingLesson(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val node=views(a).first{it.tag=="method-lesson-010"}
+                assertTrue(node.contentDescription.toString().contains("Страж мира"))
+                assertEquals(13,views(a).count{it.tag?.toString()?.startsWith("method-lesson-")==true&&it.contentDescription?.toString()?.contains("Страж мира")==true})
+                assertTrue(node.performClick())
+                assertEquals("methodGuardian",screen(a))
+                val task=views(a).first{it.tag=="method-guardian-task-0"}
+                assertTrue(task.performClick())
+                assertEquals("methodCourseTask",screen(a))
+                a.onBackPressed()
+                assertEquals("methodGuardian",screen(a))
+                assertTrue(views(a).first{it.tag=="method-guardian-lesson"}.performClick())
+                assertEquals("methodCourseLesson",screen(a))
+            }
+        }
+    }
     @Test fun nextTrainingOpensARealTask(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
@@ -406,5 +426,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.27-methodcourse-primary"').replace("versionCode = 162","versionCode = 171"),encoding="utf-8")
-print("4.0.27: optional sequential training gate and free access mode.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.28-methodcourse-primary"').replace("versionCode = 162","versionCode = 172"),encoding="utf-8")
+print("4.0.28: 13 guardian rehearsal nodes, separate results, no independent credit.")

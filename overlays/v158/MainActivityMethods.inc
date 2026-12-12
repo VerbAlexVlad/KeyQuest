@@ -39,6 +39,39 @@
             .setNegativeButton("Закрыть",null).show()
         return false
     }
+    private fun methodGuardianPrefs()=getSharedPreferences("methodcourse_guardians_v1",MODE_PRIVATE)
+    private fun methodGuardianData(id:String):org.json.JSONObject? =
+        method001Objects(methodCourseData("index").getJSONArray("guardians")).firstOrNull{it.getString("id")==id}
+    private fun methodGuardianState(guardian:String,task:String):String? =
+        methodGuardianPrefs().getString(ru.keyquest.core.MethodCourseLogic.guardianResultKey(guardian,task),null)
+    private fun methodGuardian(id:String){
+        val g=methodGuardianData(id)?:return
+        if(!methodCourseRequireAccess(id))return
+        methodCourseRememberLesson(id)
+        routedPage({methodGuardian(id)},false,"methodGuardian","Страж мира",g.getString("block"))
+        val c=card()
+        add(c,method001Plain(g.getString("title"),22f),4)
+        add(c,method001Plain("Повтори изученное. Здесь отдельные тренировочные результаты, без независимого зачёта.",15f),4)
+        val tasks=method001Objects(g.getJSONArray("tasks"))
+        val ids=tasks.map{it.getString("id")}
+        val states=ids.associateWith{methodGuardianState(id,it)}
+        val passed=ids.count{ru.keyquest.core.MethodCourseLogic.trainingPassed(states[it])}
+        add(c,method001Plain("Выполнено "+passed+" из "+ids.size,16f),4)
+        val ready=ru.keyquest.core.MethodCourseLogic.guardianReady(ids,states)
+        val status=method001Plain(if(tasks.isEmpty())"Интерактивная репетиция ещё не подключена." else if(ready)"Репетиции выполнены. Итоговый контроль ещё не подключён." else "Выполни каждую тренировку на этом экране.",14f)
+        status.tag="method-guardian-status"
+        add(c,status,4)
+        for((i,task) in tasks.withIndex()){
+            val taskId=task.getString("id")
+            val kind=when(task.getString("kind")){"midi"->"MIDI";"ear"->"Слух и диктант";else->"Теория"}
+            val done=ru.keyquest.core.MethodCourseLogic.trainingPassed(states[taskId])
+            button(c,kind+" · "+task.getString("title")+if(done)" · выполнено" else ""){
+                methodCourseRunTask(task.getString("lesson"),task.getInt("screen"),task.getInt("task"),id)
+            }.tag="method-guardian-task-"+i
+        }
+        button(c,"Итоговое занятие",true){methodCourseLesson(id)}.tag="method-guardian-lesson"
+        button(c,"Все миры"){methodCourseIntro()}
+    }
     private fun methodCourseOpenTraining(lesson:String,taskId:String){
         if(!methodCourseRequireAccess(lesson))return
         if(lesson=="001"){
@@ -188,13 +221,21 @@
         button(c,"К списку экранов"){methodCourseLesson(id)}
     }
     private fun methodCourseTask(lesson:String,screenIndex:Int,taskIndex:Int){
+        methodCourseRunTask(lesson,screenIndex,taskIndex,null)
+    }
+    private fun methodCourseRunTask(lesson:String,screenIndex:Int,taskIndex:Int,guardian:String?){
         if(!methodCourseRequireAccess(lesson))return
+        if(guardian!=null){
+            val g=methodGuardianData(guardian)?:return
+            if(!methodCourseRequireAccess(guardian))return
+            if(method001Objects(g.getJSONArray("tasks")).none{it.getString("lesson")==lesson&&it.getInt("screen")==screenIndex&&it.getInt("task")==taskIndex})return
+        }
         val screen=methodCourseData(lesson).getJSONArray("screens").getJSONObject(screenIndex)
         val t=screen.getJSONArray("tasks").getJSONObject(taskIndex)
         val id=t.getString("id")
         if(!t.getBoolean("ready")&&t.optString("adapter") !in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","ear_drill","echo_drill","dictation_drill","audio_example")){methodCourseScreen(lesson,screenIndex);return}
         val p=t.getJSONObject("payload")
-        routedPage({methodCourseTask(lesson,screenIndex,taskIndex)},false,"methodCourseTask",screen.getString("title"),"Учебная практика · без зачёта")
+        routedPage({methodCourseRunTask(lesson,screenIndex,taskIndex,guardian)},false,"methodCourseTask",screen.getString("title"),if(guardian==null)"Учебная практика · без зачёта" else "Страж · повторная тренировка")
         val gen=pageGeneration
         val c=card();val body=col();val info=method001Plain("",15f)
         add(c,body,6);add(c,info,8)
@@ -203,7 +244,9 @@
         fun finish(state:String,message:String){
             if(!live())return
             capture?.abort();capture=null
-            if(!methodCoursePrefs().edit().putString("state_"+id,state).commit()){
+            val prefs=if(guardian==null)methodCoursePrefs() else methodGuardianPrefs()
+            val key=if(guardian==null)"state_"+id else ru.keyquest.core.MethodCourseLogic.guardianResultKey(guardian,id)
+            if(!prefs.edit().putString(key,state).commit()){
                 info.text="Не удалось сохранить результат.";return
             }
             finished=true;body.removeAllViews();info.text=message
@@ -859,5 +902,5 @@
             else->when(t.optString("adapter")){"pitch_drill"->guidedPitchDrill();"chord_drill"->simultaneousDrill();"timed_drill"->timedDrill();"theory_drill"->theoryDrill();"ear_drill"->earDrill();"echo_drill"->echoDrill();"dictation_drill"->dictationDrill();"audio_example"->audioExample();else->finish("not_checked","Этот тип задания ещё не подключён.")}
         }
         button(c,"Подключение MIDI"){capture?.abort();capture=null;diagnostics()}
-        button(c,"К экрану"){capture?.abort();capture=null;methodCourseScreen(lesson,screenIndex)}
+        button(c,if(guardian==null)"К экрану" else "К стражу"){capture?.abort();capture=null;if(guardian==null)methodCourseScreen(lesson,screenIndex) else methodGuardian(guardian)}
     }

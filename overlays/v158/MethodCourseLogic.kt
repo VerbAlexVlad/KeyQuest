@@ -42,6 +42,9 @@ object MethodCourseLogic {
         if(i<0||ordered[i].second.available==0)return null
         return ordered.take(i).firstOrNull{it.second.available>0&&!it.second.completed}?.first
     }
+    fun guardianResultKey(guardian:String,task:String):String="guardian_"+guardian+"__"+task
+    fun guardianReady(ids:List<String>,states:Map<String,String?>):Boolean =
+        ids.isNotEmpty()&&ids.distinct().all{trainingPassed(states[it])}
     fun phrase(actual:List<Int>,target:List<Int>,policy:String):Boolean {
         if(actual.isEmpty()||actual.size!=target.size||
             !Method001Logic.valid(actual)||!Method001Logic.valid(target))return false

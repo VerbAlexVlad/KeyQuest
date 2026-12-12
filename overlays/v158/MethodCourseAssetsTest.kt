@@ -86,6 +86,30 @@ class MethodCourseAssetsTest {
                 assertEquals(expectedScored,actualScored)
             }
         }
+        val guardians=idx.getJSONArray("guardians")
+        assertEquals(13,guardians.length())
+        val guardianIds=mutableSetOf<String>()
+        for(i in 0 until guardians.length()){
+            val g=guardians.getJSONObject(i)
+            val block=blocks.getJSONObject(i)
+            val lessons=block.getJSONArray("lessons")
+            assertEquals(block.getString("title"),g.getString("block"))
+            assertEquals(lessons.getJSONObject(lessons.length()-1).getString("id"),g.getString("id"))
+            assertTrue(guardianIds.add(g.getString("id")))
+            assertTrue(lessons.getJSONObject(lessons.length()-1).getBoolean("guardian"))
+            val lessonIds=(0 until lessons.length()).map{lessons.getJSONObject(it).getString("id")}.toSet()
+            val gt=g.getJSONArray("tasks")
+            val kinds=mutableSetOf<String>()
+            for(j in 0 until gt.length()){
+                val item=gt.getJSONObject(j)
+                assertTrue(item.getString("lesson") in lessonIds)
+                assertTrue(item.getString("kind") in setOf("midi","ear","theory"))
+                assertTrue(kinds.add(item.getString("kind")))
+                val actual=read(item.getString("lesson")).getJSONArray("screens").getJSONObject(item.getInt("screen")).getJSONArray("tasks").getJSONObject(item.getInt("task"))
+                assertEquals(actual.getString("id"),item.getString("id"))
+                assertTrue(actual.getBoolean("ready")||actual.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","echo_drill","ear_drill","dictation_drill","theory_drill"))
+            }
+        }
         assertEquals(153,ids.size);assertEquals(660,screens.size);assertEquals(1238,tasks.size)
         assertEquals(531,texts);assertEquals(12,ready);assertEquals(84,drills)
         assertEquals(idx.getInt("timedDrills"),timed);assertTrue(timed>0)
