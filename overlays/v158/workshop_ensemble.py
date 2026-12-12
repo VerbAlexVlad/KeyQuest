@@ -57,6 +57,42 @@ def make_ensemble(data,load,bank,source):
         "029B.03-T01":[q("Как называется параметр темпа?","TEMPO","AccompVol","ENDING"),q("Какой параметр меняет громкость сопровождения?","AccompVol","TEMPO","SYNCHRO"),q("Какая команда связана с завершением сопровождения?","SYNCHRO/ENDING","TEMPO","AccompVol")],
         "055B.03-T03":[q("Какой набор содержит две малые терции?","3 + 3 полутона","3 + 4 полутона","4 + 3 полутона"),q("Какой набор содержит две большие терции?","4 + 4 полутона","3 + 4 полутона","4 + 3 полутона")]
     }
+    def backing(symbols,style="A",start=0):
+        voicings={"C":[48,52,55],"F":[41,45,48],"G":[43,47,50]}
+        ns=[]
+        for i,sym in enumerate(symbols):
+            if sym not in voicings:return []
+            ch=voicings[sym];at=start+i*1920
+            if style=="A":
+                ns.extend(dict(pitch=n,at=at,duration=1860,part="back",velocity=48) for n in ch)
+            else:
+                ns.extend(dict(pitch=ch[j%3],at=at+j*480,duration=430,part="back",velocity=55) for j in range(4))
+        return ns
+    def track(f,bpm,back=(),melodyVelocity=75):
+        ms=lambda t:round(t*60000/(480*bpm))
+        return [dict(midi=n["pitch"],atMs=ms(n["at"]),durationMs=max(1,ms(n["duration"])-15),velocity=n.get("velocity",melodyVelocity)) for n in f["notes"]+list(back)]
+    def listen(items,scope,qs=()):
+        if not items or not all(es and all(0<=e["atMs"]<=60000 and 0<e["durationMs"]<=10000 for e in es) for _,es in items):return None
+        return dict(kind="listen",tracks=[dict(title=n,events=es) for n,es in items],questions=list(qs),scope=scope,control=False)
+    def attach(f,symbols,style="A"):
+        if not f or f["totalTicks"]!=len(symbols)*1920:return None
+        f["background"]=backing(symbols,style)
+        f["instruction"]="Сыграй только нотную партию. Аккомпанемент звучит в приложении и не засчитывается как твоя игра."
+        return f
+    def intro_end(f,ending=0):
+        if not f:return None
+        offset=3840
+        for n in f["notes"]:n["at"]+=offset
+        for s in f["staves"]:
+            for b in s["bars"]:
+                for e in b["events"]:e["at"]+=offset
+            silent=lambda at:dict(ticks=1920,events=[dict(at=at,ticks=1920,heads=[],notation="Rw",tie=False)])
+            s["bars"]=[silent(0),silent(1920)]+s["bars"]+[silent(f["totalTicks"]+offset+i*1920) for i in range(ending)]
+        for n in f.get("background",[]):n["at"]+=offset
+        f["background"]=backing(["C","G"])+f.get("background",[])+backing(["G","C"][:ending],start=f["totalTicks"]+offset)
+        f["totalTicks"]+=offset+ending*1920;f["countIn"]=4
+        f["instruction"]="Четыре щелчка отсчёта, два такта вступления без игры. Вступи после Intro."+(" Последние два такта Ending только слушай." if ending else "")
+        return f
     def adapt(t):
         tid=t["id"];p=t.get("payload") or {}
         if tid in questions:
@@ -80,5 +116,48 @@ def make_ensemble(data,load,bank,source):
             return score([f],50)
         if tid=="028A.01-T02":
             return score([frame(p["score"],*p["bars"],part="RH")],50)
+        if tid=="024.04-T01":
+            f=frame(p["score"],part="RH")
+            if not f:return None
+            return listen([("A: аккорды целиком",track(f,60,backing(["C","F","G","C"]))),("B: разложенные аккорды",track(f,60,backing(["C","F","G","C"],"B")))],"Два фортепианных рисунка: меняется фактура сопровождения, а не гармония или темп.",[q("Изменился темп?","Нет","Да"),q("Изменилась мелодия?","Нет","Да")])
+        if tid=="027.01-T01":
+            f=frame("027.01-R",part="LH")
+            if not f:return None
+            base=backing(["C","F"])
+            early=[dict(n,at=n["at"]-480,duration=1380) if n["at"]==1920 else dict(n,duration=1380) for n in base]
+            return listen([("A",track(f,60,base)),("B",track(f,60,early))],"Щелчки долей и басовые сигналы оставлены на исходной сетке. Сравни смену аккорда на границе такта со слишком ранней сменой.",[q("В каком варианте второй аккорд входит вместе с началом второго такта?","A","B")])
+        if tid=="027.04-T02":
+            f=frame(p["score"],part="LH")
+            if not f:return None
+            f["instruction"]="Четыре аккорда, включая две смены внутри второго такта. Сыграй без лишних нот."
+            return score([f],45,True)
+        if tid=="028A.01-T01":
+            f=frame(p["score"],part="RH")
+            if not f:return None
+            a=backing(["C","F","G","C"]);b=[dict(n,velocity=90) for n in a]
+            return listen([("A",track(f,55,a)),("B",track(f,55,b,melodyVelocity=55))],"Сравни относительную громкость мелодии и фона. Реальный акустический баланс оценивается на слух, а не по MIDI.",[q("Где мелодия звучит более отчётливо?","A","B")])
+        if tid=="028A.02-T01":
+            fs=[]
+            for a,b in p["fragments"]:
+                f=frame(p["score"],a,b,part="RH")
+                fs.append(attach(f,["C","F","G","C"][a-1:b]))
+            return score(fs,45)
+        if tid=="028A.03-T01":
+            fs=[attach(frame(p["score"],part="RH"),["C","F","G","C"],s) for s in ("A","B")]
+            for f,s in zip(fs,("A","B")):
+                if f:f["ref"]+="-"+s;f["instruction"]+=" Рисунок "+s+"."
+            return score(fs,50)
+        if tid=="028A.04-T01":
+            fs=[attach(frame(r,part="RH"),p["harmony"]) for r in (p["score"],p["reserve"])]
+            for f in fs:
+                if f:f["minAttackRatio"]=p["minTimedRatio"]
+            return score(fs,45,True,chooseOne=True)
+        if tid=="029A.01-T01":
+            return score([intro_end(attach(frame(p["score"],part="RH"),["C","F","G","C"]))],55)
+        if tid=="030.03-T01":
+            fs=[intro_end(attach(frame(r,part="RH"),p["harmony"]),2) for r in (p["score"],p["reserve"])]
+            for f in fs:
+                if f:f["minAttackRatio"]=p["minTimedRatio"]
+            return score(fs,45,True,chooseOne=True)
         return None
     return adapt

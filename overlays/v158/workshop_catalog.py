@@ -28,7 +28,7 @@ def make_workshop(data,load):
         lengths=[sum(n.get("duration",0) for n in bar) for bar in measures]
         if lengths and len(set(lengths))==1 and lengths[0] in (960,1440,1920):return [lengths[0]//480,4]
         return None
-    reviewed_inline={"009.06-N001","020.01-N001","019C.01-N002","019C.03-N001","010.02-N001","011A.05-N001","011B.05-N001","012.05-N001","013.05-N001","013.05-N002","014.04-N001","015.05-N001","016.06-N001","017.05-N001","017.05-N002","018A.04-N001","018B.04-N001","019A.04-N001","020.03-N001","020.03-N002","020.04-N001","020.04-N002"}
+    reviewed_inline={"113.3-N002","113.3-N003","009.06-N001","020.01-N001","019C.01-N002","019C.03-N001","010.02-N001","011A.05-N001","011B.05-N001","012.05-N001","013.05-N001","013.05-N002","014.04-N001","015.05-N001","016.06-N001","017.05-N001","017.05-N002","018A.04-N001","018B.04-N001","019A.04-N001","020.03-N001","020.03-N002","020.04-N001","020.04-N002"}
     def source(ref,p,allow_control,part="solo"):
         s=bank.get(ref)
         if not s or s.get("issues") or (s.get("source",{}).get("kind")!="code" and ref not in reviewed_inline) or not allow_control and s.get("roleHint")=="Контроль":return None
@@ -226,6 +226,7 @@ def make_workshop(data,load):
     reading_adapt=runpy.run_path("overlays/v158/workshop_reading.py")["make_reading"](bank,source,group_frame,groups)
     ensemble_adapt=runpy.run_path("overlays/v158/workshop_ensemble.py")["make_ensemble"](data,load,bank,source)
     advanced_adapt=runpy.run_path("overlays/v158/workshop_advanced.py")["make_advanced"](bank,source)
+    final_adapt=runpy.run_path("overlays/v158/workshop_final.py")["make_final"](data,load,bank,source,group_frame,groups)
     project=load(data/"WORLD12_CONCERT_PROFILES.json")
     for r in project["repertoireScores"]:
         bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
@@ -262,6 +263,8 @@ def make_workshop(data,load):
         v=ensemble_adapt(t)
         if v:return v
         v=advanced_adapt(t)
+        if v:return v
+        v=final_adapt(t)
         if v:return v
         v=expression_adapt(t)
         if v:return v

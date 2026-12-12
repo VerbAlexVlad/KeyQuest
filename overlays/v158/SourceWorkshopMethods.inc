@@ -77,7 +77,7 @@
                             }
                             if(d in 1..1919){
                                 val top=ns.maxOf{it.getInt("position")};val bottomPos=ns.minOf{it.getInt("position")}
-                                val up=(top+bottomPos)<=8
+                                val up=when(ev.optString("stem")){"up"->true;"down"->false;else->(top+bottomPos)<=8}
                                 val sx=x+if(up)step else -step
                                 val startY=y(if(up)bottomPos else top);val endY=y(if(up)top else bottomPos)+if(up)-step*5 else step*5
                                 canvas.drawLine(sx,startY,sx,endY,pen)
@@ -85,6 +85,22 @@
                                 for(flag in 0 until flags){val fy=endY+(if(up)1 else -1)*flag*step*1.3f;val path=android.graphics.Path();path.moveTo(sx,fy);path.quadTo(sx+step*2,fy+(if(up)1 else -1)*step*1.2f,sx+step*1.1f,fy+(if(up)1 else -1)*step*3);pen.style=android.graphics.Paint.Style.STROKE;canvas.drawPath(path,pen);pen.style=android.graphics.Paint.Style.FILL}
                             }
                             if(d==160){pen.textSize=step*1.6f;canvas.drawText("3",x-step*.3f,y(high)+step,pen)}
+                            if(ev.optBoolean("staccato"))canvas.drawCircle(x,y(ns.minOf{it.getInt("position")})+step*1.7f,step*.24f,pen)
+                            if(ev.optBoolean("accent")){pen.textSize=step*2.7f;canvas.drawText(">",x-step,y(ns.minOf{it.getInt("position")})+step*3.4f,pen)}
+                            if(ev.has("dynamic")){pen.textSize=step*2.2f;canvas.drawText(ev.getString("dynamic"),x-step,y(low)+step*2,pen)}
+                            val hairpin=ev.optString("hairpin")
+                            if(hairpin.isNotBlank()){
+                                val endIndex=ev.optInt("hairpinEnd",events.lastIndex).coerceIn(i,events.lastIndex)
+                                val endX=eventX(endIndex);val yy=y(low)+step*2.7f
+                                val a=if(hairpin=="grow")0f else step*.8f;val b=if(hairpin=="grow")step*.8f else 0f
+                                canvas.drawLine(x,yy-a,endX,yy-b,pen);canvas.drawLine(x,yy+a,endX,yy+b,pen)
+                            }
+                            if(ev.has("slurEnd")){
+                                val endIndex=ev.optInt("slurEnd",i).coerceIn(i,events.lastIndex)
+                                val endX=eventX(endIndex);val yy=y(high)+step*1.6f
+                                val arc=android.graphics.Path();arc.moveTo(x,yy);arc.quadTo((x+endX)/2,yy-step*2,endX,yy)
+                                pen.style=android.graphics.Paint.Style.STROKE;canvas.drawPath(arc,pen);pen.style=android.graphics.Paint.Style.FILL
+                            }
                             if(ev.optBoolean("tie")){
                                 val yy=y(ns.first().getInt("position"))+step*1.3f
                                 val path=android.graphics.Path();val prev=if(i==0)left-step else eventX(i-1);path.moveTo(prev,yy);path.quadTo((prev+x)/2,yy+step*2,x,yy);pen.style=android.graphics.Paint.Style.STROKE;canvas.drawPath(path,pen);pen.style=android.graphics.Paint.Style.FILL
@@ -240,7 +256,8 @@
                     if(current()&&active&&cap.complete){
                         val played=cap.snapshot()
                         val ok=if(chord){
-                            val matching=if(item.optBoolean("classes"))logic.chordClasses(ns,played.map{it.pitch},if(item.has("bassClass"))item.getInt("bassClass") else null) else ns.sorted()==played.map{it.pitch}.sorted()
+                            val alternatives=item.optJSONArray("alternatives")
+                            val matching=if(alternatives!=null)(0 until alternatives.length()).any{method001Ints(alternatives.getJSONArray(it)).sorted()==played.map{n->n.pitch}.sorted()} else if(item.optBoolean("classes"))logic.chordClasses(ns,played.map{it.pitch},if(item.has("bassClass"))item.getInt("bassClass") else null) else ns.sorted()==played.map{it.pitch}.sorted()
                             matching&&timing.chord(played.map{it.pitch}.sorted(),played,true,180)
                         }else logic.phrase(played.map{it.pitch},ns,item.optString("policy","exact"))&&played.zipWithNext().all{(a,b)->a.off<=b.on}
                         advance(ok)
@@ -363,7 +380,7 @@
                 fun audioEvents(items:List<org.json.JSONObject>):org.json.JSONArray{
                     val arr=org.json.JSONArray()
                     for(n in items){val a=n.getInt("at");val d=n.getInt("duration")
-                        arr.put(org.json.JSONObject().put("midi",n.getInt("pitch")).put("atMs",ms(a)).put("durationMs",(ms(a+d)-ms(a)-15L).coerceAtLeast(1L)).put("velocity",70))
+                        arr.put(org.json.JSONObject().put("midi",n.getInt("pitch")).put("atMs",ms(a)).put("durationMs",(ms(a+d)-ms(a)-15L).coerceAtLeast(1L)).put("velocity",n.optInt("velocity",70)))
                     };return arr
                 }
                 fun next(){if(!live())return;if(choose)finish(reports.joinToString("\n"))else{position=index+1;show(position)}}
@@ -419,7 +436,7 @@
                         }
                         for(n in back){
                             val a=origin+ms(n.getInt("at"));val end=origin+ms(n.getInt("at")+n.getInt("duration"))
-                            at(a*1_000_000L,token){if(live()&&active){val stream=audio.note(n.getInt("pitch"),58);if(stream==0)fail("Фон не воспроизведён.")else at(end*1_000_000L,token){audio.stop(stream)}}}
+                            at(a*1_000_000L,token){if(live()&&active){val stream=audio.note(n.getInt("pitch"),n.optInt("velocity",58));if(stream==0)fail("Фон не воспроизведён.")else at(end*1_000_000L,token){audio.stop(stream)}}}
                         }
                         pilotInput={event->
                             if(live()&&active&&midi.ready&&hasWindowFocus()){
@@ -444,6 +461,11 @@
                                 val r=timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
                                 val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
                                 val extraReport=mutableListOf<String>()
+                                if(f.has("minAttackRatio")&&r.valid){
+                                    val threshold=f.getDouble("minAttackRatio")
+                                    val ok=r.expected>0&&r.pitches==r.expected&&r.attacks.toDouble()/r.expected>=threshold&&r.extra==0&&r.missing==0&&r.pauses==r.goodPauses
+                                    extraReport.add(if(ok)"Пробные условия высот, атак и пауз соблюдены." else "Повтори: требуется не менее "+(threshold*100).toInt()+"% точных атак, все высоты и паузы без лишних нот.")
+                                }
                                 val holdRange=f.optJSONArray("holdRange")
                                 if(holdRange!=null&&r.valid){
                                     val actual=cap.snapshot().toMutableList()

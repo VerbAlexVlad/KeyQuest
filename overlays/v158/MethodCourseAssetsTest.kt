@@ -51,7 +51,16 @@ class MethodCourseAssetsTest {
                             workshops++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertFalse(t.has("controlPreview"));assertFalse(t.getString("id") in expectedScored)
                             val w=t.getJSONObject("workshop");assertTrue(w.getString("scope").isNotBlank())
                             when(w.getString("kind")){
-                                "score"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("staves").length()>0);assertTrue(f.getInt("totalTicks")>0);if(!w.optBoolean("demoOnly"))assertTrue(f.getJSONArray("notes").length()>0)}}
+                                "score"->{
+                                    val fs=w.getJSONArray("frames");assertTrue(fs.length()>0)
+                                    for(k in 0 until fs.length()){
+                                        val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("staves").length()>0)
+                                        val total=f.getInt("totalTicks");assertTrue(total>0)
+                                        val ns=f.getJSONArray("notes");if(!w.optBoolean("demoOnly"))assertTrue(ns.length()>0)
+                                        if(f.has("minAttackRatio"))assertTrue(f.getDouble("minAttackRatio") in 0.0..1.0)
+                                        if(f.has("background")){val bg=f.getJSONArray("background");for(z in 0 until bg.length()){val n=bg.getJSONObject(z);assertTrue(n.getInt("pitch") in 0..127);assertTrue(n.getInt("at")>=0&&n.getInt("duration")>0&&n.getInt("at")+n.getInt("duration")<=total)}}
+                                    }
+                                }
                                 "cards"->{val cs=w.getJSONArray("cards");assertTrue(w.getInt("minimum") in 1..cs.length());for(k in 0 until cs.length())assertTrue(cs.getJSONObject(k).getJSONArray("notes").length()>0)}
                                 "quiz"->{val qs=w.getJSONArray("items");assertTrue(w.getInt("minimum") in 1..qs.length());for(k in 0 until qs.length()){val q=qs.getJSONObject(k);assertTrue(q.getInt("correct") in 0 until q.getJSONArray("choices").length())}}
                                 "aural"->{val cs=w.getJSONArray("cards");assertTrue(w.getInt("minimum") in 1..cs.length());for(k in 0 until cs.length()){val card=cs.getJSONObject(k);assertTrue(card.getJSONArray("events").length()>0);if(card.has("notes"))assertTrue(card.getJSONArray("notes").length()>0)else assertTrue(card.getInt("correct") in 0 until card.getJSONArray("choices").length())}}
