@@ -45,6 +45,7 @@ class MethodCourseAssetsTest {
                     val ts=s.getJSONArray("tasks")
                     for(j in 0 until ts.length()){
                         val t=ts.getJSONObject(j);assertTrue(tasks.add(t.getString("id")))
+                        try {
                         if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview")||t.has("workshop"))connected++
                         if(t.has("workshop")){
                             workshops++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertFalse(t.has("controlPreview"));assertFalse(t.getString("id") in expectedScored)
@@ -83,7 +84,13 @@ class MethodCourseAssetsTest {
                         if(t.has("bulkScope")){
                             bulkAdded++
                             assertTrue(t.getString("bulkScope").isNotBlank())
-                            assertFalse(t.getString("mode").contains("control"))
+                            if(t.getString("mode").contains("control")){
+                                assertEquals("Only local composition controls can use a bulk adapter: "+t.getString("id"),"creative_control",t.getString("mode"))
+                                assertEquals("creative_editor",t.optString("adapter"))
+                                assertTrue(t.getString("id") in setOf("101.4-T02","102.4-T01","103A.4-T01","104.4-T01","105B.4-T02","107.4-T02","108A.4-T02","108B.3-T01","108B.4-T01","110.3-T01"))
+                                assertFalse(t.getString("id") in expectedScored)
+                                assertFalse(t.getBoolean("ready"))
+                            }
                             assertTrue(t.optString("adapter") in setOf("pitch_drill","timed_drill","chord_drill","theory_drill","echo_drill","audio_example","staff_drill","rhythm_builder","manual_review","creative_editor","creative_play","creative_record","creative_compare","creative_quantize","creative_portfolio"))
                             assertFalse(id=="001")
                         }
@@ -182,6 +189,9 @@ class MethodCourseAssetsTest {
                             }else assertEquals("calibration",payload.getString("kind"))
                             earCounts[type]=(earCounts[type]?:0)+1
                         }else assertFalse(t.has("payload"))
+                        } catch(e: AssertionError) {
+                            throw AssertionError("Task "+t.getString("id")+" · "+t.getString("mode")+" · "+t.optString("adapter")+" · "+e.message,e)
+                        }
                     }
                 }
                 assertEquals(expectedScored,actualScored)

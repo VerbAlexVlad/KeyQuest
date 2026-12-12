@@ -224,6 +224,7 @@ def make_workshop(data,load):
     finish_adapt=runpy.run_path("overlays/v158/workshop_finish.py")["make_finish"](bank)
     expression_adapt=runpy.run_path("overlays/v158/workshop_expression.py")["make_expression"](data,load,source,group_frame)
     reading_adapt=runpy.run_path("overlays/v158/workshop_reading.py")["make_reading"](bank,source,group_frame,groups)
+    ensemble_adapt=runpy.run_path("overlays/v158/workshop_ensemble.py")["make_ensemble"](data,load,bank,source)
     project=load(data/"WORLD12_CONCERT_PROFILES.json")
     for r in project["repertoireScores"]:
         bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
@@ -256,6 +257,8 @@ def make_workshop(data,load):
         try:v=reading_adapt(t)
         except (KeyError,TypeError,ValueError,IndexError) as e:
             print("READING_PAYLOAD_PENDING",t["id"],repr(e));v=None
+        if v:return v
+        v=ensemble_adapt(t)
         if v:return v
         v=expression_adapt(t)
         if v:return v

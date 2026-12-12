@@ -36,7 +36,7 @@
                         val step=minOf(h/(high-low+9f),ww/(events.size.coerceAtLeast(1)*7f+10f+signs.size*2f))
                         val bottom=h*.5f+(high+low)*step/2
                         fun y(p:Int)=bottom-p*step
-                        val meter=stave.optJSONArray("meter");val left=maxOf(ww*.22f,step*(6+signs.size*2+if(meter!=null)3 else 0));val right=ww-step*1.5f
+                        val meter=stave.optJSONArray("meter");val left=maxOf(ww*.22f,step*(6+signs.size*2+if(meter!=null)3 else 0)).coerceAtMost(ww*.55f);val right=ww-step*1.5f
                         pen.color=0xff252525.toInt();pen.strokeWidth=1.5f;pen.style=android.graphics.Paint.Style.FILL
                         for(l in 0..4)canvas.drawLine(step,y(l*2),right,y(l*2),pen)
                         pen.textSize=step*7
@@ -280,7 +280,10 @@
                 if(echo)add(body,method001Plain("Послушай мелодию и повтори её с отсчётом. Ноты скрыты.",14f),4)
                 else{
                     if(control)add(body,method001Plain("Без предварительного звучания. Результат — отдельная диагностика, не зачёт.",14f),4)
-                    for(s in method001Objects(f.getJSONArray("staves")))showStaff(s)
+                    for(s in method001Objects(f.getJSONArray("staves"))){
+                        if(!f.optBoolean("unmetered"))s.put("meter",f.getJSONArray("meter"))
+                        showStaff(s)
+                    }
                 }
                 if(f.has("instruction"))add(body,method001Plain(f.getString("instruction"),17f),4)
                 add(body,label,4)
@@ -441,6 +444,20 @@
                                 val r=timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
                                 val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
                                 val extraReport=mutableListOf<String>()
+                                val holdRange=f.optJSONArray("holdRange")
+                                if(holdRange!=null&&r.valid){
+                                    val actual=cap.snapshot().toMutableList()
+                                    var exactHolds=0
+                                    for(n in notes){
+                                        val j=actual.indices.filter{actual[it].pitch==n.pitch&&kotlin.math.abs(actual[it].on-n.at)<=minOf(250L,pulse/5)}.minByOrNull{kotlin.math.abs(actual[it].on-n.at)}
+                                        if(j!=null){
+                                            val a=actual.removeAt(j)
+                                            val ratio=(a.off-a.on).toDouble()/n.duration
+                                            if(ratio>=holdRange.getDouble(0)&&ratio<=holdRange.getDouble(1))exactHolds++
+                                        }
+                                    }
+                                    extraReport.add("Удержание 75–100%: "+exactHolds+"/"+notes.size)
+                                }
                                 if(f.optBoolean("pairReport")&&r.valid){
                                     val actual=cap.snapshot();val paired=notes.groupBy{it.at}.values.filter{it.size>=2}
                                     val matched=paired.count{g->val found=g.map{n->actual.filter{it.pitch==n.pitch&&kotlin.math.abs(it.on-n.at)<=minOf(250L,pulse/5)}.minByOrNull{kotlin.math.abs(it.on-n.at)}};found.all{it!=null}&&found.filterNotNull().let{it.maxOf{n->n.on}-it.minOf{n->n.on}<=180L}}
