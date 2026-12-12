@@ -431,22 +431,6 @@ jobs:
           name: keyquest-${{ env.KEYQUEST_BUILD_VERSION }}-course-audit
           path: course-audit/
           if-no-files-found: error
-      - name: Verify and package APK
-        if: env.KEYQUEST_TEST_ONLY != 'true'
-        run: |
-          set -euo pipefail
-          mkdir -p distribution
-          apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
-          expected="$KEYQUEST_SIGNING_SHA256"
-          actual=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' distribution/signature.txt)
-          if [[ "$actual" != "$expected" ]]; then
-            echo "::error::APK signing certificate differs from the configured permanent key. Refusing to publish an incompatible APK."
-            exit 1
-          fi
-          cp "$apk" "distribution/$KEYQUEST_APK"
-          (cd distribution && sha256sum "$KEYQUEST_APK" > SHA256.txt)
-        shell: bash
       - name: Android lint and test compilation
         env:
           KEYQUEST_SIGNING_PASSWORD: ${{ secrets.KEYQUEST_SIGNING_PASSWORD }}
@@ -469,7 +453,28 @@ jobs:
           arch: x86_64
           target: google_apis
           disable-animations: true
-          script: cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain
+          script: |
+            set -euo pipefail
+            (cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest --stacktrace --console=plain)
+            python3 overlays/v158/retire_legacy.py
+            (cd KeyQuest-v2.0 && gradle :app:assembleDebug :app:lintDebug :app:assembleDebugAndroidTest --stacktrace --console=plain)
+            (cd KeyQuest-v2.0 && gradle :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=ru.keyquest.app.MethodPrimaryCourseTest -Pandroid.testInstrumentationRunnerArguments.keyquestPruned=true --stacktrace --console=plain)
+      - name: Verify and package APK
+        if: env.KEYQUEST_TEST_ONLY != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p distribution
+          apk=KeyQuest-v2.0/app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee distribution/signature.txt
+          expected="$KEYQUEST_SIGNING_SHA256"
+          actual=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' distribution/signature.txt)
+          if [[ "$actual" != "$expected" ]]; then
+            echo "::error::APK signing certificate differs from the configured permanent key. Refusing to publish an incompatible APK."
+            exit 1
+          fi
+          cp "$apk" "distribution/$KEYQUEST_APK"
+          (cd distribution && sha256sum "$KEYQUEST_APK" > SHA256.txt)
+        shell: bash
       - name: Configure permanent Preview signing
         if: success() && env.KEYQUEST_TEST_ONLY == 'true'
         env:
@@ -609,6 +614,7 @@ jobs:
             lint.log
             preview.log
             design-check.log
+            legacy-retirement.json
             KeyQuest-v2.0/app/build/reports/lint-results-debug.*
             KeyQuest-v2.0/app/build/reports/androidTests/connected/
             KeyQuest-v2.0/app/build/outputs/androidTest-results/connected/

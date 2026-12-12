@@ -223,6 +223,28 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+    @Test fun retiredDistributionCannotOpenHistoricalPilotEvenWithFixtureFlag(){
+        org.junit.Assume.assumeTrue(androidx.test.platform.app.InstrumentationRegistry.getArguments().getString("keyquestPruned")=="true")
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                MainActivity::class.java.getDeclaredField("legacyCourseFixture").apply{isAccessible=true}.setBoolean(a,true)
+                try{
+                    for(name in listOf("pilotIntro","pilotSecondIntro","pilotThirdIntro","pilotFourthIntro","pilotFifthIntro","pilotSixthIntro","pilotSeventhIntro","pilotCompose")){
+                        MainActivity::class.java.getDeclaredMethod(name).apply{isAccessible=true}.invoke(a)
+                        assertEquals(name,"methodCourseIntro",screen(a))
+                    }
+                    MainActivity::class.java.getDeclaredMethod("pilotStage",Int::class.javaPrimitiveType!!,Int::class.javaPrimitiveType!!,Int::class.javaPrimitiveType!!).apply{isAccessible=true}.invoke(a,0,60,-1)
+                    assertEquals("methodCourseIntro",screen(a))
+                    for(name in listOf("studyLesson","guidedStart","legacyGuidedStart")){
+                        MainActivity::class.java.getDeclaredMethod(name,Skill::class.java).apply{isAccessible=true}.invoke(a,Skill.SETUP)
+                        assertEquals(name,"methodCourseIntro",screen(a))
+                    }
+                }finally{
+                    MainActivity::class.java.getDeclaredField("legacyCourseFixture").apply{isAccessible=true}.setBoolean(a,false)
+                }
+            }
+        }
+    }
     @Test fun formerLessonEntryCannotOpenLegacyCourse(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
@@ -238,5 +260,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.22-methodcourse-primary"').replace("versionCode = 162","versionCode = 166"),encoding="utf-8")
-print("4.0.22: primary course zigzag ribbon; unique nodes and staircase assertions.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.23-methodcourse-primary"').replace("versionCode = 162","versionCode = 167"),encoding="utf-8")
+print("4.0.23: primary course; distribution-only retirement of obsolete lesson screens.")
