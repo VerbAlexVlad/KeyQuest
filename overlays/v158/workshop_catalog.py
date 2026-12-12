@@ -229,6 +229,7 @@ def make_workshop(data,load):
     final_adapt=runpy.run_path("overlays/v158/workshop_final.py")["make_final"](data,load,bank,source,group_frame,groups)
     interaction_adapt=runpy.run_path("overlays/v158/workshop_interaction.py")["make_interaction"](data,load,bank,source)
     sound_adapt=runpy.run_path("overlays/v158/workshop_sound.py")["make_sound"](data,load,bank,source)
+    last_adapt=runpy.run_path("overlays/v158/workshop_last.py")["make_last"](data,load,bank,source,group_frame,groups)
     project=load(data/"WORLD12_CONCERT_PROFILES.json")
     for r in project["repertoireScores"]:
         bank[r["id"]]=dict(r,mode="timed",source={"kind":"code"})
@@ -271,6 +272,8 @@ def make_workshop(data,load):
         v=interaction_adapt(t)
         if v:return v
         v=sound_adapt(t)
+        if v:return v
+        v=last_adapt(t)
         if v:return v
         v=expression_adapt(t)
         if v:return v

@@ -76,6 +76,9 @@ def make_sound(data,load,bank,source):
                 a=row["answer"];es=pair_audio(row["notes"],row.get("voice",row.get("voices")),row["gainDb"],row.get("durationMs",p.get("durationMs",1000)))
                 cs.append(ask(es,"Что изменилось в первую очередь?",labels[a],*(x for x in labels.values() if x!=labels[a])))
             return aural(cs,p.get("minCorrect",len(cs)),tid=="021.04-T02")
+        if tid=="021.03-T01":
+            ts=[(label,sound_score("021.01-N001",v)) for label,v in (("Фортепиано","piano"),("Орган","organ"),("Струнные","strings"))]
+            return dict(listening(ts,"Прослушай тембры и выбери один для внутреннего учебного звучания. Это не переключение Tone на WK-240."),toneChoice=True,voiceIds=["piano","organ","strings"])
         if tid in ("022.01-T01","022.02-T01"):
             ts=[(str(i+1),as_audio(drums(r))) for i,r in enumerate(p["drumRefs"])]
             qs=[q("Одинаков ли темп первых двух фонов?","Да","Нет"),q("Сколько долей в третьей группе?","3","2","4")] if tid=="022.02-T01" else []

@@ -185,6 +185,9 @@
                     if(!live())return
                     body.removeAllViews()
                     if(answers.size==items.size){
+                        if(w.has("variantSaveKey")&&items.size==1&&items[0].has("ref")){
+                            if(!prefs.edit().putString(w.getString("variantSaveKey"),items[0].getString("ref")).commit()){finish("Не удалось сохранить выбранный вариант. Повтори попытку.");return}
+                        }
                         val components=items.map{it.optString("component")}
                         val required=method001ObjectsForProgress(w.getJSONArray("requiredComponents"))
                         val ok=logic.earControlPassed(components,answers,if(choose)1 else w.getInt("minimum"),w.optInt("minByClass"))&&required.all{k->items.indices.any{components[it]==k&&answers[it]}}
@@ -263,14 +266,14 @@
             }
             render()
         }
-        fun cards(){
-            val original=method001Objects(w.getJSONArray("cards"))
-            val selections=w.optJSONArray("cardSets")
+        fun cards(selectedCards:List<org.json.JSONObject>?=null){
+            val original=selectedCards?:method001Objects(w.getJSONArray("cards"))
+            val selections=if(selectedCards==null)w.optJSONArray("cardSets") else null
             if(selections!=null){
                 for(i in 0 until selections.length())button(body,"Вариант "+(i+1)){
                     if(!live())return@button
                     val ids=method001Ints(selections.getJSONArray(i))
-                    w.put("cards",org.json.JSONArray(ids.map{original[it]}));w.put("minimum",ids.size);w.remove("cardSets");body.removeAllViews();cards()
+                    body.removeAllViews();cards(ids.map{original[it]})
                 }
                 return
             }
@@ -282,7 +285,7 @@
                 body.removeAllViews()
                 if(results.size==items.size){
                     val components=items.indices.filter{results[it]}.map{items[it].optString("component")}
-                    val ok=results.count{it}>=w.getInt("minimum")&&components.containsAll(required)&&components.count{it=="tone"}>=w.optInt("toneMinimum")
+                    val ok=results.count{it}>=(if(selectedCards!=null)items.size else w.getInt("minimum"))&&components.containsAll(required)&&components.count{it=="tone"}>=w.optInt("toneMinimum")
                     finish("Верных карточек: "+results.count{it}+"/"+items.size+if(ok)". Пробные условия выполнены." else ". Не все пробные условия выполнены.");return
                 }
                 val step=results.size;val item=items[step];val ns=method001Ints(item.getJSONArray("notes"));val chord=item.optBoolean("chord")
@@ -338,12 +341,26 @@
             val sets=w.optJSONArray("choiceSets")
             val demoOnly=w.optBoolean("demoOnly");val choose=w.optBoolean("chooseOne");val echo=w.optBoolean("echo")
             val reports=mutableListOf<String>();var position=0;var tempo=initialTempo
+            val chosenPlans=mutableSetOf<String>()
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
             fun show(index:Int){
                 if(!live())return
                 body.removeAllViews()
                 if(index>=frames.size){finish(reports.joinToString("\n").ifBlank{"Примеры прослушаны."});return}
                 val f=frames[index];val ref=f.getString("ref");val totalTicks=f.getInt("totalTicks");val pulseTicks=f.getInt("pulseTicks")
+                val planOptions=f.optJSONArray("expressionChoices")
+                if(planOptions!=null&&!f.has("chosenPlan")){
+                    add(body,method001Plain("Выбери план исполнения до начала игры.",18f),4)
+                    for(plan in method001Objects(planOptions)){
+                        val key=plan.getString("id")
+                        if(f.optBoolean("differentPlan")&&key in chosenPlans)continue
+                        button(body,plan.getString("title")){
+                            f.put("chosenPlan",key).put("bpm",plan.getInt("bpm")).put("expression",plan.getJSONObject("expression")).put("instruction",plan.getString("title"))
+                            chosenPlans.add(key);show(index)
+                        }
+                    }
+                    return
+                }
                 if(f.has("bpm"))tempo=f.getInt("bpm")
                 val countIn=f.optInt("countIn",3).coerceIn(0,8)
                 val raw=method001Objects(f.getJSONArray("notes"))
@@ -575,6 +592,18 @@
                                     val ok=r.expected>0&&r.pitches==r.expected&&r.attacks.toDouble()/r.expected>=threshold&&r.extra==0&&r.missing==0&&r.pauses==r.goodPauses
                                     extraReport.add(if(ok)"Пробные условия высот, атак и пауз соблюдены." else "Повтори: требуется не менее "+(threshold*100).toInt()+"% точных атак, все высоты и паузы без лишних нот.")
                                 }
+                                val requiredDurations=f.optJSONArray("requiredDurations")
+                                if(requiredDurations!=null&&r.valid){
+                                    val ds=method001Ints(requiredDurations).toSet()
+                                    val targets=raw.indices.filter{raw[it].getInt("duration") in ds}.map{notes[it]}
+                                    val remaining=cap.snapshot().toMutableList()
+                                    var exact=0
+                                    for(n in targets){
+                                        val i=remaining.indices.filter{remaining[it].pitch==n.pitch&&kotlin.math.abs(remaining[it].on-n.at)<=minOf(250L,pulse/5)}.minByOrNull{kotlin.math.abs(remaining[it].on-n.at)}
+                                        if(i!=null){val a=remaining.removeAt(i);val ratio=(a.off-a.on).toDouble()/n.duration;if(ratio in .65..1.20)exact++}
+                                    }
+                                    extraReport.add("Обязательные длинные ноты: "+exact+"/"+targets.size)
+                                }
                                 val holdRange=f.optJSONArray("holdRange")
                                 if(holdRange!=null&&r.valid){
                                     val actual=cap.snapshot().toMutableList()
@@ -728,17 +757,24 @@
                     }
                 };render()
             }
-            val status=method001Plain("Прослушано 0/"+tracks.size,16f);add(body,status,4)
-            for((i,track) in tracks.withIndex())button(body,"▶ "+track.getString("title"),true){
+            val toneChoice=w.optBoolean("toneChoice")
+            val status=method001Plain(if(toneChoice)"Выбери тембр после прослушивания." else "Прослушано 0/"+tracks.size,16f);add(body,status,4)
+            for((i,track) in tracks.withIndex()){
+                button(body,"▶ "+track.getString("title"),true){
                 if(!live()||busy)return@button
                 busy=true;val token=++request
                 val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","source-listen").put("events",track.getJSONArray("events"))))
                 info.text="Слушай до конца."
                 ensureAudio(c){if(live()&&busy&&token==request)workshopAudio(sample,"source-listen",onError={if(live()&&token==request){busy=false;info.text="Не удалось проиграть. Повтори."}}){
-                    if(live()&&token==request){busy=false;heard.add(i);status.text="Прослушано "+heard.size+"/"+tracks.size;info.text="Пример завершён."}
+                    if(live()&&token==request){busy=false;heard.add(i);status.text=if(toneChoice)"Прослушан: "+track.getString("title") else "Прослушано "+heard.size+"/"+tracks.size;info.text="Пример завершён."}
                 }}
+                }
+                if(toneChoice)button(body,"Выбрать "+track.getString("title")){
+                    if(busy||i !in heard){info.text="Сначала дослушай этот тембр.";return@button}
+                    if(prefs.edit().putString("selected_workshop_voice",w.getJSONArray("voiceIds").getString(i)).commit())finish("Выбран внутренний тембр: "+track.getString("title"))else info.text="Не удалось сохранить выбор."
+                }
             }
-            button(body,"Дальше"){if(!busy&&heard.size==tracks.size){if(questions.isEmpty())finish("Все примеры прослушаны.")else showQuestions()}else info.text="Сначала дослушай все примеры."}
+            if(!toneChoice)button(body,"Дальше"){if(!busy&&heard.size==tracks.size){if(questions.isEmpty())finish("Все примеры прослушаны.")else showQuestions()}else info.text="Сначала дослушай все примеры."}
         }
         fun builder(){
             val frames=method001Objects(w.getJSONArray("frames"));var step=0;val results=mutableListOf<Boolean>()
@@ -961,6 +997,7 @@
         }
         fun rhythmDictation(){
             val frames=method001Objects(w.getJSONArray("frames"));val ear=ru.keyquest.core.MethodEar
+            val construction=w.optBoolean("construction")
             val names=mapOf(120 to "Шестнадцатая",160 to "Триольная восьмая",240 to "Восьмая",360 to "Восьмая с точкой",480 to "Четверть",720 to "Четверть с точкой",960 to "Половинная",1440 to "Половинная с точкой",1920 to "Целая")
             var position=0;val results=mutableListOf<Boolean>()
             fun render(){
@@ -970,7 +1007,7 @@
                 val step=position;val f=frames[step];val total=f.getInt("total");val bar=f.getInt("bar")
                 val actual=mutableListOf<ru.keyquest.core.MethodEar.Cell>()
                 val expected=method001Objects(f.getJSONArray("cells")).map{ru.keyquest.core.MethodEar.Cell(if(it.isNull("pitch"))null else it.getInt("pitch"),it.getInt("ticks"),it.optBoolean("tie"))}
-                var d=480;var heard=false;var pending=false;var plays=0;var tie=false
+                var d=480;var heard=construction;var pending=false;var plays=0;var tie=false
                 fun current()=live()&&position==step
                 val ribbon=method001Plain("",16f);val label=method001Plain("",14f)
                 fun used()=actual.sumOf{it.ticks}
@@ -979,8 +1016,8 @@
                     label.text="Заполнено: "+used()+" / "+total+" · "+names[d]+if(tie)" · продолжение лиги" else ""
                 }
                 val meter=f.getJSONArray("meter");add(body,method001Plain("Диктант "+(step+1)+"/"+frames.size+" · "+meter.getInt(0)+"/"+meter.getInt(1)+" · "+total/bar+" такт(а)",18f),4)
-                add(body,method001Plain("Запиши длительности. Лига продолжает предыдущий звук, не создавая новую атаку. Звуковая эквивалентность лиг учитывается.",15f),4)
-                button(body,"Послушать",true){
+                add(body,method001Plain(if(construction)"Создай два полных такта. Свяжи хотя бы одну ноту через тактовую черту." else "Запиши длительности. Лига продолжает предыдущий звук, не создавая новую атаку. Звуковая эквивалентность лиг учитывается.",15f),4)
+                if(!construction)button(body,"Послушать",true){
                     if(!current()||pending)return@button
                     if(plays>=f.getInt("maxPlays")){info.text="Лимит прослушиваний исчерпан.";return@button}
                     plays++;pending=true;heard=false
@@ -1002,7 +1039,14 @@
                 button(body,"Зафиксировать запись",true){
                     if(!current()||pending||!heard)return@button
                     if(!ear.complete(actual,total,bar)){info.text="Заполни все такты.";return@button}
-                    val ok=ear.controlDictation(expected,actual,total,bar,false,true)
+                    var cursor=0;var crossing=false
+                    for(cell in actual){if(cursor==bar&&cell.tie&&cell.pitch!=null)crossing=true;cursor+=cell.ticks}
+                    val ok=if(construction)crossing&&ear.sounds(actual,total,bar,false)!=null else ear.controlDictation(expected,actual,total,bar,false,true)
+                    if(construction&&!ok){info.text="Нужна лига от последней ноты первого такта к первой ноте второго.";return@button}
+                    if(construction){
+                        val saved=org.json.JSONArray(actual.map{cell->org.json.JSONObject().put("pitch",cell.pitch?:org.json.JSONObject.NULL).put("ticks",cell.ticks).put("tie",cell.tie)})
+                        if(!prefs.edit().putString("constructed_"+id,saved.toString()).commit()){info.text="Не удалось сохранить запись.";return@button}
+                    }
                     if(!control&&!ok){info.text="Проверь длительности, тишину и повторные атаки.";return@button}
                     results.add(ok);position++;info.text=if(control)"Ответ зафиксирован." else "Ритм верен.";render()
                 };refresh()
@@ -1064,7 +1108,10 @@
                                 active=false;stopLab();locked=true
                                 val r=timing.evaluateFree(cap.snapshot(),total,allowed,finals,cap.complete)
                                 val ok=r.valid&&r.pitchesOk&&r.finalOk&&r.timeOk&&r.monophonic&&r.attacks>=f.getInt("minAttacks")&&r.distinct>=f.getInt("minDistinct")&&r.longestSilence>=f.getInt("restBeats")*pulse
-                                results.add("Фрагмент "+(index+1)+": "+if(!r.valid)"Не оценён." else (if(ok)"Технические условия соблюдены." else "Технические условия не все соблюдены.")+" Атак "+r.attacks+" · разных высот "+r.distinct+" · максимальная тишина "+r.longestSilence+" мс · допустимые высоты: "+(if(r.pitchesOk)"да" else "нет")+" · окончание: "+(if(r.finalOk)"да" else "нет")+" · время и одноголосие: "+(if(r.timeOk&&r.monophonic)"да" else "нет")+".")
+                                val captured=cap.snapshot()
+                                val firstAllowed=f.optJSONArray("firstAllowed")?.let{method001Ints(it).toSet()}?:emptySet<Int>()
+                                val extraOk=r.attacks<=f.optInt("maxAttacks",1024)&&(firstAllowed.isEmpty()||captured.firstOrNull()?.pitch in firstAllowed)
+                                results.add("Фрагмент "+(index+1)+": "+if(!r.valid)"Не оценён." else (if(ok&&extraOk)"Технические условия соблюдены." else "Технические условия не все соблюдены.")+" Атак "+r.attacks+" · разных высот "+r.distinct+" · максимальная тишина "+r.longestSilence+" мс · допустимые высоты: "+(if(r.pitchesOk)"да" else "нет")+" · окончание: "+(if(r.finalOk)"да" else "нет")+" · время и одноголосие: "+(if(r.timeOk&&r.monophonic)"да" else "нет")+".")
                                 step++;render();return
                             }
                             status.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse) else if(elapsed<total)"Доля "+(elapsed/pulse+1)+" / "+f.getInt("beats") else "Отпусти клавиши"
@@ -1085,11 +1132,31 @@
             }
             button(body,"Сохранить обзор",true){finish("Просмотрены отдельные результаты. Сводный балл не вычисляется.")}
         }
+        val needed=w.optJSONArray("requiresReports")?.let{method001ObjectsForProgress(it)}?:emptyList()
+        if(needed.any{!prefs.contains("report_"+it)&&!methodCoursePrefs().contains("state_"+it)}){
+            add(body,method001Plain("Сначала выполни предыдущий этап: "+needed.joinToString(", ")+". Затем вернись сюда.",17f),4)
+            button(body,"К экрану"){methodCourseScreen(lesson,screenIndex)}
+            return
+        }
+        val written=w.optString("writtenSource")
+        if(written.isNotBlank()&&(!methodCoursePrefs().contains("dictation_cells_"+written+"_0")||methodCoursePrefs().getString("state_"+written,null)!="dictation_drill_ok")){
+            add(body,method001Plain("Сначала запиши и сохрани верный диктант в предыдущем задании. Здесь ты сыграешь именно эту запись.",17f),4)
+            button(body,"К экрану"){methodCourseScreen(lesson,screenIndex)}
+            return
+        }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
         when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();"pulseTap"->pulseTap();"rhythmDictation"->rhythmDictation();"freeMidi"->freeMidi();"summary"->summary();else->{
             val patternSource=w.optString("patternSource")
-            if(patternSource.isBlank())scores()
+            val sameVariant=w.optString("variantReadKey")
+            if(sameVariant.isNotBlank()){
+                val chosen=prefs.getString(sameVariant,null)
+                val f=method001Objects(w.getJSONArray("frames")).firstOrNull{it.getString("ref")==chosen}
+                if(f!=null)scores(listOf(f))else{
+                    add(body,method001Plain("Сначала зафиксируй ответ на высоты в предыдущем задании. Ритм будет проверяться на том же варианте.",17f),4)
+                    button(body,"К экрану"){methodCourseScreen(lesson,screenIndex)}
+                }
+            }else if(patternSource.isBlank())scores()
             else{
                 val saved=try{org.json.JSONArray(methodCoursePrefs().getString("rhythm_patterns_"+patternSource,"[]")?:"[]")}catch(_:Exception){org.json.JSONArray()}
                 val frames=method001Objects(w.getJSONArray("frames"))

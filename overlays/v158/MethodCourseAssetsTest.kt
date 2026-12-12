@@ -76,8 +76,8 @@ class MethodCourseAssetsTest {
                                 "rhythmDictation"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){
                                     val f=fs.getJSONObject(k);val cells=f.getJSONArray("cells")
                                     val expected=(0 until cells.length()).map{val e=cells.getJSONObject(it);ru.keyquest.core.MethodEar.Cell(if(e.isNull("pitch"))null else e.getInt("pitch"),e.getInt("ticks"),e.optBoolean("tie"))}
-                                    assertNotNull(ru.keyquest.core.MethodEar.sounds(expected,f.getInt("total"),f.getInt("bar"),false))
-                                    assertTrue(f.getJSONArray("events").length()>0);assertTrue(f.getInt("maxPlays")>0)
+                                    if(w.optBoolean("construction")){assertEquals(3840,f.getInt("total"));assertEquals(1920,f.getInt("bar"))}
+                                    else{assertNotNull(ru.keyquest.core.MethodEar.sounds(expected,f.getInt("total"),f.getInt("bar"),false));assertTrue(f.getJSONArray("events").length()>0);assertTrue(f.getInt("maxPlays")>0)}
                                 }}
                                 "freeMidi"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getInt("beats") in 4..32);assertTrue(f.getInt("bpm") in 30..100);assertTrue(f.getInt("minAttacks")>0);assertTrue(f.getInt("minDistinct")>0)}}
                                 "summary"->assertTrue(w.getJSONArray("entries").length()>0)

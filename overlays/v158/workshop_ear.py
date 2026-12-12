@@ -153,9 +153,13 @@ def make_ear(data,load):
                     if not ev:return None
                     ns=[a["midi"][0] for a in s.get("attacks",[]) if len(a.get("midi",[]))==1]
                     if len(ns)!=len(s.get("attacks",[])):return None
-                    add(midi(ev,ns,"Повтори услышанную мелодию.",True,False,p.get("silenceMs",0),p.get("maxFullPlays",2)))
+                    item=midi(ev,ns,"Повтори услышанную мелодию.",True,False,p.get("silenceMs",0),p.get("maxFullPlays",2))
+                    if item and tid=="120B.3-T01":item["ref"]=r
+                    add(item)
         else:return None
         if not cards:return None
         if type(minimum) is not int or not 1<=minimum<=len(cards):minimum=len(cards)
-        return {"kind":"aural","cards":cards,"minimum":minimum,"minByClass":p.get("minByClass",0),"requiredComponents":[str(x) for x in p.get("coverage",[])] if tid=="022.05-T01" else [],"control":control,"chooseOne":bool(p.get("chooseOne")),"scope":"Слуховой пример с закрытым ответом. Фиксированный учебный банк, без независимого зачёта; акустическая громкость не калибрована."}
+        out={"kind":"aural","cards":cards,"minimum":minimum,"minByClass":p.get("minByClass",0),"requiredComponents":[str(x) for x in p.get("coverage",[])] if tid=="022.05-T01" else [],"control":control,"chooseOne":bool(p.get("chooseOne")),"scope":"Слуховой пример с закрытым ответом. Фиксированный учебный банк, без независимого зачёта; акустическая громкость не калибрована."}
+        if tid=="120B.3-T01":out["variantSaveKey"]="final_ear_variant"
+        return out
     return make
