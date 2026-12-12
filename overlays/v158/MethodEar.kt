@@ -1,7 +1,7 @@
 package ru.keyquest.core
 
 object MethodEar {
-    data class Cell(val pitch:Int?,val ticks:Int)
+    data class Cell(val pitch:Int?,val ticks:Int,val tie:Boolean=false)
     val durations=setOf(120,160,240,360,480,720,960,1440,1920)
     fun contour(notes:List<Int>):List<Int> = notes.zipWithNext{a,b->b.compareTo(a)}
     fun naturalPosition(pitch:Int):Int? {
@@ -21,6 +21,32 @@ object MethodEar {
         var used=0
         for(c in cells){if(!fits(used,c.ticks,total,bar)||c.pitch?.let{it !in 0..127}==true)return false;used+=c.ticks}
         return used==total
+    }
+    data class Sound(val pitch:Int?,val at:Int,val ticks:Int)
+    /** Normalize explicit tie continuations and adjacent rests, not repeated attacks. */
+    fun sounds(cells:List<Cell>,total:Int,bar:Int,pitch:Boolean):List<Sound>?{
+        if(!complete(cells,total,bar))return null
+        val out=mutableListOf<Sound>();var cursor=0
+        for(c in cells){
+            val n=if(pitch)c.pitch else c.pitch?.let{60}
+            val previous=out.lastOrNull()
+            if(c.tie){
+                if(c.pitch==null||previous==null||previous.pitch!=n||previous.at+previous.ticks!=cursor)return null
+                out[out.lastIndex]=previous.copy(ticks=previous.ticks+c.ticks)
+            }else if(n==null&&previous!=null&&previous.pitch==null){
+                out[out.lastIndex]=previous.copy(ticks=previous.ticks+c.ticks)
+            }else out.add(Sound(n,cursor,c.ticks))
+            cursor+=c.ticks
+        }
+        // Even when scoring rhythm only, a tie cannot connect unequal entered pitches.
+        if(cells.indices.any{i->cells[i].tie&&(i==0||cells[i].pitch!=cells[i-1].pitch||cells[i].pitch==null)})return null
+        return out
+    }
+    fun controlDictation(expected:List<Cell>,actual:List<Cell>,total:Int,bar:Int,pitch:Boolean,rhythm:Boolean):Boolean{
+        if(!pitch&&!rhythm)return false
+        val a=sounds(expected,total,bar,pitch)?:return false
+        val b=sounds(actual,total,bar,pitch)?:return false
+        return if(rhythm)a==b else a.map{it.pitch}==b.map{it.pitch}
     }
     fun mismatch(expected:List<Cell>,actual:List<Cell>,pitch:Boolean,rhythm:Boolean):Int? {
         if(!pitch&&!rhythm)return 0

@@ -300,7 +300,7 @@ assert study_by_adapter["staff_drill"]>=5 and study_by_adapter["rhythm_builder"]
 assert sum(study_by_adapter.values())==54,study_by_adapter
 assert creative_by_adapter["creative_editor"]==8 and creative_by_adapter["creative_record"]==5 and creative_by_adapter["creative_play"]==4,creative_by_adapter
 assert connected==554+sum(creative_by_adapter.values()),(connected,creative_by_adapter)
-assert coverage["control_preview"]==len(control_previews)==27
+assert coverage["control_preview"]==len(control_previews)==36
 connected+=coverage["control_preview"]
 index["coverage"]={"total":1238,"connected":connected,"controlPreview":coverage["control_preview"],"pending":1238-connected,"bulkAdded":sum(bulk_by_adapter.values())+sum(study_by_adapter.values())+sum(creative_by_adapter.values()),"creativeAdded":sum(creative_by_adapter.values()),"creativeByAdapter":dict(creative_by_adapter),"previousBulkAdded":sum(bulk_by_adapter.values()),"studyAdded":sum(study_by_adapter.values()),"studyByAdapter":dict(study_by_adapter),"manualSupport":coverage["manual_support"],"byStatus":dict(coverage),"bulkByAdapter":dict(bulk_by_adapter),"bulkByBlock":dict(bulk_by_block)}
 audit=Path("course-audit")

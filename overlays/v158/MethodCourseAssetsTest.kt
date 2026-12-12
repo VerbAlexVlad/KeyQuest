@@ -48,13 +48,14 @@ class MethodCourseAssetsTest {
                         if(id=="001"||t.getBoolean("ready")||t.has("adapter")||t.has("controlPreview"))connected++
                         if(t.has("controlPreview")){
                             previews++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertTrue(t.getString("mode").contains("control"));assertFalse(t.getString("id") in expectedScored)
-                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi","timed","ear_choice","ear_midi"));assertTrue(p.getJSONArray("variants").length() in (if(p.getString("kind").startsWith("ear_"))1..1 else 2..4))
+                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi","timed","ear_choice","ear_midi","ear_dictation"));assertTrue(p.getJSONArray("variants").length() in (if(p.getString("kind").startsWith("ear_"))1..1 else 2..4))
                             if(p.getString("kind").startsWith("ear_")){
                                 val v=p.getJSONArray("variants").getJSONObject(0);val cards=v.getJSONArray("cards")
                                 assertTrue(v.getInt("minimum") in 1..cards.length());assertEquals(2,v.getInt("maxPlays"))
                                 for(k in 0 until cards.length()){val card=cards.getJSONObject(k);assertTrue(card.getJSONArray("events").length()>0)
                                     if(p.getString("kind")=="ear_choice")assertTrue(card.getInt("correct") in 0 until card.getJSONArray("choices").length())
-                                    else assertTrue(card.getJSONArray("notes").length()>0)
+                                    else if(p.getString("kind")=="ear_midi")assertTrue(card.getJSONArray("notes").length()>0)
+                                    else {assertTrue(card.getJSONArray("cells").length()>0);assertTrue(card.getInt("maxPlays") in 2..3);assertTrue(card.getInt("total")%card.getInt("bar")==0)}
                                 }
                             }
                             if(p.getString("kind")=="timed")for(k in 0 until p.getJSONArray("variants").length()){
@@ -203,8 +204,8 @@ class MethodCourseAssetsTest {
         assertTrue(coverage.getInt("manualSupport")>=30)
         assertEquals(133,coverage.getInt("previousBulkAdded"))
         assertEquals(20,coverage.getInt("creativeAdded"))
-        assertEquals(27,previews);assertEquals(previews,coverage.getInt("controlPreview"))
-        assertEquals(601,connected)
+        assertEquals(36,previews);assertEquals(previews,coverage.getInt("controlPreview"))
+        assertEquals(610,connected)
         assertEquals(367+bulkAdded+previews,connected)
         val counts=coverage.getJSONObject("byStatus")
         assertEquals(1238,counts.keys().asSequence().sumOf{counts.getInt(it)})

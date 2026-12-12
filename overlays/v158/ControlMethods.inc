@@ -24,10 +24,9 @@
             button(body,"Следующая попытка"){methodCourseTask(lesson,screenIndex,taskIndex)}
         }
         fun ear(v:org.json.JSONObject){
-            val cards=method001Objects(v.getJSONArray("cards")).shuffled()
+            val cards=method001Objects(v.getJSONArray("cards")).let{if(it.any{c->c.has("maxPlays")})it else it.shuffled()}
             val answers=mutableListOf<Boolean>()
             val plays=mutableListOf<Int>()
-            val limit=v.getInt("maxPlays")
             val silence=v.optLong("silenceMs",0L)
             val echo=kind=="ear_midi"
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
@@ -40,6 +39,7 @@
                     finish(pass,detail);return
                 }
                 val step=answers.size;val item=cards[step]
+                val limit=item.optInt("maxPlays",v.getInt("maxPlays"))
                 var started=0;var heard=false;var pending=false;var active=false
                 fun current()=live()&&answers.size==step
                 fun respond(ok:Boolean){
@@ -49,7 +49,7 @@
                 add(body,method001Plain("Пример "+(step+1)+" из "+cards.size,16f),4)
                 val notes=if(echo)method001Ints(item.getJSONArray("notes"))else emptyList()
                 if(echo){
-                    add(body,method001Plain(if(item.optBoolean("firstNoteGiven"))"Повтори услышанные звуки. Первый звук: "+methodCourseName(notes.first())+(notes.first()/12-1) else "Сыграй самый низкий звук услышанного аккорда.",18f),4)
+                    add(body,method001Plain(if(item.optBoolean("firstNoteGiven"))(if(item.optBoolean("bassMix"))"Повтори только нижнюю партию. Первый звук: " else "Повтори услышанные звуки. Первый звук: ")+methodCourseName(notes.first())+(notes.first()/12-1) else "Сыграй самый низкий звук услышанного аккорда.",18f),4)
                 }else add(body,method001Plain(item.getString("prompt"),18f),4)
                 button(body,"Послушать",true){
                     if(!current()||pending||active)return@button
@@ -113,6 +113,7 @@
             }
             render()
         }
+        // KEYQUEST_DICTATION_CONTROL
         fun quiz(v:org.json.JSONObject){
             val items=method001Objects(v.getJSONArray("items"))
             val answers=mutableListOf<Boolean>()
@@ -319,7 +320,7 @@
                 if(live()&&!prefs.contains("shown_"+v.getString("id"))){
                     if(midiMode&&!midi.ready){info.text="Подключи синтезатор по USB-MIDI."}
                     else if(!prefs.edit().putBoolean("shown_"+v.getString("id"),true).commit()){info.text="Не удалось записать предъявление. Попытка не начата."}
-                    else{info.text="";when(kind){"timed"->timed(v);"midi"->playing(v);"ear_choice","ear_midi"->ear(v);else->quiz(v)}}
+                    else{info.text="";when(kind){"timed"->timed(v);"midi"->playing(v);"ear_choice","ear_midi"->ear(v);"ear_dictation"->written(v);else->quiz(v)}}
                 }
             }
             start.tag="method-control-start"

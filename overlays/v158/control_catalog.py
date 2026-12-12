@@ -68,5 +68,8 @@ def make_controls(data,load,tasks):
     ear=runpy.run_path("overlays/v158/ear_control_catalog.py")["make_ear_controls"](data,load,tasks)
     assert not set(result)&set(ear)
     result.update(ear)
-    assert len(result)==27 and all(t in tasks and "control" in tasks[t]["mode"] for t in result)
+    written=runpy.run_path("overlays/v158/dictation_control_catalog.py")["make_dictation_controls"](data,load,tasks)
+    assert not set(result)&set(written)
+    result.update(written)
+    assert len(result)==36 and all(t in tasks and "control" in tasks[t]["mode"] for t in result)
     return result,groups
