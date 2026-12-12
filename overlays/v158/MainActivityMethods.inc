@@ -1,6 +1,10 @@
     private fun methodCourseData(file:String):org.json.JSONObject =
         assets.open("methodcourse/"+file+".json").bufferedReader(Charsets.UTF_8).use{org.json.JSONObject(it.readText())}
     private fun methodCoursePrefs()=getSharedPreferences("methodcourse_preview_v1",MODE_PRIVATE)
+    private fun methodCourseNavigationPrefs()=getSharedPreferences("methodcourse_navigation_v1",MODE_PRIVATE)
+    private fun methodCourseRememberLesson(id:String){
+        methodCourseNavigationPrefs().edit().putString("last_lesson",id).apply()
+    }
     private fun methodCourseName(n:Int)=listOf("До","До-диез","Ре","Ре-диез","Ми","Фа","Фа-диез","Соль","Соль-диез","Ля","Ля-диез","Си")[n%12]
     private fun methodCourseExplanation(s:org.json.JSONObject):android.widget.TextView{
         val value=s.getString("text")
@@ -54,16 +58,24 @@
     }
     private fun methodCourseLesson(id:String){
         val l=methodCourseData(id)
+        methodCourseRememberLesson(id)
         routedPage({methodCourseLesson(id)},false,"methodCourseLesson",l.getString("title"),"Новый курс")
         val c=card()
         val screens=method001Objects(l.getJSONArray("screens"))
-        for((i,s) in screens.withIndex())button(c,(i+1).toString()+". "+s.getString("title")){methodCourseScreen(id,i)}
+        if(screens.isNotEmpty()){
+            val cursor=methodCourseNavigationPrefs().getInt("screen_"+id,0).coerceIn(0,screens.lastIndex)
+            button(c,"Продолжить с экрана "+(cursor+1),true){methodCourseScreen(id,cursor)}.tag="method-resume-screen"
+        }
+        for((i,s) in screens.withIndex()){
+            button(c,(i+1).toString()+". "+s.getString("title")){methodCourseScreen(id,i)}.tag="method-screen-"+i
+        }
         button(c,"Все миры"){methodCourseIntro()}
     }
     private fun methodCourseScreen(id:String,index:Int){
         val l=methodCourseData(id)
         val screens=method001Objects(l.getJSONArray("screens"))
         val s=screens[index]
+        methodCourseNavigationPrefs().edit().putString("last_lesson",id).putInt("screen_"+id,index).apply()
         routedPage({methodCourseScreen(id,index)},false,"methodCourseScreen",s.getString("title"),"Экран "+(index+1)+" из "+screens.size)
         val c=card()
         val copy=s.getString("text")

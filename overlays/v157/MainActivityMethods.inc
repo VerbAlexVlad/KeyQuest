@@ -4,6 +4,7 @@
     private fun method001Ints(a:org.json.JSONArray)=List(a.length()){a.getInt(it)}
     private fun method001Name(n:Int)=mapOf(0 to "До",2 to "Ре",4 to "Ми")[n%12]?:""
     private fun method001Intro(){
+        methodCourseRememberLesson("001")
         routedPage({method001Intro()},false,"method001Intro","Первый урок нового курса","KEY QUEST · тестовая версия")
         val c=card()
         add(c,text("12 экранов · 22 задания. Здесь нет автоматического зачёта или изменения старого прогресса.",16),4)

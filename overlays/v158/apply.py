@@ -61,7 +61,14 @@ s=s[:a]+'''    private fun methodCourseIntro(){
         val intro=card()
         add(intro,method001Plain("Твой курс · "+data.getInt("lessons")+" занятия",20f),4)
         add(intro,method001Plain("Начни с первого урока. Часть упражнений пока доступна только как учебный материал; самостоятельный зачёт ещё не подключён.",14f),4)
-        button(intro,"Начать / продолжить первый урок",true){method001Intro()}
+        val allLessons=method001Objects(data.getJSONArray("blocks")).flatMap{method001Objects(it.getJSONArray("lessons"))}
+        val savedId=methodCourseNavigationPrefs().getString("last_lesson","001")
+        val resume=allLessons.firstOrNull{it.getString("id")==savedId}?:allLessons.first()
+        val resumeId=resume.getString("id")
+        val resumeButton=button(intro,"Продолжить: "+resume.getString("title"),true){
+            if(resumeId=="001")method001Intro() else methodCourseLesson(resumeId)
+        }
+        resumeButton.tag="method-resume"
         button(intro,"Музыкальный словарь"){methodCourseGlossary()}
         var ordinal=0
         val palette=listOf(0xff243a64.toInt(),0xff23483e.toInt(),0xff4a345d.toInt(),0xff51402e.toInt(),0xff234b58.toInt(),0xff513440.toInt())
@@ -123,6 +130,17 @@ s=s[:a]+'''    private fun methodCourseIntro(){
                     if(id=="001")method001Intro() else methodCourseLesson(id)
                 }
                 item.tag="method-lesson-"+id
+                if(id==resumeId){
+                    item.contentDescription=item.text.toString()+", последнее открытое занятие"
+                    if(resumeId!="001"){
+                        val generation=pageGeneration
+                        item.post{
+                            if(generation==pageGeneration&&item.isAttachedToWindow){
+                                item.requestRectangleOnScreen(android.graphics.Rect(0,0,item.width,item.height),true)
+                            }
+                        }
+                    }
+                }
                 add(c,row,0)
             }
         }
@@ -245,6 +263,39 @@ class MethodPrimaryCourseTest {
             }
         }
     }
+    @Test fun resumeReturnsToLastOpenedLessonAndScreen(){
+        ActivityScenario.launch(MainActivity::class.java).use{scenario->
+            scenario.onActivity{a->
+                val prefs=a.getSharedPreferences("methodcourse_navigation_v1",android.content.Context.MODE_PRIVATE)
+                val before=prefs.all
+                try{
+                    assertTrue(prefs.edit().clear().commit())
+                    views(a).first{it.tag=="method-lesson-002"}.performClick()
+                    assertEquals("002",prefs.getString("last_lesson",null))
+                    views(a).first{it.tag=="method-screen-1"}.performClick()
+                    assertEquals(1,prefs.getInt("screen_002",-1))
+                    a.onBackPressed()
+                    a.onBackPressed()
+                    assertEquals("methodCourseIntro",screen(a))
+                    views(a).first{it.tag=="method-resume"}.performClick()
+                    assertEquals("methodCourseLesson",screen(a))
+                    val resume=views(a).first{it.tag=="method-resume-screen"} as TextView
+                    assertTrue(resume.text.toString().startsWith("Продолжить с экрана 2"))
+                    resume.performClick()
+                    assertEquals("methodCourseScreen",screen(a))
+                    assertEquals(1,prefs.getInt("screen_002",-1))
+                }finally{
+                    val edit=prefs.edit().clear()
+                    for((k,v) in before)when(v){
+                        is String->edit.putString(k,v)
+                        is Int->edit.putInt(k,v)
+                        else->throw AssertionError("Unexpected navigation preference: "+k)
+                    }
+                    edit.commit()
+                }
+            }
+        }
+    }
     @Test fun formerLessonEntryCannotOpenLegacyCourse(){
         ActivityScenario.launch(MainActivity::class.java).use{scenario->
             scenario.onActivity{a->
@@ -260,5 +311,5 @@ class MethodPrimaryCourseTest {
 g=root/"app/build.gradle.kts"
 v=g.read_text(encoding="utf-8")
 assert 'versionName = "4.0.18-methodcourse-preview"' in v and "versionCode = 162" in v
-g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.23-methodcourse-primary"').replace("versionCode = 162","versionCode = 167"),encoding="utf-8")
-print("4.0.23: primary course; distribution-only retirement of obsolete lesson screens.")
+g.write_text(v.replace('versionName = "4.0.18-methodcourse-preview"','versionName = "4.0.24-methodcourse-primary"').replace("versionCode = 162","versionCode = 168"),encoding="utf-8")
+print("4.0.24: last visited lesson and screen; split instrumentation and pruned distribution.")
