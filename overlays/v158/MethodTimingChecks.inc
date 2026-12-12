@@ -102,5 +102,11 @@ fun auditMethodTiming(ok:(Boolean,String)->Unit){
     ok(!m.control(cn,ca,2000,500,true,2,listOf(3)).passed,"control invalid hold index")
     ok(m.control(cn,ca.mapIndexed{i,p->if(i==0)p.copy(off=500)else p},2000,500,true,3,emptyList()).passed,"pulse check does not require holds")
     val time=ru.keyquest.core.MethodTiming.Capture();time.on(60,0,80,10);time.off(60,0,9);ok(time.invalid,"nonmonotonic event")
+    ok(m.evaluateSilence(emptyList(),4000,1000,true).goodPauses==1,"full silent capture")
+    ok(m.evaluateSilence(listOf(ru.keyquest.core.MethodTiming.Played(60,100,200)),4000,1000,true).goodPauses==0,"silent measure rejects a note")
+    ok(!m.evaluateSilence(emptyList(),4000,1000,false).valid,"silent measure rejects interrupted capture")
+    val free=m.evaluateFree(listOf(ru.keyquest.core.MethodTiming.Played(60,0,500),ru.keyquest.core.MethodTiming.Played(62,1500,2000),ru.keyquest.core.MethodTiming.Played(60,3000,3500)),4000,setOf(60,62),setOf(60),true)
+    ok(free.valid&&free.pitchesOk&&free.finalOk&&free.timeOk&&free.monophonic&&free.distinct==2&&free.longestSilence==1000L,"free MIDI criteria")
+    ok(!m.evaluateFree(listOf(ru.keyquest.core.MethodTiming.Played(64,-10,200)),4000,setOf(60),setOf(60),true).timeOk,"free MIDI rejects count-in notes")
     val repeated=ru.keyquest.core.MethodTiming.Capture();repeated.on(60,0,80,0);repeated.off(60,0,100);repeated.on(60,0,80,100);repeated.off(60,0,200);ok(repeated.complete&&repeated.snapshot().size==2,"repeated pitch with release")
 }

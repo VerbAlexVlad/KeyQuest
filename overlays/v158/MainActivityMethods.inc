@@ -193,7 +193,7 @@
                 button(c,(i+1).toString()+". Самостоятельная проверка · пробная"){methodCourseTask(id,index,i)}
             }else if(t.has("workshop")){
                 val w=t.getJSONObject("workshop")
-                val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";"project"->"Концертная мастерская";"builder"->"Музыкальный конструктор";"checklist"->"Самопроверка";"diagnostic"->"MIDI-диагностика";"form"->"Симулятор формы";"listen"->"Слушай и сравнивай";"reading"->"Чтение нот";else->"Проверка теории"}
+                val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";"project"->"Концертная мастерская";"builder"->"Музыкальный конструктор";"checklist"->"Самопроверка";"diagnostic"->"MIDI-диагностика";"form"->"Симулятор формы";"listen"->"Слушай и сравнивай";"reading"->"Чтение нот";"pulseTap"->"Пульс и касания";"rhythmDictation"->"Ритмический диктант";"freeMidi"->"Свободная MIDI-практика";"summary"->"Отчёт по заданиям";else->"Проверка теории"}
                 button(c,(i+1).toString()+". "+label+if(w.optBoolean("control"))" · пробная" else ""){methodCourseTask(id,index,i)}
             }else if(t.getBoolean("ready")){
                 val mode=t.getString("mode")
@@ -1078,11 +1078,16 @@
             val extra=p.getJSONArray("extra")
             val extras=List(extra.length()){method001Ints(extra.getJSONArray(it))}
             val values=mutableListOf<Int>()
+            val completedPatterns=mutableListOf<List<Int>>()
             var position=0
             val names=mapOf(1 to "Четверть",2 to "Половинная",4 to "Целая")
             fun render(){
                 body.removeAllViews()
-                if(position==patterns.size+1){finish("rhythm_builder_ok","Все четыре дорожки собраны. Это проверка длительностей, не игры на MIDI.");return}
+                if(position==patterns.size+1){
+                    val arr=org.json.JSONArray();for(a in completedPatterns)arr.put(org.json.JSONArray(a))
+                    if(!methodCoursePrefs().edit().putString("rhythm_patterns_"+id,arr.toString()).commit()){info.text="Не удалось сохранить ритм.";return}
+                    finish("rhythm_builder_ok","Все четыре дорожки собраны. Это проверка длительностей, не игры на MIDI.");return
+                }
                 val allowed=if(position<patterns.size)listOf(patterns[position])else extras
                 add(body,method001Plain("Ритмическая мозаика "+(position+1)+"/"+(patterns.size+1),18f),4)
                 add(body,method001Plain(if(position<patterns.size)"Собери: "+patterns[position].joinToString(" + "){names.getValue(it)} else "Собери ещё один вариант из четырёх долей.",16f),4)
@@ -1103,7 +1108,7 @@
                     audioEvents(events,30){info.text="Пример завершён."}
                 }
                 button(body,"Проверить",true){
-                    if(ru.keyquest.core.MethodCourseLogic.rhythmPatternAllowed(values,allowed)){position++;values.clear();info.text="Верно.";render()}
+                    if(ru.keyquest.core.MethodCourseLogic.rhythmPatternAllowed(values,allowed)){completedPatterns.add(values.toList());position++;values.clear();info.text="Верно.";render()}
                     else info.text="Проверь порядок и сумму длительностей."
                 }
             }

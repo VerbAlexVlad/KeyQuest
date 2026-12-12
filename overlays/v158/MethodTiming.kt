@@ -92,6 +92,28 @@ object MethodTiming {
         }
         return Report(notes.size,pitch,attack,hold,extra,missing,gaps.size,good,true)
     }
+    /** A rest-only exercise is valid only after the entire timed capture closes. */
+    fun evaluateSilence(actual:List<Played>,total:Long,pulse:Long,closed:Boolean):Report{
+        val valid=closed&&total in 1..180000&&pulse in 100..6000&&actual.all{it.pitch in 0..127&&it.off>it.on}
+        return Report(0,0,0,0,actual.size,0,1,if(valid&&actual.isEmpty())1 else 0,valid)
+    }
+    data class FreeReport(val valid:Boolean,val attacks:Int,val distinct:Int,val longestSilence:Long,val pitchesOk:Boolean,val finalOk:Boolean,val timeOk:Boolean,val monophonic:Boolean)
+    fun evaluateFree(actual:List<Played>,total:Long,allowed:Set<Int>,final:Set<Int>,closed:Boolean):FreeReport{
+        val sorted=actual.sortedBy{it.on}
+        val valid=closed&&total in 1..180000&&sorted.all{it.pitch in 0..127&&it.off>it.on}
+        if(!valid)return FreeReport(false,0,0,0,false,false,false,false)
+        var cursor=0L;var longest=0L;var mono=true
+        for(n in sorted){
+            if(n.on<cursor)mono=false
+            longest=maxOf(longest,n.on.coerceIn(0,total)-cursor)
+            cursor=maxOf(cursor,n.off.coerceIn(0,total))
+        }
+        longest=maxOf(longest,total-cursor)
+        return FreeReport(true,sorted.size,sorted.map{it.pitch}.toSet().size,longest,
+            allowed.isEmpty()||sorted.all{it.pitch in allowed},
+            final.isEmpty()||sorted.lastOrNull()?.pitch in final,
+            sorted.all{it.on>=0&&it.off<=total},mono)
+    }
     data class ControlReport(val correctPitch:Int,val attacks:Int,val holds:Int,val requiredHolds:Int,val expected:Int,val valid:Boolean,val passed:Boolean)
     /** Ordered monophonic candidate assessment. No calibration or course credit. */
     fun control(notes:List<Note>,actual:List<Played>,total:Long,pulse:Long,closed:Boolean,minAttacks:Int,requiredHolds:List<Int>):ControlReport{

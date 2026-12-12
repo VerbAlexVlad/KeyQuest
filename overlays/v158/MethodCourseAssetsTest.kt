@@ -56,7 +56,8 @@ class MethodCourseAssetsTest {
                                     for(k in 0 until fs.length()){
                                         val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("staves").length()>0)
                                         val total=f.getInt("totalTicks");assertTrue(total>0)
-                                        val ns=f.getJSONArray("notes");if(!w.optBoolean("demoOnly"))assertTrue(ns.length()>0)
+                                        val ns=f.getJSONArray("notes");if(!w.optBoolean("demoOnly")&&!f.optBoolean("silentPractice"))assertTrue(ns.length()>0)
+                                        if(f.optBoolean("silentPractice"))assertEquals(0,ns.length())
                                         if(f.has("minAttackRatio"))assertTrue(f.getDouble("minAttackRatio") in 0.0..1.0)
                                         if(f.has("background")){val bg=f.getJSONArray("background");for(z in 0 until bg.length()){val n=bg.getJSONObject(z);assertTrue(n.getInt("pitch") in 0..127);assertTrue(n.getInt("at")>=0&&n.getInt("duration")>0&&n.getInt("at")+n.getInt("duration")<=total)}}
                                     }
@@ -71,6 +72,15 @@ class MethodCourseAssetsTest {
                                 "form"->assertTrue(w.getJSONArray("bars").length()>0)
                                 "listen"->{val ts=w.getJSONArray("tracks");assertTrue(ts.length()>0);for(k in 0 until ts.length())assertTrue(ts.getJSONObject(k).getJSONArray("events").length()>0);assertTrue(w.has("questions"))}
                                 "reading"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getJSONArray("staves").length()>0);assertTrue(f.getJSONArray("questions").length()>0)}}
+                                "pulseTap"->{assertTrue(w.getInt("bpm") in 30..100);assertTrue(w.getInt("count") in 4..32)}
+                                "rhythmDictation"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){
+                                    val f=fs.getJSONObject(k);val cells=f.getJSONArray("cells")
+                                    val expected=(0 until cells.length()).map{val e=cells.getJSONObject(it);ru.keyquest.core.MethodEar.Cell(if(e.isNull("pitch"))null else e.getInt("pitch"),e.getInt("ticks"),e.optBoolean("tie"))}
+                                    assertNotNull(ru.keyquest.core.MethodEar.sounds(expected,f.getInt("total"),f.getInt("bar"),false))
+                                    assertTrue(f.getJSONArray("events").length()>0);assertTrue(f.getInt("maxPlays")>0)
+                                }}
+                                "freeMidi"->{val fs=w.getJSONArray("frames");assertTrue(fs.length()>0);for(k in 0 until fs.length()){val f=fs.getJSONObject(k);assertTrue(f.getInt("beats") in 4..32);assertTrue(f.getInt("bpm") in 30..100);assertTrue(f.getInt("minAttacks")>0);assertTrue(f.getInt("minDistinct")>0)}}
+                                "summary"->assertTrue(w.getJSONArray("entries").length()>0)
                                 else->fail("Unknown workshop")
                             }
                         }

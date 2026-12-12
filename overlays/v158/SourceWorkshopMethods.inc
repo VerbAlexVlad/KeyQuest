@@ -22,7 +22,7 @@
             val sig=stave.optJSONObject("keySigns")
             val signs=if(sig==null)emptyList() else (if(sig.keys().asSequence().any{sig.getString(it)=="#"})listOf("F","C","G","D","A","E","B")else listOf("B","E","A","D","G","C","F")).filter{sig.has(it)}
             val part=when(stave.optString("part")){"RH"->"Правая партия · ";"LH"->"Левая партия · ";else->""}
-            add(body,method001Plain(part+(if(bass)"Басовый ключ" else "Скрипичный ключ"),15f),4)
+            add(body,method001Plain(part+(if(stave.optString("clef")=="none")"Нотный стан" else if(bass)"Басовый ключ" else "Скрипичный ключ"),15f),4)
             for((barIndex,bar) in bars.withIndex()){
                 val events=method001Objects(bar.getJSONArray("events"))
                 val view=object:android.view.View(this@MainActivity){
@@ -40,7 +40,7 @@
                         pen.color=0xff252525.toInt();pen.strokeWidth=1.5f;pen.style=android.graphics.Paint.Style.FILL
                         for(l in 0..4)canvas.drawLine(step,y(l*2),right,y(l*2),pen)
                         pen.textSize=step*7
-                        canvas.drawText(if(bass)"𝄢" else "𝄞",step*.7f,y(2),pen)
+                        if(stave.optString("clef")!="none")canvas.drawText(if(bass)"𝄢" else "𝄞",step*.7f,y(2),pen)
                         val sharpPos=if(bass)listOf(6,3,7,4,1,5,2)else listOf(8,5,9,6,3,7,4)
                         val flatPos=if(bass)listOf(2,5,1,4,0,3,6)else listOf(4,7,3,6,2,5,1)
                         for((j,name) in signs.withIndex()){
@@ -303,6 +303,38 @@
                     }
                 }
                 if(f.has("instruction"))add(body,method001Plain(f.getString("instruction"),17f),4)
+                if(f.optBoolean("freeSequence")){
+                    val cap=ru.keyquest.core.MethodTiming.Capture()
+                    val expected=raw.map{it.getInt("pitch")}
+                    var recording=false
+                    var locked=false
+                    fun watch(){
+                        if(!live()||!recording)return
+                        if(!midi.ready||!hasWindowFocus()){cap.abort();recording=false;finish("Связь или окно потеряны. Попытка не оценена.");return}
+                        handler.postDelayed({watch()},100)
+                    }
+                    button(body,"Начать свободное исполнение",true){
+                        if(recording||locked||!live())return@button
+                        if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
+                        stopLab();recording=true;info.text="Сыграй последовательность без таймера. Отпускай каждую клавишу."
+                        pilotInput={event->
+                            if(live()&&recording&&midi.ready&&hasWindowFocus()){
+                                val now=System.nanoTime()/1_000_000L
+                                when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
+                                if(cap.invalid){recording=false;stopLab();finish("Некорректные MIDI-события. Повтори задание.")}
+                            }
+                        };watch()
+                    }
+                    button(body,"Зафиксировать ответ"){
+                        if(!recording||locked||!cap.complete){info.text="Начни игру и отпусти все клавиши.";return@button}
+                        recording=false;locked=true;stopLab()
+                        val actual=cap.snapshot()
+                        val ok=actual.map{it.pitch}==expected&&actual.zipWithNext().all{(a,b)->a.off<=b.on}
+                        reports.add("Фрагмент "+(index+1)+": "+if(ok)"Свободная последовательность верна." else "Повтори последовательность.")
+                        if(index+1>=frames.size)finish(reports.joinToString("\n"))else show(index+1)
+                    }
+                    return
+                }
                 add(body,label,4)
                 fun expInts(k:String)=exp.optJSONArray(k)?.let{method001Ints(it)}?:emptyList()
                 val legato=expInts("legato");val staccato=expInts("staccato");val accents=expInts("accents")
@@ -393,6 +425,9 @@
                     if(echo&&plays>=w.optInt("maxPlays",2)){info.text="Лимит прослушиваний исчерпан.";return@button}
                     plays++;heard=false
                     var events=audioEvents(demo)
+                    if(f.optBoolean("silentPractice")){
+                        for(i in 0..(totalTicks/pulseTicks))events.put(org.json.JSONObject().put("midi",84).put("atMs",ms(i*pulseTicks)).put("durationMs",65).put("velocity",42))
+                    }
                     if(f.optBoolean("demoCountIn")){
                         val withCount=org.json.JSONArray();for(i in 0 until countIn)withCount.put(org.json.JSONObject().put("midi",84).put("atMs",ms(i*pulseTicks)).put("durationMs",65).put("velocity",65))
                         for(i in 0 until events.length()){val ev=events.getJSONObject(i);withCount.put(org.json.JSONObject(ev.toString()).put("atMs",ev.getLong("atMs")+ms(countIn*pulseTicks)))};events=withCount
@@ -458,8 +493,8 @@
                             val elapsed=System.nanoTime()/1_000_000L-origin
                             if(elapsed>=total+minOf(250L,pulse/5)+100L){
                                 active=false;stopLab()
-                                val r=timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
-                                val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
+                                val r=if(f.optBoolean("silentPractice"))timing.evaluateSilence(cap.snapshot(),total,pulse,cap.complete) else timing.evaluate(notes,cap.snapshot(),total,pulse,cap.complete)
+                                val report=if(!r.valid)"Не оценено: незавершённые MIDI-события." else if(f.optBoolean("silentPractice"))(if(r.goodPauses==1)"Весь такт выдержан без нажатий." else "Во время паузы получены MIDI-нажатия: "+r.extra) else "Высоты "+r.pitches+"/"+r.expected+" · атаки "+r.attacks+"/"+r.expected+(if(w.optBoolean("attackOnly"))"" else " · удержания "+r.holds+"/"+r.expected+" · паузы "+r.goodPauses+"/"+r.pauses)+" · лишние "+r.extra+" · пропущенные "+r.missing
                                 val extraReport=mutableListOf<String>()
                                 if(f.has("minAttackRatio")&&r.valid){
                                     val threshold=f.getDouble("minAttackRatio")
@@ -555,12 +590,20 @@
                 if(!control)button(body,"Следующий фрагмент"){if(!active&&!pending&&reports.any{it.startsWith("Фрагмент "+(index+1)+",")})next() else info.text="Сначала сыграй фрагмент."}
                 button(body,"Отменить"){if(active||pending||calibrating){attempt++;pending=false;active=false;calibrating=false;stopLab();finish("Попытка отменена, не оценена.")}}
             }
-            if(sets!=null&&sets.length()>0&&frames.size==8){
+            if(sets!=null&&sets.length()>0&&frames.size==8&&w.optJSONArray("choiceLabels")==null){
                 add(body,method001Plain("Выбери тональность. Обе руки отдельно, вверх и вниз.",17f),4)
                 for(i in 0 until sets.length())button(body,if(i==0)"Соль мажор" else "Фа мажор"){
                     val selected=method001Ints(sets.getJSONArray(i)).map{frames[it]}
                     val selectedCopy=selected.map{org.json.JSONObject(it.toString())}
                     scores(selectedCopy,initialTempo,projectKey)
+                }
+            }else if(w.has("choiceLabels")&&frames.size==w.getJSONArray("frames").length()){
+                val options=w.getJSONArray("choiceLabels")
+                val selectedSets=w.getJSONArray("choiceSets")
+                add(body,method001Plain("Выбери вариант тренировки.",17f),4)
+                for(i in 0 until options.length())button(body,options.getString(i)){
+                    val selected=method001Ints(selectedSets.getJSONArray(i)).map{frames[it]}
+                    scores(selected.map{org.json.JSONObject(it.toString())},initialTempo,projectKey)
                 }
             }else if(choose){
                 add(body,method001Plain("Выбери вариант до просмотра записи.",17f),4)
@@ -578,7 +621,8 @@
                 if(index>=frames.size){finish("Чтение записи: "+correct+"/"+total+" верных ответов.");return}
                 val f=frames[index];val qs=method001Objects(f.getJSONArray("questions"));var j=0
                 add(body,method001Plain("Вариант "+(index+1)+"/"+frames.size,15f),4)
-                for(s in method001Objects(f.getJSONArray("staves")))s.put("meter",f.getJSONArray("meter"))
+                if(f.has("instruction"))add(body,method001Plain(f.getString("instruction"),17f),4)
+                if(f.has("meter")&&!f.optBoolean("unmetered"))for(s in method001Objects(f.getJSONArray("staves")))s.put("meter",f.getJSONArray("meter"))
                 for(s in method001Objects(f.getJSONArray("staves")))showStaff(s)
                 val questionBody=col();add(body,questionBody,4)
                 fun render(){
@@ -805,8 +849,183 @@
                 }else open(v)
             }
         }
+        fun pulseTap(){
+            val bpm=w.getInt("bpm");val count=w.getInt("count");val pulse=60000L/bpm
+            var active=false;var pending=false;var origin=0L
+            val taps=mutableListOf<Long>()
+            val handler=android.os.Handler(android.os.Looper.getMainLooper())
+            val status=method001Plain("Нажми «Начать», затем касайся кнопки на каждый щелчок.",18f);add(body,status,4)
+            button(body,"Начать",true){
+                if(active||pending||!live())return@button
+                pending=true
+                ensureAudio(c){
+                    if(!live()||!pending)return@ensureAudio
+                    pending=false;stopLab();active=true;taps.clear()
+                    val token=labToken;origin=System.nanoTime()/1_000_000L+500
+                    status.text="Слушай и нажимай."
+                    for(i in 0 until count){
+                        val whenMs=origin+i*pulse
+                        at(whenMs*1_000_000L,token){if(active&&live()){val stream=audio.note(84,58);if(stream==0){active=false;finish("Щелчок не воспроизведён. Повтори.")}else at((whenMs+65)*1_000_000L,token){audio.stop(stream)}}}
+                    }
+                    handler.postDelayed({
+                        if(active&&live()){
+                            active=false;stopLab()
+                            val remaining=taps.toMutableList()
+                            var matched=0
+                            for(i in 0 until count){
+                                val target=i*pulse;val j=remaining.indices.filter{kotlin.math.abs(remaining[it]-target)<=pulse/4}.minByOrNull{kotlin.math.abs(remaining[it]-target)}
+                                if(j!=null){remaining.removeAt(j);matched++}
+                            }
+                            finish("Касания около щелчков: "+matched+"/"+count+" · лишние: "+remaining.size+". Это знакомство с пульсом, не MIDI-проверка.")
+                        }
+                    },500+(count-1)*pulse+pulse/2)
+                }
+            }
+            button(body,"● Доля",true){
+                if(active&&live()&&taps.size<128){taps.add(System.nanoTime()/1_000_000L-origin);status.text="Касаний: "+taps.size}
+            }
+        }
+        fun rhythmDictation(){
+            val frames=method001Objects(w.getJSONArray("frames"));val ear=ru.keyquest.core.MethodEar
+            val names=mapOf(120 to "Шестнадцатая",160 to "Триольная восьмая",240 to "Восьмая",360 to "Восьмая с точкой",480 to "Четверть",720 to "Четверть с точкой",960 to "Половинная",1440 to "Половинная с точкой",1920 to "Целая")
+            var position=0;val results=mutableListOf<Boolean>()
+            fun render(){
+                if(!live())return
+                body.removeAllViews()
+                if(position==frames.size){finish("Верных ритмических записей: "+results.count{it}+"/"+results.size+". Сравнены атаки, продолжения и паузы.");return}
+                val step=position;val f=frames[step];val total=f.getInt("total");val bar=f.getInt("bar")
+                val actual=mutableListOf<ru.keyquest.core.MethodEar.Cell>()
+                val expected=method001Objects(f.getJSONArray("cells")).map{ru.keyquest.core.MethodEar.Cell(if(it.isNull("pitch"))null else it.getInt("pitch"),it.getInt("ticks"),it.optBoolean("tie"))}
+                var d=480;var heard=false;var pending=false;var plays=0;var tie=false
+                fun current()=live()&&position==step
+                val ribbon=method001Plain("",16f);val label=method001Plain("",14f)
+                fun used()=actual.sumOf{it.ticks}
+                fun refresh(){
+                    ribbon.text=actual.joinToString(" | "){(if(it.tie)"↪ " else "")+(if(it.pitch==null)"Пауза " else "")+names[it.ticks]}
+                    label.text="Заполнено: "+used()+" / "+total+" · "+names[d]+if(tie)" · продолжение лиги" else ""
+                }
+                val meter=f.getJSONArray("meter");add(body,method001Plain("Диктант "+(step+1)+"/"+frames.size+" · "+meter.getInt(0)+"/"+meter.getInt(1)+" · "+total/bar+" такт(а)",18f),4)
+                add(body,method001Plain("Запиши длительности. Лига продолжает предыдущий звук, не создавая новую атаку. Звуковая эквивалентность лиг учитывается.",15f),4)
+                button(body,"Послушать",true){
+                    if(!current()||pending)return@button
+                    if(plays>=f.getInt("maxPlays")){info.text="Лимит прослушиваний исчерпан.";return@button}
+                    plays++;pending=true;heard=false
+                    val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","rhythm-workshop").put("events",f.getJSONArray("events"))))
+                    ensureAudio(c){if(current()&&pending)method001Audio(sample,"rhythm-workshop",onError={if(current()){pending=false;info.text="Не удалось воспроизвести."}}){if(current()){pending=false;heard=true;info.text="Запиши услышанное. Прослушиваний: "+plays}}}
+                }
+                add(body,label,4);add(body,ribbon,4)
+                for((ticks,name) in names)button(body,name){if(current()&&!pending){d=ticks;refresh()}}
+                button(body,"Следующий звук продолжает предыдущий"){if(current()&&actual.lastOrNull()?.pitch!=null){tie=!tie;refresh()}}
+                fun append(p:Int?){
+                    if(!current()||!heard||pending)return
+                    if(!ear.fits(used(),d,total,bar)){info.text="Не помещается в текущий такт.";return}
+                    if(tie&&(p==null||actual.lastOrNull()?.pitch!=p)){info.text="Лига соединяет одинаковые звуки.";return}
+                    actual.add(ru.keyquest.core.MethodEar.Cell(p,d,tie));tie=false;refresh()
+                }
+                button(body,"Добавить звук",true){append(60)}
+                button(body,"Добавить паузу"){append(null)}
+                button(body,"Убрать последнюю"){if(current()&&!pending&&actual.isNotEmpty()){actual.removeAt(actual.lastIndex);tie=false;refresh()}}
+                button(body,"Зафиксировать запись",true){
+                    if(!current()||pending||!heard)return@button
+                    if(!ear.complete(actual,total,bar)){info.text="Заполни все такты.";return@button}
+                    val ok=ear.controlDictation(expected,actual,total,bar,false,true)
+                    if(!control&&!ok){info.text="Проверь длительности, тишину и повторные атаки.";return@button}
+                    results.add(ok);position++;info.text=if(control)"Ответ зафиксирован." else "Ритм верен.";render()
+                };refresh()
+            };render()
+        }
+        fun freeMidi(){
+            val frames=method001Objects(w.getJSONArray("frames"));var step=0
+            val results=mutableListOf<String>();val handler=android.os.Handler(android.os.Looper.getMainLooper())
+            fun render(){
+                if(!live())return
+                body.removeAllViews()
+                if(step>=frames.size){finish(results.joinToString("\n"));return}
+                val index=step;val f=frames[index];val bpm=f.getInt("bpm");val pulse=60000L/bpm;val total=f.getInt("beats")*pulse
+                val allowed=method001Ints(f.getJSONArray("allowed")).toSet();val finals=method001Ints(f.getJSONArray("final")).toSet()
+                var pending=false;var active=false;var locked=false
+                val status=method001Plain("Приготовься",18f)
+                add(body,method001Plain(f.getString("instruction"),18f),4);add(body,status,4)
+                if(f.optBoolean("showAllowed",true)&&allowed.isNotEmpty())add(body,method001Plain("Клавиши: "+allowed.sorted().joinToString(" · "){noteName(it)},15f),4)
+                val play=f.optJSONArray("promptEvents");var heard=play==null
+                if(play!=null)button(body,"Послушать вопрос"){
+                    if(pending||active||locked||!live())return@button
+                    pending=true
+                    val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","free-prompt").put("events",play)))
+                    ensureAudio(c){if(live()&&pending)method001Audio(sample,"free-prompt",onError={pending=false;info.text="Не удалось воспроизвести."}){pending=false;heard=true}}
+                }
+                button(body,"Играть с отсчётом",true){
+                    if(!live()||pending||active||locked)return@button
+                    if(!heard){info.text="Сначала дослушай вопрос.";return@button}
+                    if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
+                    pending=true
+                    ensureAudio(c){
+                        if(!live()||!pending)return@ensureAudio
+                        pending=false
+                        if(!midi.ready||!hasWindowFocus()){finish("Попытка прервана.");return@ensureAudio}
+                        stopLab();active=true;val token=labToken
+                        val cap=ru.keyquest.core.MethodTiming.Capture();val origin=System.nanoTime()/1_000_000L+250+4*pulse
+                        fun fail(message:String){if(active&&live()){active=false;cap.abort();stopLab();finish(message)}}
+                        for(i in -4 until f.getInt("beats")){
+                            val whenMs=origin+i*pulse
+                            at(whenMs*1_000_000L,token){if(active&&live()){val stream=audio.note(84,if(i%4==0)60 else 42);if(stream==0)fail("Отсчёт не воспроизведён.")else at((whenMs+65)*1_000_000L,token){audio.stop(stream)}}}
+                        }
+                        val bg=f.optJSONArray("background")?:org.json.JSONArray()
+                        for(n in method001Objects(bg)){
+                            val atMs=origin+n.getInt("at")*pulse/480;val off=atMs+n.getInt("duration")*pulse/480
+                            at(atMs*1_000_000L,token){if(active&&live()){val stream=audio.note(n.getInt("pitch"),45);if(stream==0)fail("Фон не воспроизведён.")else at(off*1_000_000L,token){audio.stop(stream)}}}
+                        }
+                        pilotInput={event->
+                            if(active&&live()&&midi.ready&&hasWindowFocus()){
+                                val now=System.nanoTime()/1_000_000L-origin
+                                when(event){is MidiEvent.NoteOn->cap.on(event.note,event.channel,event.velocity,now);is MidiEvent.NoteOff->cap.off(event.note,event.channel,now);is MidiEvent.Control->cap.control(event.number)}
+                                if(cap.invalid)fail("Некорректные MIDI-события.")
+                            }
+                        }
+                        fun monitor(){
+                            if(!active||!live())return
+                            if(!midi.ready||!hasWindowFocus()){fail("Связь или окно потеряны.");return}
+                            val elapsed=System.nanoTime()/1_000_000L-origin
+                            if(elapsed>=total+150){
+                                active=false;stopLab();locked=true
+                                val r=timing.evaluateFree(cap.snapshot(),total,allowed,finals,cap.complete)
+                                val ok=r.valid&&r.pitchesOk&&r.finalOk&&r.timeOk&&r.monophonic&&r.attacks>=f.getInt("minAttacks")&&r.distinct>=f.getInt("minDistinct")&&r.longestSilence>=f.getInt("restBeats")*pulse
+                                results.add("Фрагмент "+(index+1)+": "+if(!r.valid)"Не оценён." else (if(ok)"Технические условия соблюдены." else "Технические условия не все соблюдены.")+" Атак "+r.attacks+" · разных высот "+r.distinct+" · максимальная тишина "+r.longestSilence+" мс · допустимые высоты: "+(if(r.pitchesOk)"да" else "нет")+" · окончание: "+(if(r.finalOk)"да" else "нет")+" · время и одноголосие: "+(if(r.timeOk&&r.monophonic)"да" else "нет")+".")
+                                step++;render();return
+                            }
+                            status.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse) else if(elapsed<total)"Доля "+(elapsed/pulse+1)+" / "+f.getInt("beats") else "Отпусти клавиши"
+                            handler.postDelayed({monitor()},30)
+                        };monitor()
+                    }
+                }
+            };render()
+        }
+        fun summary(){
+            val entries=method001Objects(w.getJSONArray("entries"))
+            for(e in entries){
+                val task=e.getString("task")
+                val status=prefs.getString("report_"+task,null)
+                val scored=methodCoursePrefs().getString("state_"+task,null)
+                val detail=status?:if(scored==null)"Нет сохранённого результата." else if(logic.trainingPassed(scored))"Учебная тренировка выполнена, независимый зачёт не подтверждён." else "Есть учебная попытка, независимый зачёт не подтверждён."
+                add(body,method001Plain(e.getString("title"),18f),4);add(body,method001Plain(detail,14f),4)
+            }
+            button(body,"Сохранить обзор",true){finish("Просмотрены отдельные результаты. Сводный балл не вычисляется.")}
+        }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
-        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();else->scores()}
+        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();"pulseTap"->pulseTap();"rhythmDictation"->rhythmDictation();"freeMidi"->freeMidi();"summary"->summary();else->{
+            val patternSource=w.optString("patternSource")
+            if(patternSource.isBlank())scores()
+            else{
+                val saved=try{org.json.JSONArray(methodCoursePrefs().getString("rhythm_patterns_"+patternSource,"[]")?:"[]")}catch(_:Exception){org.json.JSONArray()}
+                val frames=method001Objects(w.getJSONArray("frames"))
+                val selected=(0 until saved.length()).mapNotNull{j->val pattern=method001Ints(saved.getJSONArray(j)).joinToString(",");frames.firstOrNull{it.optString("patternKey")==pattern}}
+                if(saved.length()==4&&selected.size==4)scores(selected)
+                else{
+                    add(body,method001Plain("Сначала собери четыре ритмические дорожки в предыдущем задании. Здесь будут именно твои варианты.",17f),4)
+                    button(body,"Открыть конструктор"){methodCourseScreen(lesson,screenIndex)}
+                }
+            }
+        }}
         button(c,"К экрану"){stopLab();methodCourseScreen(lesson,screenIndex)}
     }
