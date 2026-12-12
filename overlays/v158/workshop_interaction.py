@@ -125,10 +125,10 @@ def make_interaction(data,load,bank,source):
             if tid=="106.3-T02":
                 return free([free_frame("Четыре такта импровизации на До, Ре, Ми, Соль, Ля. Слушай смену фона.",[60,62,64,67,69],16,55,(),4,2,0,["C","C","F","C"])])
             return free([free_frame("За 16 долей сыграй не меньше четырёх атак, используй хотя бы две разные высоты и оставь четвертную тишину.",[60,62,64,67,69],16,55,(),4,2,1,["C","C","F","C"])],True)
-        if tid in ("077B.4-T01","088B.2-T01","088B.3-T01"):
-            fs=[dictation(r,[4,4],2 if tid=="077B.4-T01" else 8) for r in refs]
+        if tid in ("077B.4-T01","088B.2-T01","088B.3-T01","090.2-T02"):
+            fs=[dictation(r,[4,4],2 if tid in ("077B.4-T01","090.2-T02") else 8) for r in refs]
             if not fs or any(f is None for f in fs):return None
-            return dict(kind="rhythmDictation",frames=fs,control=tid=="077B.4-T01",scope="Диктант с вводом длительностей, пауз и лиг. Сравнение звуковой структуры, а не одного жёсткого написания.")
+            return dict(kind="rhythmDictation",frames=fs,control=tid in ("077B.4-T01","090.2-T02"),scope="Диктант с вводом длительностей, пауз и лиг. Сравнение звуковой структуры, а не одного жёсткого написания.")
         if tid in ("097.1-T01","097.2-T01"):
             fs=[]
             for i,(key,signs) in enumerate(zip(p["keys"],p["signs"])):

@@ -7,6 +7,63 @@
         val timing=ru.keyquest.core.MethodTiming;val logic=ru.keyquest.core.MethodCourseLogic
         var finished=false
         fun live()=gen==pageGeneration&&!isFinishing&&!finished
+        // Separate pool for the original synthesized instructional sounds. No MIDI input is generated.
+        val specialFiles=mutableMapOf<String,Int>();val specialLoaded=mutableSetOf<Int>();val specialStreams=mutableSetOf<Int>()
+        var specialFailed=false
+        var specialToken=labToken
+        val specialHandler=android.os.Handler(android.os.Looper.getMainLooper())
+        val needsSpecial=w.toString().contains("\"sound\"")||w.toString().contains("\"voice\"")
+        val specialPool=if(needsSpecial)android.media.SoundPool.Builder().setMaxStreams(24).setAudioAttributes(android.media.AudioAttributes.Builder().setUsage(android.media.AudioAttributes.USAGE_GAME).setContentType(android.media.AudioAttributes.CONTENT_TYPE_MUSIC).build()).build() else null
+        fun stopSpecial(){for(stream in specialStreams)specialPool?.stop(stream);specialStreams.clear()}
+        if(specialPool!=null){
+            specialPool.setOnLoadCompleteListener{_,sample,status->if(status==0)specialLoaded.add(sample)else specialFailed=true}
+            val keys=listOf("piano","organ","strings").flatMap{v->listOf(36,48,60,72,84,96).map{v+"_"+it}}+listOf("click","kick","snare","closed_hihat","shaker")
+            for(key in keys){
+                try{assets.openFd("workshop_sounds/"+key+".wav").use{fd->val sample=specialPool.load(fd,1);if(sample==0)specialFailed=true else specialFiles[key]=sample}}catch(_:Exception){specialFailed=true}
+            }
+            fun watchSpecial(){
+                if(!live()){stopSpecial();specialPool.release();return}
+                if(specialToken!=labToken){stopSpecial();specialToken=labToken}
+                specialHandler.postDelayed({watchSpecial()},30)
+            }
+            watchSpecial()
+        }
+        fun specialReady()=specialPool!=null&&!specialFailed&&specialFiles.isNotEmpty()&&specialLoaded.containsAll(specialFiles.values)
+        fun playSpecial(n:org.json.JSONObject,pitchKey:String):Int{
+            val pool=specialPool?:return 0
+            if(!specialReady())return 0
+            val note=n.optInt(pitchKey,60)
+            val sound=n.optString("sound");val voice=n.optString("voice","piano")
+            val base=listOf(36,48,60,72,84,96).minByOrNull{kotlin.math.abs(it-note)}?:60
+            val key=if(sound.isNotBlank())sound else voice+"_"+base
+            val rate=if(sound.isNotBlank())1f else Math.pow(2.0,(note-base)/12.0).toFloat().coerceIn(.5f,2f)
+            val gain=(n.optInt("velocity",70)/127f*n.optDouble("gain",1.0).toFloat()).coerceIn(.01f,1f)
+            val sample=specialFiles[key]?:return 0
+            val stream=pool.play(sample,gain,gain,1,0,rate)
+            if(stream!=0)specialStreams.add(stream)
+            return stream
+        }
+        fun workshopAudio(data:org.json.JSONObject,name:String,onError:()->Unit,onEnd:()->Unit){
+            val sample=method001Objects(data.getJSONArray("audio")).firstOrNull{it.getString("id")==name}
+            val events=sample?.let{method001Objects(it.getJSONArray("events"))}.orEmpty()
+            if(events.none{it.has("voice")||it.has("sound")}){method001Audio(data,name,onError,onEnd);return}
+            if(!specialReady()||events.any{it.optLong("atMs",-1) !in 0L..60000L||it.optLong("durationMs",-1) !in 1L..10000L}){onError();return}
+            stopLab();stopSpecial();val token=labToken;specialToken=token
+            val origin=System.nanoTime()+180_000_000L
+            var end=0L;var failed=false;var played=0
+            for(n in events){
+                val a=origin+n.getLong("atMs")*1_000_000L;val b=a+n.getLong("durationMs")*1_000_000L
+                end=maxOf(end,b)
+                at(a,token){
+                    if(live()&&!failed){
+                        val stream=playSpecial(n,"midi")
+                        if(stream==0){failed=true;stopSpecial();stopLab();onError()}
+                        else{played++;at(b,token){specialPool?.stop(stream);specialStreams.remove(stream)}}
+                    }
+                }
+            }
+            at(end+80_000_000L,token){if(live()&&!failed){stopSpecial();if(played==events.size)onEnd()else onError()}}
+        }
         add(c,method001Plain(w.getString("scope"),14f),4);add(c,body,6);add(c,info,8)
         fun finish(report:String){
             if(!live())return
@@ -150,7 +207,7 @@
                         plays++;pending=true;heard=false
                         info.text="Слушай до конца. "+plays+"/"+limit
                         val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","source-aural").put("events",item.getJSONArray("events"))))
-                        ensureAudio(c){if(current()&&pending)method001Audio(sample,"source-aural",onError={if(current())finish("Воспроизведение прервано. Не оценено.")}){
+                        ensureAudio(c){if(current()&&pending)workshopAudio(sample,"source-aural",onError={if(current())finish("Воспроизведение прервано. Не оценено.")}){
                             val delay=item.optLong("tail",0)+item.optLong("silence",0)
                             if(delay>0)info.text="Сохрани услышанное в памяти."
                             handler.postDelayed({if(current()&&pending){pending=false;heard=true;info.text="Теперь ответь."}},delay)
@@ -207,7 +264,17 @@
             render()
         }
         fun cards(){
-            val original=method001Objects(w.getJSONArray("cards"));val items=if(w.optBoolean("ordered"))original else original.shuffled();val results=mutableListOf<Boolean>()
+            val original=method001Objects(w.getJSONArray("cards"))
+            val selections=w.optJSONArray("cardSets")
+            if(selections!=null){
+                for(i in 0 until selections.length())button(body,"Вариант "+(i+1)){
+                    if(!live())return@button
+                    val ids=method001Ints(selections.getJSONArray(i))
+                    w.put("cards",org.json.JSONArray(ids.map{original[it]}));w.put("minimum",ids.size);w.remove("cardSets");body.removeAllViews();cards()
+                }
+                return
+            }
+            val items=if(w.optBoolean("ordered"))original else original.shuffled();val results=mutableListOf<Boolean>()
             val required=method001ObjectsForProgress(w.getJSONArray("required")).toSet()
             val handler=android.os.Handler(android.os.Looper.getMainLooper())
             fun render(){
@@ -227,7 +294,7 @@
                 add(body,method001Plain(if(item.has("startPitch"))prompt.replace(Regex("указанной ноты: [0-9]+"),noteName(item.getInt("startPitch"))) else prompt,18f),4)
                 if(item.has("staffHeads")){
                     val ev=org.json.JSONObject().put("heads",item.getJSONArray("staffHeads")).put("ticks",0).put("at",0)
-                    showStaff(org.json.JSONObject().put("clef","treble").put("bars",org.json.JSONArray().put(org.json.JSONObject().put("events",org.json.JSONArray().put(ev)))))
+                    showStaff(org.json.JSONObject().put("clef",item.optString("clef","treble")).put("bars",org.json.JSONArray().put(org.json.JSONObject().put("events",org.json.JSONArray().put(ev)))))
                 }else if(item.optBoolean("staffSequence")){
                     val clef=item.getString("clef");val offset=if(clef=="bass")25 else 37
                     val events=org.json.JSONArray();for((j,n) in ns.withIndex()){val pos=ru.keyquest.core.MethodEar.naturalPosition(n)?:continue;events.put(org.json.JSONObject().put("heads",org.json.JSONArray().put(org.json.JSONObject().put("position",pos-offset).put("sign",""))).put("ticks",0).put("at",j*480))}
@@ -278,7 +345,7 @@
                 if(index>=frames.size){finish(reports.joinToString("\n").ifBlank{"Примеры прослушаны."});return}
                 val f=frames[index];val ref=f.getString("ref");val totalTicks=f.getInt("totalTicks");val pulseTicks=f.getInt("pulseTicks")
                 if(f.has("bpm"))tempo=f.getInt("bpm")
-                val countIn=f.optInt("countIn",3).coerceIn(1,8)
+                val countIn=f.optInt("countIn",3).coerceIn(0,8)
                 val raw=method001Objects(f.getJSONArray("notes"))
                 val back=f.optJSONArray("background")?.let{method001Objects(it)}?:emptyList()
                 val demo=f.optJSONArray("demo")?.let{method001Objects(it)}?:raw+back
@@ -412,7 +479,9 @@
                 fun audioEvents(items:List<org.json.JSONObject>):org.json.JSONArray{
                     val arr=org.json.JSONArray()
                     for(n in items){val a=n.getInt("at");val d=n.getInt("duration")
-                        arr.put(org.json.JSONObject().put("midi",n.getInt("pitch")).put("atMs",ms(a)).put("durationMs",(ms(a+d)-ms(a)-15L).coerceAtLeast(1L)).put("velocity",n.optInt("velocity",70)))
+                        val event=org.json.JSONObject().put("midi",n.getInt("pitch")).put("atMs",ms(a)).put("durationMs",(ms(a+d)-ms(a)-15L).coerceAtLeast(1L)).put("velocity",n.optInt("velocity",70))
+                        for(k in listOf("voice","sound","gain"))if(n.has(k))event.put(k,n.get(k))
+                        arr.put(event)
                     };return arr
                 }
                 fun next(){if(!live())return;if(choose)finish(reports.joinToString("\n"))else{position=index+1;show(position)}}
@@ -436,7 +505,7 @@
                     pending=true
                     val request=++attempt
                     val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","workshop-score").put("events",events)))
-                    ensureAudio(c){if(live()&&pending&&attempt==request)method001Audio(sample,"workshop-score",onError={if(live()&&attempt==request){pending=false;info.text="Не удалось проиграть пример."}}){
+                    ensureAudio(c){if(live()&&pending&&attempt==request)workshopAudio(sample,"workshop-score",onError={if(live()&&attempt==request){pending=false;info.text="Не удалось проиграть пример."}}){
                         if(live()&&attempt==request){pending=false;heard=true;info.text="Пример завершён."}
                     }}
                 }
@@ -450,6 +519,7 @@
                     if(velocityRequired&&span==null){info.text="Сначала закончи калибровку динамики.";return@button}
                     if(pedalRequired&&!pedalReady){info.text="Сначала проверь педаль.";return@button}
                     if(echo&&!heard){info.text="Сначала дослушай пример.";return@button}
+                    if(back.any{it.has("sound")||it.has("voice")}&&!specialReady()){info.text="Звуки ещё не загружены или недоступны. Попробуй снова.";return@button}
                     if(control&&prefs.contains("shown_"+id+"_"+ref)){info.text="Этот вариант уже предъявлялся. Повтори материал в учебном режиме.";return@button}
                     if(!midi.ready){info.text="Подключи синтезатор по USB-MIDI.";return@button}
                     if(control&&!prefs.edit().putBoolean("shown_"+id+"_"+ref,true).commit()){info.text="Не удалось сохранить предъявление.";return@button}
@@ -458,20 +528,24 @@
                         if(!live()||!pending||attempt!=request)return@ensureAudio
                         pending=false
                         if(!midi.ready||!hasWindowFocus()){finish("Попытка прервана, не оценена.");return@ensureAudio}
-                        stopLab();active=true;val token=labToken
+                        stopLab();stopSpecial();active=true;val token=labToken;specialToken=token
                         val cap=ru.keyquest.core.MethodTiming.Capture(pedalRequired)
                         val pedals=ru.keyquest.core.MethodTiming.PedalCapture()
                         val velocities=mutableListOf<Triple<Int,Long,Int>>()
                         val notes=model();val pulse=ms(pulseTicks);val total=ms(totalTicks)
                         val origin=System.nanoTime()/1_000_000L+250L+countIn*pulse
                         fun fail(message:String){if(live()&&active){active=false;cap.abort();stopLab();finish(message)}}
-                        for(k in -countIn until (totalTicks+pulseTicks-1)/pulseTicks){
+                        for(k in -countIn until (if(f.optBoolean("backgroundOnlyPulse"))0 else (totalTicks+pulseTicks-1)/pulseTicks)){
                             val atMs=origin+ms(k*pulseTicks)
                             at(atMs*1_000_000L,token){if(live()&&active){val s=audio.note(84,42);if(s==0)fail("Отсчёт не воспроизведён.")else at((atMs+65L)*1_000_000L,token){audio.stop(s)}}}
                         }
                         for(n in back){
                             val a=origin+ms(n.getInt("at"));val end=origin+ms(n.getInt("at")+n.getInt("duration"))
-                            at(a*1_000_000L,token){if(live()&&active){val stream=audio.note(n.getInt("pitch"),n.optInt("velocity",58));if(stream==0)fail("Фон не воспроизведён.")else at(end*1_000_000L,token){audio.stop(stream)}}}
+                            at(a*1_000_000L,token){if(live()&&active){
+                                val special=n.has("sound")||n.has("voice")
+                                val stream=if(special)playSpecial(n,"pitch")else audio.note(n.getInt("pitch"),n.optInt("velocity",58))
+                                if(stream==0)fail("Фон не воспроизведён.")else at(end*1_000_000L,token){if(special){specialPool?.stop(stream);specialStreams.remove(stream)}else audio.stop(stream)}
+                            }}
                         }
                         pilotInput={event->
                             if(live()&&active&&midi.ready&&hasWindowFocus()){
@@ -660,7 +734,7 @@
                 busy=true;val token=++request
                 val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","source-listen").put("events",track.getJSONArray("events"))))
                 info.text="Слушай до конца."
-                ensureAudio(c){if(live()&&busy&&token==request)method001Audio(sample,"source-listen",onError={if(live()&&token==request){busy=false;info.text="Не удалось проиграть. Повтори."}}){
+                ensureAudio(c){if(live()&&busy&&token==request)workshopAudio(sample,"source-listen",onError={if(live()&&token==request){busy=false;info.text="Не удалось проиграть. Повтори."}}){
                     if(live()&&token==request){busy=false;heard.add(i);status.text="Прослушано "+heard.size+"/"+tracks.size;info.text="Пример завершён."}
                 }}
             }
@@ -687,7 +761,7 @@
                     if(pending||locked||!live())return@button
                     pending=true;heard=false
                     val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","source-builder").put("events",f.getJSONArray("events"))))
-                    ensureAudio(c){if(live()&&pending)method001Audio(sample,"source-builder",onError={pending=false;info.text="Не удалось проиграть."}){pending=false;heard=true;info.text="Заполни карту."}}
+                    ensureAudio(c){if(live()&&pending)workshopAudio(sample,"source-builder",onError={pending=false;info.text="Не удалось проиграть."}){pending=false;heard=true;info.text="Заполни карту."}}
                 }
                 add(body,display,4);add(body,sum,4);redraw()
                 for(opt in opts)button(body,opt.getString("label")){
@@ -911,7 +985,7 @@
                     if(plays>=f.getInt("maxPlays")){info.text="Лимит прослушиваний исчерпан.";return@button}
                     plays++;pending=true;heard=false
                     val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","rhythm-workshop").put("events",f.getJSONArray("events"))))
-                    ensureAudio(c){if(current()&&pending)method001Audio(sample,"rhythm-workshop",onError={if(current()){pending=false;info.text="Не удалось воспроизвести."}}){if(current()){pending=false;heard=true;info.text="Запиши услышанное. Прослушиваний: "+plays}}}
+                    ensureAudio(c){if(current()&&pending)workshopAudio(sample,"rhythm-workshop",onError={if(current()){pending=false;info.text="Не удалось воспроизвести."}}){if(current()){pending=false;heard=true;info.text="Запиши услышанное. Прослушиваний: "+plays}}}
                 }
                 add(body,label,4);add(body,ribbon,4)
                 for((ticks,name) in names)button(body,name){if(current()&&!pending){d=ticks;refresh()}}
@@ -952,7 +1026,7 @@
                     if(pending||active||locked||!live())return@button
                     pending=true
                     val sample=org.json.JSONObject().put("audio",org.json.JSONArray().put(org.json.JSONObject().put("id","free-prompt").put("events",play)))
-                    ensureAudio(c){if(live()&&pending)method001Audio(sample,"free-prompt",onError={pending=false;info.text="Не удалось воспроизвести."}){pending=false;heard=true}}
+                    ensureAudio(c){if(live()&&pending)workshopAudio(sample,"free-prompt",onError={pending=false;info.text="Не удалось воспроизвести."}){pending=false;heard=true}}
                 }
                 button(body,"Играть с отсчётом",true){
                     if(!live()||pending||active||locked)return@button
