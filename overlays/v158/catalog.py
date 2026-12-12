@@ -357,7 +357,7 @@ index["qualityPass"]={"partialRoutes":quality_counts["partialReviewed"],"sourceC
 new_ear_reserves=[v for plan in control_previews.values() for v in plan.get("variants",[]) if v.get("newStimulusCandidate")]
 index["qualityPass"]["newEarReserveSets"]=len(new_ear_reserves)
 index["qualityPass"]["newEarReserveCards"]=sum(len(v["cards"]) for v in new_ear_reserves)
-assert index["qualityPass"]["newEarReserveSets"]==9 and index["qualityPass"]["newEarReserveCards"]==76
+assert index["qualityPass"]["newEarReserveSets"]==18 and index["qualityPass"]["newEarReserveCards"]==110
 print("QUALITY PASS:",json.dumps(index["qualityPass"],ensure_ascii=False))
 audit=Path("course-audit")
 audit.mkdir(parents=True,exist_ok=True)

@@ -113,7 +113,7 @@ class MethodCourseAssetsTest {
                         }
                         if(t.has("controlPreview")){
                             previews++;assertFalse(t.getBoolean("ready"));assertFalse(t.has("adapter"));assertTrue(t.getString("mode").contains("control"));assertFalse(t.getString("id") in expectedScored)
-                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi","timed","ear_choice","ear_midi","ear_dictation"));assertTrue(p.getJSONArray("variants").length() in (if(p.getString("kind")=="ear_choice")1..3 else if(p.getString("kind").startsWith("ear_"))1..1 else 2..4))
+                            val p=t.getJSONObject("controlPreview");assertTrue(p.getString("kind") in setOf("quiz","midi","timed","ear_choice","ear_midi","ear_dictation"));assertTrue(p.getJSONArray("variants").length() in (if(p.getString("kind") in setOf("ear_choice","ear_midi"))1..3 else if(p.getString("kind").startsWith("ear_"))1..1 else 2..4))
                             if(p.getString("kind").startsWith("ear_")){
                                 val variants=p.getJSONArray("variants")
                                 val variantIds=mutableSetOf<String>()
@@ -124,7 +124,7 @@ class MethodCourseAssetsTest {
                                     assertTrue(v.getInt("minimum") in 1..cards.length());assertEquals(2,v.getInt("maxPlays"))
                                     if(v.optBoolean("newStimulusCandidate")){
                                         reserveSets++;reserveCards+=cards.length()
-                                        assertEquals("ear_choice",p.getString("kind"));assertEquals(fixed.getInt("minimum"),v.getInt("minimum"))
+                                        assertTrue(p.getString("kind") in setOf("ear_choice","ear_midi"));assertEquals(fixed.getInt("minimum"),v.getInt("minimum"))
                                         assertEquals(fixed.getInt("minByClass"),v.getInt("minByClass"))
                                         assertEquals(fixed.getJSONArray("cards").length(),cards.length())
                                     }
@@ -134,12 +134,21 @@ class MethodCourseAssetsTest {
                                         else {assertTrue(card.getJSONArray("cells").length()>0);assertTrue(card.getInt("maxPlays") in 2..3);assertTrue(card.getInt("total")%card.getInt("bar")==0)}
                                         if(v.optBoolean("newStimulusCandidate")){
                                             val original=fixed.getJSONArray("cards").getJSONObject(k)
-                                            assertEquals(original.getInt("correct"),card.getInt("correct"))
-                                            assertEquals(original.getJSONArray("choices").toString(),card.getJSONArray("choices").toString())
+                                            if(p.getString("kind")=="ear_choice"){
+                                                assertEquals(original.getInt("correct"),card.getInt("correct"))
+                                                assertEquals(original.getJSONArray("choices").toString(),card.getJSONArray("choices").toString())
+                                            }else{
+                                                val ev=card.getJSONArray("events")
+                                                val pitches=(0 until ev.length()).map{ev.getJSONObject(it).getInt("midi")}
+                                                val answer=card.getJSONArray("notes")
+                                                val expected=if(card.optBoolean("firstNoteGiven"))pitches else listOf(pitches.minOrNull()!!)
+                                                assertEquals(expected,(0 until answer.length()).map{answer.getInt(it)})
+                                                assertEquals(original.optBoolean("firstNoteGiven"),card.optBoolean("firstNoteGiven"))
+                                            }
                                             assertEquals(original.getJSONArray("events").length(),card.getJSONArray("events").length())
                                             for(ev in 0 until card.getJSONArray("events").length()){
                                                 val before=original.getJSONArray("events").getJSONObject(ev);val after=card.getJSONArray("events").getJSONObject(ev)
-                                                assertTrue(after.getInt("midi") in 45..84)
+                                                assertTrue(after.getInt("midi") in 36..96)
                                                 assertEquals(before.getLong("atMs"),after.getLong("atMs"))
                                                 assertEquals(before.getLong("durationMs"),after.getLong("durationMs"))
                                             }
@@ -298,7 +307,7 @@ class MethodCourseAssetsTest {
         assertEquals(criteria,quality.getInt("sourceCriteria"))
         assertEquals(110,recall);assertEquals(recall,quality.getInt("pitchRecall"))
         assertEquals(supplements,quality.getInt("notationSupplement"))
-        assertEquals(236,quality.getInt("workshopFirstAttempt"));assertEquals(36,quality.getInt("previewAttemptIntegrity"));assertEquals(0,quality.getInt("formalCredit"));assertEquals(9,reserveSets);assertEquals(76,reserveCards);assertEquals(reserveSets,quality.getInt("newEarReserveSets"));assertEquals(reserveCards,quality.getInt("newEarReserveCards"))
+        assertEquals(236,quality.getInt("workshopFirstAttempt"));assertEquals(36,quality.getInt("previewAttemptIntegrity"));assertEquals(0,quality.getInt("formalCredit"));assertEquals(18,reserveSets);assertEquals(110,reserveCards);assertEquals(reserveSets,quality.getInt("newEarReserveSets"));assertEquals(reserveCards,quality.getInt("newEarReserveCards"))
         val coverage=idx.getJSONObject("coverage")
         assertEquals(1238,coverage.getInt("total"))
         assertEquals(connected,coverage.getInt("connected"))

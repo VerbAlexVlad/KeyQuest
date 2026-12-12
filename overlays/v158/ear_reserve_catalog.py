@@ -445,3 +445,5 @@ def append_reserves(data,load,tasks,plans):
         plan["variants"]=created+[original]
     assert nsets==9 and ncards==76,(nsets,ncards)
     print("EAR RESERVE CANDIDATES:",nsets,"sets",ncards,"cards; exact absolute-pitch sets excluded from source corpus")
+    import runpy
+    runpy.run_path("overlays/v158/ear_extra_reserves.py")["append_extra"](tasks,bank,plans,RESERVES)
