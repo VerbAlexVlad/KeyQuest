@@ -239,6 +239,7 @@ def make_workshop(data,load):
         if not f:continue
         titles={"A-full":"Дорога домой · две руки","A-single-bass":"Дорога домой · упрощённый бас","B-melody":"Танец фонарей · мелодия без сопровождения","D-solo":"Ода к радости · мелодия","D-bass":"Ода к радости · с басом"}
         project_versions.append({"id":v["id"],"title":titles[v["id"]],"frame":f,"bpm":v.get("suggestedBpm",[45,60])[0],"scoreVersion":v["scoreVersion"],"range":v["range"]})
+    release_adapt=runpy.run_path("overlays/v158/workshop_release.py")["make_release"](data,load,bank,source,project_versions)
     project_modes={"111.2-T01":"select","111.3-T01":"trial","111.4-T01":"plan","111.4-T02":"trial","112.2-T02":"section","112.4-T02":"section","113.1-T02":"section","113.2-T03":"parts","113.4-T02":"section","113.5-T01":"section","114.3-T01":"section","114.4-T01":"section","114.5-T01":"section","114.5-T02":"plan","116.4-T02":"section","116.5-T01":"section","117.2-T01":"bookmark","117.3-T01":"take","117.4-T02":"take","119.4-T01":"report","120A.1-T01":"plan","120A.2-T01":"take","120A.3-T01":"report","120A.4-T01":"report","120B.5-T02":"next"}
     def adapt(t):
         if t.get("assessmentEnabled") is not False or t["id"].startswith("001."):return None
@@ -272,6 +273,8 @@ def make_workshop(data,load):
         v=interaction_adapt(t)
         if v:return v
         v=sound_adapt(t)
+        if v:return v
+        v=release_adapt(t)
         if v:return v
         v=last_adapt(t)
         if v:return v

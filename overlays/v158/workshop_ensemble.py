@@ -154,6 +154,23 @@ def make_ensemble(data,load,bank,source):
             return score(fs,45,True,chooseOne=True)
         if tid=="029A.01-T01":
             return score([intro_end(attach(frame(p["score"],part="RH"),["C","F","G","C"]))],55)
+        if tid=="029A.03-T02":
+            f=attach(frame(p["score"],part="RH"),["C","F","G","C"]*2)
+            if not f:return None
+            f["background"]=[n for n in f["background"] if not 5760<=n["at"]<7680]+backing(["C"],"B",5760)
+            for i in range(8):
+                for j in range(8 if i>=4 or i==3 else 4):
+                    f["background"].append(dict(pitch=36,at=i*1920+j*(240 if i>=3 else 480),duration=90,part="back",sound=("snare" if i==3 else ("kick" if j%4==0 else "closed_hihat" if i>=4 and j%2 else "snare")),velocity=65))
+            f["fillBar"]=4
+            f["instruction"]="Восемь тактов A–Fill–B: четвёртый такт заменён вставкой, пятый начинает B. Играй мелодию; нажатие команды Fill проверяется отдельно."
+            return score([f],55)
+        if tid=="029A.04-T02":
+            f=intro_end(attach(frame("029A.03-RH",part="RH"),["C","F","G","C"]*2),2)
+            if not f:return None
+            f["ref"]+="-adapted-intro-ending"
+            f["instruction"]="Учебная редакция предыдущей мелодии: два такта Intro, восемь тактов игры, два Ending без нажатий. Вставка заменяет четвёртый такт A."
+            f["background"]=[n for n in f["background"] if not 9600<=n["at"]<11520]+backing(["C"],"B",9600)
+            return score([f],55)
         if tid=="030.03-T01":
             fs=[intro_end(attach(frame(r,part="RH"),p["harmony"]),2) for r in (p["score"],p["reserve"])]
             for f in fs:

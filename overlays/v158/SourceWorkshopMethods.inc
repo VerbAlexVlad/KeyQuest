@@ -387,6 +387,7 @@
                     }
                 }
                 if(f.has("instruction"))add(body,method001Plain(f.getString("instruction"),17f),4)
+                f.optJSONArray("chordLabels")?.let{a->for((j,v) in method001ObjectsForProgress(a).withIndex())add(body,method001Plain("Такт "+(j+1)+" · "+v,15f),4)}
                 if(f.optBoolean("freeSequence")){
                     val cap=ru.keyquest.core.MethodTiming.Capture()
                     val expected=raw.map{it.getInt("pitch")}
@@ -1052,8 +1053,8 @@
                 };refresh()
             };render()
         }
-        fun freeMidi(){
-            val frames=method001Objects(w.getJSONArray("frames"));var step=0
+        fun freeMidi(frames:List<org.json.JSONObject> = method001Objects(w.getJSONArray("frames")),saveKey:String?=null){
+            var step=0
             val results=mutableListOf<String>();val handler=android.os.Handler(android.os.Looper.getMainLooper())
             fun render(){
                 if(!live())return
@@ -1112,6 +1113,10 @@
                                 val firstAllowed=f.optJSONArray("firstAllowed")?.let{method001Ints(it).toSet()}?:emptySet<Int>()
                                 val extraOk=r.attacks<=f.optInt("maxAttacks",1024)&&(firstAllowed.isEmpty()||captured.firstOrNull()?.pitch in firstAllowed)
                                 results.add("Фрагмент "+(index+1)+": "+if(!r.valid)"Не оценён." else (if(ok&&extraOk)"Технические условия соблюдены." else "Технические условия не все соблюдены.")+" Атак "+r.attacks+" · разных высот "+r.distinct+" · максимальная тишина "+r.longestSilence+" мс · допустимые высоты: "+(if(r.pitchesOk)"да" else "нет")+" · окончание: "+(if(r.finalOk)"да" else "нет")+" · время и одноголосие: "+(if(r.timeOk&&r.monophonic)"да" else "нет")+".")
+                                if(saveKey!=null&&r.valid){
+                                    val record=org.json.JSONObject().put("valid",ok&&extraOk).put("notes",org.json.JSONArray(captured.map{n->org.json.JSONObject().put("pitch",n.pitch).put("on",n.on).put("off",n.off)})).put("bpm",bpm).put("beats",f.getInt("beats"))
+                                    if(!prefs.edit().putString(saveKey,record.toString()).commit()){finish("Не удалось сохранить результат.");return}
+                                }
                                 step++;render();return
                             }
                             status.text=if(elapsed<0)"Отсчёт: "+((-elapsed+pulse-1)/pulse) else if(elapsed<total)"Доля "+(elapsed/pulse+1)+" / "+f.getInt("beats") else "Отпусти клавиши"
@@ -1121,6 +1126,7 @@
                 }
             };render()
         }
+        // KEYQUEST_RELEASE_STUDIO
         fun summary(){
             val entries=method001Objects(w.getJSONArray("entries"))
             for(e in entries){
@@ -1146,7 +1152,7 @@
         }
         val prev=prefs.getString("report_"+id,null)
         if(prev!=null)add(c,method001Plain("Последняя запись: "+prev,13f),4)
-        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();"pulseTap"->pulseTap();"rhythmDictation"->rhythmDictation();"freeMidi"->freeMidi();"summary"->summary();else->{
+        when(w.getString("kind")){"quiz"->quiz();"cards"->cards();"aural"->aural();"project"->project();"builder"->builder();"checklist"->checklist();"diagnostic"->diagnostic();"form"->form();"listen"->listening();"reading"->reading();"pulseTap"->pulseTap();"rhythmDictation"->rhythmDictation();"freeMidi"->freeMidi();"summary"->summary();"studio"->studio();else->{
             val patternSource=w.optString("patternSource")
             val sameVariant=w.optString("variantReadKey")
             if(sameVariant.isNotBlank()){

@@ -193,7 +193,7 @@
                 button(c,(i+1).toString()+". Самостоятельная проверка · пробная"){methodCourseTask(id,index,i)}
             }else if(t.has("workshop")){
                 val w=t.getJSONObject("workshop")
-                val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";"project"->"Концертная мастерская";"builder"->"Музыкальный конструктор";"checklist"->"Самопроверка";"diagnostic"->"MIDI-диагностика";"form"->"Симулятор формы";"listen"->"Слушай и сравнивай";"reading"->"Чтение нот";"pulseTap"->"Пульс и касания";"rhythmDictation"->"Ритмический диктант";"freeMidi"->"Свободная MIDI-практика";"summary"->"Отчёт по заданиям";else->"Проверка теории"}
+                val label=when(w.getString("kind")){"score"->if(w.optBoolean("demoOnly"))"Нотный пример" else "Ноты и MIDI";"cards"->"MIDI-карточки";"aural"->"Слух и MIDI";"project"->"Концертная мастерская";"builder"->"Музыкальный конструктор";"checklist"->"Самопроверка";"diagnostic"->"MIDI-диагностика";"form"->"Симулятор формы";"listen"->"Слушай и сравнивай";"reading"->"Чтение нот";"pulseTap"->"Пульс и касания";"rhythmDictation"->"Ритмический диктант";"freeMidi"->"Свободная MIDI-практика";"summary"->"Отчёт по заданиям";"studio"->"Творческая мастерская";else->"Проверка теории"}
                 val hasReport=getSharedPreferences("methodcourse_source_workshop_v1",MODE_PRIVATE).contains("report_"+t.getString("id"))
                 button(c,(i+1).toString()+". "+label+(if(w.optBoolean("control"))" · пробная" else "")+(if(hasReport)" · есть отчёт" else "")){methodCourseTask(id,index,i)}
             }else if(t.getBoolean("ready")){
