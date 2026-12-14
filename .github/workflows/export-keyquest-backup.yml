@@ -1,0 +1,73 @@
+name: Export complete KeyQuest backup
+on:
+  push:
+    branches: [backup-2026-12-14]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Export both source branches and full Git history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/keyquest-backup/{source,apk,ci,docs}
+          git fetch origin main method001-0294
+          git branch -f snapshot-main origin/main
+          git branch -f snapshot-method001-0294 origin/method001-0294
+          git archive --format=zip --prefix=main/ origin/main > /tmp/keyquest-backup/source/main.zip
+          git archive --format=zip --prefix=method001-0294/ origin/method001-0294 > /tmp/keyquest-backup/source/method001-0294.zip
+          git bundle create /tmp/keyquest-backup/source/KeyQuest.git.bundle --all
+          git bundle verify /tmp/keyquest-backup/source/KeyQuest.git.bundle
+          git log --all --date=iso --pretty=format:'%h %ad %s' > /tmp/keyquest-backup/docs/GIT_HISTORY.txt
+          git show-ref > /tmp/keyquest-backup/docs/GIT_REFS.txt
+          git ls-tree -r --long origin/main > /tmp/keyquest-backup/docs/MAIN_FILE_LIST.txt
+          git ls-tree -r --long origin/method001-0294 > /tmp/keyquest-backup/docs/DEVELOPMENT_FILE_LIST.txt
+          gh run view 48999114502 --repo VerbAlexVlad/KeyQuest --json conclusion,status,headSha,headBranch,jobs,url > /tmp/keyquest-backup/ci/4.0.75-run.json
+          gh api repos/VerbAlexVlad/KeyQuest/actions/runs/48999114502/artifacts --paginate > /tmp/keyquest-backup/ci/4.0.75-artifacts.json
+          gh run download 48999114502 --repo VerbAlexVlad/KeyQuest --dir /tmp/keyquest-backup/ci/artifacts
+          find /tmp/keyquest-backup/ci/artifacts -type f -name '*.apk' -exec cp -t /tmp/keyquest-backup/apk {} +
+          test -n "$(find /tmp/keyquest-backup/apk -name '*.apk' -print -quit)"
+          cat > /tmp/keyquest-backup/START_HERE.md <<'EOF'
+          # KeyQuest — резервная копия, 14.12.2026
+
+          Рабочая ветка: method001-0294, версия 4.0.75, versionCode 219.
+          Исходный commit интерфейса: e5c96927381031397754b76c4ba15c1d98b890a5.
+          Сборка: https://github.com/VerbAlexVlad/KeyQuest/actions/runs/48999114502
+          CI успешен: core, сборка, lint, Android instrumentation. Основной APK и Preview с постоянной подписью пропущены; доступен design-check APK. Это не подтверждение проверки на реальном Casio WK-240.
+          
+          ## Что открыть
+          - source/method001-0294.zip — исходная рабочая ветка со всеми отслеживаемыми файлами, базовым проектом и overlays.
+          - source/main.zip — документация и методические материалы главной ветки.
+          - source/KeyQuest.git.bundle — Git-история и refs, восстанавливается командой git clone KeyQuest.git.bundle KeyQuest.
+          - ci/artifacts — все опубликованные артефакты успешной сборки, включая диагностику, аудит курса и APK.
+          - apk — APK отдельно для установки.
+          
+          ## Продолжение разработки
+          Открыть оба архива, начать с README.md и docs/methodology/ROADMAP.md в main.
+          Работать с method001-0294; исходник генерируется последовательностью overlays в CI, не считать базовый ZIP актуальным приложением без наложений.
+          Проверить .github/workflows для точной сборки, overlays/v158/apply.py и связанные .inc/.py/.kt.
+          Следующий шаг — физическая проверка 4.0.75: вопрос и аудио в одной карточке, ответы отдельно, подсказки MIDI, повтор звука, последовательность, переподключение.
+          Не объявлять весь курс полностью принятым по одному структурному аудиту.
+          Не включать приватные ключи подписи и пароли в архив для передачи в чат. Сохранять их отдельно.
+          Пользовательский прогресс экспортируется из приложения отдельно. PDF учебников, которых нет в Git, надо добавлять отдельно.
+          EOF
+          cd /tmp/keyquest-backup
+          find . -type f ! -name SHA256SUMS.txt -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+          ls -lh source apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KeyQuest-complete-backup-4.0.75
+          path: /tmp/keyquest-backup/
+          include-hidden-files: true
+          compression-level: 0
+          if-no-files-found: error
